@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-28T20:15:11.752Z",
+ "generatedAt": "2026-11-28T20:30:12.728Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7502,12 +7502,13 @@
   "closeFetchedFor": "2026-11-27"
  },
  "lastRun": {
-  "at": "2026-11-28T20:15:11.752Z",
+  "at": "2026-11-28T20:30:12.728Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14420,8 +14421,8 @@
     }
    }
   ],
-  "asOf": "2026-11-28T20:15:11.752Z",
-  "lastAttempt": "2026-11-28T20:15:11.752Z",
+  "asOf": "2026-11-28T20:30:12.728Z",
+  "lastAttempt": "2026-11-28T20:30:12.728Z",
   "lastError": null
  },
  "alerts": {
@@ -14432,8 +14433,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-11-28T20:15:11.752Z",
-  "lastAttempt": "2026-11-28T20:15:11.752Z",
+  "asOf": "2026-11-28T20:30:12.728Z",
+  "lastAttempt": "2026-11-28T20:30:12.728Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14544,11 +14545,11 @@
    {
     "id": "401858311",
     "start": "2026-11-28T17:00Z",
-    "state": "in",
-    "status": "Q4 1:55",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "1:55",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "Boston College Eagles",
      "short": "Boston College",
@@ -14556,7 +14557,7 @@
      "abbrev": "BC",
      "score": "11",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
-     "record": "5-6",
+     "record": "5-7",
      "winner": false,
      "color": "#8c2232",
      "rank": null
@@ -14568,8 +14569,8 @@
      "abbrev": "MIA",
      "score": "45",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-     "record": "10-1",
-     "winner": false,
+     "record": "11-1",
+     "winner": true,
      "color": "#f47423",
      "rank": 4
     }
@@ -14973,11 +14974,11 @@
    {
     "id": "401856761",
     "start": "2026-11-28T17:00Z",
-    "state": "in",
-    "status": "Q4 0:30",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "0:30",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "Louisville Cardinals",
      "short": "Louisville",
@@ -14985,7 +14986,7 @@
      "abbrev": "LOU",
      "score": "21",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-     "record": "8-3",
+     "record": "8-4",
      "winner": false,
      "color": "#c9001f",
      "rank": 18
@@ -14995,10 +14996,10 @@
      "short": "Kentucky",
      "id": "96",
      "abbrev": "UK",
-     "score": "21",
+     "score": "24",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-     "record": "7-4",
-     "winner": false,
+     "record": "8-4",
+     "winner": true,
      "color": "#0033a0",
      "rank": null
     }
@@ -15071,12 +15072,12 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-11-28T20:15:11.752Z",
-  "lastAttempt": "2026-11-28T20:15:11.752Z",
+  "asOf": "2026-11-28T20:30:12.728Z",
+  "lastAttempt": "2026-11-28T20:30:12.728Z",
   "lastError": null
  },
  "usTempGrid": {
-  "lastAttempt": "2026-11-28T20:15:11.752Z",
+  "lastAttempt": "2026-11-28T20:30:12.728Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15335,16 +15336,23 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+      "pub": "2026-11-28T19:39:10.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Nvidia's $950 billion comeback hides a 2028 retirement test",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=9ba9ac11d16d4d36eed07e83eaa44742078420ae699abdfef7ddfb219cdca777",
       "pub": "2026-11-28T18:33:00.000Z",
       "sum": "Millions of retirement savers benefited from Nvidia’s rebound, but the next big test is still ahead."
      },
      {
       "hd": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/11/28/jensen-huang-s-return-as-ceo-doesn-t-fix-all-of-nvidia-s-problems-but-it-gives-it-a-fighting-chance/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f41e9b439196cc6387eb65793868d560a49f1ed33638738c524f5920c7a84d71",
       "pub": "2026-11-28T18:31:02.000Z",
       "sum": "Huang's reinstatement is great news for the chipmaker, but issues remain."
      },
@@ -15501,17 +15509,10 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-11-27T15:25:19.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Nvidia’s stock has tumbled 28% over one chaotic month. The next big test lies in the week ahead",
-      "src": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeURNTkpvdzc0bWdfT2lqa1k5OHMtYm8yWnBCQUllWk45bUp2d0lVazFWV3hQTUVMWVRVdjV3c0d3MFBJUWxfb0RRY283eXE5M3U5ektvSnhfV1FFNkpST3Rvb0JYRWw3bmVlMUVWMHZlSEQxOUFkVXEwV19zNi1ZXzJNMWhNblpLUW9DV29NcHljT3VJNnRLeWZwanRSMGl1X0c2YUVwaGlWX3hUOWEzZUI2VVA3R2ZIV3BZcEZjQThzMk1yWThBUFl2bmI2Y1ZV?oc=5",
-      "pub": "2026-11-27T14:56:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
-     "Finnhub": 90,
+     "Finnhub": 88,
      "Yahoo": 5,
      "Google News": 83,
      "Nasdaq": 8,
@@ -15699,13 +15700,20 @@
     "fetched": {
      "Finnhub": 152,
      "Yahoo": 13,
-     "Google News": 9,
+     "Google News": 10,
      "Nasdaq": 8,
      "Seeking Alpha": 7
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/?.tsrc=rss",
+      "pub": "2026-11-28T20:07:29.000Z",
+      "sum": "Millennium slashed its SpaceX common stock, but the same filing hides option bets pointing in opposite directions. Before retirement investors treat the move as a warning, they should know what a 13F cannot reveal."
+     },
      {
       "hd": "Musk’s SpaceX plan could ruin the night sky, warns Royal Astronomical Society",
       "src": "Yahoo Finance",
@@ -15789,13 +15797,6 @@
       "url": "https://seekingalpha.com/article/4972724-spacex-after-its-first-profit-20x-ebitda-and-a-41-percent-cost-edge?source=feed_symbol_SPCX",
       "pub": "2026-11-28T08:36:11.000Z",
       "sum": "SpaceX (SPCX) stock is a buy, as AI profitability drove Q3 operating profit; over half of next year's estimated revenue remains to be sold."
-     },
-     {
-      "hd": "Musk Will Give Every U.S. Child a SpaceX Share “Every Year.” That’s About $9 Billion a Year at Today’s Price",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d78dbf01c4c1dbc75db6f7aacb8051a2f0fb305abe965bceda9437d4e5dc4f19",
-      "pub": "2026-11-28T07:52:18.000Z",
-      "sum": "Key TakeawaysElon Musk says he’ll give a SpaceX share to every child in America every year, about $9 billion of stock a year at today’s price. The pledge costs SpaceX shareholders little: Musk’s shares come out of his own stake, and the company’s one-time share adds at most about 0."
      },
      {
       "hd": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
@@ -15883,9 +15884,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 182,
+     "Finnhub": 181,
      "Yahoo": 15,
-     "Google News": 21,
+     "Google News": 22,
      "Nasdaq": 0,
      "Seeking Alpha": 12
     }
@@ -16071,18 +16072,25 @@
     "fetched": {
      "Finnhub": 138,
      "Yahoo": 13,
-     "Google News": 43,
+     "Google News": 44,
      "Nasdaq": 11,
      "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-11-28T19:30:12.060Z",
-  "lastAttempt": "2026-11-28T19:30:12.060Z",
+  "asOf": "2026-11-28T20:30:12.728Z",
+  "lastAttempt": "2026-11-28T20:30:12.728Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
+    "pub": "2026-11-28T20:03:41.000Z",
+    "sum": "The move comes as Gadi Eisenkot’s efforts to form a coalition government were gaining steam. Eisenkot and Netanyahu agreed to meet Sunday."
+   },
    {
     "hd": "Indian police disperse protest outside Meta offices with water cannon",
     "src": "Reuters",
@@ -16112,13 +16120,6 @@
     "sum": ""
    },
    {
-    "hd": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
-    "pub": "2026-11-28T18:11:54.000Z",
-    "sum": "The move comes as Gadi Eisenkot seeks a governing coalition that would remove the Israeli prime minister from power entirely."
-   },
-   {
     "hd": "Taiwan's opposition keeps control of Taipei in local elections watched by China",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345",
@@ -16126,11 +16127,18 @@
     "sum": "Taiwan's ruling party has conceded defeat in the Taipei mayoral election."
    },
    {
-    "hd": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
+    "hd": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
     "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSi1SZTJKUE5rTmxGeW0wTWF0NHZDdnJpdy1mR2hkZ1g3SjlETzVuQkZXUmxsVkdwdXpDV1pNTmd2ZmtLclZCbldIc1hDR0xiU2w5Ulk1a2dHb2NRNGo4aU9xOWYzTERCSEtnbUN5MkhKMVpYZ0I4eGxtTUdYcE0?oc=5",
     "pub": "2026-11-28T17:27:25.000Z",
     "sum": "Russia said it shot down 1,246 Ukrainian drones overnight — one of the highest numbers reported since the start of the war."
+   },
+   {
+    "hd": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+    "pub": "2026-11-28T17:03:43.000Z",
+    "sum": ""
    },
    {
     "hd": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
@@ -16172,6 +16180,13 @@
     "src": "CBS News",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
     "pub": "2026-11-28T14:43:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Taiwan election: DPP gains ground but loses Taipei race",
+    "src": "DW",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDVoTnpPbEdVZTBGUEJqRDFISXVKT1hnN1hDeHdPcjBycmptMmdDQVNZRE5iMWZ6SGgyZEJoLWJuVjJSQS1LZDFaZUZFWjFyX0ctWG5UXzJTV2hGcGU1d1k1Z0l2TFpvbDRTN1BlRUJWci1xVHd2TnpIMWNNSFN0c0hmOVNnQXc0WURfYVAwb2fSAZABQVVfeXFMT05SUUFiYVg5ZUt2em1pZlVFOEtpVU12WkwwbDlReVFjaWZKNU14aEZBUmNPSXpEQlQyMmlpS01IbmtrTDBjN0VLdGpvTU16SnRQVVNIdUgtY2RweGRZcm8ycTVqOXVIcVlBTTNUZXVTemlQOXItU1ZveFF1aUFOYllYVE90d1FzS2JDQm9FcjAt?oc=5",
+    "pub": "2026-11-28T14:39:34.000Z",
     "sum": ""
    },
    {
@@ -16278,20 +16293,6 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWVXOVY0VDdvcFY0bDVROG81bEdsVWxiVTlzODhDYm5ILWtFMjlpMFVseWZQb0t2WnE2Q20xQTlPVlVoS09Cd2xRRGZiZTYxcGdWRmFkRUU1X294UHJHYkVUSklCLU43d3pjTlh6OWJPNDFjNmNCT05EeEw4QXBabzhFRG9jVjlxR0hnVUU5RlhLZU5IVjRmN205TXo4ZnNyOXfSAaIBQVVfeXFMT0tqZlRIeF9HNXZmM0NqOEFHenJYTWlqSGp1Z3ZxbElEUjYzRXBCOFR5MU44NTdQd0p0ZEZmQlBQN0Q5STlLWFdCNUhDNV9wem1FUWxoS0E0ODB3cmRoNEd1QkNhaEFqNTdZeDBoeUdHR1hZOFoxRG5oMGdfWFV0X09reTRUS2p6d3dtNXMwVFJLUEVLZHZ2N01Za0FXdmNZMUpB?oc=5",
     "pub": "2026-11-28T07:08:05.000Z",
     "sum": ""
-   },
-   {
-    "hd": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUZoNE5qVlVJSWdVTHRMY1R0bFBac204aUVreDhOR3NtUE4yWjBESlJMUHZoLVo0NjdrTW1kUXF5RUxDQWJfRnhrdkJpSTF5VUduMWVDaU9aVjg3N3dCTW96TDUtQV9SRE9TSEN1Um9LTm0teG9MV2hrQkhEM0RDYnhCVVgzNHhpcEJ1cnc5azMzTm10am04MTZoS2wtc19RSTNSRW5sMlBGdWhaYWNlVmhn?oc=5",
-    "pub": "2026-11-28T07:00:33.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Taiwan holds elections to choose mayors and other local leaders as China looks on",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-    "pub": "2026-11-28T06:55:00.000Z",
-    "sum": "Taiwan is holding elections across its 22 cities and counties for mayors, council members and other local leaders"
    }
   ],
   "feeds": [
@@ -16310,8 +16311,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-11-28T20:00:11.607Z",
-  "lastAttempt": "2026-11-28T20:00:11.607Z",
+  "asOf": "2026-11-28T20:30:12.728Z",
+  "lastAttempt": "2026-11-28T20:30:12.728Z",
   "lastError": null
  }
 }
