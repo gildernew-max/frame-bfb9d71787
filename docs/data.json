@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-28T22:15:11.846Z",
+ "generatedAt": "2026-11-28T22:30:12.313Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7502,12 +7502,13 @@
   "closeFetchedFor": "2026-11-27"
  },
  "lastRun": {
-  "at": "2026-11-28T22:15:11.846Z",
+  "at": "2026-11-28T22:30:12.313Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14420,8 +14421,8 @@
     }
    }
   ],
-  "asOf": "2026-11-28T22:15:11.846Z",
-  "lastAttempt": "2026-11-28T22:15:11.846Z",
+  "asOf": "2026-11-28T22:30:12.313Z",
+  "lastAttempt": "2026-11-28T22:30:12.313Z",
   "lastError": null
  },
  "alerts": {
@@ -14432,8 +14433,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-11-28T22:15:11.846Z",
-  "lastAttempt": "2026-11-28T22:15:11.846Z",
+  "asOf": "2026-11-28T22:30:12.313Z",
+  "lastAttempt": "2026-11-28T22:30:12.313Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14446,9 +14447,9 @@
     "id": "401856760",
     "start": "2026-11-28T20:30Z",
     "state": "in",
-    "status": "Q2 0:58",
+    "status": "Halftime",
     "period": 2,
-    "clock": "0:58",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "Georgia Tech Yellow Jackets",
@@ -14467,7 +14468,7 @@
      "short": "Georgia",
      "id": "61",
      "abbrev": "UGA",
-     "score": "28",
+     "score": "35",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
      "record": "10-1",
      "winner": false,
@@ -14677,9 +14678,9 @@
     "id": "401858312",
     "start": "2026-11-28T20:30Z",
     "state": "in",
-    "status": "Halftime",
-    "period": 2,
-    "clock": "0:00",
+    "status": "Q3 13:29",
+    "period": 3,
+    "clock": "13:29",
     "completed": false,
     "away": {
      "name": "Duke Blue Devils",
@@ -14698,7 +14699,7 @@
      "short": "Wake Forest",
      "id": "154",
      "abbrev": "WAKE",
-     "score": "10",
+     "score": "17",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
      "record": "10-1",
      "winner": false,
@@ -15007,9 +15008,9 @@
     "id": "401856763",
     "start": "2026-11-28T21:15Z",
     "state": "in",
-    "status": "Q2 11:37",
+    "status": "Q2 3:48",
     "period": 2,
-    "clock": "11:37",
+    "clock": "3:48",
     "completed": false,
     "away": {
      "name": "Oklahoma Sooners",
@@ -15028,7 +15029,7 @@
      "short": "Missouri",
      "id": "142",
      "abbrev": "MIZ",
-     "score": "17",
+     "score": "20",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
      "record": "7-4",
      "winner": false,
@@ -15071,12 +15072,12 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-11-28T22:15:11.846Z",
-  "lastAttempt": "2026-11-28T22:15:11.846Z",
+  "asOf": "2026-11-28T22:30:12.313Z",
+  "lastAttempt": "2026-11-28T22:30:12.313Z",
   "lastError": null
  },
  "usTempGrid": {
-  "lastAttempt": "2026-11-28T22:15:11.846Z",
+  "lastAttempt": "2026-11-28T22:30:12.313Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15347,7 +15348,7 @@
      {
       "hd": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=2ab0f1a62bf8f54efc97a2ba16c9ce63d53c99271f83c732c6241fa567a98d0b",
       "pub": "2026-11-28T19:34:43.000Z",
       "sum": "Some engineers win hearts with flowers. One future tech billionaire led with his homework. Nvidia Corp. co-founder Jensen Huang once shared how he met his wife, Lori, at Oregon State University, and his opening line could only have come from..."
      },
@@ -15710,9 +15711,16 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Space Exploration Technologies (SPCX) Plans Annual Share Grants For Every American Child",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-plans-220656697.html?.tsrc=rss",
+      "pub": "2026-11-28T22:06:56.000Z",
+      "sum": "Space Exploration Technologies (NasdaqGS:SPCX) founder Elon Musk pledged an annual grant of SpaceX shares to every child in the United States, funded partly by his personal holdings and contributions from senior executives. SpaceX plans to supply free Starlink internet hardware to eligible US families so children receiving shares can access the firm’s online platforms and account tools. The US Federal Communications Commission approved SpaceX to deploy up to 1 million satellites for orbital..."
+     },
+     {
       "hd": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f1e38ac0c0b67f37d21e712b9cd2c9a39738c6311cc26c1f37700b12abad7858",
       "pub": "2026-11-28T20:07:29.000Z",
       "sum": "Millennium slashed its SpaceX common stock, but the same filing hides option bets pointing in opposite directions. Before retirement investors treat the move as a warning, they should know what a 13F cannot reveal."
      },
@@ -15771,13 +15779,6 @@
       "url": "https://finnhub.io/api/news?id=962ea536833e4eb48c856ddad84b6833fd343c1c7dc68be4d61bf2de3ff55ec3",
       "pub": "2026-11-28T11:14:00.000Z",
       "sum": "SpaceX will issue new shares for its half of the gift, diluting existing investors, while Musk's matching share waits until his lockup ends in June 2027."
-     },
-     {
-      "hd": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e6c5965a6cbe6cca1b6307ae1bb39a6e7885473eabced27cf44c71efb1f1d22f",
-      "pub": "2026-11-28T11:05:18.000Z",
-      "sum": "Key TakeawaysAtreides’ Gavin Baker says Grok Bot gave him “much better versions” of his Claude Code builds in minutes, and Elon Musk boosted the clip. That puts SpaceX’s Grok Bot against Claude Code, a big part of Anthropic’s IPO pitch."
      },
      {
       "hd": "SpaceX Gets Approval to Launch One Million Satellites for Orbital Data Centers",
@@ -15886,9 +15887,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 181,
+     "Finnhub": 182,
      "Yahoo": 15,
-     "Google News": 21,
+     "Google News": 22,
      "Nasdaq": 0,
      "Seeking Alpha": 12
     }
@@ -16074,14 +16075,14 @@
     "fetched": {
      "Finnhub": 138,
      "Yahoo": 13,
-     "Google News": 44,
+     "Google News": 45,
      "Nasdaq": 11,
      "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-11-28T21:30:10.414Z",
-  "lastAttempt": "2026-11-28T21:30:10.414Z",
+  "asOf": "2026-11-28T22:30:12.313Z",
+  "lastAttempt": "2026-11-28T22:30:12.313Z",
   "lastError": null
  },
  "worldNews": {
@@ -16090,8 +16091,15 @@
     "hd": "The Gap Between China’s Military Spectacle and Battlefield Reality",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDN4d1ZQZ3BaZzhDMzFUN0xBa2dqbU14SFltZGdfWmR5eTFRSjRHanJoY1NETTNKWkFkVjBYNTlVLVVFcktuWllBSkdoZnJYblRuMEhVMXdvVHM3M3ZsLXV3TTVONVJjMDg4RVRVcm9kZEN2akJVQklxcXA1a1NDM1ZoeGM4ZGxKb2xZWkI1SHp4Y29zNUF5azdwNF9yNjBwZm1kQlRtT1R0QQ?oc=5",
-    "pub": "2026-11-28T21:04:46.000Z",
+    "pub": "2026-11-28T22:26:36.000Z",
     "sum": ""
+   },
+   {
+    "hd": "Taiwan's local elections could have big impact on geopolitics across the region",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+    "pub": "2026-11-28T22:24:42.000Z",
+    "sum": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028."
    },
    {
     "hd": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
@@ -16108,10 +16116,24 @@
     "sum": ""
    },
    {
+    "hd": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+    "pub": "2026-11-28T19:34:42.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Iran urges Iraq to reject US interference in cross-border trade",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
     "pub": "2026-11-28T19:33:26.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports",
+    "src": "CBS News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
+    "pub": "2026-11-28T19:09:00.000Z",
     "sum": ""
    },
    {
@@ -16157,23 +16179,16 @@
     "sum": "Taiwan's ruling party has conceded defeat in the Taipei mayoral election."
    },
    {
-    "hd": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+    "hd": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
     "src": "CBS News",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfSi1SZTJKUE5rTmxGeW0wTWF0NHZDdnJpdy1mR2hkZ1g3SjlETzVuQkZXUmxsVkdwdXpDV1pNTmd2ZmtLclZCbldIc1hDR0xiU2w5Ulk1a2dHb2NRNGo4aU9xOWYzTERCSEtnbUN5MkhKMVpYZ0I4eGxtTUdYcE0?oc=5",
+    "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
     "pub": "2026-11-28T17:27:25.000Z",
     "sum": "Russia said it shot down 1,246 Ukrainian drones overnight — one of the highest numbers reported since the start of the war."
    },
    {
-    "hd": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-    "pub": "2026-11-28T17:03:43.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "src": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pcl8yN0dfMFIwUzFXdmNFTDI1b2J1TEdyd3U5c0Q0RXJ6ejkxQkNURkF0UHlzdmNkRlhXZG8tUXJBN3hQcU41d3k3SjRtRUpLUGFWUUlZZy0zWGM?oc=5",
     "pub": "2026-11-28T16:53:20.000Z",
     "sum": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
    },
@@ -16197,13 +16212,6 @@
     "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
     "pub": "2026-11-28T15:39:19.000Z",
     "sum": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory."
-   },
-   {
-    "hd": "Iran War Updates: U.S. forces disable commercial ship that allegedly tried to breach blockade on Iranian ports",
-    "src": "CBS News",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-    "pub": "2026-11-28T14:43:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Taiwan election: DPP gains ground but loses Taipei race",
@@ -16288,13 +16296,6 @@
     "url": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653",
     "pub": "2026-11-28T09:16:01.000Z",
     "sum": "KYIV, Ukraine — Ukrainian President Volodymyr Zelenskyy expressed frustration with the U.S. stance toward Russian leader Vladimir Putin, in the latest sign of deepening tension between Kyiv and Washington, as new questions emerged about Europe’s future financial commitments to Ukraine."
-   },
-   {
-    "hd": "U.S. military repelled drones at UK airbase this month, FT reports",
-    "src": "CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREYzRHVuWjlfbXE3Wm5OM090NXgxVXMwTDQwZEtESnlwc3cxSDJOS0w4dmlEUElIRjJYX05UdUF4b2l6WXNuQ3ZKMVV3WkFBUnl0bm9uTUpSM3I5T090UTJFQ3ZhV2xmVUQ3ZjhseVFScHpiMGQtSzFUV2lOckNUakJvSVQ0VzBtWF9KVTM4TWh3Rzhib2l6bHJyODNFRXFPN3fSAacBQVVfeXFMTXhyXzVnX2VhX1VUTVg1eFIta1JaNklMTFlzcVF2a3ZDNnV6WlhHY3VnclNsUkQ3TjE0YldRSVZRdG1HZUR1LUZwclJNdlVSaG05aE9TUGFwbnNrUThZTnA0dGdRMi1rWm9mbUJmRGNCYTNXNWRPeFI2c1NNMFhhT3FyUDdhRWlCUDZJY0JyWEIwdFdRbTlKS2VpR1RPZEhKcGsyNVBYNGs?oc=5",
-    "pub": "2026-11-28T07:40:14.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -16313,8 +16314,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-11-28T22:00:11.688Z",
-  "lastAttempt": "2026-11-28T22:00:11.688Z",
+  "asOf": "2026-11-28T22:30:12.313Z",
+  "lastAttempt": "2026-11-28T22:30:12.313Z",
   "lastError": null
  }
 }
