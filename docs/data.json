@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T13:45:11.582Z",
+ "generatedAt": "2026-11-29T14:00:11.279Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7502,9 +7502,12 @@
   "closeFetchedFor": "2026-11-27"
  },
  "lastRun": {
-  "at": "2026-11-29T13:45:11.582Z",
+  "at": "2026-11-29T14:00:11.279Z",
   "ran": [
    "alerts",
+   "nflScoreboard",
+   "cfbScoreboard",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14417,8 +14420,8 @@
     }
    }
   ],
-  "asOf": "2026-11-29T11:00:10.534Z",
-  "lastAttempt": "2026-11-29T11:00:10.534Z",
+  "asOf": "2026-11-29T14:00:11.279Z",
+  "lastAttempt": "2026-11-29T14:00:11.279Z",
   "lastError": null
  },
  "alerts": {
@@ -14429,8 +14432,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-11-29T13:45:11.582Z",
-  "lastAttempt": "2026-11-29T13:45:11.582Z",
+  "asOf": "2026-11-29T14:00:11.279Z",
+  "lastAttempt": "2026-11-29T14:00:11.279Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15068,8 +15071,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-11-29T07:45:12.165Z",
-  "lastAttempt": "2026-11-29T07:45:12.165Z",
+  "asOf": "2026-11-29T14:00:11.279Z",
+  "lastAttempt": "2026-11-29T14:00:11.279Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15804,8 +15807,8 @@
    26.3
   ],
   "asOf": "2026-11-29T08:30:18.484Z",
-  "lastAttempt": "2026-11-29T13:45:11.582Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-11-29T14:00:11.279Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16812,6 +16815,27 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Saudi and Houthi forces continue to trade strikes",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+    "pub": "2026-11-29T13:49:08.000Z",
+    "sum": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday."
+   },
+   {
+    "hd": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
+    "pub": "2026-11-29T13:44:40.000Z",
+    "sum": "The ex-military chief is edging closer to a coalition deal to oust the longtime leader following their first known sit-down since the Oct. 27 election."
+   },
+   {
+    "hd": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
+    "pub": "2026-11-29T13:38:27.000Z",
+    "sum": "Russia and Ukraine have escalated their aerial strikes in recent months."
+   },
+   {
     "hd": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
@@ -16819,11 +16843,18 @@
     "sum": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure."
    },
    {
-    "hd": "On cusp of forming new Israeli government, Eisenkot meets with Netanyahu",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5",
-    "pub": "2026-11-29T12:57:43.000Z",
-    "sum": "The rivals held their first known sit-down since the Oct. 27 election, as the ex-military chief seemed close to a coalition deal to oust the longtime prime minister."
+    "hd": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFRXVHNIQ1pIMlJzak1ld3Y1QmR6TTZsR0RBN0RFeC1pZ3gwQUVxYmV4eU5Ham9XNGREb1pvZXl3bEd3NzE4N29GLU9HaXFZQm04dzhZVWx2ZEkxVU9lSG52dkxZMEhFeXhNdzd0QkxZemNiZFdlcTlMSGtHQ0ZfTGlsTFRuaXFrd3FqNzRKRUVHWTBqMWphTUdIT19nTG8?oc=5",
+    "pub": "2026-11-29T12:54:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Israel’s Netanyahu and Eisenkot met to discuss forming “national unity government”",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
+    "pub": "2026-11-29T12:53:00.000Z",
+    "sum": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal."
    },
    {
     "hd": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
@@ -16833,25 +16864,18 @@
     "sum": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government."
    },
    {
-    "hd": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
-    "pub": "2026-11-29T12:43:00.000Z",
-    "sum": "Russia and Ukraine have escalated their aerial strikes in recent months."
+    "hd": "Iran's supreme leader orders intelligence ministry overhaul",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
+    "pub": "2026-11-29T12:22:31.000Z",
+    "sum": ""
    },
    {
     "hd": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5",
     "pub": "2026-11-29T12:02:03.000Z",
     "sum": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs."
-   },
-   {
-    "hd": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-    "src": "NPR",
-    "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-    "pub": "2026-11-29T11:46:08.000Z",
-    "sum": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal."
    },
    {
     "hd": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
@@ -16901,13 +16925,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDN4d1ZQZ3BaZzhDMzFUN0xBa2dqbU14SFltZGdfWmR5eTFRSjRHanJoY1NETTNKWkFkVjBYNTlVLVVFcktuWllBSkdoZnJYblRuMEhVMXdvVHM3M3ZsLXV3TTVONVJjMDg4RVRVcm9kZEN2akJVQklxcXA1a1NDM1ZoeGM4ZGxKb2xZWkI1SHp4Y29zNUF5azdwNF9yNjBwZm1kQlRtT1R0QQ?oc=5",
     "pub": "2026-11-29T10:26:37.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Saudi and Houthi forces continue to trade strikes",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-    "pub": "2026-11-29T10:25:41.000Z",
-    "sum": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday."
    },
    {
     "hd": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
@@ -17006,20 +17023,6 @@
     "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
     "pub": "2026-11-29T02:07:51.000Z",
     "sum": "Russia said it shot down 1,246 Ukrainian drones overnight — one of the highest numbers reported since the start of the war."
-   },
-   {
-    "hd": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-    "pub": "2026-11-29T01:53:00.000Z",
-    "sum": "Taiwan's ruling party has conceded defeat in the Taipei mayoral election."
-   },
-   {
-    "hd": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5",
-    "pub": "2026-11-29T01:41:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17038,8 +17041,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-11-29T13:30:11.643Z",
-  "lastAttempt": "2026-11-29T13:30:11.643Z",
+  "asOf": "2026-11-29T14:00:11.279Z",
+  "lastAttempt": "2026-11-29T14:00:11.279Z",
   "lastError": null
  }
 }
