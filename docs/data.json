@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T22:45:13.995Z",
+ "generatedAt": "2026-11-30T23:00:12.712Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7481,11 +7481,13 @@
   "closeFetchedFor": "2026-11-30"
  },
  "lastRun": {
-  "at": "2026-11-30T22:45:13.995Z",
+  "at": "2026-11-30T23:00:12.712Z",
   "ran": [
    "alerts",
-   "worldNews",
+   "nflScoreboard",
+   "stockNews",
    "extended",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13852,62 +13854,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-11-30T21:45:12.763Z",
-  "lastAttempt": "2026-11-30T21:45:12.763Z",
+  "asOf": "2026-11-30T23:00:12.712Z",
+  "lastAttempt": "2026-11-30T23:00:12.712Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7353.75,
-    "lastTime": 1796074523,
+    "last": 7358,
+    "lastTime": 1796075999,
     "settle": 7346.5,
     "settleDate": "2026-11-30",
     "indexClose": 7344.73,
-    "change": 7.25,
-    "changePct": 0.09868644932961274,
-    "expectedOpen": 7351.9782532498475,
+    "change": 11.5,
+    "changePct": 0.156537126522834,
+    "expectedOpen": 7356.22722929286,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27067.5,
-    "lastTime": 1796074523,
+    "last": 27085.25,
+    "lastTime": 1796075999,
     "settle": 27082.25,
     "settleDate": "2026-11-30",
     "indexClose": 24479.207,
-    "change": -14.75,
-    "changePct": -0.05446371701021887,
-    "expectedOpen": 24465.87471397317,
+    "change": 3,
+    "changePct": 0.01107736617156994,
+    "expectedOpen": 24481.918651395285,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50892,
-    "lastTime": 1796074509,
+    "last": 50896,
+    "lastTime": 1796075999,
     "settle": 50815,
     "settleDate": "2026-11-30",
     "indexClose": 50823.73,
-    "change": 77,
-    "changePct": 0.15153006002164715,
-    "expectedOpen": 50900.74322857424,
+    "change": 81,
+    "changePct": 0.1594017514513431,
+    "expectedOpen": 50904.74391577291,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2754.9,
-    "lastTime": 1796074517,
+    "last": 2756.3,
+    "lastTime": 1796075998,
     "settle": 2751.89990234375,
     "settleDate": "2026-11-30",
     "indexClose": null,
-    "change": 3.000097656250091,
-    "changePct": 0.10901914178255376,
+    "change": 4.400097656250182,
+    "changePct": 0.15989308522823406,
     "expectedOpen": null,
     "valid": true
    }
@@ -14449,8 +14451,8 @@
     }
    }
   ],
-  "asOf": "2026-11-30T17:15:12.909Z",
-  "lastAttempt": "2026-11-30T17:15:12.909Z",
+  "asOf": "2026-11-30T23:00:12.712Z",
+  "lastAttempt": "2026-11-30T23:00:12.712Z",
   "lastError": null
  },
  "alerts": {
@@ -14461,8 +14463,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-11-30T22:45:13.995Z",
-  "lastAttempt": "2026-11-30T22:45:13.995Z",
+  "asOf": "2026-11-30T23:00:12.712Z",
+  "lastAttempt": "2026-11-30T23:00:12.712Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15407,7 +15409,7 @@
    34.6
   ],
   "asOf": "2026-11-30T12:45:12.622Z",
-  "lastAttempt": "2026-11-30T22:45:13.995Z",
+  "lastAttempt": "2026-11-30T23:00:12.712Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15618,44 +15620,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-11-30T22:45:13.995Z",
-  "lastAttempt": "2026-11-30T22:45:13.995Z",
+  "asOf": "2026-11-30T23:00:12.712Z",
+  "lastAttempt": "2026-11-30T23:00:12.712Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 151.4,
-    "time": 1796078711,
+    "price": 151.69,
+    "time": 1796079617,
     "ref": 152.55,
     "refTime": 1796072401,
-    "change": -1.1500000000000057,
-    "changePct": -0.753851196329076
+    "change": -0.8600000000000136,
+    "changePct": -0.5637495902982718
    },
    "TSLA": {
     "session": "post",
-    "price": 411.54,
-    "time": 1796078690,
+    "price": 411.95,
+    "time": 1796079600,
     "ref": 413.73,
     "refTime": 1796072401,
-    "change": -2.1899999999999977,
-    "changePct": -0.5293307229352471
+    "change": -1.7800000000000296,
+    "changePct": -0.43023227708892986
    },
    "SPCX": {
     "session": "post",
-    "price": 136.52,
-    "time": 1796078677,
+    "price": 136.6,
+    "time": 1796079610,
     "ref": 137.92,
     "refTime": 1796072400,
-    "change": -1.3999999999999773,
-    "changePct": -1.0150812064965034
+    "change": -1.3199999999999932,
+    "changePct": -0.9570765661252851
    },
    "ANT": {
     "session": "post",
-    "price": 104.64,
-    "time": 1796078719,
+    "price": 104.87,
+    "time": 1796079617,
     "ref": 106.45,
     "refTime": 1796072401,
-    "change": -1.8100000000000023,
-    "changePct": -1.7003287928605
+    "change": -1.5799999999999983,
+    "changePct": -1.4842649131047425
    }
   }
  },
@@ -15665,6 +15667,13 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave-to.html?.tsrc=rss",
+      "pub": "2026-11-30T22:49:05.000Z",
+      "sum": "The neocloud just joined in June."
+     },
      {
       "hd": "Nvidia: CEO Shake-Up Adds Risk, But Valuation And AI Opportunity Remain Compelling",
       "src": "Seeking Alpha",
@@ -15734,13 +15743,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNy1VZEhUaXRWVFZBTnowdWV3SGM2TllmTTZaOWdacE04M2I3WTlmX1piZDVLaXhTaFdpZndKNGlhSEkwRUhaUjlKYVlWVGFOSER3Mi1jWmVYTzhNck10SWZkSTFUdHJZQWwxTmo5ekZob19hX0JJckliQTNfV05ncjNZUDhDNUtuZUdnX1lOZ2pSTWh2RnlnaWJ0V0NvWExpbEhPUGJPYzZmQUFnNmF3?oc=5",
       "pub": "2026-11-30T20:38:00.000Z",
       "sum": "Today's big story: Will The Nasdaq Jump Before Dec 31."
-     },
-     {
-      "hd": "The Real Nvidia GTC Is Happening on Capitol Hill This Week",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/f1edce31-b379-388e-81d5-68de4ced9588/the-real-nvidia-gtc-is.html?.tsrc=rss",
-      "pub": "2026-11-30T20:13:00.000Z",
-      "sum": "Nvidia CEO Jensen Huang will head to Capitol Hill this week to face questions from both houses of Congress."
      },
      {
       "hd": "Enron Vs. Nvidia. How Much Risk Is Already Priced In?",
@@ -15843,14 +15845,35 @@
     ],
     "fetched": {
      "Finnhub": 127,
-     "Yahoo": 9,
-     "Google News": 39,
+     "Yahoo": 10,
+     "Google News": 42,
      "Nasdaq": 14,
      "Seeking Alpha": 28
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
+      "src": "Yahoo Finance",
+      "url": "https://www.cryptoprowl.com/releases/spacex-and-tesla-near-record-merger-that-would-combine-30000-bitcoin-8150?.tsrc=rss",
+      "pub": "2026-11-30T22:49:00.000Z",
+      "sum": "SpaceX (NASDAQ: $SPCX) and Tesla (NASDAQ: $TSLA) are getting closer to an all-stock merger that would be the larges..."
+     },
+     {
+      "hd": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGVlbXZ2TWZxdFcxM1VkVHg1MnVJMHAtNXhHNWdEdVI4c3pTYTZEdW5FQXlCdnVmaXRfendhUXY3T1FVcWxUTWREMEJ6NEpRRVdXUlBHYjY5NXVPaFpNeUtTRHpLZmFyVk50ZVMzYXhkMkY0c3Z2eW1hVVFGUXJhcEV4Q3BqcmFaUXc4?oc=5",
+      "pub": "2026-11-30T21:28:00.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
+      "pub": "2026-11-30T21:16:15.000Z",
+      "sum": ""
+     },
      {
       "hd": "Musk Moves to Merge Tesla and SpaceX",
       "src": "Yahoo Finance",
@@ -15906,20 +15929,6 @@
       "url": "https://finnhub.io/api/news?id=cc9021fd9022bdaab944b1e862d4b5f39944bd609d299bc32a3b926c7594b808",
       "pub": "2026-11-30T18:48:50.000Z",
       "sum": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC."
-     },
-     {
-      "hd": "if SpaceX and Tesla both died, this is what Elon would do.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=eb30e4bd3ffd3e5dca44729b6d8cd8ec77fa199b72102bf2d655eac3ccf13b18",
-      "pub": "2026-11-30T18:34:03.000Z",
-      "sum": "No more small boy spreadsheets, build your business on the free HubSpot CRM: https://mfmpod.link/hrdFor more quality videos subscribe here → https://tinyurl.com/46rjnckx🔔 Turn on notifications to stay updated with new uploads"
-     },
-     {
-      "hd": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
-      "pub": "2026-11-30T17:44:07.000Z",
-      "sum": ""
      },
      {
       "hd": "SpaceX Stock Is Missing Out On the AI Rebound Even as Tesla Jumps",
@@ -16018,19 +16027,12 @@
       "url": "https://finnhub.io/api/news?id=e5a30e8f46d442d0e5d025dd95877e522a5cd1ea5ee757795a4580555672b200",
       "pub": "2026-11-30T04:10:36.000Z",
       "sum": "Elon Musk recalled working on developing EV battery technology at Stanford, thanked Professor Bill Nix's comments."
-     },
-     {
-      "hd": "This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4b9f352bc6a190e05bbfa15bc952ef850710c23b05cbc612193d90aa79255eea",
-      "pub": "2026-11-29T08:15:46.000Z",
-      "sum": "This Week in Tesla sees a potential merger with SpaceX gathering steam, Elon Musk's goal to provide Tesla vehicles with Starlink and more."
      }
     ],
     "fetched": {
      "Finnhub": 161,
      "Yahoo": 13,
-     "Google News": 13,
+     "Google News": 15,
      "Nasdaq": 13,
      "Seeking Alpha": 11
     }
@@ -16041,8 +16043,22 @@
       "hd": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
-      "pub": "2026-11-30T22:17:23.000Z",
+      "pub": "2026-11-30T22:49:40.000Z",
       "sum": "Bloom Energy was Monday's top S&P 500 stock on news that SpaceX plans to use lots of its fuel cells for an AI data center project. Shares kept running after hours."
+     },
+     {
+      "hd": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
+      "src": "Yahoo Finance",
+      "url": "https://www.cryptoprowl.com/releases/spacex-and-tesla-near-record-merger-that-would-combine-30000-bitcoin-8150?.tsrc=rss",
+      "pub": "2026-11-30T22:49:00.000Z",
+      "sum": "SpaceX (NASDAQ: $SPCX) and Tesla (NASDAQ: $TSLA) are getting closer to an all-stock merger that would be the larges..."
+     },
+     {
+      "hd": "Space Exploration Technologies (SPCX) is Officially the #18 Stock Among Hedge Funds",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-officially-224816227.html?.tsrc=rss",
+      "pub": "2026-11-30T22:48:16.000Z",
+      "sum": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Space Exploration Technologies (SPCX) ranks #18. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street"
      },
      {
       "hd": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
@@ -16057,6 +16073,20 @@
       "url": "https://finnhub.io/api/news?id=4e82fcea904fd0bb43c014849b789a302a759dd07680f5244e3ad0cfd44d6f47",
       "pub": "2026-11-30T21:49:24.000Z",
       "sum": "reported that SpaceX and Tesla are in talks over an all-stock merger. A deal could be agreed by the end of the year or soon after, though the talks may run longer. The same day, SpaceX called a Washington Post report that Iran had used Starlink in attacks on U.S. forces early in the war “patently false” and demanded a retraction. On Monday, Iran’s Foreign Ministry called the Starlink equipment it had seized “lawful spoils,” without saying whether its military had used it. Meanwhile, the shares h"
+     },
+     {
+      "hd": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGVlbXZ2TWZxdFcxM1VkVHg1MnVJMHAtNXhHNWdEdVI4c3pTYTZEdW5FQXlCdnVmaXRfendhUXY3T1FVcWxUTWREMEJ6NEpRRVdXUlBHYjY5NXVPaFpNeUtTRHpLZmFyVk50ZVMzYXhkMkY0c3Z2eW1hVVFGUXJhcEV4Q3BqcmFaUXc4?oc=5",
+      "pub": "2026-11-30T21:28:00.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
+      "pub": "2026-11-30T21:16:15.000Z",
+      "sum": ""
      },
      {
       "hd": "SpaceX, Pentagon Deny Iran Used Starlink To Strike U.S. Base",
@@ -16087,13 +16117,6 @@
       "sum": "Elon Musk says SpaceX (NASDAQ:SPCX) is charging more on average to rent Nvidia Corp. (NASDAQ:NVDA) chips, despite reported price cuts of up to 35% last week. According to research firm SemiAnalysis, SpaceX reduced rental prices for smaller clusters of Nvidia’s..."
      },
      {
-      "hd": "Tesla–SpaceX merger premium scenarios: what Tesla holders could gain",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=52c0a8a27b61d55e6182f2bb27d01a2ad71da87d1a397bdbab55e828bc9c5565",
-      "pub": "2026-11-30T20:48:48.000Z",
-      "sum": "Investing.com -- Tesla Inc (TSLA) and SpaceX (SPCX) have reportedly discussed an all-stock combination that could be agreed by year-end or soon after (WSJ via Investing.com, Nov 29, 2026). Musk himself said in October the deal was \"far from certain\" (Reuters via Investing.com, Oct 22, 2026). Piper Sandler calls a proposal \"likelier than not\" (Nov 2, 2026). That is a probability, not a certainty."
-     },
-     {
       "hd": "Tesla-SpaceX merger talks: 3 key questions for investors",
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5reHpBTl82bUJKa2xCWVd3RG5NZU1kZkxIYlVGTE82by1rS0liN0puRDljVTFESENPdjlseVp5Y2lBanlZMk1qeUp4RE82aUZUSVFia3BlMEVDZ3dYM0FjX1ZJTDg3WnRKMzZMd2VMeG5xWHhB?oc=5",
@@ -16101,24 +16124,10 @@
       "sum": "Investing.com -- Elon Musk’s sprawling business empire could soon become considerably more consolidated, with Tesla and SpaceX reportedly closing in on an all-stock merger."
      },
      {
-      "hd": "Did SpaceX and Anthropic IPOs Drive Bitcoin’s Selloff?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1a7b7f3860ce326e18b4090579acbc556ef266fc1f40e3f35d4cf133618e48a9",
-      "pub": "2026-11-30T20:17:00.000Z",
-      "sum": "Did investors sell Bitcoin to buy into the SpaceX and Anthropic IPOs? Abra CEO Bill Barhydt is skeptical."
-     },
-     {
       "hd": "SpaceX, Booz Allen, Firefly are said to be cut from Golden Dome interceptor contest",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
       "pub": "2026-11-30T19:52:13.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
-      "pub": "2026-11-30T17:44:07.000Z",
       "sum": ""
      },
      {
@@ -16204,19 +16213,12 @@
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
       "pub": "2026-11-29T13:16:41.000Z",
       "sum": ""
-     },
-     {
-      "hd": "This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4b9f352bc6a190e05bbfa15bc952ef850710c23b05cbc612193d90aa79255eea",
-      "pub": "2026-11-29T08:15:46.000Z",
-      "sum": "This Week in Tesla sees a potential merger with SpaceX gathering steam, Elon Musk's goal to provide Tesla vehicles with Starlink and more."
      }
     ],
     "fetched": {
      "Finnhub": 186,
-     "Yahoo": 15,
-     "Google News": 24,
+     "Yahoo": 16,
+     "Google News": 25,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
@@ -16401,15 +16403,15 @@
     ],
     "fetched": {
      "Finnhub": 142,
-     "Yahoo": 14,
-     "Google News": 24,
+     "Yahoo": 12,
+     "Google News": 23,
      "Nasdaq": 13,
      "Seeking Alpha": 19
     }
    }
   },
-  "asOf": "2026-11-30T22:30:12.667Z",
-  "lastAttempt": "2026-11-30T22:30:12.667Z",
+  "asOf": "2026-11-30T23:00:12.712Z",
+  "lastAttempt": "2026-11-30T23:00:12.712Z",
   "lastError": null
  },
  "worldNews": {
