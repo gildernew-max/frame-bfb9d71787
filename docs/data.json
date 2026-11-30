@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T09:30:13.359Z",
+ "generatedAt": "2026-11-30T09:45:13.087Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7502,10 +7502,12 @@
   "closeFetchedFor": "2026-11-27"
  },
  "lastRun": {
-  "at": "2026-11-30T09:30:13.359Z",
+  "at": "2026-11-30T09:45:13.087Z",
   "ran": [
    "alerts",
-   "cfbScoreboard",
+   "worldNews",
+   "movers",
+   "sectors",
    "extended",
    "futures",
    "usTempGrid"
@@ -13874,8 +13876,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-11-30T09:30:13.359Z",
-  "lastAttempt": "2026-11-30T09:30:13.359Z",
+  "asOf": "2026-11-30T09:45:13.087Z",
+  "lastAttempt": "2026-11-30T09:45:13.087Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14432,8 +14434,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-11-30T09:30:13.359Z",
-  "lastAttempt": "2026-11-30T09:30:13.359Z",
+  "asOf": "2026-11-30T09:45:13.087Z",
+  "lastAttempt": "2026-11-30T09:45:13.087Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15378,7 +15380,7 @@
    30.1
   ],
   "asOf": "2026-11-29T23:30:11.212Z",
-  "lastAttempt": "2026-11-30T09:30:13.359Z",
+  "lastAttempt": "2026-11-30T09:45:13.087Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15408,7 +15410,7 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "CLOSED",
+  "marketState": "PRE",
   "sessionTime": "2026-11-27T18:00:02.000Z",
   "sessionDate": "2026-11-27",
   "gainers": [
@@ -15429,6 +15431,14 @@
     "t": 1795802400
    },
    {
+    "s": "IQMX",
+    "n": "IQM Quantum Computers Oyj",
+    "ch": 17.58,
+    "px": 7.76,
+    "cap": 3679884544,
+    "t": 1795802401
+   },
+   {
     "s": "VERA",
     "n": "Vera Therapeutics, Inc.",
     "ch": 16.14,
@@ -15443,14 +15453,6 @@
     "px": 85.36,
     "cap": 97166557184,
     "t": 1795802400
-   },
-   {
-    "s": "AYA",
-    "n": "Aya Gold & Silver Inc.",
-    "ch": 15.01,
-    "px": 22.84,
-    "cap": 3293422080,
-    "t": 1795802401
    }
   ],
   "losers": [
@@ -15495,8 +15497,8 @@
     "t": 1795802400
    }
   ],
-  "asOf": "2026-11-29T21:45:11.297Z",
-  "lastAttempt": "2026-11-29T21:45:11.297Z",
+  "asOf": "2026-11-30T09:45:13.087Z",
+  "lastAttempt": "2026-11-30T09:45:13.087Z",
   "lastError": null
  },
  "sectors": {
@@ -15583,50 +15585,50 @@
   ],
   "sessionTime": "2026-11-27T18:00:00.000Z",
   "sessionDate": "2026-11-27",
-  "asOf": "2026-11-29T21:45:11.297Z",
-  "lastAttempt": "2026-11-29T21:45:11.297Z",
+  "asOf": "2026-11-30T09:45:13.087Z",
+  "lastAttempt": "2026-11-30T09:45:13.087Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-11-30T09:30:13.359Z",
-  "lastAttempt": "2026-11-30T09:30:13.359Z",
+  "asOf": "2026-11-30T09:45:13.087Z",
+  "lastAttempt": "2026-11-30T09:45:13.087Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 149.1,
-    "time": 1796031012,
+    "price": 149.46,
+    "time": 1796031920,
     "ref": 150.49,
     "refTime": 1795802400,
-    "change": -1.3900000000000148,
-    "changePct": -0.9236494119210675
+    "change": -1.0300000000000011,
+    "changePct": -0.6844308591933026
    },
    "TSLA": {
     "session": "pre",
-    "price": 407.1,
-    "time": 1796031011,
+    "price": 406.75,
+    "time": 1796031913,
     "ref": 400,
     "refTime": 1795802400,
-    "change": 7.100000000000023,
-    "changePct": 1.7750000000000057
+    "change": 6.75,
+    "changePct": 1.6875
    },
    "SPCX": {
     "session": "pre",
-    "price": 133.05,
-    "time": 1796031002,
+    "price": 132.69,
+    "time": 1796031902,
     "ref": 133.59,
     "refTime": 1795802400,
-    "change": -0.539999999999992,
-    "changePct": -0.40422187289467176
+    "change": -0.9000000000000057,
+    "changePct": -0.6737031214911338
    },
    "ANT": {
     "session": "pre",
-    "price": 94.85,
-    "time": 1796030993,
+    "price": 95.06,
+    "time": 1796031923,
     "ref": 91.88,
     "refTime": 1795802401,
-    "change": 2.969999999999999,
-    "changePct": 3.2324771441010003
+    "change": 3.180000000000007,
+    "changePct": 3.4610361340879483
    }
   }
  },
@@ -16388,6 +16390,34 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Former Philippine President Rodrigo Duterte's ICC trial set to begin",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/former-philippine-president-rodrigo-dutertes-icc-trial-set-to-begin",
+    "pub": "2026-11-30T09:38:19.000Z",
+    "sum": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs."
+   },
+   {
+    "hd": "Rodrigo Duterte: Ex-Philippines president on trial for crimes against humanity at The Hague",
+    "src": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zOFhCM2FvMEZ1Yk5TOWpRbk5hRWxDMjMta1ZVZGdpU3VYakVfOUhpWGt0enBEVjlLeHlXVjV2aDUtS1JZcWNYWktvV1ZXQWF5Q2xsQzZ3?oc=5",
+    "pub": "2026-11-30T08:57:15.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+    "pub": "2026-11-30T08:40:34.000Z",
+    "sum": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation."
+   },
+   {
+    "hd": "Xi Jinping Has Made His Government Afraid to Govern",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGhocDBPcnh5alJQUTkzNC1wRWJuOUFpUWQzeEt1XzBydTAyNmpfV2NrNHdvZDZHMTh2eWRIWjBWaVc1Zm9qMkN2cGtLNXhZU3FFMWdqZ1k2MW1haWdBdkQ0Tms1akZoUnpJVG9ZWndSTEdCYndTMFhpTF9XNkxDUA?oc=5",
+    "pub": "2026-11-30T08:31:42.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Ex-Philippine President Duterte's trial opens at International Criminal Court",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/philippine-president-dutertes-trial-opens-international-criminal-court-138522096",
@@ -16395,18 +16425,18 @@
     "sum": "The trial of former Philippine President Rodrigo Duterte is starting at the International Criminal Court"
    },
    {
-    "hd": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/chinas-xi-jinping-host-north-koreas-kim-jong-138522479",
-    "pub": "2026-11-30T08:13:23.000Z",
-    "sum": "North Korea and China say Kim Jong Un will visit China at the invitation of President Xi Jinping, but state media in both countries didn’t specify a date"
-   },
-   {
     "hd": "Under sanctions from Washington, the International Criminal Court holds its annual meeting",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/sanctions-washington-international-criminal-court-holds-annual-meeting-138524474",
     "pub": "2026-11-30T07:56:09.000Z",
     "sum": "The International Criminal Court should be holding its annual meeting at United Nations’ headquarters in New York, but the Trump administration’s attacks have forced the institution to relocate to The Netherlands"
+   },
+   {
+    "hd": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5",
+    "pub": "2026-11-30T07:47:00.000Z",
+    "sum": ""
    },
    {
     "hd": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
@@ -16428,6 +16458,13 @@
     "url": "https://abcnews.com/International/wireStory/french-president-sarkozy-faces-return-prison-alleged-deal-138524917",
     "pub": "2026-11-30T06:10:27.000Z",
     "sum": "Former French President Nicolas Sarkozy could return to prison Monday over an alleged deal with Moammar Gadhafi"
+   },
+   {
+    "hd": "How China's BYD laid groundwork for first European car plant deal",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzk0b2xWbWtZWW1OZ2RSQndqNUd5a3lBbGFEVFpRcWEwWEVCSmhORWxWWHFha1RUbTR6QU9FQzVJQndzUFpaeW1EMFBqcC1qZUlUQUpnMDc0RVRBUzNwZkpQY2ktWnh4UG4wRUZVZ2ZCdURDRW5fUG94U2Y0WE9GcWR0c190T3hLRzZ5cnVuc1BIbGFQbVdMRTRtY2M1d3BWZHRGZHg0VHljaDI1?oc=5",
+    "pub": "2026-11-30T06:03:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
@@ -16472,10 +16509,10 @@
     "sum": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday."
    },
    {
-    "hd": "Xi Jinping Has Made His Government Afraid to Govern",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGhocDBPcnh5alJQUTkzNC1wRWJuOUFpUWQzeEt1XzBydTAyNmpfV2NrNHdvZDZHMTh2eWRIWjBWaVc1Zm9qMkN2cGtLNXhZU3FFMWdqZ1k2MW1haWdBdkQ0Tms1akZoUnpJVG9ZWndSTEdCYndTMFhpTF9XNkxDUA?oc=5",
-    "pub": "2026-11-30T02:00:44.000Z",
+    "hd": "Pakistan confirms Saudi Arabia troop deployment amid ongoing Houthi attacks",
+    "src": "DW",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0dMUnozNl9TcW9iUTFBRGZhQ3dJcXZlMjBKMTZUcFc0N3dFWUFVUExoSUlYMjdfOTNUaHNmM0tIU0tPTmFtZUdRa1Vac1o5dmxDal9oZmxpeFMyWm84RGNkM2VFc1plNDdlelFuQWlxUHFTSE5wdUtjTjZVWi10UVlISncycUhJbXoxd1dVNkNmWHlRejlqLTRSNm1NQXg20gGgAUFVX3lxTFBLS2c4dTVFTUJ0M1pydFVPVTlXUkNhX28zVWs2SWZCdmRxUzhCOThGaFRSUGxBcVNQX09GbS1FSEk3MXFxZmctazRSWFFsSHhUV09LUWlxSS16dlgzbGtiaFBYU1JqVmtXWE42cHFHU013b1M1SVFETnFHa1Q2YmpjWDVPREt0ckFXOG00eWlSWm5CZlk5NFZUSVJYbnBSM0k?oc=5",
+    "pub": "2026-11-30T02:28:31.000Z",
     "sum": ""
    },
    {
@@ -16535,13 +16572,6 @@
     "sum": ""
    },
    {
-    "hd": "Pakistan confirms Saudi Arabia troop deployment amid ongoing Houthi attacks",
-    "src": "DW",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0dMUnozNl9TcW9iUTFBRGZhQ3dJcXZlMjBKMTZUcFc0N3dFWUFVUExoSUlYMjdfOTNUaHNmM0tIU0tPTmFtZUdRa1Vac1o5dmxDal9oZmxpeFMyWm84RGNkM2VFc1plNDdlelFuQWlxUHFTSE5wdUtjTjZVWi10UVlISncycUhJbXoxd1dVNkNmWHlRejlqLTRSNm1NQXg20gGgAUFVX3lxTFBLS2c4dTVFTUJ0M1pydFVPVTlXUkNhX28zVWs2SWZCdmRxUzhCOThGaFRSUGxBcVNQX09GbS1FSEk3MXFxZmctazRSWFFsSHhUV09LUWlxSS16dlgzbGtiaFBYU1JqVmtXWE42cHFHU013b1M1SVFETnFHa1Q2YmpjWDVPREt0ckFXOG00eWlSWm5CZlk5NFZUSVJYbnBSM0k?oc=5",
-    "pub": "2026-11-29T20:22:16.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
@@ -16568,34 +16598,6 @@
     "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
     "pub": "2026-11-29T19:30:17.000Z",
     "sum": "The military-backed government did not immediately comment."
-   },
-   {
-    "hd": "Spain after Sánchez: Where does PP leader Alberto Núñez Feijóo stand on Israel?",
-    "src": "The Jerusalem Post",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXZ1Q5OFNtZ0MwQnpjLXBFbkN3b05yOXdJSWR6eXJJZXN4RXRsZkx2TGE2NTNtdHNqdUdVWDNZQS1JSjNHU3p3Q0lUUFB3T0FKYlJDWlVoZ29tUUtxNE5N?oc=5",
-    "pub": "2026-11-29T19:20:09.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-    "pub": "2026-11-29T19:00:29.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Saudi and Houthi forces continue to trade strikes",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-    "pub": "2026-11-29T17:48:43.000Z",
-    "sum": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday."
-   },
-   {
-    "hd": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-    "pub": "2026-11-29T17:40:33.000Z",
-    "sum": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists."
    }
   ],
   "feeds": [
@@ -16614,8 +16616,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-11-30T08:45:11.208Z",
-  "lastAttempt": "2026-11-30T08:45:11.208Z",
+  "asOf": "2026-11-30T09:45:13.087Z",
+  "lastAttempt": "2026-11-30T09:45:13.087Z",
   "lastError": null
  }
 }
