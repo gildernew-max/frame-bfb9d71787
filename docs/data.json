@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T20:45:13.378Z",
+ "generatedAt": "2026-12-01T21:00:14.221Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-01T20:45:13.378Z"
+   "checkedAt": "2026-12-01T21:00:14.221Z"
   },
   "quotes": {
    "NVDA": {
@@ -7522,18 +7522,12 @@
   "closeFetchedFor": "2026-11-30"
  },
  "lastRun": {
-  "at": "2026-12-01T20:45:13.378Z",
+  "at": "2026-12-01T21:00:14.221Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "stockNews",
-   "worldNews",
-   "world",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14493,8 +14487,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-01T20:45:13.378Z",
-  "lastAttempt": "2026-12-01T20:45:13.378Z",
+  "asOf": "2026-12-01T21:00:14.221Z",
+  "lastAttempt": "2026-12-01T21:00:14.221Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15439,7 +15433,7 @@
    30.2
   ],
   "asOf": "2026-12-01T19:15:15.055Z",
-  "lastAttempt": "2026-12-01T20:45:13.378Z",
+  "lastAttempt": "2026-12-01T21:00:14.221Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15469,95 +15463,95 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-01T20:45:26.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-01T20:59:39.000Z",
   "sessionDate": "2026-12-01",
   "gainers": [
    {
     "s": "BE",
     "n": "Bloom Energy Corporation",
-    "ch": 19.64,
-    "px": 230.215,
-    "cap": 68064608256,
-    "t": 1796157925
+    "ch": 17.82,
+    "px": 226.7,
+    "cap": 67025375232,
+    "t": 1796158753
    },
    {
     "s": "FRVO",
     "n": "Fervo Energy Company",
-    "ch": 17.65,
-    "px": 11.965,
-    "cap": 3529924608,
-    "t": 1796157926
+    "ch": 17.55,
+    "px": 11.955,
+    "cap": 3526974464,
+    "t": 1796158779
    },
    {
     "s": "CBRS",
     "n": "Cerebras Systems Inc.",
-    "ch": 17.23,
-    "px": 116.71,
-    "cap": 28360921088,
-    "t": 1796157925
+    "ch": 17.36,
+    "px": 116.84,
+    "cap": 28392511488,
+    "t": 1796158779
    },
    {
     "s": "HUT",
     "n": "Hut 8 Corp.",
-    "ch": 16.97,
-    "px": 65.91,
-    "cap": 7911675392,
-    "t": 1796157923
+    "ch": 15.1,
+    "px": 64.86,
+    "cap": 7785635840,
+    "t": 1796158779
    },
    {
     "s": "SMMT",
     "n": "Summit Therapeutics Inc.",
-    "ch": 15.68,
-    "px": 23.61,
-    "cap": 18882426880,
-    "t": 1796157926
+    "ch": 14.8,
+    "px": 23.43,
+    "cap": 18738468864,
+    "t": 1796158779
    }
   ],
   "losers": [
    {
     "s": "PCVX",
     "n": "Vaxcyte, Inc.",
-    "ch": -23.34,
-    "px": 49.86,
-    "cap": 7892837376,
-    "t": 1796157924
+    "ch": -23.28,
+    "px": 49.9,
+    "cap": 7899169280,
+    "t": 1796158779
    },
    {
     "s": "RBRK",
     "n": "Rubrik, Inc.",
-    "ch": -13.67,
-    "px": 100.775,
-    "cap": 20742373376,
-    "t": 1796157926
+    "ch": -13.65,
+    "px": 100.8,
+    "cap": 20747520000,
+    "t": 1796158753
    },
    {
     "s": "CNR",
     "n": "Core Natural Resources, Inc.",
-    "ch": -10.12,
-    "px": 75.33,
-    "cap": 3668296704,
-    "t": 1796157919
+    "ch": -11.25,
+    "px": 74.38,
+    "cap": 3622034944,
+    "t": 1796158749
    },
    {
     "s": "GRFS",
     "n": "Grifols, S.A.",
-    "ch": -9.38,
-    "px": 7.775,
-    "cap": 5292060672,
-    "t": 1796157910
+    "ch": -10.58,
+    "px": 7.6725,
+    "cap": 5222294016,
+    "t": 1796158779
    },
    {
-    "s": "OSCR",
-    "n": "Oscar Health, Inc.",
-    "ch": -7.08,
-    "px": 25.275,
-    "cap": 7852589056,
-    "t": 1796157925
+    "s": "RDNT",
+    "n": "RadNet, Inc.",
+    "ch": -7.53,
+    "px": 67.4,
+    "cap": 5309428224,
+    "t": 1796158779
    }
   ],
-  "asOf": "2026-12-01T20:45:13.378Z",
-  "lastAttempt": "2026-12-01T20:45:13.378Z",
+  "asOf": "2026-12-01T21:00:14.221Z",
+  "lastAttempt": "2026-12-01T21:00:14.221Z",
   "lastError": null
  },
  "sectors": {
@@ -15567,91 +15561,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 165.87,
-    "d": 2.48,
-    "t": 1796157921
+    "px": 165.36,
+    "d": 2.17,
+    "t": 1796158754
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 110.96,
-    "d": 1.55,
-    "t": 1796157927
+    "px": 110.78,
+    "d": 1.39,
+    "t": 1796158752
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 121.27,
-    "d": 0.81,
-    "t": 1796157924
+    "px": 121.29,
+    "d": 0.83,
+    "t": 1796158754
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 56.92,
-    "d": 0.08,
-    "t": 1796157925
+    "px": 56.79,
+    "d": -0.15,
+    "t": 1796158753
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 181.08,
-    "d": -1.21,
-    "t": 1796157926
+    "px": 180.63,
+    "d": -1.46,
+    "t": 1796158754
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 170.31,
-    "d": 2.01,
-    "t": 1796157906
+    "px": 169.89,
+    "d": 1.76,
+    "t": 1796158752
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 90.53,
-    "d": -0.75,
-    "t": 1796157924
+    "px": 90.48,
+    "d": -0.81,
+    "t": 1796158753
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 63.17,
-    "d": 1.52,
-    "t": 1796157927
+    "px": 63.11,
+    "d": 1.43,
+    "t": 1796158749
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 43.85,
-    "d": 0.65,
-    "t": 1796157927
+    "px": 43.86,
+    "d": 0.68,
+    "t": 1796158754
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 43.58,
-    "d": -0.25,
-    "t": 1796157927
+    "px": 43.57,
+    "d": -0.27,
+    "t": 1796158753
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 51.82,
-    "d": -0.04,
-    "t": 1796157927
+    "px": 51.67,
+    "d": -0.34,
+    "t": 1796158754
    }
   ],
-  "sessionTime": "2026-12-01T20:45:27.000Z",
+  "sessionTime": "2026-12-01T20:59:14.000Z",
   "sessionDate": "2026-12-01",
-  "asOf": "2026-12-01T20:45:13.378Z",
-  "lastAttempt": "2026-12-01T20:45:13.378Z",
+  "asOf": "2026-12-01T21:00:14.221Z",
+  "lastAttempt": "2026-12-01T21:00:14.221Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-01T14:30:25.455Z",
-  "lastAttempt": "2026-12-01T14:30:25.455Z",
+  "asOf": "2026-12-01T21:00:14.221Z",
+  "lastAttempt": "2026-12-01T21:00:14.221Z",
   "items": {
    "NVDA": {
     "session": "pre",
