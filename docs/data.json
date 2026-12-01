@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T03:45:13.620Z",
+ "generatedAt": "2026-12-01T04:00:14.614Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7481,10 +7481,11 @@
   "closeFetchedFor": "2026-11-30"
  },
  "lastRun": {
-  "at": "2026-12-01T03:45:13.620Z",
+  "at": "2026-12-01T04:00:14.614Z",
   "ran": [
    "alerts",
    "nflScoreboard",
+   "cfbScoreboard",
    "futures",
    "usTempGrid"
   ]
@@ -13852,62 +13853,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-01T03:45:13.620Z",
-  "lastAttempt": "2026-12-01T03:45:13.620Z",
+  "asOf": "2026-12-01T04:00:14.614Z",
+  "lastAttempt": "2026-12-01T04:00:14.614Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7367,
-    "lastTime": 1796096108,
+    "last": 7364,
+    "lastTime": 1796097014,
     "settle": 7346.5,
     "settleDate": "2026-11-30",
     "indexClose": 7344.73,
-    "change": 20.5,
-    "changePct": 0.2790444429320084,
-    "expectedOpen": 7365.22506091336,
+    "change": 17.5,
+    "changePct": 0.23820867079561697,
+    "expectedOpen": 7362.225783706527,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27175.75,
-    "lastTime": 1796096113,
+    "last": 27155.25,
+    "lastTime": 1796097015,
     "settle": 27082.25,
     "settleDate": "2026-11-30",
     "indexClose": 24479.207,
-    "change": 93.5,
-    "changePct": 0.3452445790139298,
-    "expectedOpen": 24563.720135153097,
+    "change": 73,
+    "changePct": 0.26954924350820186,
+    "expectedOpen": 24545.190517285304,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50922,
-    "lastTime": 1796096110,
+    "last": 50902,
+    "lastTime": 1796097011,
     "settle": 50815,
     "settleDate": "2026-11-30",
     "indexClose": 50823.73,
-    "change": 107,
-    "changePct": 0.21056774574436682,
-    "expectedOpen": 50930.74838256421,
+    "change": 87,
+    "changePct": 0.17120928859588705,
+    "expectedOpen": 50910.7449465709,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2760.4,
-    "lastTime": 1796096113,
+    "last": 2759.5,
+    "lastTime": 1796096973,
     "settle": 2751.89990234375,
     "settleDate": "2026-11-30",
     "indexClose": null,
-    "change": 8.500097656250091,
-    "changePct": 0.3088810624619991,
+    "change": 7.60009765625,
+    "changePct": 0.27617638453263205,
     "expectedOpen": null,
     "valid": true
    }
@@ -13924,9 +13925,9 @@
     "id": "401873094",
     "start": "2026-12-01T01:15Z",
     "state": "in",
-    "status": "Q4 12:38",
+    "status": "Q4 4:36",
     "period": 4,
-    "clock": "12:38",
+    "clock": "4:36",
     "completed": false,
     "away": {
      "name": "Carolina Panthers",
@@ -14449,8 +14450,8 @@
     }
    }
   ],
-  "asOf": "2026-12-01T03:45:13.620Z",
-  "lastAttempt": "2026-12-01T03:45:13.620Z",
+  "asOf": "2026-12-01T04:00:14.614Z",
+  "lastAttempt": "2026-12-01T04:00:14.614Z",
   "lastError": null
  },
  "alerts": {
@@ -14461,8 +14462,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-01T03:45:13.620Z",
-  "lastAttempt": "2026-12-01T03:45:13.620Z",
+  "asOf": "2026-12-01T04:00:14.614Z",
+  "lastAttempt": "2026-12-01T04:00:14.614Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14671,8 +14672,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-11-30T22:00:14.056Z",
-  "lastAttempt": "2026-11-30T22:00:14.056Z",
+  "asOf": "2026-12-01T04:00:14.614Z",
+  "lastAttempt": "2026-12-01T04:00:14.614Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15407,8 +15408,8 @@
    34.6
   ],
   "asOf": "2026-11-30T12:45:12.622Z",
-  "lastAttempt": "2026-12-01T03:45:13.620Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-01T04:00:14.614Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
