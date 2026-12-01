@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T12:00:15.087Z",
+ "generatedAt": "2026-12-01T12:15:12.845Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7481,9 +7481,11 @@
   "closeFetchedFor": "2026-11-30"
  },
  "lastRun": {
-  "at": "2026-12-01T12:00:15.087Z",
+  "at": "2026-12-01T12:15:12.845Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13836,62 +13838,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-01T12:00:15.087Z",
-  "lastAttempt": "2026-12-01T12:00:15.087Z",
+  "asOf": "2026-12-01T12:15:12.845Z",
+  "lastAttempt": "2026-12-01T12:15:12.845Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7404,
-    "lastTime": 1796125813,
-    "settle": 7346.5,
+    "last": 7392.75,
+    "lastTime": 1796126723,
+    "settle": 7346.25,
     "settleDate": "2026-11-30",
     "indexClose": 7344.73,
-    "change": 57.5,
-    "changePct": 0.78268563261417,
-    "expectedOpen": 7402.216146464302,
+    "change": 46.5,
+    "changePct": 0.6329760081674324,
+    "expectedOpen": 7391.220378764675,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27397,
-    "lastTime": 1796125819,
-    "settle": 27082.25,
+    "last": 27343,
+    "lastTime": 1796126725,
+    "settle": 27083.75,
     "settleDate": "2026-11-30",
     "indexClose": 24479.207,
-    "change": 314.75,
-    "changePct": 1.162200334167213,
-    "expectedOpen": 24763.70442555548,
+    "change": 259.25,
+    "changePct": 0.9572160428301103,
+    "expectedOpen": 24713.525896561587,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50991,
-    "lastTime": 1796125812,
+    "last": 50916,
+    "lastTime": 1796126722,
     "settle": 50815,
     "settleDate": "2026-11-30",
     "indexClose": 50823.73,
-    "change": 176,
-    "changePct": 0.34635442290662205,
-    "expectedOpen": 50999.760236741124,
+    "change": 101,
+    "changePct": 0.19876020859982288,
+    "expectedOpen": 50924.74735176621,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2768.8,
-    "lastTime": 1796125817,
+    "last": 2767.1,
+    "lastTime": 1796126723,
     "settle": 2751.89990234375,
     "settleDate": "2026-11-30",
     "indexClose": null,
-    "change": 16.900097656250182,
-    "changePct": 0.6141247231360644,
+    "change": 15.200097656249909,
+    "changePct": 0.5523492203805895,
     "expectedOpen": null,
     "valid": true
    }
@@ -14445,8 +14447,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-01T12:00:15.087Z",
-  "lastAttempt": "2026-12-01T12:00:15.087Z",
+  "asOf": "2026-12-01T12:15:12.845Z",
+  "lastAttempt": "2026-12-01T12:15:12.845Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15391,8 +15393,8 @@
    34.6
   ],
   "asOf": "2026-11-30T12:45:12.622Z",
-  "lastAttempt": "2026-12-01T12:00:15.087Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-01T12:15:12.845Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -15602,44 +15604,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-01T12:00:15.087Z",
-  "lastAttempt": "2026-12-01T12:00:15.087Z",
+  "asOf": "2026-12-01T12:15:12.845Z",
+  "lastAttempt": "2026-12-01T12:15:12.845Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 158.8,
-    "time": 1796126419,
+    "price": 159.0988,
+    "time": 1796127324,
     "ref": 152.55,
     "refTime": 1796072401,
-    "change": 6.25,
-    "changePct": 4.097017371353654
+    "change": 6.5488,
+    "changePct": 4.292887577843329
    },
    "TSLA": {
     "session": "pre",
-    "price": 415.89,
-    "time": 1796126413,
+    "price": 416.45,
+    "time": 1796127323,
     "ref": 413.73,
     "refTime": 1796072401,
-    "change": 2.159999999999968,
-    "changePct": 0.5220796171416063
+    "change": 2.7199999999999704,
+    "changePct": 0.6574335919560995
    },
    "SPCX": {
     "session": "pre",
-    "price": 139.16,
-    "time": 1796126418,
+    "price": 139.72,
+    "time": 1796127319,
     "ref": 137.92,
     "refTime": 1796072400,
-    "change": 1.240000000000009,
-    "changePct": 0.899071925754067
+    "change": 1.8000000000000114,
+    "changePct": 1.3051044083526766
    },
    "ANT": {
     "session": "pre",
-    "price": 103.9738,
-    "time": 1796126403,
+    "price": 103.7395,
+    "time": 1796127318,
     "ref": 106.45,
     "refTime": 1796072401,
-    "change": -2.4762000000000057,
-    "changePct": -2.3261625176139087
+    "change": -2.710499999999996,
+    "changePct": -2.546265852512913
    }
   }
  },
@@ -15650,11 +15652,39 @@
    "NVDA": {
     "items": [
      {
-      "hd": "Nvidia's Jensen Huang takes the hot seat on Capitol Hill",
+      "hd": "Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html?.tsrc=rss",
+      "pub": "2026-12-01T11:54:27.000Z",
+      "sum": "Nvidia debuts latest family of open AI models."
+     },
+     {
+      "hd": "Megaspeed records show $13.3B in Nvidia deals, including with Alibaba unit: report",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-      "pub": "2026-12-01T11:35:40.000Z",
+      "pub": "2026-12-01T11:54:03.000Z",
       "sum": ""
+     },
+     {
+      "hd": "Nebius Expands Global AI Cloud Partner Network to Broaden Enterprise Access to NVIDIA Computing Infrastructure",
+      "src": "Yahoo Finance",
+      "url": "https://investorshub.advfn.com/market-news/article/40983/nebius-expands-global-ai-cloud-partner-network-to-broaden-enterprise-access-to-nvidia-computing-infrastructure?.tsrc=rss",
+      "pub": "2026-12-01T11:52:03.000Z",
+      "sum": "Nebius (NASDAQ:NBIS) announced an expansion of its global partner ecosystem at NVIDIA (NASDAQ:NVDA) GTC, enabling enterprise customers to purchase its artificial intelligence cloud services through third-party technology solution providers and distributors. The expanded network is designed to broaden enterprise access to Nebius’ AI computing infrastructure, alongside software integrations and technical support for organisations deploying artificial intelligence applications."
+     },
+     {
+      "hd": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nvidia-worst-month-since-2022-115140024.html?.tsrc=rss",
+      "pub": "2026-12-01T11:51:40.000Z",
+      "sum": "Big Tech's November Hangover Hits Nvidia Hard. These AI Stocks Suffered Double-Digit Losses"
+     },
+     {
+      "hd": "Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi?.tsrc=rss",
+      "pub": "2026-12-01T11:41:17.000Z",
+      "sum": "According to Semafor, President Donald Trump has not yet discussed the idea directly with Nvidia."
      },
      {
       "hd": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher",
@@ -15678,13 +15708,6 @@
       "sum": "CrowdStrike is evaluating Nvidia's Groq 3 LPX to accelerate its SafeMind models, which identify threats targeting AI systems such as prompt injection attacks."
      },
      {
-      "hd": "Trump serious about U.S. taking potential stake in Nvidia - Semafor",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/trump-serious-u-taking-potential-110648957.html?.tsrc=rss",
-      "pub": "2026-12-01T11:06:48.000Z",
-      "sum": "Investing.com - U.S. President Donald Trump’s recent comments about potentially taking a stake in chip giant Nvidia should be taken seriously, Semafor reported on Tuesday."
-     },
-     {
       "hd": "Rich In Nvidia? The Tax Is The Cheap Part",
       "src": "Yahoo Finance",
       "url": "https://www.trefis.com/stock/nvda/articles/629980/rich-in-nvidia-the-tax-is-the-cheap-part/2026-12-01?.tsrc=rss",
@@ -15692,38 +15715,17 @@
       "sum": "Nvidia chief executive Jensen Huang faces Congress twice this week. He is scheduled to sit for a closed-door interview with House committees on Tuesday, Dec 1, and to testify at a public Senate Banking Committee hearing on Thursday, Dec 3. The Senate hearing centres on whether advanced Nvidia AI chips reached China despite export restrictions. On Monday, Nvidia announced expanded export-control compliance programs."
      },
      {
-      "hd": "Why Did Alphabet Stock Jump 7% On Monday?",
-      "src": "Yahoo Finance",
-      "url": "https://www.trefis.com/stock/googl/articles/629956/why-did-alphabet-stock-jump-7-on-monday/2026-12-01?.tsrc=rss",
-      "pub": "2026-12-01T11:00:46.000Z",
-      "sum": "Today's big story: Nvidia Stock At $153: Can Congress Sink It."
+      "hd": "Trump Administration Weighs Taking Nvidia Stake, Report Says",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYmh6M1JNT2hIeW9IbnZoa2pJY0pjdy1KUHd4OVhFQ1Z5a3I3TlowUEYwanMtQjdFQ1JuVDFrR0U1bjVXRVRlYnNWNWxueFVyaGZmUzhEYURnN0ctdk1ZcVpkRjlYbmNER0pfS25KZDNTME5jVFJ4RXNhNkpYd21HM0tMdmpTNW9pZ2x1VlVDc0N4a3NGQ0xpc0hSaVp2RW8?oc=5",
+      "pub": "2026-12-01T10:58:35.000Z",
+      "sum": ""
      },
      {
       "hd": "Nvidia shares gain on AI partnerships at Washington event",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-01T10:56:38.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Own Nvidia by Dec. 2 to Qualify for Its Dec. 23 Dividend. Here's How Many Shares You'd Need for $1,000 in Yearly Dividends.",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/01/own-nvidia-by-dec-2-to-qualify-for-its-dec-23-dividend-here-s-how-many-shares-you-d-need-for-usd1-000-in-yearly-dividends/?.tsrc=rss",
-      "pub": "2026-12-01T10:35:02.000Z",
-      "sum": "Nvidia’s massive buyback program will be even more impactful now that Nvidia has sold off."
-     },
-     {
-      "hd": "Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus",
-      "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-tick-higher-after-november-s-choppy-ai-trade-nvda-mrvl-rbrk-nlst-in-focus/cNP6eTJR9of?.tsrc=rss",
-      "pub": "2026-12-01T10:33:17.000Z",
-      "sum": "Brent crude and WTI futures climbed more than 1% as new attacks in the Strait of Hormuz raised supply concerns."
-     },
-     {
-      "hd": "Trump Administration Weighs Taking Nvidia Stake, Report Says",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYmh6M1JNT2hIeW9IbnZoa2pJY0pjdy1KUHd4OVhFQ1Z5a3I3TlowUEYwanMtQjdFQ1JuVDFrR0U1bjVXRVRlYnNWNWxueFVyaGZmUzhEYURnN0ctdk1ZcVpkRjlYbmNER0pfS25KZDNTME5jVFJ4RXNhNkpYd21HM0tMdmpTNW9pZ2x1VlVDc0N4a3NGQ0xpc0hSaVp2RW8?oc=5",
-      "pub": "2026-12-01T10:21:39.000Z",
       "sum": ""
      },
      {
@@ -15759,6 +15761,13 @@
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTdPQkNJUDFuMTRBY0t1bGhJY2dmblFTaXlqdHRmUkFyYzk4VklXZ1ZkZ0Z6YzU0WWJsREduejYzMGI1SWhVOG9Lb25zb1JlUHJBZ1gyck5MNThYbk85MkU1Zm55d3NCLVMxSEpkVUtybVhyNTdaeE50WURqaC1KanNudDY0YV90UEM3ZHJyWHdtV29RRjk5R1ZFd1BnYUtraHNqOFVGZUhNVWxSWXRpVTZaMA?oc=5",
       "pub": "2026-12-01T05:57:03.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Nvidia’s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+      "src": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+      "pub": "2026-12-01T05:01:00.000Z",
       "sum": ""
      },
      {
@@ -15816,25 +15825,32 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNy1VZEhUaXRWVFZBTnowdWV3SGM2TllmTTZaOWdacE04M2I3WTlmX1piZDVLaXhTaFdpZndKNGlhSEkwRUhaUjlKYVlWVGFOSER3Mi1jWmVYTzhNck10SWZkSTFUdHJZQWwxTmo5ekZob19hX0JJckliQTNfV05ncjNZUDhDNUtuZUdnX1lOZ2pSTWh2RnlnaWJ0V0NvWExpbEhPUGJPYzZmQUFnNmF3?oc=5",
       "pub": "2026-11-30T20:38:00.000Z",
       "sum": "Today's big story: Will The Nasdaq Jump Before Dec 31."
-     },
-     {
-      "hd": "Enron Vs. Nvidia. How Much Risk Is Already Priced In?",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4973217-enron-vs-nvidia-how-much-risk-already-priced-in?source=feed_symbol_NVDA",
-      "pub": "2026-11-30T19:35:00.000Z",
-      "sum": "The Nvidia-Enron comparison fails on the facts, and even writing off Nvidiaâs largest customer guarantee leaves the stock cheaper than the market."
      }
     ],
     "fetched": {
      "Finnhub": 125,
-     "Yahoo": 10,
-     "Google News": 23,
-     "Nasdaq": 13,
+     "Yahoo": 8,
+     "Google News": 32,
+     "Nasdaq": 12,
      "Seeking Alpha": 29
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla Rival XPeng Smashes Monthly EV Delivery Record",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rival-xpeng-smashes-monthly-114642101.html?.tsrc=rss",
+      "pub": "2026-12-01T11:46:42.000Z",
+      "sum": "An impressive sales milestone sets up a crucial December."
+     },
+     {
+      "hd": "Can Tesla's Robots Save The AI Trade In 2027?",
+      "src": "Yahoo Finance",
+      "url": "https://www.trefis.com/stock/tsla/articles/629578/can-tesla-s-robots-save-the-ai-trade-in-2027/2026-12-01?.tsrc=rss",
+      "pub": "2026-12-01T11:19:41.000Z",
+      "sum": "Today's big story: Nvidia Stock At $153: Can Congress Sink It."
+     },
      {
       "hd": "Tesla’s November Registrations Rise 478.9% in France as Denmark and Sweden Record Gains but Norway Declines",
       "src": "Yahoo Finance",
@@ -15906,13 +15922,6 @@
       "sum": "Fintel reports that on November 30, 2026, CLSA upgraded their outlook for Tesla (NASDAQGS:TSLA) (WBAG:TSLA) from Hold to Outperform."
      },
      {
-      "hd": "Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d44dcf45423d17f3b31b276644409d89ee9e10ce25f60cdbf585006cb6d1496f",
-      "pub": "2026-11-30T23:29:06.000Z",
-      "sum": "The Wall Street Journal reported over the weekend that the two Musk-led companies are discussing an all-stock merger which could come before the year-end or soon after."
-     },
-     {
       "hd": "Tesla And SpaceX: The Most Expensive Dream In Wall Street History",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4973262-tesla-and-spacex-the-most-expensive-dream-in-wall-street-history?source=feed_symbol_TSLA",
@@ -15920,11 +15929,11 @@
       "sum": "Analyst rates Tesla, Inc. a Hold: at $380, 53.2% annual free cash flow growth through 2036 still implies just $204 per share; a SpaceX merger adds uncertainty."
      },
      {
-      "hd": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=dfd861e3371af28aa3bcd786d90a2a20ba539a6bfc9d6fe0dea673a991b3cc76",
-      "pub": "2026-11-30T22:49:00.000Z",
-      "sum": "SpaceX (NASDAQ: $SPCX) and Tesla (NASDAQ: $TSLA) are getting closer to an all-stock merger that would be the larges..."
+      "hd": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSjlTZzJZVXFWdmwwM3k0aWJkb2ZTVU8zSUhIWDRwLXFSOFhjejhOblVuQ3h3OEdfYnBMbVBwckFNUm1WUGw1OXp5MDhkZXpoZ2txVk1vUzRiaVdmMEYxeFZjVGo?oc=5",
+      "pub": "2026-11-30T21:53:00.000Z",
+      "sum": "Tesla and SpaceX are rising after a report that both companies are closing in on a merger."
      },
      {
       "hd": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30",
@@ -16002,25 +16011,46 @@
       "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
       "pub": "2026-11-30T10:41:32.000Z",
       "sum": ""
-     },
-     {
-      "hd": "This Procter & Gamble Analyst Turns Bullish; Here Are Top 5 Upgrades For Monday",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=3d8dc091aed1401517da616010c2ad9f5e7932947ee5c77aab044dc1a7991455",
-      "pub": "2026-11-30T09:07:30.000Z",
-      "sum": "Analysts upgraded GMED, PG, SNY, TSLA and VSAT, raising price targets for GMED, PG, TSLA and VSAT."
      }
     ],
     "fetched": {
      "Finnhub": 167,
      "Yahoo": 13,
-     "Google News": 12,
+     "Google News": 13,
      "Nasdaq": 12,
      "Seeking Alpha": 11
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX denies Starlink Iran report, but pricing questions linger",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/technology/spacex-starlink-wrong-hands-iran-elon-fumed?.tsrc=rss",
+      "pub": "2026-12-01T12:03:00.000Z",
+      "sum": "Elon Musk was reportedly furious about how SpaceX’s network was being used. What came next landed on pilots and the Pentagon."
+     },
+     {
+      "hd": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
+      "pub": "2026-12-01T11:55:56.000Z",
+      "sum": "Bloom Energy was Monday's top S&P 500 stock on news that SpaceX plans to use lots of its fuel cells for an AI data center project. Shares kept running early Tuesday."
+     },
+     {
+      "hd": "Why Bloom Energy Stock Jumps. SpaceX Gives the Fuel Cell Maker a Major Boost",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-jumps-115252244.html?.tsrc=rss",
+      "pub": "2026-12-01T11:52:52.000Z",
+      "sum": "SpaceX Needs Massive Power for Its AI Push. Bloom Energy Could Be a Major Winner"
+     },
+     {
+      "hd": "Could SpaceX And Anthropic's IPOs Undermine a Pillar of The Stock Market? Investment Firm Warns Of Potential 20% Drop.",
+      "src": "Yahoo Finance",
+      "url": "https://www.ibtimes.com/spacex-anthropic-ipos-stock-supply-risk-3810293?.tsrc=rss",
+      "pub": "2026-12-01T11:41:01.000Z",
+      "sum": "Federal Reserve data shows a sharp reversal in corporate equity issuance. Investment firm GMO estimates that additional share sales could weigh on U.S. stocks."
+     },
      {
       "hd": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
       "src": "WSJ",
@@ -16090,34 +16120,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
       "pub": "2026-12-01T08:05:28.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Company News for Dec 1, 2026",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=50ce023836478e9b681a2d2cc650ac5c54691f4c88b8b0b7728180bf66687d8e",
-      "pub": "2026-12-01T08:04:00.000Z",
-      "sum": "Companies In The Article Are:LIND,NAT,BE,SPCX and SMMT"
-     },
-     {
-      "hd": "JP Morgan picks top 7 EU telecom stocks for 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=62e5b2d337f5186e9df7cc35414835d85b4669e9cfd4f26c5ad5b76fde4ca4a6",
-      "pub": "2026-12-01T06:43:58.000Z",
-      "sum": "Investing.com-- JPMorgan outlined seven stocks as its top picks in the European telecoms sector for 2027, stating that the year would be a tale of two halves amid potential competition from SpaceX and the spread of agentic AI tools."
-     },
-     {
-      "hd": "Kimbal Musk Sees Tesla-SpaceX Combine Among 'Few Winners' In AI, Backs Space Data Centers: 'If Anyone Can Do It, My Brother Can'",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7a063a487b3d8ad0944aa531ddf3c39c9794ec8775c080f3ef1cf51a59d93925",
-      "pub": "2026-12-01T03:30:06.000Z",
-      "sum": "Kimbal Musk believes combining Tesla Inc. (NASDAQ:TSLA) and Space Exploration Technologies Corp. (NASDAQ:SPCX) could give Elon Musk a stronger shot at becoming a major player in artificial intelligence. Kimbal Musk Explains the AI Case for Tesla-SpaceX Merger On Monday, speaking at WSJ Events, Kimbal said he recused himself from merger discussions because of his involvement with both companies, but outlined why combining their capabilities could create a formidable AI business. He pointed to Tes"
-     },
-     {
-      "hd": "SpaceX vs. Anthropic: Which Is the Better Recent IPO to Buy?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d8a0f523b96bebcc61ec4294637b9e86397920198a1caa241f0f9d269ac71fd6",
-      "pub": "2026-12-01T03:07:02.000Z",
-      "sum": "SpaceX and Anthropic were two of the year's most highly anticipated IPOs."
      },
      {
       "hd": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
@@ -16199,8 +16201,8 @@
     ],
     "fetched": {
      "Finnhub": 186,
-     "Yahoo": 11,
-     "Google News": 30,
+     "Yahoo": 8,
+     "Google News": 28,
      "Nasdaq": 0,
      "Seeking Alpha": 20
     }
@@ -16385,32 +16387,74 @@
     ],
     "fetched": {
      "Finnhub": 142,
-     "Yahoo": 8,
-     "Google News": 19,
+     "Yahoo": 0,
+     "Google News": 20,
      "Nasdaq": 13,
      "Seeking Alpha": 14
     }
    }
   },
-  "asOf": "2026-12-01T11:45:12.471Z",
-  "lastAttempt": "2026-12-01T11:45:12.471Z",
+  "asOf": "2026-12-01T12:15:12.845Z",
+  "lastAttempt": "2026-12-01T12:15:12.845Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-01T12:13:15.000Z",
+    "sum": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump."
+   },
+   {
+    "hd": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
+    "pub": "2026-12-01T12:01:14.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "pub": "2026-12-01T11:57:09.000Z",
+    "sum": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators."
+   },
+   {
+    "hd": "Trump holds 1st call with Israel’s Eisenkot as he warns against new Iran attack",
+    "src": "NBC News",
+    "url": "https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141",
+    "pub": "2026-12-01T11:56:51.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "United Nations accuses Israel of committing war crimes in Lebanon",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+    "pub": "2026-12-01T11:54:45.000Z",
+    "sum": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon."
+   },
+   {
+    "hd": "North Korea’s Kim Jong Un arrives in China on his first state visit",
+    "src": "NBC News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXBlSU1FRmZRUl9VdkR5MTlXdGU2SHQtMVY5OVVtUzBkSmw2dEFCOUk3cWdvMU9uU3dWNXV4RU1pVjNRY04xc01mNXFNS2s1eDVoTWtHWGRfNVBTcXpEZ254eW5heWczYkZLNmk4cjV4RmtDWEM5b2twcDRPT2NfODVXT3djeGQxVmU3UkpNM2hqcDNrblNycXBKcmM2UEo0ZU1sdk41aw?oc=5",
+    "pub": "2026-12-01T11:48:02.000Z",
+    "sum": "Chinese state media say North Korean leader Kim Jong Un has met with President Xi Jinping after Kim arrived in Beijing by his private train"
+   },
+   {
+    "hd": "Russian missile and drone strikes kill four in Kyiv",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
+    "pub": "2026-12-01T11:31:55.000Z",
+    "sum": ""
+   },
    {
     "hd": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-01T11:29:49.000Z",
     "sum": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance."
-   },
-   {
-    "hd": "United Nations accuses Israel of committing war crimes in Lebanon",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-    "pub": "2026-12-01T11:24:23.000Z",
-    "sum": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon."
    },
    {
     "hd": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity",
@@ -16427,11 +16471,11 @@
     "sum": "Russia has launched a drone and missile attack on Kyiv and other Ukrainian cities, killing five people and wounding more than 20 others"
    },
    {
-    "hd": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/north-koreas-kim-heads-china-state-visit-138547654",
-    "pub": "2026-12-01T11:22:20.000Z",
-    "sum": "Chinese state media say North Korean leader Kim Jong Un has met with President Xi Jinping after Kim arrived in Beijing by his private train"
+    "hd": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+    "pub": "2026-12-01T11:20:20.000Z",
+    "sum": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can."
    },
    {
     "hd": "Anxious Israelis Watch for Which Comes First: New Government or Renewed War",
@@ -16441,17 +16485,17 @@
     "sum": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can."
    },
    {
-    "hd": "Russian missile and drone strikes kill four in Kyiv",
+    "hd": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom",
     "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
-    "pub": "2026-12-01T11:14:33.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
+    "pub": "2026-12-01T11:03:39.000Z",
     "sum": ""
    },
    {
-    "hd": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
-    "pub": "2026-12-01T10:36:41.000Z",
+    "hd": "NATO member Estonia closes road border with Russia, says other countries may follow",
+    "src": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZJS1RKWk5tRGdhQWhzRWNqRFBxQjNnd1pHd0YzcHcxbUZ1WEppR1dadVNhNW1rcXdSbjU2dk1zM0ZGakJQTnB4ci1oSmxpdjhiSV9ZSjRvVWxEUXZPZkdfZTZjTEJCdmJOYmJPWWdKd1dZMllCQ0pEWVkwd05OTdIBhgFBVV95cUxQR2Y0RTB0XzlvcVlBQUY1Vjg2elNYMUZiclRBS1hxR0JleE45cVc1NzByZlB4UHRtS3o5Slc2LUQ0U3JuNGJWNjdtbnFDSGZSeXAyNW9mMnZHdmhfOWItamw5emZMUXRLUlMwTy1idkc0N2pZR09oNDd1V3hfRldCaWhqNFI3dw?oc=5",
+    "pub": "2026-12-01T11:03:30.000Z",
     "sum": ""
    },
    {
@@ -16504,6 +16548,13 @@
     "sum": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks."
    },
    {
+    "hd": "Myanmar military strikes central heartland to crush resistance",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTlVdTJOaHlFdWRjUGFTSFViY29FV3ZwQko2aDYwRS02UWtXQ1o4VnFkbmdaTFJrTDY1N2ttVXFaSDdTMmdiMzF6dDNZV08wTEV1LTVXelUtQXR6VjlyWFRoZlZLdVByVnNPZ0tsX19na1o3ekNXZENoZlBEcWsxYlF4WUtwbWVEaE5vNlVfWmVONG5vbENHcFJab2pxajVfZXFhb2piY2Q3TlZhazdjZWh3eHE?oc=5",
+    "pub": "2026-12-01T09:25:43.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Trump speaks with Israeli opposition leader Gadi Eisenkot, and other Mideast news",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzhHem13Wm9RN2R6YnVMZF9qRnJtaGwwNmVpS1daRXJKMldKdDZmcGhhWEhFOTBhek1wcmVjLVprTVB1U056Q3k5YS1WYWRUcEFKNUJ0S2RGc0dxY1lfLUpiZ3QwNElUeHN4dGRkRTE4V3RvaS1KVXNkVWtWaGNLcE5ScndYSjBPTEd4MkVQeGI2R1lVMnZONnEtTlZ2MnpCSXNJXzJuSmg?oc=5",
@@ -16516,13 +16567,6 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
     "pub": "2026-12-01T08:49:28.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-01T07:59:30.000Z",
-    "sum": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump."
    },
    {
     "hd": "Estonia shuts border with Russia over alleged Russian sabotage plot",
@@ -16539,31 +16583,10 @@
     "sum": ""
    },
    {
-    "hd": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1E0d0dJNW56aVhfWFRKRkpLU0RmUTA2dFR4cm41TnRZZVJkcnk3TkF5cmNXcVlaNlRBRHVVUVY3c2dEWU9jNVJpNzM1RGgzel9hci1pUEZRMnBVbWVndHFzWEpaby1hRVY0ZklsRklGbGtWaENfS1J1dHY5eXY0X1hlWjgtbzhsei1iaTdDZE5qSEN5dC1xY2FMak0xNEphN3BzUmZTalAyakpYVGg0ZlhRVGxQVFE?oc=5",
-    "pub": "2026-12-01T07:02:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
     "src": "CNN",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmFSRWsyb253YWJTSWxYcDdyUE40R3F4czUxOFJGNnJnU0ZSWnkySXhRMWhjQ1BYMmp2YTNvUjZ6OHJtT2MzSkpwSTZ5YjhHanBScElZMmJzXzcwZ0k1d2JOYUVHSWMyXzdXNXkyWW85eXBsaDhkUVQ1ay12SlYtajRGeVVBT2lVQlMzUEM0eXBtUnc0VWZiMkxLMFNNU0lRcnBGM0tublM4cDdza3dBTkdGaU1sQ3N3ZFoxWkZXaw?oc=5",
     "pub": "2026-12-01T06:45:20.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Kim Jong Un arrives for first state visit to China, following close behind Trump",
-    "src": "NBC News",
-    "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
-    "pub": "2026-12-01T06:37:36.000Z",
-    "sum": "Kim Jong Un arrived in China for his first ever state visit on Tuesday though two weeks later than President Donald Trump and Russian leader Vladimir Putin hoped."
-   },
-   {
-    "hd": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNTdEb0FXd0l0bFpHLXlCOUkxVjBadGJqczF1MTBPZkVoVFJQVzk0bTZWZUZMYU0wRjQtSzJ3MjgwZFFjcjhmeHNPb2NldWFPcWU0blcwcjBhZURlOWx3N3h1TkphYk5FOGF5aUFUb0lWNkkydHRuVUFOSE00MGMwMU9PQmZHYUEzb04xdDY3LUhoVEdtZ3ExZnBpVXliakZLaFNhTEpoT0c4VFZZaUI4eWFvSHhEUQ?oc=5",
-    "pub": "2026-12-01T06:15:00.000Z",
     "sum": ""
    },
    {
@@ -16586,34 +16609,12 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaU1Ua0sxS1p4RFFHdUhHdHkxdUxRQzZMTUVGM1UydEs4a2JiZkdkSVhWVVJRTkxkR29BLVB0LXc2X0ZrRS1kZEplUmM5clJURXB0MHlRaUFuMkdfMzZfd2t5a0ljN2RBWE44aXJpUlJxTnhDM1h4S3dpYWY1WG1RNS1OTUVrMk1Tc3hselNPWjlsclJGRTlnY2hPM3nSAaIBQVVfeXFMUDRhNHAwSlVDaHJQVzl0RW1XZXhEOHczdElSZTBnU1Y5dGtHWGNMdElSVGNPcDhTRVQ4eF9WczJSYUZrWXRqdnZoVFpScjBSVkptMTlaNHFjVTZKLXVkaEJPd0NONWtpR2wzVE9BVmF0a0FSMHBwaE52ekNidFdlV2Z2N281cU5TdUU2ZFZMdV9IQmRLM0RYRnRPZTNQQUN0aTFB?oc=5",
     "pub": "2026-12-01T05:37:15.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
-    "pub": "2026-12-01T05:32:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Kyiv's bridges closed amid rare daytime mass Russian missile, drone strike on Ukraine, at least 4 dead",
-    "src": "The Kyiv Independent",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT0UzWDVzRlhkaG1iT3hqbTZuSkxycUFGekRiMjhkem9La0dQUnRIOUlwY2NGSEo3QXBGcV83eUxqWHEyY0ZtcmstaWlSTkt0MG5KSVF2bWk2SjZhcVRfdmZZOXBKSnA1NWpjSTZFQVNMNHdib1pKTGhqMTN6Q2dnenlKeHFXT09xQU83SFZud1BZX05hNEpmSjlFRVAwZHRPd09qcm9OWEtMUGhtMjlYLVlsSEtqY2t2d1RR?oc=5",
-    "pub": "2026-12-01T05:12:18.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "‘The insanity has to stop’: Netanyahu calls on supporters to stage mass protest outside Knesset",
-    "src": "The Times of Israel",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEdILXlxLWZ3eEVRbXVIXzlNaGF6bUhnRC1KQXp0WlNuZ1F0U1hBN3RPVnlBZndkMmhobUI5RGVXMzYzT2hPaExjMVRFc0FRMHIxUXBqVE1Ta0x6cDI2SmJpaGpXMGVGUl82UFpZT09fdGpHNVl0bWZ4SmduS1E5a0djWTBLTHlodTJWRVNLeHdSM19Ndlp1ZkJrU2YzRlROYTV5cW9LZW9TcDBZWHp3RHhiYTMtaGVXbXBJQnZ6MEPSAcYBQVVfeXFMTnR2bnJXWkdfbHB2LWlEOVZUSkJSZ0dhb1RiMXNXa0VsSjFiblJYc21ZNHRUVmhmNVdIU3dVcG5qRVhaRzNsTVM5ZVFtb2Q1LWkyTk9yWENJVERLcklfVTY1REh2eFk4QUc2alQ3NnVSa3hKUHVScmxib1gxR0RuSzZQaGczQXpwMXhHYVNmYUdSQXVZYlJMbzUySlQyNXkwUjlYOXlVTVNZOGUyNXpEZUZ3T0gzTWNnT1M0SUVXeWt1UTRNcWlB?oc=5",
-    "pub": "2026-12-01T01:54:36.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
    "Google News",
    "AP",
    "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -16624,9 +16625,11 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-01T11:45:12.471Z",
-  "lastAttempt": "2026-12-01T11:45:12.471Z",
+  "feedErrors": [
+   "WSJ (Google News): HTTP 429 from news.google.com"
+  ],
+  "asOf": "2026-12-01T12:15:12.845Z",
+  "lastAttempt": "2026-12-01T12:15:12.845Z",
   "lastError": null
  }
 }
