@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T11:45:13.384Z",
+ "generatedAt": "2026-12-02T12:00:14.152Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7491,9 +7491,11 @@
   "closeFetchedFor": "2026-12-01"
  },
  "lastRun": {
-  "at": "2026-12-02T11:45:13.384Z",
+  "at": "2026-12-02T12:00:14.152Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13862,62 +13864,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-02T11:45:13.384Z",
-  "lastAttempt": "2026-12-02T11:45:13.384Z",
+  "asOf": "2026-12-02T12:00:14.152Z",
+  "lastAttempt": "2026-12-02T12:00:14.152Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7406.25,
-    "lastTime": 1796211311,
+    "last": 7413.5,
+    "lastTime": 1796212230,
     "settle": 7418,
     "settleDate": "2026-12-01",
     "indexClose": 7404.2,
-    "change": -11.75,
-    "changePct": -0.15839849015907254,
-    "expectedOpen": 7392.471858991642,
+    "change": -4.5,
+    "changePct": -0.06066325155028309,
+    "expectedOpen": 7399.7083715287135,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27324.25,
-    "lastTime": 1796211312,
-    "settle": 27572.25,
+    "last": 27377,
+    "lastTime": 1796212231,
+    "settle": 27571.75,
     "settleDate": "2026-12-01",
     "indexClose": 24800.047,
-    "change": -248,
-    "changePct": -0.8994550680484908,
-    "expectedOpen": 24576.98172038009,
+    "change": -194.75,
+    "changePct": -0.706338915738029,
+    "expectedOpen": 24624.874616917677,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 51159,
-    "lastTime": 1796211304,
-    "settle": 50992,
+    "last": 51206,
+    "lastTime": 1796212230,
+    "settle": 50994,
     "settleDate": "2026-12-01",
     "indexClose": 50935.33,
-    "change": 167,
-    "changePct": 0.3275023533103232,
-    "expectedOpen": 51102.14440441638,
+    "change": 212,
+    "changePct": 0.4157351845315135,
+    "expectedOpen": 51147.086088167234,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2767.5,
-    "lastTime": 1796211297,
+    "last": 2769,
+    "lastTime": 1796212233,
     "settle": 2772.10009765625,
     "settleDate": "2026-12-01",
     "indexClose": null,
-    "change": -4.60009765625,
-    "changePct": -0.16594269666305636,
+    "change": -3.10009765625,
+    "changePct": -0.11183209649864609,
     "expectedOpen": null,
     "valid": true
    }
@@ -14410,8 +14412,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-02T11:45:13.384Z",
-  "lastAttempt": "2026-12-02T11:45:13.384Z",
+  "asOf": "2026-12-02T12:00:14.152Z",
+  "lastAttempt": "2026-12-02T12:00:14.152Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15356,8 +15358,8 @@
    30.2
   ],
   "asOf": "2026-12-01T19:15:15.055Z",
-  "lastAttempt": "2026-12-02T11:45:13.384Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-02T12:00:14.152Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -15567,44 +15569,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-02T11:45:13.384Z",
-  "lastAttempt": "2026-12-02T11:45:13.384Z",
+  "asOf": "2026-12-02T12:00:14.152Z",
+  "lastAttempt": "2026-12-02T12:00:14.152Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 153.3435,
-    "time": 1796211902,
+    "price": 153.44,
+    "time": 1796212830,
     "ref": 156.67,
     "refTime": 1796158800,
-    "change": -3.3264999999999816,
-    "changePct": -2.1232526967511216
+    "change": -3.2299999999999898,
+    "changePct": -2.0616582625901514
    },
    "TSLA": {
     "session": "pre",
-    "price": 420,
-    "time": 1796211874,
+    "price": 420.41,
+    "time": 1796212827,
     "ref": 424.46,
     "refTime": 1796158800,
-    "change": -4.4599999999999795,
-    "changePct": -1.0507468312679593
+    "change": -4.0499999999999545,
+    "changePct": -0.9541535126984768
    },
    "SPCX": {
     "session": "pre",
-    "price": 135.71,
-    "time": 1796211900,
+    "price": 135.7596,
+    "time": 1796212825,
     "ref": 137.5,
     "refTime": 1796158801,
-    "change": -1.789999999999992,
-    "changePct": -1.301818181818176
+    "change": -1.740399999999994,
+    "changePct": -1.26574545454545
    },
    "ANT": {
     "session": "pre",
-    "price": 106.71,
-    "time": 1796211901,
+    "price": 107.4,
+    "time": 1796212822,
     "ref": 110.76,
     "refTime": 1796158801,
-    "change": -4.050000000000011,
-    "changePct": -3.656554712892751
+    "change": -3.3599999999999994,
+    "changePct": -3.033586132177681
    }
   }
  },
@@ -15614,6 +15616,27 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMTZJRk54R1BwZ05IRzIxamR6RVVwN3U1ak9XUmhiYTdNeU5Ja3phNGpRNGRTdmhQTF9SM3hmZWV6ZW94Qmw4QXVHUkNNWURHUVpKdFo2VkVVT0d2dHJCWlZIVjRLMGpuV2VyX3d4RnMzZ0FlWXBTckxocE10ak5lSEg4bmV4TVdlMHhkdGc1Y1cwZXJZZzMyaHlKalZqa1lESVM3SnNRbU9NUFpkRG5J?oc=5",
+      "pub": "2026-12-02T11:38:29.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-just-got-15-million-113445533.html?.tsrc=rss",
+      "pub": "2026-12-02T11:34:45.000Z",
+      "sum": "Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI Stock"
+     },
+     {
+      "hd": "Nvidia's Jensen Huang Calls AI Chip Smuggling A 'Complex Problem' In House Interview, Committee Notes Difference From Earlier Stance",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-calls-ai-chip-smuggling-a-complex-problem-in-house-interview-committee-notes-difference-from-earlier-stance/cN5TiYZR9pJ?.tsrc=rss",
+      "pub": "2026-12-02T11:29:46.000Z",
+      "sum": "The House committee noted that Huang’s remarks differed from his 2025 statement that there was \"no evidence of any AI chip diversion.”"
+     },
      {
       "hd": "AMD makes a major move in its battle with Nvidia",
       "src": "Yahoo Finance",
@@ -15627,6 +15650,20 @@
       "url": "https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html?.tsrc=rss",
       "pub": "2026-12-02T11:19:37.000Z",
       "sum": "Wall Street futures pointed lower pre-bell Wednesday after Nvidia (NVDA) CEO Jensen Huang testified"
+     },
+     {
+      "hd": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
+      "src": "Yahoo Finance",
+      "url": "https://investorshub.advfn.com/market-news/article/41063/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation?.tsrc=rss",
+      "pub": "2026-12-02T11:15:57.000Z",
+      "sum": "Nvidia (NASDAQ:NVDA) has reportedly received subpoenas from the US Department of Justice (DOJ) in connection with investigations into the alleged diversion of advanced semiconductor chips to China, Bloomberg reported on Wednesday, citing people familiar with the matter. According to the report, Nvidia is not a primary target of the investigations but is being treated as a witness in relation to potential violations of US export regulations."
+     },
+     {
+      "hd": "Huang Defends Himself and Nvidia Before Congress",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPODFPNnppMTlaWFdLRTAxUy1UUGdBQUN3dzlGOU5IN0ZXalFjemJ5bGhjS3BXX2lsZkhyTkZUR1dSSXFxSENZbmQ3OTBmRHF1Q3VXNC16alhWZi1yRFVSNWluM1g0YlRnZU11UUZSd09IdWloN1l6WmRlblFyV3VkWEY1aGtvYXZPbVBLdVV3RmhURlhGTGRwblhtejRsQjV0VEtlNWktaTJVMGpwbFVoWUxR?oc=5",
+      "pub": "2026-12-02T10:57:31.000Z",
+      "sum": ""
      },
      {
       "hd": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA",
@@ -15650,25 +15687,11 @@
       "sum": "Jim Cramer says Anthropic has overtaken Nvidia as the key to the AI trade, and he may be on to something."
      },
      {
-      "hd": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/02/this-will-be-nvidias-stock-price-2030-wall-street/?.tsrc=rss",
-      "pub": "2026-12-02T10:32:01.000Z",
-      "sum": "Technology analyst Beth Kindig believes Nvidia could be worth $20 trillion by the end of the decade."
-     },
-     {
-      "hd": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/02/nvidia-nvda-stock-fell-again-and-it-s-fallen-by-34-over-the-past-3-months-is-it-finally-a-bargain/?.tsrc=rss",
-      "pub": "2026-12-02T10:29:02.000Z",
-      "sum": "The chipmaker's business is still growing at breakneck speed, but it's facing some troubling questions."
-     },
-     {
-      "hd": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/02/nvidia-alphabet-oracle-and-meta-platforms-rattle-wall-street-with-20-billion-warning/?.tsrc=rss",
-      "pub": "2026-12-02T10:26:02.000Z",
-      "sum": "The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals."
+      "hd": "Why Nvidia Stock Is Falling After Huang’s Congress Appearance",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
+      "pub": "2026-12-02T09:52:00.000Z",
+      "sum": "Nvidia CEO Jensen Huang goes before two House committees behind closed doors today, Tuesday, Dec 1. Nvidia stock closed at $152.55 on Monday, Nov 30. It is down 28.6% in a month. Can Congress sink it? Not on its own, going by past CEO hearings."
      },
      {
       "hd": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
@@ -15767,39 +15790,25 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1BTY2VJTnE5TjFSbElWaHdDN1JwR3lIVTFMQXZpVk9MV0tpWXJYQWFybmFqN2YwUnUzSUJnMWhzSzBRbktXcGlBR1FRbTIyWWlPREN3eTV0eEUyLUpUc3V0RXpkeHNRNWd4UWlIT0taNktFZmdBaU5VT0F0MjBDSkZUUmFvWEJwZ2cwTWliSmwwazFFQnp0YV9oREFjV3NmQVlVd0VkdTU?oc=5",
       "pub": "2026-12-02T01:20:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Stocks Rise as President Trump Floats US Stake in Nvidia",
-      "src": "Nasdaq",
-      "url": "https://www.nasdaq.com/articles/stocks-rise-president-trump-floats-us-stake-nvidia",
-      "pub": "2026-12-02T00:16:35.000Z",
-      "sum": "The S&P 500 Index ($SPX ) (SPY ) is up +0.54% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.17%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.69%. December E-mini S&P futures (ESZ26 ) are up +0.61%, and December E-mini Nasdaq futures..."
-     },
-     {
-      "hd": "Nvidia Executive Who Had Affair With Huang Is On Leave",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmlUdWxDVVpFRkh4aWRiOF9xU2JyWXFuemZPYmFraEZsZTRQRC0zaFY4ZFdRRHk4akhsUl9nUXdJS1hnNFFvV1ptVjhCb2NVOUh2cFdPcFZCZkdMLTJrTnNEYnoxNjI5bGVsSEprZF9RM2tPbGgyRlpZS1IzZEZidzRHbHVZTFVNQ0ZUTXZuZTFZZmwzeGpZ?oc=5",
-      "pub": "2026-12-02T00:06:16.000Z",
-      "sum": "An Nvidia Corp. executive who reportedly had an affair with Chief Executive Officer Jensen Huang is on leave, according to a person familiar with the matter. She hasn't been seen in the office since news of the relationship broke. Bloomberg's Ed Ludlow is in Washington, DC covering the Huang hearings and he joins \"Balance of Power.\""
-     },
-     {
-      "hd": "Jensen Huang’s congressional gauntlet is just getting started",
-      "src": "The Verge",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWm11TVZsMjlPVHJzTTJLTVh4RTFMdEJzc3FKdTZ4ZW1hUFBiSjdqQlVhdk5ETEYwbWlmNEpDRmtzNzJ6cW5JOGFGLXhFLUVRUnlLQk5DRWlvb00tUkpwdDZTUUNFWVBRV2RNQWF2NEtyREIxWExtV093ODFMbTRYZTR3?oc=5",
-      "pub": "2026-12-01T22:53:54.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 141,
-     "Yahoo": 14,
-     "Google News": 52,
+     "Yahoo": 10,
+     "Google News": 51,
      "Nasdaq": 13,
      "Seeking Alpha": 29
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Ford CEO Says Its $30,000 EV Will Be “Fully Competitive With BYD.” Congress Just Moved to Ban BYD’s Cars",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/ford-ceo-says-its-30000-ev-will-be-fully-competitive-with-byd-congress-just-moved-to-ban-byds-cars?ref=yahoofinance&tlnk=yf-261202-77rr6632&.tsrc=rss",
+      "pub": "2026-12-02T11:05:32.000Z",
+      "sum": "Key TakeawaysFord CEO Jim Farley says Ford’s $30,000 electric pickup, due in late 2027, will be fully competitive with BYD. US lawmakers have reportedly reached a bipartisan deal to ban Chinese cars, leaving Tesla, GM and Rivian as the pickup’s rivals at home."
+     },
      {
       "hd": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
       "src": "Yahoo Finance",
@@ -15862,13 +15871,6 @@
       "url": "https://www.tikr.com/blog/musk-says-adding-radar-reduces-self-drivings-signal-waymo-is-betting-the-opposite-way?ref=yahoofinance&tlnk=yf-261202-3cf25p3x&.tsrc=rss",
       "pub": "2026-12-01T21:13:18.000Z",
       "sum": "Key TakeawaysElon Musk said on X that adding radar “reduces” effective signal-to-noise, defending Tesla’s cameras-only approach to self-driving. Alphabet’s Waymo uses cameras, lidar and radar, and already carries paying riders with no one at the wheel."
-     },
-     {
-      "hd": "Gary Black Warns Self-Driving Is Becoming “More of a Commodity.” That’s a Problem for Tesla’s 194x P/E",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1bafebdb18ad023e37a14a5df8325dc4bef9d97431e01fa7640b5a7c1735d5ef",
-      "pub": "2026-12-01T21:11:01.000Z",
-      "sum": "Key TakeawaysGary Black said on Nov. 20 that rivals including Alphabet, Baidu, Pony."
      },
      {
       "hd": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
@@ -15987,6 +15989,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-24-billion-ai-supercomputer-113759613.html?.tsrc=rss",
+      "pub": "2026-12-02T11:37:59.000Z",
+      "sum": "Space Stocks Rally on SpaceX AI Data Center News. Rocket Lab Leads the Charge"
+     },
+     {
       "hd": "Market Chatter: Ukrainian-American Groups Urge FCC to Block SpaceX Spectrum Deal",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=5d1a58647f9fca9cde3b57998e770d7f58d607ca25e631a548f3d8a10892c3cd",
@@ -16034,13 +16043,6 @@
       "url": "https://finnhub.io/api/news?id=d29d906f8693adf560403aa633378a352d4a01922905ffa57d8908a2325abd6b",
       "pub": "2026-12-02T02:09:44.000Z",
       "sum": "The fair value estimate for Verizon Communications has been trimmed from US$51.58 to US$50.10, signalling a modest reset in what analysts think the stock is currently worth. This shift lines up with recent research that balances confidence in wireless execution and cash generation against rising questions about SpaceX related competition and sector wide valuation risk. As you read on, you will see how these moving targets fit into the broader analyst narrative and what to watch to keep up..."
-     },
-     {
-      "hd": "AST SpaceMobile (ASTS) Is Featured In A 2030 Satellite D2D Growth Forecast",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c2213fda12688a137ee95382fa1bad926404bc0ce329c5b1a16726edf1dc8efd",
-      "pub": "2026-12-02T02:09:18.000Z",
-      "sum": "AST SpaceMobile (NasdaqGS:ASTS) is cited as a key participant in a new satellite direct-to-device (D2D) revenue outlook running through 2030. The sector wide report highlights D2D satellite communications as a significant growth area and groups AST SpaceMobile alongside SpaceX and Globalstar. Analysts behind the study point to partnership led models as an important driver for D2D services adoption across global mobile operators. The new 2030 D2D revenue forecast that spotlights AST..."
      },
      {
       "hd": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
@@ -16350,19 +16352,33 @@
     ],
     "fetched": {
      "Finnhub": 147,
-     "Yahoo": 12,
+     "Yahoo": 11,
      "Google News": 27,
      "Nasdaq": 13,
      "Seeking Alpha": 17
     }
    }
   },
-  "asOf": "2026-12-02T11:30:12.929Z",
-  "lastAttempt": "2026-12-02T11:30:12.929Z",
+  "asOf": "2026-12-02T12:00:14.152Z",
+  "lastAttempt": "2026-12-02T12:00:14.152Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Latvia tightens Russia border crossing security, but will not shut frontier",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmstLTRDT1NqaExyZy1iY2dyTmptVV9ZQ2RrdXVjRXlMQ2s2S2hjRnF0LU5HbnZUTEFfcTZMdk1uaDV6bUJvZldycDNkZjlqaTJIUmtFb25qNWc4ZEdGU2tHdUNuZ1BDejhnMWI2TUZZYXZuZHhiZk54UjhRc0xGNDVXU2NxNENUS05TX1RmYk91SEFtdEhQY21B?oc=5",
+    "pub": "2026-12-02T11:49:10.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "UAE withdraws from four-country group seeking to end Sudan's civil war",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
+    "pub": "2026-12-02T11:42:51.000Z",
+    "sum": ""
+   },
    {
     "hd": "Trump says U.S. doesn't need a deal with Iran to end the war",
     "src": "CBS News",
@@ -16413,6 +16429,13 @@
     "sum": ""
    },
    {
+    "hd": "Russian attack on Ukraine's Kharkiv bus station kills six, wounds at least 12, mayor says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
+    "pub": "2026-12-02T10:03:47.000Z",
+    "sum": ""
+   },
+   {
     "hd": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
@@ -16420,18 +16443,11 @@
     "sum": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production."
    },
    {
-    "hd": "Poland urges NATO to destroy Russian missiles, drones before they land in Europe",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/poland-urges-nato-destroying-russian-missiles-drones-land-138591720",
-    "pub": "2026-12-02T09:30:14.000Z",
+    "hd": "Poland urges NATO to consider destroying Russian missiles and drones before they land in Europe",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5",
+    "pub": "2026-12-02T09:36:00.000Z",
     "sum": "Poland is urging its NATO allies to find ways to destroy Russian missiles and drones before they land in Europe"
-   },
-   {
-    "hd": "UAE withdraws from Quad grouping set up to end war in Sudan",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
-    "pub": "2026-12-02T09:15:07.000Z",
-    "sum": ""
    },
    {
     "hd": "India passes bill to expand Parliament and reserve a third of seats for women",
@@ -16476,25 +16492,11 @@
     "sum": ""
    },
    {
-    "hd": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThUdUlhcUE4blRTRzlMTE1BdFByX0xLeTRneW9JMFNQRW9kY3E3cmhwaXVIV2oxV2l0bjh1SnkwdDBxS0RTQ1hIdG50ZXZzazhMQk9FOE9SYTNuWVBPcGZ4NUdLM3VRR29zd3YyT2pDcW42QXZBZEpPVHNIbHVWMl94enhTWjFqU25jMGlQRG5STHdpaE1FdmloOFFIMkJkUVhuME1zbzdoTjJx?oc=5",
-    "pub": "2026-12-02T07:31:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Israeli opposition parties near final agreement on coalition to oust Netanyahu",
     "src": "The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFB1RllwaFZFUTdScmFNdUlHWmpQcnkxM0NYdFdBeDk5cFdPWUNQeENJSzl3czlWQ1lJbWVVTUt1VG1PLWlHWDRZZFhWdDN1Q0ZfQWVQcTllOWcxWEJ4QWFRWDEtX2NYZzRUZHl0bjFsVUFUZjVtbzFnVERSQkdZNEY0a1lGR21OLTg2R0NIazBZcUlmQUhRVV9rQ001ZXEzeE0tenVrYS1PNFJqWHZOUEozWG5iUk1lUU1IN1dR?oc=5",
     "pub": "2026-12-02T06:32:46.000Z",
     "sum": "The latest agreement means the opposition led by Gadi Eisenkot now controls enough seats to form at least a minority government with supporting votes from cooperative Arab parties."
-   },
-   {
-    "hd": "Indonesia awaits clarity after Israel approves limited Gaza force mission, minister says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE4yTDhocmZJdnpUSmhaLWlEemdzQjVNWGlVUnByS2xRZzlTWmxPdTFqb3BIOHZ5NnJONGNjand2TkZSeUY0ODFtcjVMb3hxWmdmaGJzYjVlcVJTQnZGcWZFT1IxTjRsYllRaXl3SU5JYzQtc3FtMG9KV3R3WUNfWVBRLTA5UDg1MmdLZ2s5V2MzODgxaGQwTEtzUFptMmVKcGFwNTQ4UEtIcW5uMkhFOG8yN0VTSEVNLWVSX1kzZ19mX0NscVZF?oc=5",
-    "pub": "2026-12-02T06:20:00.000Z",
-    "sum": ""
    },
    {
     "hd": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
@@ -16590,8 +16592,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-02T11:30:12.929Z",
-  "lastAttempt": "2026-12-02T11:30:12.929Z",
+  "asOf": "2026-12-02T12:00:14.152Z",
+  "lastAttempt": "2026-12-02T12:00:14.152Z",
   "lastError": null
  }
 }
