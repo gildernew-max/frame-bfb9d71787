@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T10:45:14.432Z",
+ "generatedAt": "2026-12-02T11:00:12.660Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "National Weather Service",
@@ -158,8 +158,8 @@
     "season": "2026"
    }
   ],
-  "asOf": "2026-12-01T11:00:12.458Z",
-  "lastAttempt": "2026-12-01T11:00:12.458Z",
+  "asOf": "2026-12-02T11:00:12.660Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "lastError": null
  },
  "news": {
@@ -7184,9 +7184,13 @@
   "closeFetchedFor": "2026-12-01"
  },
  "lastRun": {
-  "at": "2026-12-02T10:45:14.432Z",
+  "at": "2026-12-02T11:00:12.660Z",
   "ran": [
    "alerts",
+   "nfl",
+   "stockNews",
+   "worldNews",
+   "rates",
    "extended",
    "futures",
    "usTempGrid"
@@ -7200,16 +7204,16 @@
     "id": "DGS10",
     "name": "10-Year Treasury",
     "latest": {
+     "date": "2026-11-30",
+     "v": 4.93
+    },
+    "prior": {
      "date": "2026-11-27",
      "v": 4.94
     },
-    "prior": {
-     "date": "2026-11-25",
-     "v": 4.85
-    },
     "yearAgo": {
-     "date": "2025-11-26",
-     "v": 4
+     "date": "2025-11-28",
+     "v": 4.02
     },
     "history5y": [
      [
@@ -8255,6 +8259,10 @@
      [
       "2026-11-27",
       4.94
+     ],
+     [
+      "2026-11-30",
+      4.93
      ]
     ],
     "history10y": [
@@ -10345,6 +10353,10 @@
      [
       "2026-11-27",
       4.94
+     ],
+     [
+      "2026-11-30",
+      4.93
      ]
     ]
    },
@@ -10352,16 +10364,16 @@
     "id": "DGS7",
     "name": "7-Year Treasury",
     "latest": {
+     "date": "2026-11-30",
+     "v": 4.83
+    },
+    "prior": {
      "date": "2026-11-27",
      "v": 4.82
     },
-    "prior": {
-     "date": "2026-11-25",
-     "v": 4.74
-    },
     "yearAgo": {
-     "date": "2025-11-26",
-     "v": 3.75
+     "date": "2025-11-28",
+     "v": 3.78
     },
     "history5y": [
      [
@@ -11407,6 +11419,10 @@
      [
       "2026-11-27",
       4.82
+     ],
+     [
+      "2026-11-30",
+      4.83
      ]
     ],
     "history10y": [
@@ -13497,6 +13513,10 @@
      [
       "2026-11-27",
       4.82
+     ],
+     [
+      "2026-11-30",
+      4.83
      ]
     ]
    },
@@ -13504,16 +13524,16 @@
     "id": "DFF",
     "name": "Fed funds (effective)",
     "latest": {
-     "date": "2026-11-27",
-     "v": 3.88
+     "date": "2026-11-30",
+     "v": 3.89
     },
     "prior": {
-     "date": "2026-11-26",
+     "date": "2026-11-29",
      "v": 3.88
     },
     "yearAgo": {
-     "date": "2025-11-27",
-     "v": 3.88
+     "date": "2025-11-30",
+     "v": 3.89
     }
    },
    "MORTGAGE30US": {
@@ -13533,68 +13553,68 @@
     }
    }
   },
-  "asOf": "2026-12-01T11:00:12.458Z",
-  "lastAttempt": "2026-12-01T11:00:12.458Z",
+  "asOf": "2026-12-02T11:00:12.660Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "lastError": null
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-02T10:45:14.432Z",
-  "lastAttempt": "2026-12-02T10:45:14.432Z",
+  "asOf": "2026-12-02T11:00:12.660Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7400.75,
-    "lastTime": 1796207710,
+    "last": 7397,
+    "lastTime": 1796208628,
     "settle": 7418,
     "settleDate": "2026-12-01",
     "indexClose": 7404.2,
-    "change": -17.25,
-    "changePct": -0.2325424642760852,
-    "expectedOpen": 7386.98209086007,
+    "change": -21,
+    "changePct": -0.2830951739013211,
+    "expectedOpen": 7383.239067133998,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27295.75,
-    "lastTime": 1796207712,
-    "settle": 27571.75,
+    "last": 27278.25,
+    "lastTime": 1796208626,
+    "settle": 27572.25,
     "settleDate": "2026-12-01",
     "indexClose": 24800.047,
-    "change": -276,
-    "changePct": -1.0010245994541513,
-    "expectedOpen": 24551.79242885381,
+    "change": -294,
+    "changePct": -1.0662894758316785,
+    "expectedOpen": 24535.606708837688,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 51166,
-    "lastTime": 1796207712,
-    "settle": 50994,
+    "last": 51149,
+    "lastTime": 1796208605,
+    "settle": 50992,
     "settleDate": "2026-12-01",
     "indexClose": 50935.33,
-    "change": 172,
-    "changePct": 0.33729458367651094,
-    "expectedOpen": 51107.13210926775,
+    "change": 157,
+    "changePct": 0.30789143395042357,
+    "expectedOpen": 51092.15551792438,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2767.3,
-    "lastTime": 1796207708,
+    "last": 2765.7,
+    "lastTime": 1796208590,
     "settle": 2772.10009765625,
     "settleDate": "2026-12-01",
     "indexClose": null,
-    "change": -4.800097656249818,
-    "changePct": -0.17315744335163782,
+    "change": -6.400097656250182,
+    "changePct": -0.23087541686035523,
     "expectedOpen": null,
     "valid": true
    }
@@ -14087,8 +14107,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-02T10:45:14.432Z",
-  "lastAttempt": "2026-12-02T10:45:14.432Z",
+  "asOf": "2026-12-02T11:00:12.660Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15033,7 +15053,7 @@
    30.2
   ],
   "asOf": "2026-12-01T19:15:15.055Z",
-  "lastAttempt": "2026-12-02T10:45:14.432Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15244,44 +15264,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-02T10:45:14.432Z",
-  "lastAttempt": "2026-12-02T10:45:14.432Z",
+  "asOf": "2026-12-02T11:00:12.660Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 152.85,
-    "time": 1796208307,
+    "price": 152.63,
+    "time": 1796209219,
     "ref": 156.67,
     "refTime": 1796158800,
-    "change": -3.819999999999993,
-    "changePct": -2.438245994766065
+    "change": -4.039999999999992,
+    "changePct": -2.578668538967251
    },
    "TSLA": {
     "session": "pre",
-    "price": 418.96,
-    "time": 1796208293,
+    "price": 419,
+    "time": 1796209225,
     "ref": 424.46,
     "refTime": 1796158800,
-    "change": -5.5,
-    "changePct": -1.2957640295905386
+    "change": -5.4599999999999795,
+    "changePct": -1.2863402911935118
    },
    "SPCX": {
     "session": "pre",
-    "price": 135.41,
-    "time": 1796208233,
+    "price": 135.248,
+    "time": 1796209143,
     "ref": 137.5,
     "refTime": 1796158801,
-    "change": -2.0900000000000034,
-    "changePct": -1.5200000000000025
+    "change": -2.2520000000000095,
+    "changePct": -1.637818181818189
    },
    "ANT": {
     "session": "pre",
-    "price": 107.05,
-    "time": 1796208300,
+    "price": 105.93,
+    "time": 1796209228,
     "ref": 110.76,
     "refTime": 1796158801,
-    "change": -3.710000000000008,
-    "changePct": -3.3495846876128637
+    "change": -4.829999999999998,
+    "changePct": -4.360780065005415
    }
   }
  },
@@ -15292,6 +15312,48 @@
    "NVDA": {
     "items": [
      {
+      "hd": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/l-t-technology-services-unveils-104500044.html?.tsrc=rss",
+      "pub": "2026-12-02T10:45:00.000Z",
+      "sum": "CHICAGO, December 02, 2026--L&T Technology Services Limited today unveiled multi-organ, multimodal digital twin platform that builds on its NVIDIA-powered Lung Digital Twin."
+     },
+     {
+      "hd": "Tech Rebound, Higher Oil Bills Churn Asian Stock Markets",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-higher-oil-bills-103807346.html?.tsrc=rss",
+      "pub": "2026-12-02T10:38:07.000Z",
+      "sum": "Asian stock markets churned Wednesday, as traders digested media reports on Nvidia (NVDA) CEO Jensen"
+     },
+     {
+      "hd": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/this-artificial-intelligence-ai-stock-is-the-key-to-the-ai-trade-according-to-jim-cramer-hint-it-s-not-nvidia/?.tsrc=rss",
+      "pub": "2026-12-02T10:35:02.000Z",
+      "sum": "Jim Cramer says Anthropic has overtaken Nvidia as the key to the AI trade, and he may be on to something."
+     },
+     {
+      "hd": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/this-will-be-nvidias-stock-price-2030-wall-street/?.tsrc=rss",
+      "pub": "2026-12-02T10:32:01.000Z",
+      "sum": "Technology analyst Beth Kindig believes Nvidia could be worth $20 trillion by the end of the decade."
+     },
+     {
+      "hd": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/nvidia-nvda-stock-fell-again-and-it-s-fallen-by-34-over-the-past-3-months-is-it-finally-a-bargain/?.tsrc=rss",
+      "pub": "2026-12-02T10:29:02.000Z",
+      "sum": "The chipmaker's business is still growing at breakneck speed, but it's facing some troubling questions."
+     },
+     {
+      "hd": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/nvidia-alphabet-oracle-and-meta-platforms-rattle-wall-street-with-20-billion-warning/?.tsrc=rss",
+      "pub": "2026-12-02T10:26:02.000Z",
+      "sum": "The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals."
+     },
+     {
       "hd": "Donald Trump Jr.'s 1789 Capital backed 5 of the same AI companies as Nvidia, drawing Democratic concerns",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/ai/articles/donald-trump-jr-1789-capital-101500849.html?.tsrc=rss",
@@ -15299,32 +15361,11 @@
       "sum": "Trump’s intervention to help reinstate Nvidia’s CEO has drawn attention to the overlap between the chipmaker’s investments and his family’s."
      },
      {
-      "hd": "Infleqtion (INFQ) Stock Looks Overvalued Despite Its 53% Slump",
+      "hd": "US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/infleqtion-infq-stock-looks-overvalued-100851772.html?.tsrc=rss",
-      "pub": "2026-12-02T10:08:51.000Z",
-      "sum": "Infleqtion has seen its stock rebound recently after a difficult stretch this year. This puts fresh attention on a simple question for you as an investor: given where the share price now sits, is the current market value of the business supported by its sales base? The stock is down about 53.0% year to date, which makes the link between today’s market value and the company’s sales profile particularly important. News around the Nvidia and memQ collaborations points to potential new use cases..."
-     },
-     {
-      "hd": "HPE and Nvidia expand AI agent management and cost visibility tools",
-      "src": "Yahoo Finance",
-      "url": "https://www.verdict.co.uk/hpe-nvidia-ai-agent-management/?.tsrc=rss",
-      "pub": "2026-12-02T10:05:37.000Z",
-      "sum": "New capabilities add governance, cost monitoring, and recovery controls as enterprises scale autonomous AI agents across critical workflows."
-     },
-     {
-      "hd": "Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ec446f414f0c9ce40911a7b93bd4d7dff48afa989f75e5b5e9ec1391cd4561fd",
-      "pub": "2026-12-02T10:01:11.000Z",
-      "sum": "Brent and WTI futures climbed as attacks on shipping in the Strait of Hormuz fuelled concerns about potential supply disruptions."
-     },
-     {
-      "hd": "Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3",
-      "pub": "2026-12-02T09:27:23.000Z",
-      "sum": "Trump claims his push to reinstate Jensen Huang saved the market, but Nvidia's share price tells a messier story. Meanwhile, senior White House officials say a government stake deserves real attention, and Huang faces Congress this week."
+      "url": "https://investorshub.advfn.com/market-news/article/41047/us-futures-fall-as-markets-assess-buffetts-reported-death-nvidia-scrutiny-and-rising-ai-spending-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "pub": "2026-12-02T10:10:18.000Z",
+      "sum": "US equity futures traded mostly lower on Wednesday as the recent recovery in artificial intelligence-related stocks showed signs of slowing. Investors were also assessing reports of Warren Buffett’s death, congressional scrutiny of Nvidia (NASDAQ:NVDA) Chief Executive Jensen Huang and regulatory concerns surrounding Marvell Technology’s (NASDAQ:MRVL) proposed acquisition of Lumentum Holdings (NASDAQ:LITE)."
      },
      {
       "hd": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
@@ -15332,27 +15373,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5",
       "pub": "2026-12-02T09:26:14.000Z",
       "sum": "Futurum Group CEO Daniel Newman has reacted to Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang’s concerns about U.S. chip export restrictions. China Won’t Abandon AI Race Because of Nvidia On Tuesday, Newman took to X and said, “I am an NVDA believer, but this concept that China will only accelerate its AI development if we don’t sell them chips has never checked out for me.” He argued that China has never backed away from an industry simply because an American company was already dominant, pointing"
-     },
-     {
-      "hd": "Market Chatter: Alibaba, Tencent, ByteDance Plan to Shift 2027 Nvidia Budgets to Domestic Chip Options",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=fdd5de9ecccc535b6a37c00eb881e6df1a1b6412aebd05002900bfde93cbc360",
-      "pub": "2026-12-02T09:16:53.000Z",
-      "sum": "Alibaba Group (BABA), Tencent, and TikTok's parent ByteDance are shifting their 2027 Nvidia (NVDA) b"
-     },
-     {
-      "hd": "Infleqtion (INFQ) Could Be 68% Undervalued On Nvidia Quantum Center News",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f8d6f4e70c6bfdfb970ae131dc7f6576de037aa78ba0abfb4547f78b09debf3e",
-      "pub": "2026-12-02T09:10:59.000Z",
-      "sum": "Infleqtion (INFQ) is back on traders’ screens after premarket action showed a 14% jump, following news that its neutral atom quantum computer will be installed at Nvidia’s Accelerated Quantum Research Center. Infleqtion’s latest Nvidia partnership news lands after a tough stretch for the ticker, with the share price down 36% over 90 days and 52.98% year to date, and a 1-year total shareholder return that declined 44.26%. The past week’s 27.13% share price gain, however, suggests that short..."
-     },
-     {
-      "hd": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=0546d1e707f112a325d701214e12fb0aebfac5f4944628c313b1305e5b539b0d",
-      "pub": "2026-12-02T08:58:30.000Z",
-      "sum": "Investing.com - European equities paused for breath on Wednesday, hovering near a two-week peak as institutional dealing rooms balanced a steadier start to December against fresh Capitol Hill scrutiny of Nvidia and red-hot U.S. economic data that reignited whispers of a supersized Federal Reserve interest rate hike."
      },
      {
       "hd": "Nvidia’s Huang Accused of ‘Willful Blindness’ by US Lawmakers",
@@ -15469,8 +15489,8 @@
     ],
     "fetched": {
      "Finnhub": 141,
-     "Yahoo": 10,
-     "Google News": 45,
+     "Yahoo": 14,
+     "Google News": 46,
      "Nasdaq": 13,
      "Seeking Alpha": 29
     }
@@ -15655,8 +15675,8 @@
     ],
     "fetched": {
      "Finnhub": 173,
-     "Yahoo": 14,
-     "Google News": 17,
+     "Yahoo": 13,
+     "Google News": 16,
      "Nasdaq": 12,
      "Seeking Alpha": 13
     }
@@ -15841,7 +15861,7 @@
     ],
     "fetched": {
      "Finnhub": 178,
-     "Yahoo": 12,
+     "Yahoo": 11,
      "Google News": 35,
      "Nasdaq": 0,
      "Seeking Alpha": 24
@@ -15849,6 +15869,13 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/this-artificial-intelligence-ai-stock-is-the-key-to-the-ai-trade-according-to-jim-cramer-hint-it-s-not-nvidia/?.tsrc=rss",
+      "pub": "2026-12-02T10:35:02.000Z",
+      "sum": "Jim Cramer says Anthropic has overtaken Nvidia as the key to the AI trade, and he may be on to something."
+     },
      {
       "hd": "Should You Invest in Anthropic Stock or Stick With an ETF? Here's My Take.",
       "src": "Yahoo Finance",
@@ -15925,13 +15952,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0IwSzFJLTI5QkdEUUdPSk5vWk9uU295a1FOUGxVWS1QS25sd1Q0RVFiNGdKb2d5N1l1LU9LcUVCaW5EWWFjdjhDeUl3TmttWDhDWjBsXzNsTThKVVJvQ3hVYjN4VldlZUtvZTVobUh2amxnVWpVNzRLcEV0ZWhQR1lfNF9qYWtzWDFkNXl1OWdBeTlERldVOUVEajRodzFqR3p2Qjl6bldhdkt6d21hbWpBRjFBdw?oc=5",
       "pub": "2026-12-01T23:23:31.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Anthropic and SpaceX Are Both Below Their IPO Prices. Are They Smart Buys Now?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ec32f8a8e5ce9047a34db93158bf8af2e791c4d2fd942f295e4c7e7c249fdb33",
-      "pub": "2026-12-01T23:20:02.000Z",
-      "sum": "SpaceX and Anthropic are starting to look quite attractive."
      },
      {
       "hd": "OpenAI's cash burn and revenue show it falling further behind Anthropic: report",
@@ -16027,25 +16047,46 @@
     ],
     "fetched": {
      "Finnhub": 147,
-     "Yahoo": 13,
+     "Yahoo": 12,
      "Google News": 27,
      "Nasdaq": 13,
      "Seeking Alpha": 17
     }
    }
   },
-  "asOf": "2026-12-02T10:30:14.556Z",
-  "lastAttempt": "2026-12-02T10:30:14.556Z",
+  "asOf": "2026-12-02T11:00:12.660Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
+    "hd": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-02T10:51:48.000Z",
+    "sum": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company."
+   },
+   {
+    "hd": "UK to sanction 'Russia's answer' to Starlink satellite system",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-02T10:48:04.000Z",
+    "sum": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries."
+   },
+   {
     "hd": "Trump says U.S. doesn't need a deal with Iran to end the war",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-    "pub": "2026-12-02T10:06:26.000Z",
+    "pub": "2026-12-02T10:47:01.000Z",
     "sum": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\""
+   },
+   {
+    "hd": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1BNTnBzeW8ydG5HYWZxZnpCTm5yNmFkYWZ0aXZra1BudE01YmF6b2czU2FUS1FnWTRPZDhTdVdTbUlWVHBPM29FYkEwRlRHRmtkYk1OYkF4R1NOcHVIcjFsMlhHT0dETDhkend2YktJb1VKWEZESy1YcGtqRFZXTmdjei1laEZpTDNDeXdsYkpONkxvM3RvSUhvZ2VjWWVqSXNuS3h6VUI?oc=5",
+    "pub": "2026-12-02T10:37:39.000Z",
+    "sum": "Kim Jong Un arrived in China for his first ever state visit on Tuesday though two weeks later than President Donald Trump and Russian leader Vladimir Putin hoped."
    },
    {
     "hd": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
@@ -16081,6 +16122,20 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdHBMMjBUaWpYVkNwUUxxdzZnY2pXVG1oUDJUamx6bktjMWdkTVFkRG1GaGp5a292YnNVWjFZWl9nUW9VdTJaT09GbFc4Si1qeVNWMlgxOE5LSGpDQ3JKOEpCcUYyY054ZVU5dHcxNWVJaTQ4UUs1RmdBNWN6RkxnLVgwOGJoR1BSdkhETGlNcjNFX2pXdlHSAZYBQVVfeXFMUHhXQ1ZBQm5hLWZjdlYxTjlva1R5RUtQQWZ3UXl2N3pJQXZIUHJGMk5IVUlRZHVpcUFKSmU3UFNkc1RkMFlNYUtrRXNSTVlVVXZFUkpVODVpZXZ0MVB3aWFWMHRtV2tGU08wQWJnemJmY1d1VXVIUE5Zdlc1SnRUS1huMEpCQURwNUVNdzRQM3d0VXpwVW5R?oc=5",
     "pub": "2026-12-02T08:40:01.000Z",
     "sum": ""
+   },
+   {
+    "hd": "Ukraine is still waiting for interceptor deliveries, minister says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnpuMk5LSzJ0VkZ0bGREUnlDZnJhS1JzbXRKMF90ZEdxUnlIc2xlZy1TdmNXSzFNMkJMTWlnaTA3ZUZXaUwwRmdhTlRjWjZ2anI2djFxN0t1c05SN2NZbHh1ZFZmSXZzX0hjellRNDdEVVFERzl1MnJCcXAyaG1SU0hCbnp6al9sN2NtVkpXaHhxU1lYeXN2YTNMQVJZd29adDZSTUdxN2Rlc1I0eWlN?oc=5",
+    "pub": "2026-12-02T08:26:08.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Pentagon says China recently tested a space weapon",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGUxQURiSTIzZlZzTEZIZk9YQS1HbThQakFBNjRGUUhsSktPbVZYaWdRaHZjTmJqNDVyWDhaVk9rQ0R3LWVqZml5V28xQ2hVQzctWEFkU0pycmZNbFRUeXdZQmtwOGZvOXVzZkdrR2dPeWU4bm9Kc2h0YW1tT2dfclFCbDZEN1dyZFpZSGRIdUREU0JkZExDRU1ZQzZhV2M?oc=5",
+    "pub": "2026-12-02T08:25:00.000Z",
+    "sum": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
    },
    {
     "hd": "Israeli opposition leader on the verge of forming new government",
@@ -16167,13 +16222,6 @@
     "sum": ""
    },
    {
-    "hd": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-02T04:45:43.000Z",
-    "sum": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company."
-   },
-   {
     "hd": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
@@ -16181,23 +16229,9 @@
     "sum": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
    },
    {
-    "hd": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1BNTnBzeW8ydG5HYWZxZnpCTm5yNmFkYWZ0aXZra1BudE01YmF6b2czU2FUS1FnWTRPZDhTdVdTbUlWVHBPM29FYkEwRlRHRmtkYk1OYkF4R1NOcHVIcjFsMlhHT0dETDhkend2YktJb1VKWEZESy1YcGtqRFZXTmdjei1laEZpTDNDeXdsYkpONkxvM3RvSUhvZ2VjWWVqSXNuS3h6VUI?oc=5",
-    "pub": "2026-12-02T04:37:37.000Z",
-    "sum": "Kim Jong Un arrived in China for his first ever state visit on Tuesday though two weeks later than President Donald Trump and Russian leader Vladimir Putin hoped."
-   },
-   {
-    "hd": "China tested a new space-based weapon, Pentagon says",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-02T04:17:13.000Z",
-    "sum": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
-   },
-   {
     "hd": "Israeli Extremists Attack 2 Churches in West Bank",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkZPMTFjS29kSy1PTzhQS1loV3pUbWVMaWcxR0NoU21FbzVsY2pTR09FM2ROb3lkTnN5N3loc1lLZXBZdm1BUUM3N2JfTi1lbGs0ZGpOcXBlYXhjYXR3TklkWmRUeGlmUEZtRnRJRW5qUTVTdmZWS0xSbzBONEwzZ19uQU9kVG9NU1B6TQ?oc=5",
     "pub": "2026-12-02T03:35:59.000Z",
     "sum": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators."
    },
@@ -16230,25 +16264,11 @@
     "sum": "The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women."
    },
    {
-    "hd": "Canada eyes G20 summit as window for US tariff deal, Globe and Mail says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXM4S0ZhN1hWOTRGc1lWWEFGMFNURFFtTndyOGdVZzFMNXBJYkJNY19CNG1ZclhzMTRWLTBWVVVoVDBuaVVaR2pYY0F4anhOOV9Ga1JCMENySnVxeG5maVNvZld2SHZ3SWhVaTFOSEZvTjE5NUZfZGFhMkdjM1h6MWVwRDRra0FYNExKQm5yVW9ZcExWcnZWSlUzMTAzLVY5RGEtQw?oc=5",
-    "pub": "2026-12-02T02:54:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
     "pub": "2026-12-02T02:35:06.000Z",
     "sum": "Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter."
-   },
-   {
-    "hd": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
-    "src": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHJuWkpIWERpQVpRME1wOGZTRnFFSklSODNpVGpaS0tjZ0tUWVNWakJjS0x1M0xBeEJmSnVhRlBYcDdhVGFqOVpVenRpNThrVVRGbURKdXp0cmR5QW1RQl9fc2NSMVZHUDctR05kejY3Z0RHN2RzR3I1X0NkY3JyUURuUFEzZ0xzU2RWRkZ6LW1uRlJIU3VFNTFQd3dPSG9GZWc3SEozZkE0endfZGtZaUpDQzJKWUE?oc=5",
-    "pub": "2026-12-02T02:30:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -16267,8 +16287,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-02T10:30:14.556Z",
-  "lastAttempt": "2026-12-02T10:30:14.556Z",
+  "asOf": "2026-12-02T11:00:12.660Z",
+  "lastAttempt": "2026-12-02T11:00:12.660Z",
   "lastError": null
  }
 }
