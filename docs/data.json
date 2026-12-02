@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T21:08:36.988Z",
+ "generatedAt": "2026-12-02T21:15:16.128Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7501,13 +7501,12 @@
   "closeFetchedFor": "2026-12-02"
  },
  "lastRun": {
-  "at": "2026-12-02T21:08:36.988Z",
+  "at": "2026-12-02T21:15:16.128Z",
   "ran": [
-   "movers",
-   "sectors",
-   "stocks:close",
-   "series",
-   "futures",
+   "alerts",
+   "stockNews",
+   "worldNews",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14422,8 +14421,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-02T21:00:16.382Z",
-  "lastAttempt": "2026-12-02T21:00:16.382Z",
+  "asOf": "2026-12-02T21:15:16.128Z",
+  "lastAttempt": "2026-12-02T21:15:16.128Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15368,7 +15367,7 @@
    30.2
   ],
   "asOf": "2026-12-01T19:15:15.055Z",
-  "lastAttempt": "2026-12-02T21:08:36.988Z",
+  "lastAttempt": "2026-12-02T21:15:16.128Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15579,44 +15578,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-02T21:00:16.382Z",
-  "lastAttempt": "2026-12-02T21:00:16.382Z",
+  "asOf": "2026-12-02T21:15:16.128Z",
+  "lastAttempt": "2026-12-02T21:15:16.128Z",
   "items": {
    "NVDA": {
-    "session": "pre",
-    "price": 154.2,
-    "time": 1796220908,
-    "ref": 156.67,
-    "refTime": 1796158800,
-    "change": -2.469999999999999,
-    "changePct": -1.5765622008042375
+    "session": "post",
+    "price": 151.5838,
+    "time": 1796246125,
+    "ref": 151.72,
+    "refTime": 1796245200,
+    "change": -0.13620000000000232,
+    "changePct": -0.08977063010809538
    },
    "TSLA": {
-    "session": "pre",
-    "price": 420.93,
-    "time": 1796220902,
-    "ref": 424.46,
-    "refTime": 1796158800,
-    "change": -3.5299999999999727,
-    "changePct": -0.8316449135371937
+    "session": "post",
+    "price": 424.73,
+    "time": 1796246098,
+    "ref": 424.59,
+    "refTime": 1796245200,
+    "change": 0.1400000000000432,
+    "changePct": 0.032972985703865657
    },
    "SPCX": {
-    "session": "pre",
-    "price": 135.7835,
-    "time": 1796220911,
-    "ref": 137.5,
-    "refTime": 1796158801,
-    "change": -1.7164999999999964,
-    "changePct": -1.2483636363636337
+    "session": "post",
+    "price": 139.27,
+    "time": 1796246103,
+    "ref": 139.87,
+    "refTime": 1796245200,
+    "change": -0.5999999999999943,
+    "changePct": -0.42896975763208284
    },
    "ANT": {
-    "session": "pre",
-    "price": 106.37,
-    "time": 1796220915,
-    "ref": 110.76,
-    "refTime": 1796158801,
-    "change": -4.390000000000001,
-    "changePct": -3.963524738172626
+    "session": "post",
+    "price": 111.4,
+    "time": 1796246112,
+    "ref": 111.78,
+    "refTime": 1796245201,
+    "change": -0.37999999999999545,
+    "changePct": -0.33995348005009435
    }
   }
  },
@@ -15627,11 +15626,32 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Healthcare and Financial Stocks Climbed But Nvidia Dragged Tech. Markets Were Mixed.",
+      "src": "Yahoo Finance",
+      "url": "https://www.ibtimes.com/stocks-mixed-nvidia-fed-rate-hike-expectations-3810449?.tsrc=rss",
+      "pub": "2026-12-02T21:03:04.000Z",
+      "sum": "Jensen Huang is facing bipartisan backlash following his marathon congressional hearing."
+     },
+     {
       "hd": "Wall Street would rather own Uncrustables than Nvidia right now",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/wall-street-would-rather-own-uncrustables-than-nvidia-right-now-204152071.html?.tsrc=rss",
       "pub": "2026-12-02T20:41:52.000Z",
       "sum": "Investors are paying more for Smucker's frozen sandwiches than for Nvidia's chips."
+     },
+     {
+      "hd": "Huang Says Nvidia Chips Diverted to China, Reversing Denials",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/huang-says-nvidia-chips-diverted-204031756.html?.tsrc=rss",
+      "pub": "2026-12-02T20:40:31.000Z",
+      "sum": "Bloomberg's Ed Ludlow said that Nvidia CEO Jensen Huang acknowledged that his company's chips had been diverted to China at his closed-door testimony in front of the House Foreign Affairs Committee, but that the CEO did not say if Nvidia had broken any export control laws. Ludlow said that Huang had not clarified if Nvidia knew about the chips in China and if the company played any role in bringing them there."
+     },
+     {
+      "hd": "Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/does-tsmc-have-one-of-the-best-moats-of-all-time-its-gross-margin-is-the-test?ref=yahoofinance&tlnk=yf-261202-68rhqr9f&.tsrc=rss",
+      "pub": "2026-12-02T20:35:48.000Z",
+      "sum": "Key TakeawaysA popular r/ValueInvesting post says TSMC’s gross margin rose from 54% in 2023 to 66% even with its costlier Arizona fabs, and TIKR’s figures back both numbers. TSMC gets paid whether Nvidia, AMD or a cloud giant’s own chip wins, and its 66."
      },
      {
       "hd": "Jensen Huang's Return to Nvidia Offers 1 Big Lesson to Stock Market Investors",
@@ -15662,32 +15682,18 @@
       "sum": "A closed-door hearing on Capitol Hill rattled NVIDIA, and the damage reaches well beyond one stock. If your 401(k) or IRA holds a tech fund, you may own far more of it than you realize."
      },
      {
-      "hd": "Dane Technologies Launches Dane AiR™ DC 2.0, a Next-generation Autonomous Inventory Robot Powered by NVIDIA, Improving Inventory Efficiency by 25x",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dane-technologies-launches-dane-air-200700004.html?.tsrc=rss",
-      "pub": "2026-12-02T20:07:00.000Z",
-      "sum": "Dane Technologies, a leader in designing, manufacturing, and deploying autonomous mobile robots (AMRs), today launched the next generation of AiR DC powered by NVIDIA Jetson Thor."
-     },
-     {
       "hd": "Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
-      "pub": "2026-12-02T20:01:06.000Z",
+      "pub": "2026-12-02T20:07:49.000Z",
       "sum": "Nvidia Corp. General Counsel Tim Teter is on Capitol Hill today meeting with lawmakers, one day after CEO Jensen Huang testified behind closed doors for more than 11 hours. Bloomberg's Ed Ludlow is at the Capitol with more."
      },
      {
-      "hd": "Solana hosts 251 tokenized stocks worth at least $100,000 each",
-      "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/crypto/markets/solana-hosts-251-tokenized-stocks-worth-at-least-100000-each?.tsrc=rss",
-      "pub": "2026-12-02T20:00:00.000Z",
-      "sum": "Blockworks data shows 251 tokenized stocks on Solana now hold at least $100,000 each, led by Nvidia’s 243,000-holder token."
-     },
-     {
-      "hd": "Rep. Hill Wants to Know How Advanced Nvidia AI Chips Got to China",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/rep-hill-wants-know-advanced-195300175.html?.tsrc=rss",
-      "pub": "2026-12-02T19:53:00.000Z",
-      "sum": "Rep. French Hill, a Republican from Arkansas and chair of the House Financial Services Committee, says he is focused on finding out why some of Nvidia's advanced AI chips were diverted to China. He also speaks about the House passing a landmark energy permitting bill, avoiding a government shutdown, and the impact of Warren Buffett."
+      "hd": "Nvidia’s Jensen Huang faces a widening inquiry as livid lawmakers demand answers",
+      "src": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
+      "pub": "2026-12-02T19:56:00.000Z",
+      "sum": "Wall Street just lived through its worst November since 2008. The Market Hang crew digs into why Nvidia's Jensen Huang saga is really a governance problem every investor should check their own portfolio for, whether a Santa Claus rally can save December, whether Trump accounts are the fix for Social Security, and who actually got a deal on Black Friday."
      },
      {
       "hd": "Wall Street mixed; Nvidia weighs on Nasdaq",
@@ -15730,13 +15736,6 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-02T18:21:09.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Nvidia’s Jensen Huang faces a widening probe as livid lawmakers demand answers",
-      "src": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
-      "pub": "2026-12-02T18:19:00.000Z",
-      "sum": "Wall Street just lived through its worst November since 2008. The Market Hang crew digs into why Nvidia's Jensen Huang saga is really a governance problem every investor should check their own portfolio for, whether a Santa Claus rally can save December, whether Trump accounts are the fix for Social Security, and who actually got a deal on Black Friday."
      },
      {
       "hd": "Lutnick to Be Interviewed Dec. 17 on Nvidia by Senate Panel",
@@ -15804,14 +15803,35 @@
     ],
     "fetched": {
      "Finnhub": 148,
-     "Yahoo": 10,
-     "Google News": 74,
+     "Yahoo": 11,
+     "Google News": 69,
      "Nasdaq": 13,
      "Seeking Alpha": 28
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla To Release Cybercab In Miami",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/665f45de-4996-36cc-b628-79b65241baf7/tesla-to-release-cybercab-in.html?.tsrc=rss",
+      "pub": "2026-12-02T21:02:01.000Z",
+      "sum": "Tesla began offering paid robotaxi rides in Cybercabs earlier this year."
+     },
+     {
+      "hd": "Investors Watch For Tesla, SpaceX Merger",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/investors-watch-tesla-spacex-merger-204934360.html?.tsrc=rss",
+      "pub": "2026-12-02T20:49:34.000Z",
+      "sum": "Bloomberg's Jordan Fitzgerald joins Dani Burger on \"Bloomberg Deals.\" Shares of Tesla Inc. gained Monday after the Wall Street Journal reported the electric vehicle maker is getting closer to a tie-up with SpaceX."
+     },
+     {
+      "hd": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/market-chatter-tesla-spacex-joint-204242146.html?.tsrc=rss",
+      "pub": "2026-12-02T20:42:42.000Z",
+      "sum": "(Updates with Taiwan Semiconductor Manufacturing's response in the fourth paragraph.) Tesla (TSLA"
+     },
      {
       "hd": "Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips",
       "src": "Yahoo Finance",
@@ -15825,34 +15845,6 @@
       "url": "https://beincrypto.com/tesla-intel-talks-custom-ai-chips/?.tsrc=rss",
       "pub": "2026-12-02T19:55:28.000Z",
       "sum": "Tesla is reportedly in talks for Intel to make its custom AI chips. Here is what is known and what remains unclear."
-     },
-     {
-      "hd": "A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=fd2fe394a548ba42c04f4bf3e825565dfaaabb04dc9252a4e23253c5092cc5ac",
-      "pub": "2026-12-02T19:36:26.000Z",
-      "sum": "The prediction market platform Kalshi places a high likelihood on such a merger happening before March of next year."
-     },
-     {
-      "hd": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
-      "pub": "2026-12-02T19:32:02.000Z",
-      "sum": "Analyst rates Tesla, Inc., a Sell: $325 probability-weighted value implies 16% downside, with shares worth an estimated $123 if the SpaceX merger fails."
-     },
-     {
-      "hd": "Tesla To Release Cybercab In Miami; Stock Inches Up",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/665f45de-4996-36cc-b628-79b65241baf7/tesla-to-release-cybercab-in.html?.tsrc=rss",
-      "pub": "2026-12-02T18:09:29.000Z",
-      "sum": "Tesla began offering paid robotaxi rides in Cybercabs earlier this year."
-     },
-     {
-      "hd": "A Tesla/SpaceX Merger Would Create The Dominant Force In AI Physical Infrastructure",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4974091-a-tesla-spacex-merger-would-create-the-dominant-force-in-ai-physical-infrastructure?source=feed_symbol_TSLA",
-      "pub": "2026-12-02T17:54:24.000Z",
-      "sum": ""
      },
      {
       "hd": "Should Tesla Stock Holders Sell Over One Worrying Number?",
@@ -15876,32 +15868,11 @@
       "sum": "Nio's revenue jumped more than 55%, yet Wall Street is slashing targets anyway. A hidden cost tied to the AI boom has management bracing for 2027, and one rival is sinking even faster."
      },
      {
-      "hd": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=baf982175245c346a26fe8dc1930a0c67065e925bf82510327c26a6458bc24f3",
-      "pub": "2026-12-02T15:53:38.000Z",
-      "sum": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported. r"
-     },
-     {
       "hd": "Tesla had recent conversations with Intel about manufacturing AI chips: report",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
       "pub": "2026-12-02T15:22:19.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
-      "pub": "2026-12-02T12:08:09.000Z",
-      "sum": "A group of five directors is reportedly overseeing discussions on a possible $3.5 trillion merger between Elon Musk‘s Space Exploration Technologies Corp. and Tesla Inc., a deal that could become the largest corporate combination ever. The two companies are pushing..."
-     },
-     {
-      "hd": "'Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms' - The Information",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=67da2e3b8ddc186cb6b64555b4084a3108010e4bd7c563328c9e1a10dbbac0f7",
-      "pub": "2026-12-02T10:04:01.000Z",
-      "sum": "https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms"
      },
      {
       "hd": "Diablo IV Played by AI? Tesla, SpaceX Unveil New 'Groktimus' Capable of Playing Video Games With Humans in Real Time",
@@ -15911,46 +15882,11 @@
       "sum": "Tesla and SpaceX's Groktimus AI played Diablo IV using real-time video and human-like mouse and keyboard controls."
      },
      {
-      "hd": "Reported December 1, Tesla Robotaxi Posts Video On Social Media On Cybercab Miami With December 10 Date",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=c518e5e82df8f69867eaeb72d7ec254d5975f0cbb517cc71ef3104fec378bdc6",
-      "pub": "2026-12-02T04:56:08.000Z",
-      "sum": "https://x.com/robotaxi/status/2127949844925026805"
-     },
-     {
-      "hd": "Tesla-SpaceX Merger To Boost Musk's AI, Robotics Ambitions",
-      "src": "Nasdaq",
-      "url": "https://www.nasdaq.com/articles/tesla-spacex-merger-boost-musks-ai-robotics-ambitions",
-      "pub": "2026-12-01T21:49:29.000Z",
-      "sum": "(RTTNews) - Tesla (TSLA) and SpaceX shares rose on Monday after a Wall Street Journal report suggested the companies could reach a merger agreement before the end of the year."
-     },
-     {
       "hd": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UVlM4RVFvaGVCZFIyLVNEUUx1NS1vV0JwZktnZTM3a0FHMWRBeUN6eVR3V0NQVnhQWjJUMV9QV01tUTJVZG10Um1PdENpNWVVbHNHemJIQnhCM2JRSlhJU3pKcTZyc2J4VDQxclgxS1JnazFaZmNydURuX0xmZw?oc=5",
       "pub": "2026-12-01T21:09:00.000Z",
       "sum": "Tesla shares tend to rise in December. This year, investors are optimistic on a SpaceX merger."
-     },
-     {
-      "hd": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
-      "pub": "2026-12-01T20:38:03.000Z",
-      "sum": "Musk wants to merge Tesla and SpaceX. He might not meet much resistance."
-     },
-     {
-      "hd": "Tesla And SpaceX Merger: Makes Perfect Sense",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4973587-tesla-and-spacex-merger-makes-perfect-sense?source=feed_symbol_TSLA",
-      "pub": "2026-12-01T17:47:46.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Katie Stockton sees SpaceX merger hopes giving Tesla shares a boost",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTloZXhfTEpCZ000VDN1RFcwMkNyZVhlVGp2QURFNnNlWDcwaVVVV29sY04wZlpwcWxTMnd0QjJMTXp0dVVFUG9GaEFBUzhkNTF6MW1vLUpBVG1XaHpmd3lYMnFKTGRTUG5vM19BM3paR1lwVkt4YWZ1QmZaWjA2VDVwZjlELXItWXMtcUV3MzdoY0RVMTZkQkhDc3puT0pVcnNHMEtzMkxhUUQ1Q0x3?oc=5",
-      "pub": "2026-12-01T17:33:32.000Z",
-      "sum": ""
      },
      {
       "hd": "Tesla’s next big move could be higher. Here’s what the charts say",
@@ -15967,13 +15903,6 @@
       "sum": ""
      },
      {
-      "hd": "Tesla and SpaceX Are Already 22% of Cathie Wood's ARKK. A Merger Could Bring a 25% Rule Into Play",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=c2133fe3c01218f22bcb19a4f17ca2ae1ba3697d669ace607f8c16173d75d30c",
-      "pub": "2026-12-01T15:17:25.000Z",
-      "sum": "Tesla and SpaceX make up 22.29% of Cathie Wood's ARKK. A merger could bring a 25% RIC tax diversification rule into focus."
-     },
-     {
       "hd": "Tesla Stock Moves Higher: What's Going On?",
       "src": "Benzinga",
       "url": "https://finnhub.io/api/news?id=12e0a1ce38df653a7d72917a9d8eb88869f34e68fed7c0ba0dc350aea6b67c68",
@@ -15986,6 +15915,76 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS1dzVGpDbmI5dlZmUkM4blBUdHM5NVE2RnAweDloXzFjREZxYmtaTkV6MWlSY1l6TjVrYmRfRktIaG5XLXpXNmZtT0hZd3pyNjdJcC1uZ2NGU2NER1RxbXFGLUYzOVZIUXdFMlQ2dlo4aWdfNnYyMlZ5TFlxX05GZVdLdEhKTHJDUXI1bTFvQkY1ekRH?oc=5",
       "pub": "2026-12-01T13:26:13.000Z",
       "sum": ""
+     },
+     {
+      "hd": "Tesla’s November sales diverge across key European markets",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+      "pub": "2026-12-01T12:27:54.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Tesla teased a suction-powered Roadster, but British startup McMurtry is already building the real thing",
+      "src": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOURKci1KSHJNcEZDblg0bk9RdjVNLXRUWXc1N1BZUktnSkswcUJ4dGhKQjY0RngtMVpYT3RYc2R6dXJEVkdVNkpQODdNTG5vQ1BIMVVWTnRJY3VVWXJDbm90d3lMdHRIS01oSGtOY0NhZF8td3hXbjhsM1ppV1B0QU1odV9YZWU2UUdxcURXWUd3Vm5tZUl6RjltQ1d5NHlZbk1FVmgweUZjakhtcGlPM0Z3?oc=5",
+      "pub": "2026-12-01T12:00:00.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "GLJ Research Reiterates Sell on Tesla, Maintains $24.86 Price Target",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=7000c7c9f1c470b7dd7664e8dc25a7a4c7bddfaf0ccb0917df32492b8a5c3589",
+      "pub": "2026-12-01T07:46:37.000Z",
+      "sum": "GLJ Research analyst Gordon L. Johnson reiterates Tesla (NASDAQ:TSLA) with a Sell and maintains $24.86 price target."
+     },
+     {
+      "hd": "Tesla Rival XPeng’s $45,000 Humanoid Robot Could Deliver Nearly 4X the Profit Margin of Its Cars, Says CEO — Predicts ‘Tough Times’ Ahead for Auto Industry",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=1fb4ac4fcc4ce329f23bb54e245d53a21beadc0f6235fdc85c66628a87bdd282",
+      "pub": "2026-12-01T03:09:22.000Z",
+      "sum": "XPeng expects humanoid robots to outprofit cars within five years, scaling its IRON robot by the second quarter of 2027."
+     },
+     {
+      "hd": "Tesla France November Registrations Jump 478.94% YoY, Outpacing 12.98% Rise In Overall Market To 150,184 Cars, PFA Data Show",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=85124e2d32994525f28043a887a9c7b3507110e41625389248d7f12af560ba80",
+      "pub": "2026-12-01T02:27:03.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "CLSA Upgrades Tesla to Outperform from Hold",
+      "src": "Nasdaq",
+      "url": "https://www.nasdaq.com/articles/clsa-upgrades-tesla-outperform-hold",
+      "pub": "2026-12-01T00:39:26.000Z",
+      "sum": "Fintel reports that on November 30, 2026, CLSA upgraded their outlook for Tesla (NASDAQGS:TSLA) (WBAG:TSLA) from Hold to Outperform."
+     },
+     {
+      "hd": "Tesla And SpaceX: The Most Expensive Dream In Wall Street History",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4973262-tesla-and-spacex-the-most-expensive-dream-in-wall-street-history?source=feed_symbol_TSLA",
+      "pub": "2026-11-30T23:15:31.000Z",
+      "sum": "Analyst rates Tesla, Inc. a Hold: at $380, 53.2% annual free cash flow growth through 2036 still implies just $204 per share; a SpaceX merger adds uncertainty."
+     },
+     {
+      "hd": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSjlTZzJZVXFWdmwwM3k0aWJkb2ZTVU8zSUhIWDRwLXFSOFhjejhOblVuQ3h3OEdfYnBMbVBwckFNUm1WUGw1OXp5MDhkZXpoZ2txVk1vUzRiaVdmMEYxeFZjVGo?oc=5",
+      "pub": "2026-11-30T21:53:00.000Z",
+      "sum": "Tesla and SpaceX are rising after a report that both companies are closing in on a merger."
+     },
+     {
+      "hd": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
+      "pub": "2026-11-30T21:16:15.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Tesla's Robotaxi Bet: The Cash Hurdle Behind The Valuation (Rating Upgrade)",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4973224-teslas-robotaxi-bet-the-cash-hurdle-behind-the-valuation-rating-upgrade?source=feed_symbol_TSLA",
+      "pub": "2026-11-30T20:46:52.000Z",
+      "sum": "Analyst rates Tesla a Sell: its valuation requires $78B in annual robotaxi free cash flow, or 3.55M vehicles, while fleet economics remain unproven."
      }
     ],
     "fetched": {
@@ -15998,6 +15997,27 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Investors Watch For Tesla, SpaceX Merger",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/investors-watch-tesla-spacex-merger-204934360.html?.tsrc=rss",
+      "pub": "2026-12-02T20:49:34.000Z",
+      "sum": "Bloomberg's Jordan Fitzgerald joins Dani Burger on \"Bloomberg Deals.\" Shares of Tesla Inc. gained Monday after the Wall Street Journal reported the electric vehicle maker is getting closer to a tie-up with SpaceX."
+     },
+     {
+      "hd": "SpaceX Is Building “Something Truly Extraordinary” in Louisiana. That’s Another Long-Dated Bill for SpaceX",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/spacex-is-building-something-truly-extraordinary-in-louisiana-thats-another-long-dated-bill-for-spacex?ref=yahoofinance&tlnk=yf-261202-m9m74386&.tsrc=rss",
+      "pub": "2026-12-02T20:44:51.000Z",
+      "sum": "Key TakeawaysSpaceX has paid Louisiana’s Vermilion Parish $20 million ahead of Starbase Louisiana, a second Starship site reportedly set to launch in 2029. It’s another long-dated bill on top of an AI compute build that has analysts expecting negative free cash flow through 2028."
+     },
+     {
+      "hd": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/market-chatter-tesla-spacex-joint-204242146.html?.tsrc=rss",
+      "pub": "2026-12-02T20:42:42.000Z",
+      "sum": "(Updates with Taiwan Semiconductor Manufacturing's response in the fourth paragraph.) Tesla (TSLA"
+     },
      {
       "hd": "Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips",
       "src": "Yahoo Finance",
@@ -16013,32 +16033,11 @@
       "sum": "What do the next few years have in store?"
      },
      {
-      "hd": "A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=fd2fe394a548ba42c04f4bf3e825565dfaaabb04dc9252a4e23253c5092cc5ac",
-      "pub": "2026-12-02T19:36:26.000Z",
-      "sum": "The prediction market platform Kalshi places a high likelihood on such a merger happening before March of next year."
-     },
-     {
-      "hd": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
-      "pub": "2026-12-02T19:32:02.000Z",
-      "sum": ""
-     },
-     {
       "hd": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-anthropic-mega-ipos-usher-192613243.html?.tsrc=rss",
       "pub": "2026-12-02T19:26:13.000Z",
       "sum": "International and retail investors carried a massive year for initial public offerings, and will continue to underpin equity capital markets going forward, according to Evercore Inc.’s Kristen Grippi."
-     },
-     {
-      "hd": "A Tesla/SpaceX Merger Would Create The Dominant Force In AI Physical Infrastructure",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4974091-a-tesla-spacex-merger-would-create-the-dominant-force-in-ai-physical-infrastructure?source=feed_symbol_SPCX",
-      "pub": "2026-12-02T17:54:24.000Z",
-      "sum": ""
      },
      {
       "hd": "What Triggered Bloom Energy Stock's Move?",
@@ -16053,34 +16052,6 @@
       "url": "https://finnhub.io/api/news?id=2d44739f88191c3f756c236f9e71c14a0e43f0967e1fbf69be2304909c5caddd",
       "pub": "2026-12-02T17:45:10.000Z",
       "sum": "A regulatory filing sent Bloom Energy shares soaring in a single day, yet the stock still sits below its peak. What would it take for the fuel cell maker to climb much higher, and what could derail the run?"
-     },
-     {
-      "hd": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=a1a21a6f4d05d78fd77d8140b7e0d514a5d34ff0ae576d9c630dc175a01a86e3",
-      "pub": "2026-12-02T16:14:32.000Z",
-      "sum": "SpaceX, Nvidia team up on orbital AI, data center equipment. But Elon Musk's plans for 1 million Starmind satellites could cost trillions."
-     },
-     {
-      "hd": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=baf982175245c346a26fe8dc1930a0c67065e925bf82510327c26a6458bc24f3",
-      "pub": "2026-12-02T15:53:38.000Z",
-      "sum": "Tesla has held talks with Intel about making its AI chips if Terafab, Tesla's joint chipmaking project with SpaceX, falls behind schedule, The Information reported. r"
-     },
-     {
-      "hd": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
-      "pub": "2026-12-02T12:08:09.000Z",
-      "sum": "A group of five directors is reportedly overseeing discussions on a possible $3.5 trillion merger between Elon Musk‘s Space Exploration Technologies Corp. and Tesla Inc., a deal that could become the largest corporate combination ever. The two companies are pushing..."
-     },
-     {
-      "hd": "'Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms' - The Information",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=67da2e3b8ddc186cb6b64555b4084a3108010e4bd7c563328c9e1a10dbbac0f7",
-      "pub": "2026-12-02T10:04:01.000Z",
-      "sum": "https://www.theinformation.com/articles/elon-musks-terafab-blurs-line-spacex-tesla-merger-looms"
      },
      {
       "hd": "Diablo IV Played by AI? Tesla, SpaceX Unveil New 'Groktimus' Capable of Playing Video Games With Humans in Real Time",
@@ -16104,13 +16075,6 @@
       "sum": "Ross Gerber called SpaceX’s Bloom Energy deal to power its $24B Texas AI data center critical to Elon Musk’s AI ambitions."
      },
      {
-      "hd": "Tesla SpaceX Merger: Gary Black Says There’s Only One Deal That Makes Mathematical Sense",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=0743403bb7801a37557f47c6ca0ce0726e6833e2a4bfe66fb35311af5078c9f9",
-      "pub": "2026-12-02T00:26:41.000Z",
-      "sum": "Gary Black says Tesla shareholders will benefit from a Tesla-SpaceX merger only in this scenario, but says that it will be gradual."
-     },
-     {
       "hd": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDhleDVjLVlOV3YzTy1Ca19KWFhsa2lBNlNia3M2aDFyLVBucXdlTXhzYWo0VzhzLURLazhzVkVyV2ZkR3Bkb3YzZEY5UHBLcVpvWTltYTNPZk9paWNxX3RnVWNXTnZlSFBzVVU1N0FDcF9RWmwyeFdSNTBVUE80ZHgtSnFTLUpaYXBmcmJUTFNyLVUxUlZ0UEp5Q3l6MHFuVHNwUTdOUlVxeWl60gGyAUFVX3lxTE1QZkl1QVpyeW5XTGtON1Z2cmNOdEtneXdjQ0xqTUxFendsQ3JvTFVnT1pzVTVjeGhyOWt5YkFScVZvOFRiSjQyTTFvdktQSl84Uk9abXZKWThxTVRhU3lHRGFQR1I2UjlnbWFSTmZOVVdOTWJIc0hGTGVyZEFiSDE1emktUHJEd2RJYTlYTjVtMUo0V2N2QXdHTWVtNzNLXzRvSVBZRmJYb1JBbDFXZVhlVHc?oc=5",
@@ -16130,13 +16094,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGNEbm5KWHl4dVNRNmxWMEhNQnNGVUI0VjBFelRERlc4c1B2YVNxT2VSZVpRWHJleVQ3SFRkUE45cHFReTBOV2x3djc3ZlpmUDg4UkFGUkhHUlp0Nndqd0ZRTmE3aVlaUDI2SndDS09sQjYyNUFwYnFPbHJReDNiTWtTU2JIR1hiRVF5cmNFTWEtRHNuQW1GdWNDQUxiY0pSQm5UVWFPaVR2YjJqQ1owX2stZkRVQQ?oc=5",
       "pub": "2026-12-01T21:27:00.000Z",
       "sum": "Bloom Energy stock jumps on a report SpaceX may use its fuel cells for a $24B Texas AI data center, but valuation risks remain."
-     },
-     {
-      "hd": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
-      "pub": "2026-12-01T20:38:03.000Z",
-      "sum": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
      },
      {
       "hd": "SpaceX: When Capital Spending Skyrockets In The Stratosphere",
@@ -16167,17 +16124,59 @@
       "sum": ""
      },
      {
-      "hd": "Tesla and SpaceX Are Already 22% of Cathie Wood's ARKK. A Merger Could Bring a 25% Rule Into Play",
+      "hd": "QUICK SPARK: Bloom Energy Stock Gets SpaceX Lift — Up 39% in Two Days",
       "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=c2133fe3c01218f22bcb19a4f17ca2ae1ba3697d669ace607f8c16173d75d30c",
-      "pub": "2026-12-01T15:17:25.000Z",
-      "sum": "Tesla and SpaceX make up 22.29% of Cathie Wood's ARKK. A merger could bring a 25% RIC tax diversification rule into focus."
+      "url": "https://finnhub.io/api/news?id=49f1eeebfe638cb7ab85efb2846074bba4d1e09fd96939119cd533a7774fb63f",
+      "pub": "2026-12-01T15:07:29.000Z",
+      "sum": "Bloom Energy's two-day surge of 38.8% on SpaceX fuel-cell plans is its largest since November 2024, leaving the ICLN clean energy ETF far behind."
+     },
+     {
+      "hd": "Tesla Stock Moves Higher: What's Going On?",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=12e0a1ce38df653a7d72917a9d8eb88869f34e68fed7c0ba0dc350aea6b67c68",
+      "pub": "2026-12-01T13:27:39.000Z",
+      "sum": "Tesla Inc (NASDAQ:TSLA) shares are climbing Tuesday. Reports suggest Tesla and Space Exploration Technologies Corp (NASDAQ:SPCX) are nearing an all-stock merger."
+     },
+     {
+      "hd": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS1dzVGpDbmI5dlZmUkM4blBUdHM5NVE2RnAweDloXzFjREZxYmtaTkV6MWlSY1l6TjVrYmRfRktIaG5XLXpXNmZtT0hZd3pyNjdJcC1uZ2NGU2NER1RxbXFGLUYzOVZIUXdFMlQ2dlo4aWdfNnYyMlZ5TFlxX05GZVdLdEhKTHJDUXI1bTFvQkY1ekRH?oc=5",
+      "pub": "2026-12-01T13:26:13.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Elon Musk Just Helped Nancy Pelosi Make 2.87x Her Congressional Salary With One SpaceX Announcement",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=05ca653a949257c2ce8b0cab4b35f7e697a4af84a44311b96847d66e3f6f8119",
+      "pub": "2026-12-01T11:34:57.000Z",
+      "sum": "Nancy Pelosi is among the investors in Bloom Energy celebrating a higher share price Tuesday. Here's how Elon Musk helped."
+     },
+     {
+      "hd": "Nvidia launches Vera Rubin space computing platform with SpaceX",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+      "pub": "2026-12-01T10:13:53.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5",
+      "pub": "2026-12-01T10:00:01.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=3ccb17cf52fa2149f1857550ea21e17e93012cb8056b58b702e79b9734811925",
+      "pub": "2026-12-01T07:15:55.000Z",
+      "sum": "Elon Musk says SpaceX rejected eminent domain and pressure tactics as some Boca Chica homeowners refused to sell properties."
      }
     ],
     "fetched": {
      "Finnhub": 172,
-     "Yahoo": 9,
-     "Google News": 37,
+     "Yahoo": 10,
+     "Google News": 36,
      "Nasdaq": 0,
      "Seeking Alpha": 22
     }
@@ -16361,7 +16360,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 146,
+     "Finnhub": 145,
      "Yahoo": 13,
      "Google News": 32,
      "Nasdaq": 12,
@@ -16369,32 +16368,39 @@
     }
    }
   },
-  "asOf": "2026-12-02T20:45:21.801Z",
-  "lastAttempt": "2026-12-02T20:45:21.801Z",
+  "asOf": "2026-12-02T21:15:16.128Z",
+  "lastAttempt": "2026-12-02T21:15:16.128Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
+    "hd": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-02T21:09:42.000Z",
+    "sum": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\"."
+   },
+   {
+    "hd": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+    "pub": "2026-12-02T21:07:28.000Z",
+    "sum": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations."
+   },
+   {
     "hd": "Trump says U.S. doesn't need a deal with Iran to end the war",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-    "pub": "2026-12-02T19:54:36.000Z",
+    "pub": "2026-12-02T20:48:54.000Z",
     "sum": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\""
    },
    {
     "hd": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
     "src": "The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
-    "pub": "2026-12-02T19:30:19.000Z",
+    "pub": "2026-12-02T20:48:43.000Z",
     "sum": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
-   },
-   {
-    "hd": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-    "src": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5",
-    "pub": "2026-12-02T19:01:39.000Z",
-    "sum": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say."
    },
    {
     "hd": "UAE pulls out of Sudan peace group as efforts to end war falter",
@@ -16416,13 +16422,6 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhERjNLVVg1ZTRKenZfTGJmWkgzQm92Q2JqQ3Z3dElMSEVubGIzUmNSd0dwWC1lS3lBNFozQU9wWm5nSy1MYkpZSFdkNUc4YmJ0M2RGSzBnN3pvZ25OYnYxb25zR3kwbFRrS3FxQnF5WWk3Ykc5TWw5MjVwSkloVlNMR1B2ak9tcnBFWkdieHBQQWExS3hNc0NMaHFRcHpndUdJTw?oc=5",
     "pub": "2026-12-02T18:45:00.000Z",
     "sum": "Israeli opposition leader Gadi Eisenkot says coalition agreements have been signed and he will \"move quickly\" to form a government to oust Netanyahu."
-   },
-   {
-    "hd": "United Arab Emirates quits US-led Sudan peace group, citing lack of consensus as war grinds on",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWk5dlFxYy1iZnNDRmxFZlF2N2ZkMWFTLU03V3BXT3pMZ0JDdzRqVzVQYXRVNUk5bnJoU3A2SDExeUdROU5PRXpFWlgwUVdONnVBYmRLVENBdjFHbURUQy1DdTlTMm9VVDg5VGJhZXdkRmtNV2diblhDZWRKTHJBREhPejdGZnZtWHBPSjQyMVNmYTF2OGhfVmxJVUk4UQ?oc=5",
-    "pub": "2026-12-02T18:33:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war",
@@ -16457,6 +16456,13 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5",
     "pub": "2026-12-02T18:00:36.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Russia accuses Nato member Albania of aiding Ukraine’s warship attack",
+    "src": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzBoXzA5dS1FNVRQUFJGQ0FLVHJySFZpYm82aUpwcDVmMG8wRGM5N2tlODhCd1NrcVBHOHVzT2dfeDNRNGE5ZU5OeGg3ZEdmZlNVaHptR0t5YW4zTkhjaEVNZ3pQbVM1VzBXV3UtTXRhNVpLckt2Zk9GbUtKc3RaY1NHNkU?oc=5",
+    "pub": "2026-12-02T17:59:09.000Z",
     "sum": ""
    },
    {
@@ -16537,6 +16543,13 @@
     "sum": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production."
    },
    {
+    "hd": "Eisenkot says he’s close to forming an Israeli government. There are still obstacles",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTM2YzRlWUczVEZacnN5SXJ4SFdSRGY5TERnWU1iSFBvNGN5dy1HekNkTTU4OW9vZWdteDNLdElZdXdPYXVZNmdUZ3p3MURoSkpkbmo3ZzFWVWpMNTRuQmllWTRKTm56eFUxTUVwU01ZZWRieDIwc29oLVhXem54WGNHVm1GWW9kVTVkNDJtTWQ2ekNnc0RQVHY0NEtqWUVta0llZnFXMkhBNjZhczVTNVNHanc4QQ?oc=5",
+    "pub": "2026-12-02T16:16:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
@@ -16570,20 +16583,6 @@
     "url": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
     "pub": "2026-12-02T14:02:17.000Z",
     "sum": "In their closely watched summit in Beijing this week, Chinese President Xi Jinping and North Korean leader Kim Jong Un have reaffirmed their commitment to deepening cooperation"
-   },
-   {
-    "hd": "Poland urges NATO to destroy Russian missiles, drones before they land in Europe",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/poland-urges-nato-destroying-russian-missiles-drones-land-138591720",
-    "pub": "2026-12-02T14:02:15.000Z",
-    "sum": "The United States is warning against the spread of Russia’s war on Ukraine as Poland urges NATO to consider shooting down threatening missiles and drones"
-   },
-   {
-    "hd": "China recently tested space weapon, Pentagon says",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/politics/2026/12/02/china-recently-tested-space-weapon-pentagon-says/",
-    "pub": "2026-12-02T13:33:50.000Z",
-    "sum": "The U.S. Air Force said in September that the United States has an “on orbit” space weapon. China said it opposes weaponizing space."
    }
   ],
   "feeds": [
@@ -16602,8 +16601,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-02T20:45:21.801Z",
-  "lastAttempt": "2026-12-02T20:45:21.801Z",
+  "asOf": "2026-12-02T21:15:16.128Z",
+  "lastAttempt": "2026-12-02T21:15:16.128Z",
   "lastError": null
  }
 }
