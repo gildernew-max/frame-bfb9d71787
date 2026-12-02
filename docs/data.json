@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T22:00:13.625Z",
+ "generatedAt": "2026-12-02T22:15:13.423Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7501,9 +7501,11 @@
   "closeFetchedFor": "2026-12-02"
  },
  "lastRun": {
-  "at": "2026-12-02T22:00:13.625Z",
+  "at": "2026-12-02T22:15:13.423Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "extended",
    "usTempGrid"
   ]
@@ -14419,8 +14421,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-02T22:00:13.625Z",
-  "lastAttempt": "2026-12-02T22:00:13.625Z",
+  "asOf": "2026-12-02T22:15:13.423Z",
+  "lastAttempt": "2026-12-02T22:15:13.423Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15365,7 +15367,7 @@
    30.2
   ],
   "asOf": "2026-12-01T19:15:15.055Z",
-  "lastAttempt": "2026-12-02T22:00:13.625Z",
+  "lastAttempt": "2026-12-02T22:15:13.423Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15576,44 +15578,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-02T22:00:13.625Z",
-  "lastAttempt": "2026-12-02T22:00:13.625Z",
+  "asOf": "2026-12-02T22:15:13.423Z",
+  "lastAttempt": "2026-12-02T22:15:13.423Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 151.5027,
-    "time": 1796248809,
+    "price": 151.1734,
+    "time": 1796249721,
     "ref": 151.72,
     "refTime": 1796245200,
-    "change": -0.2172999999999945,
-    "changePct": -0.14322436066437813
+    "change": -0.5466000000000122,
+    "changePct": -0.3602689164250014
    },
    "TSLA": {
     "session": "post",
-    "price": 424.79,
-    "time": 1796248796,
+    "price": 424.9396,
+    "time": 1796249678,
     "ref": 424.59,
     "refTime": 1796245200,
-    "change": 0.20000000000004547,
-    "changePct": 0.047104265291232836
+    "change": 0.34960000000000946,
+    "changePct": 0.0823382557290585
    },
    "SPCX": {
     "session": "post",
-    "price": 139.17,
-    "time": 1796248792,
+    "price": 138.94,
+    "time": 1796249712,
     "ref": 139.87,
     "refTime": 1796245200,
-    "change": -0.700000000000017,
-    "changePct": -0.5004647172374469
+    "change": -0.9300000000000068,
+    "changePct": -0.6649031243297396
    },
    "ANT": {
     "session": "post",
-    "price": 111.5075,
-    "time": 1796248812,
+    "price": 111.55,
+    "time": 1796249679,
     "ref": 111.78,
     "refTime": 1796245201,
-    "change": -0.27250000000000796,
-    "changePct": -0.24378242977277503
+    "change": -0.23000000000000398,
+    "changePct": -0.20576131687243154
    }
   }
  },
@@ -15624,11 +15626,39 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Update: Communication Services, Technology Weigh on US Equity Indexes as Nvidia CEO Undergoes Scrutiny",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-weigh-us-221300192.html?.tsrc=rss",
+      "pub": "2026-12-02T22:13:00.000Z",
+      "sum": "(Updates with index/price moves from the first paragraph.) US equity indexes traded mixed as comm"
+     },
+     {
+      "hd": "Nvidia Falls As Jensen Huang Makes Surprise Appearance At Event",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/63d5b39a-aba9-32b4-98e7-c32a6a7a031e/nvidia-falls-as-jensen-huang.html?.tsrc=rss",
+      "pub": "2026-12-02T22:09:19.000Z",
+      "sum": "Nvidia stock fell as Chief Executive Jensen Huang made a surprise appearance at the GTC event in Washington D.C."
+     },
+     {
+      "hd": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html?.tsrc=rss",
+      "pub": "2026-12-02T22:07:54.000Z",
+      "sum": "Silicon Data head of research Steve Hou sits down with Deirdre Bosa to discuss the rising cost of AI compute, especially when it comes to Nvidia (NVDA) chips."
+     },
+     {
       "hd": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "pub": "2026-12-02T21:39:50.000Z",
+      "pub": "2026-12-02T22:04:09.000Z",
       "sum": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday."
+     },
+     {
+      "hd": "Tech stock rebound stalls after US lawmakers grill Nvidia execs",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html?.tsrc=rss",
+      "pub": "2026-12-02T21:42:39.000Z",
+      "sum": "Wall Street stocks finished mixed Wednesday following solid US hiring data with some artificial intelligence equities faltering as Nvidia faced heavy scrutiny on Capitol Hill over potential chip shipments to China.Huang, who has apologized for his conduct while maintaining that he had not knowingly compromised US national security, referred many questions to Nvidia's counsel Tim Teter, who faced questioning on Wednesday in another closed-door session."
      },
      {
       "hd": "Jensen Huang gets his swagger back at Nvidia's GTC",
@@ -15652,11 +15682,11 @@
       "sum": "SpaceX, Nvidia team up on orbital AI, data center equipment. But Elon Musk's plans for 1 million Starmind satellites could cost trillions."
      },
      {
-      "hd": "How major US stock indexes fared Wednesday 12/2/2026",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html?.tsrc=rss",
-      "pub": "2026-12-02T21:25:54.000Z",
-      "sum": "stock market rose, but a renewed drop for Nvidia kept Wall Street in check. The S&P 500 finished nearly unchanged after drifting between small gains and losses through the day."
+      "hd": "Nvidia’s Huang Feted at GTC While Top Company Lawyer Gets Probed",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSElzbW5OR2N5TTROT2VoVHIzSmx0U05XekZVUDAtV0JYc1dOQUpiOFJHYzdBQVQzVXdzYlc2WXpJaWYzanFiYWNpVDNjcVgwblhJRUE0NHFCM0YwemNVdkMxNlZ2MGRyZkVtLVhaU1NKZ1NUSU12TjNoQTNKTlJUWjZSYXdYT24zMEUzaU9xMUVfVVFrak1kRDgxODVEdi1YTFllZkg4LVNpTEYyVnVpRA?oc=5",
+      "pub": "2026-12-02T21:25:13.000Z",
+      "sum": ""
      },
      {
       "hd": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
@@ -15664,27 +15694,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
       "pub": "2026-12-02T21:18:49.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Jensen Huang Senate Hearing Prediction Market Preview: What Will Nvidia's CEO Say?",
-      "src": "Yahoo Finance",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63814762/jensen-huang-senate-hearing-preview?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "pub": "2026-12-02T21:15:06.000Z",
-      "sum": "A year ago, Nvidia (NASDAQ:NVDA) CEO Jensen Huang was lobbying senators to let him sell advanced AI chips to China. On Thursday, he returns to the Senate Banking Committee to answer questions about those sales. Huang will appear at 10..."
-     },
-     {
-      "hd": "Healthcare and Financial Stocks Climbed But Nvidia Dragged Tech. Markets Were Mixed.",
-      "src": "Yahoo Finance",
-      "url": "https://www.ibtimes.com/stocks-mixed-nvidia-fed-rate-hike-expectations-3810449?.tsrc=rss",
-      "pub": "2026-12-02T21:03:04.000Z",
-      "sum": "Jensen Huang is facing bipartisan backlash following his marathon congressional hearing."
-     },
-     {
-      "hd": "Wall Street would rather own Uncrustables than Nvidia right now",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/wall-street-would-rather-own-uncrustables-than-nvidia-right-now-204152071.html?.tsrc=rss",
-      "pub": "2026-12-02T20:41:52.000Z",
-      "sum": "Investors are paying more for Smucker's frozen sandwiches than for Nvidia's chips."
      },
      {
       "hd": "Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers",
@@ -15736,6 +15745,13 @@
       "sum": ""
      },
      {
+      "hd": "Nvidia’s Washington Problem Isn’t Over as the Stock Falls",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
+      "pub": "2026-12-02T18:00:00.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Lutnick to Be Interviewed Dec. 17 on Nvidia by Senate Panel",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFM1MV9vb1BGTl9QZzBGRFhJTGFvRmdCTFNYRHU3ZWFiNzdSenVDU1FKNTRlY3JtNEUtbWpWalM1bzRZUDdyZlI0b2dHQ3Zmb2Mtd29nV3JNaFd3N202c0kyWURFaUFqNjhJc0tycmxkdzJYNXZ3UEowcXo5YVllUmE2OFRxZEU5NlJPLWlWRnBXRWdjaHNSMnFJeWZaLUZlUlRwQlZSTURMSWtzSnNIWmx3?oc=5",
@@ -15783,25 +15799,11 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-02T16:49:10.000Z",
       "sum": ""
-     },
-     {
-      "hd": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMTZJRk54R1BwZ05IRzIxamR6RVVwN3U1ak9XUmhiYTdNeU5Ja3phNGpRNGRTdmhQTF9SM3hmZWV6ZW94Qmw4QXVHUkNNWURHUVpKdFo2VkVVT0d2dHJCWlZIVjRLMGpuV2VyX3d4RnMzZ0FlWXBTckxocE10ak5lSEg4bmV4TVdlMHhkdGc1Y1cwZXJZZzMyaHlKalZqa1lESVM3SnNRbU9NUFpkRG5J?oc=5",
-      "pub": "2026-12-02T16:29:51.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Jensen Huang vows to ‘keep national security in mind’ after Washington grilling",
-      "src": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHh5UUZ3VkhBZFhoVGdJWVlIbGFNSy1kTTVVbGVvYzlVRzRHVUU2aVUyWDRialV4b05YN0dfTnFwWTh3Z0VVZEhYVG8zV0I4elVBVDJZTWJ5WHM4YUZJeWF3RzB3SmFObUdFbVVJeG5kMHdSSERYUGJrY1VBakJ5SmtxaDk?oc=5",
-      "pub": "2026-12-02T16:14:02.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 148,
-     "Yahoo": 13,
+     "Yahoo": 8,
      "Google News": 69,
      "Nasdaq": 13,
      "Seeking Alpha": 28
@@ -15987,14 +15989,21 @@
     ],
     "fetched": {
      "Finnhub": 175,
-     "Yahoo": 12,
-     "Google News": 20,
+     "Yahoo": 13,
+     "Google News": 19,
      "Nasdaq": 11,
-     "Seeking Alpha": 14
+     "Seeking Alpha": 13
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "What We Now Know About SpaceX's Space Data Centers, aka the Million-Satellite Starmind",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/what-we-now-know-about-spacex-s-space-data-centers/?.tsrc=rss",
+      "pub": "2026-12-02T21:38:09.000Z",
+      "sum": "The FCC just cleared up to 1 million of them. Here is what has been filed, built, and promised, and what has not."
+     },
      {
       "hd": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?",
       "src": "Yahoo Finance",
@@ -16043,13 +16052,6 @@
       "url": "https://www.fool.com/investing/2026/12/02/what-usd1-000-investment-spacex-stock-could-be-worth-in-2030/?.tsrc=rss",
       "pub": "2026-12-02T20:22:02.000Z",
       "sum": "What do the next few years have in store?"
-     },
-     {
-      "hd": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-anthropic-mega-ipos-usher-192613243.html?.tsrc=rss",
-      "pub": "2026-12-02T19:26:13.000Z",
-      "sum": "International and retail investors carried a massive year for initial public offerings, and will continue to underpin equity capital markets going forward, according to Evercore Inc.’s Kristen Grippi."
      },
      {
       "hd": "Diablo IV Played by AI? Tesla, SpaceX Unveil New 'Groktimus' Capable of Playing Video Games With Humans in Real Time",
@@ -16174,7 +16176,7 @@
     "fetched": {
      "Finnhub": 172,
      "Yahoo": 10,
-     "Google News": 35,
+     "Google News": 34,
      "Nasdaq": 0,
      "Seeking Alpha": 22
     }
@@ -16358,16 +16360,16 @@
      }
     ],
     "fetched": {
-     "Finnhub": 144,
-     "Yahoo": 11,
+     "Finnhub": 142,
+     "Yahoo": 0,
      "Google News": 33,
      "Nasdaq": 12,
      "Seeking Alpha": 13
     }
    }
   },
-  "asOf": "2026-12-02T21:45:13.394Z",
-  "lastAttempt": "2026-12-02T21:45:13.394Z",
+  "asOf": "2026-12-02T22:15:13.423Z",
+  "lastAttempt": "2026-12-02T22:15:13.423Z",
   "lastError": null
  },
  "worldNews": {
@@ -16572,7 +16574,7 @@
     "hd": "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
     "src": "Axios",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IbTVPU2FtaHJrSzhmQXFaeXhudzJiNlJTMl9pOGZuTlJBNzZUc2JSMWluYjBXN3RZa0l4eUQwUUs5Qlhta2h5MlpmY3RWNWl1RHFTMjJ4eWxhaVpXY1gyUHUyRjZidDNqSEx2YTZObFVwM1h1aEJwTg?oc=5",
-    "pub": "2026-12-02T14:27:46.000Z",
+    "pub": "2026-12-02T15:01:52.000Z",
     "sum": ""
    },
    {
@@ -16599,8 +16601,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-02T21:45:13.394Z",
-  "lastAttempt": "2026-12-02T21:45:13.394Z",
+  "asOf": "2026-12-02T22:15:13.423Z",
+  "lastAttempt": "2026-12-02T22:15:13.423Z",
   "lastError": null
  }
 }
