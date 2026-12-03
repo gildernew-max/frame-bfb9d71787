@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T09:00:14.849Z",
+ "generatedAt": "2026-12-03T09:15:16.625Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7501,9 +7501,11 @@
   "closeFetchedFor": "2026-12-02"
  },
  "lastRun": {
-  "at": "2026-12-03T09:00:14.849Z",
+  "at": "2026-12-03T09:15:16.625Z",
   "ran": [
    "alerts",
+   "movers",
+   "sectors",
    "extended",
    "futures",
    "usTempGrid"
@@ -13872,62 +13874,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-03T09:00:14.849Z",
-  "lastAttempt": "2026-12-03T09:00:14.849Z",
+  "asOf": "2026-12-03T09:15:16.625Z",
+  "lastAttempt": "2026-12-03T09:15:16.625Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7385.75,
-    "lastTime": 1796287815,
-    "settle": 7414,
+    "last": 7390,
+    "lastTime": 1796288713,
+    "settle": 7414.25,
     "settleDate": "2026-12-02",
     "indexClose": 7401.26,
-    "change": -28.25,
-    "changePct": -0.381035878068519,
-    "expectedOpen": 7373.058543970867,
+    "change": -24.25,
+    "changePct": -0.32707286643962635,
+    "expectedOpen": 7377.05248676535,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27356,
-    "lastTime": 1796287814,
+    "last": 27375,
+    "lastTime": 1796288718,
     "settle": 27414.75,
     "settleDate": "2026-12-02",
     "indexClose": 24689.012,
-    "change": -58.75,
-    "changePct": -0.21430069579332295,
-    "expectedOpen": 24636.103275499503,
+    "change": -39.75,
+    "changePct": -0.14499493885590786,
+    "expectedOpen": 24653.214182146472,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 51013,
-    "lastTime": 1796287813,
-    "settle": 51321,
+    "last": 51059,
+    "lastTime": 1796288715,
+    "settle": 51322,
     "settleDate": "2026-12-02",
     "indexClose": 51257.32,
-    "change": -308,
-    "changePct": -0.6001441904873249,
-    "expectedOpen": 50949.7021718205,
+    "change": -263,
+    "changePct": -0.5124508008261563,
+    "expectedOpen": 50994.651453177976,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2777,
-    "lastTime": 1796287813,
+    "last": 2778.3,
+    "lastTime": 1796288717,
     "settle": 2785.300048828125,
     "settleDate": "2026-12-02",
     "indexClose": null,
-    "change": -8.300048828125,
-    "changePct": -0.29799478270275137,
+    "change": -7.000048828124818,
+    "changePct": -0.2513211756510753,
     "expectedOpen": null,
     "valid": true
    }
@@ -14420,8 +14422,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-03T09:00:14.849Z",
-  "lastAttempt": "2026-12-03T09:00:14.849Z",
+  "asOf": "2026-12-03T09:15:16.625Z",
+  "lastAttempt": "2026-12-03T09:15:16.625Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15366,8 +15368,8 @@
    13.2
   ],
   "asOf": "2026-12-03T00:45:12.562Z",
-  "lastAttempt": "2026-12-03T09:00:14.849Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-03T09:15:16.625Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -15396,8 +15398,8 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "POST",
-  "sessionTime": "2026-12-02T21:00:01.000Z",
+  "marketState": "PRE",
+  "sessionTime": "2026-12-02T21:00:03.000Z",
   "sessionDate": "2026-12-02",
   "gainers": [
    {
@@ -15438,7 +15440,7 @@
     "ch": 13.9,
     "px": 9.18,
     "cap": 2076947072,
-    "t": 1796245200
+    "t": 1796245202
    }
   ],
   "losers": [
@@ -15453,10 +15455,10 @@
    {
     "s": "M",
     "n": "Macy's Inc",
-    "ch": -15.4,
-    "px": 20.965,
-    "cap": 5475568128,
-    "t": 1796245199
+    "ch": -15.38,
+    "px": 20.97,
+    "cap": 5476873728,
+    "t": 1796245203
    },
    {
     "s": "GRFS",
@@ -15477,14 +15479,14 @@
    {
     "s": "ARE",
     "n": "Alexandria Real Estate Equities",
-    "ch": -8.63,
-    "px": 40.155,
-    "cap": 6993420288,
-    "t": 1796245198
+    "ch": -8.65,
+    "px": 40.15,
+    "cap": 6992549888,
+    "t": 1796245202
    }
   ],
-  "asOf": "2026-12-02T21:08:36.988Z",
-  "lastAttempt": "2026-12-02T21:08:36.988Z",
+  "asOf": "2026-12-03T09:15:16.625Z",
+  "lastAttempt": "2026-12-03T09:15:16.625Z",
   "lastError": null
  },
  "sectors": {
@@ -15494,127 +15496,127 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 164.04,
-    "d": -0.91,
-    "t": 1796245199
+    "px": 164.07,
+    "d": -0.89,
+    "t": 1796245200
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 110.54,
-    "d": -0.32,
-    "t": 1796245198
+    "px": 110.57,
+    "d": -0.29,
+    "t": 1796245200
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 121.3,
-    "d": -0.09,
-    "t": 1796245197
+    "px": 121.36,
+    "d": -0.04,
+    "t": 1796245200
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 57.22,
-    "d": 0.67,
-    "t": 1796245199
+    "px": 57.21,
+    "d": 0.65,
+    "t": 1796245200
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 183.77,
-    "d": 1.65,
+    "px": 183.84,
+    "d": 1.69,
     "t": 1796245200
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 170.87,
-    "d": 0.5,
-    "t": 1796245199
+    "px": 170.88,
+    "d": 0.51,
+    "t": 1796245200
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 91.66,
-    "d": 1.26,
-    "t": 1796245198
+    "px": 91.67,
+    "d": 1.27,
+    "t": 1796245200
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 63.62,
-    "d": 0.84,
+    "px": 63.64,
+    "d": 0.87,
     "t": 1796245200
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 44.52,
-    "d": 1.44,
-    "t": 1796245198
+    "px": 44.5,
+    "d": 1.39,
+    "t": 1796245200
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 43.81,
-    "d": 0.57,
-    "t": 1796245195
+    "px": 43.79,
+    "d": 0.53,
+    "t": 1796245200
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 51.54,
-    "d": -0.31,
-    "t": 1796245198
+    "px": 51.56,
+    "d": -0.27,
+    "t": 1796245200
    }
   ],
   "sessionTime": "2026-12-02T21:00:00.000Z",
   "sessionDate": "2026-12-02",
-  "asOf": "2026-12-02T21:08:36.988Z",
-  "lastAttempt": "2026-12-02T21:08:36.988Z",
+  "asOf": "2026-12-03T09:15:16.625Z",
+  "lastAttempt": "2026-12-03T09:15:16.625Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-03T09:00:14.849Z",
-  "lastAttempt": "2026-12-03T09:00:14.849Z",
+  "asOf": "2026-12-03T09:15:16.625Z",
+  "lastAttempt": "2026-12-03T09:15:16.625Z",
   "items": {
    "NVDA": {
-    "session": "post",
-    "price": 150.42,
-    "time": 1796259300,
+    "session": "pre",
+    "price": 151.07,
+    "time": 1796289317,
     "ref": 151.72,
     "refTime": 1796245200,
-    "change": -1.3000000000000114,
-    "changePct": -0.8568415502241045
+    "change": -0.6500000000000057,
+    "changePct": -0.42842077511205223
    },
    "TSLA": {
-    "session": "post",
-    "price": 423,
-    "time": 1796259300,
+    "session": "pre",
+    "price": 421.1,
+    "time": 1796289303,
     "ref": 424.59,
     "refTime": 1796245200,
-    "change": -1.589999999999975,
-    "changePct": -0.37447890906521003
+    "change": -3.4899999999999523,
+    "changePct": -0.8219694293318147
    },
    "SPCX": {
-    "session": "post",
-    "price": 138.8,
-    "time": 1796259300,
+    "session": "pre",
+    "price": 139.7573,
+    "time": 1796289296,
     "ref": 139.87,
     "refTime": 1796245200,
-    "change": -1.0699999999999932,
-    "changePct": -0.7649960677772168
+    "change": -0.11270000000001801,
+    "changePct": -0.08057481947523987
    },
    "ANT": {
-    "session": "post",
-    "price": 111.3401,
-    "time": 1796259300,
+    "session": "pre",
+    "price": 115.37,
+    "time": 1796289297,
     "ref": 111.78,
     "refTime": 1796245201,
-    "change": -0.4398999999999944,
-    "changePct": -0.39354088387904307
+    "change": 3.5900000000000034,
+    "changePct": 3.2116657720522483
    }
   }
  },
