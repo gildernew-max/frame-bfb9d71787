@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T01:30:11.475Z",
+ "generatedAt": "2026-12-03T01:45:16.789Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7501,12 +7501,11 @@
   "closeFetchedFor": "2026-12-02"
  },
  "lastRun": {
-  "at": "2026-12-03T01:30:11.475Z",
+  "at": "2026-12-03T01:45:16.789Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13874,62 +13873,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-03T01:30:11.475Z",
-  "lastAttempt": "2026-12-03T01:30:11.475Z",
+  "asOf": "2026-12-03T01:45:16.789Z",
+  "lastAttempt": "2026-12-03T01:45:16.789Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7394.75,
-    "lastTime": 1796260810,
+    "last": 7403.5,
+    "lastTime": 1796261726,
     "settle": 7414.25,
     "settleDate": "2026-12-02",
     "indexClose": 7401.26,
-    "change": -19.5,
-    "changePct": -0.2630070472401119,
-    "expectedOpen": 7381.794164615437,
+    "change": -10.75,
+    "changePct": -0.14499106450416427,
+    "expectedOpen": 7390.5288343392795,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27354.25,
-    "lastTime": 1796260812,
+    "last": 27432,
+    "lastTime": 1796261727,
     "settle": 27414.75,
     "settleDate": "2026-12-02",
     "indexClose": 24689.012,
-    "change": -60.5,
-    "changePct": -0.2206841207744006,
-    "expectedOpen": 24634.52727093991,
+    "change": 17.25,
+    "changePct": 0.06292233195633737,
+    "expectedOpen": 24704.546902087375,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 51088,
-    "lastTime": 1796260802,
+    "last": 51095,
+    "lastTime": 1796261720,
     "settle": 51322,
     "settleDate": "2026-12-02",
     "indexClose": 51257.32,
-    "change": -234,
-    "changePct": -0.45594481898600986,
-    "expectedOpen": 51023.61490510892,
+    "change": -227,
+    "changePct": -0.442305444059078,
+    "expectedOpen": 51030.60608316122,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2778,
-    "lastTime": 1796260797,
+    "last": 2780.9,
+    "lastTime": 1796261727,
     "settle": 2785.300048828125,
     "settleDate": "2026-12-02",
     "indexClose": null,
-    "change": -7.300048828125,
-    "changePct": -0.26209200804762095,
+    "change": -4.400048828124909,
+    "changePct": -0.1579739615477394,
     "expectedOpen": null,
     "valid": true
    }
@@ -14422,8 +14421,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-03T01:30:11.475Z",
-  "lastAttempt": "2026-12-03T01:30:11.475Z",
+  "asOf": "2026-12-03T01:45:16.789Z",
+  "lastAttempt": "2026-12-03T01:45:16.789Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15368,7 +15367,7 @@
    13.2
   ],
   "asOf": "2026-12-03T00:45:12.562Z",
-  "lastAttempt": "2026-12-03T01:30:11.475Z",
+  "lastAttempt": "2026-12-03T01:45:16.789Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15627,6 +15626,34 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "pub": "2026-12-03T01:29:41.000Z",
+      "sum": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday."
+     },
+     {
+      "hd": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JUVE5Z0loQi1lUmNsNWVmMmQzNFBYMEpiaVJKMDB4SDhfQTc5NmRWaWsxaWRMUVZJNXZ5eDFkRWl6V0JFeVZoRk8xRmZ0VjdvRWhtNENWb1RSd0E5SnVpOFo1aTE?oc=5",
+      "pub": "2026-12-03T01:05:00.000Z",
+      "sum": "Nvidia falls as lawmakers criticize CEO Jensen Huang, with concerns about the chip maker having a knock-on effect on the AI trade."
+     },
+     {
+      "hd": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-nvidia-005906420.html?.tsrc=rss",
+      "pub": "2026-12-03T00:59:06.000Z",
+      "sum": "Investing.com-- U.S. stock index futures fell on Wednesday evening as investors fretted over an ongoing probe into Nvidia over illegal chip sales to China, while bets on an interest rate hike next week also pressured sentiment."
+     },
+     {
+      "hd": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/nvidia-is-down-35-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2027/?.tsrc=rss",
+      "pub": "2026-12-03T00:41:01.000Z",
+      "sum": "Nvidia could be massively undervalued if it can put its recent troubles behind it."
+     },
+     {
       "hd": "Nvidia’s Teter Pressed Over Compliance With Chip-Export Controls",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzVQVUUwb2gxSzU0dzJWMk5ma2JqYWtrVzV0dnVYOU5DaFB3RHZQUnhLQ3ZhMVI3X055Q1ZPR2Q2aTFvSV9nUDdCYXVKLVhJQVdpcWo5NUh0dkxpcGN5X0ZvdkJ1Y0l6R0o5ZkpVS2JOdTFDU2lNMEJWWUJaVHZCT2RaQy05MzZJWm8xc3FMdjRheVQ0d3hnZFpMT05iWi1HM2VNQ1J1NHphZ1dBNU5maGlIR2c?oc=5",
@@ -15634,11 +15661,11 @@
       "sum": ""
      },
      {
-      "hd": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+      "hd": "Nvidia Could Learn A Few Things From Berkshire Hathaway’s Succession Planning",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "pub": "2026-12-03T00:21:32.000Z",
-      "sum": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday."
+      "url": "https://finance.yahoo.com/m/2d2beb01-bc03-366c-96ff-8d2c8e075314/nvidia-could-learn-a-few.html?.tsrc=rss",
+      "pub": "2026-12-02T23:49:00.000Z",
+      "sum": "The perils of Nvidia’s lack of a succession plan are clear."
      },
      {
       "hd": "Jensen Huang made his first public remarks since the Nvidia scandal began. He did it in front of the friendliest crowd in DC",
@@ -15674,27 +15701,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFM1MV9vb1BGTl9QZzBGRFhJTGFvRmdCTFNYRHU3ZWFiNzdSenVDU1FKNTRlY3JtNEUtbWpWalM1bzRZUDdyZlI0b2dHQ3Zmb2Mtd29nV3JNaFd3N202c0kyWURFaUFqNjhJc0tycmxkdzJYNXZ3UEowcXo5YVllUmE2OFRxZEU5NlJPLWlWRnBXRWdjaHNSMnFJeWZaLUZlUlRwQlZSTURMSWtzSnNIWmx3?oc=5",
       "pub": "2026-12-02T23:04:58.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Down 16% in 2026, Is Nvidia Stock a Buy on the Dip?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d1f9af56903d4a3af371f68af87cb240f0c1b375cc35ff01072bfa821513fe82",
-      "pub": "2026-12-02T22:41:01.000Z",
-      "sum": "The GPU leader has slid this year, yet customers are still paying up for its chips and computing systems."
-     },
-     {
-      "hd": "Dan Ives Calls Jensen Huang’s Surprise GTC Appearance A ‘Show of Confidence’: ‘No Black Leather Jacket, But The Message Was Clear’",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7e8a79809f02777bb30cca15b5c7c18122c793977231a75e9235ebec8fb881d4",
-      "pub": "2026-12-02T22:21:35.000Z",
-      "sum": "“Showing up at GTC in the middle of this week is a show of confidence to the public, to customers, and to the Street that Jensen is back running Nvidia…,” Ives wrote in a note."
-     },
-     {
-      "hd": "Jensen Huang returns to offense ahead of his Senate testimony",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=15dc9f5c13d5172ba8e09742715d37abe6adf06cd47303ad2bd110071c7c23e7",
-      "pub": "2026-12-02T22:16:27.000Z",
-      "sum": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
      },
      {
       "hd": "Nvidia’s Huang Feted at GTC While Top Company Lawyer Gets Probed",
@@ -15793,19 +15799,12 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFM1MV9vb1BGTl9QZzBGRFhJTGFvRmdCTFNYRHU3ZWFiNzdSenVDU1FKNTRlY3JtNEUtbWpWalM1bzRZUDdyZlI0b2dHQ3Zmb2Mtd29nV3JNaFd3N202c0kyWURFaUFqNjhJc0tycmxkdzJYNXZ3UEowcXo5YVllUmE2OFRxZEU5NlJPLWlWRnBXRWdjaHNSMnFJeWZaLUZlUlRwQlZSTURMSWtzSnNIWmx3?oc=5",
       "pub": "2026-12-02T17:54:44.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Navigating Nvidia's risk-reward",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxUmNVR21UcF9ud0NmTjZ6TVJSeUQ5a2JoVldsdTVTYWVQeHhWbGF1VFVxbFlVc1U5WXYzMkNCQVZKdkZ2UUVtUEZzdnU1MzY0bExVQmFCYXdjWC05SW5qNF9KMXk4LVlsOUJPUUN0WC1Ybk1kS3dkb0VDaDYzQQ?oc=5",
-      "pub": "2026-12-02T17:42:58.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 146,
      "Yahoo": 9,
-     "Google News": 74,
+     "Google News": 70,
      "Nasdaq": 12,
      "Seeking Alpha": 28
     }
@@ -15991,13 +15990,27 @@
     "fetched": {
      "Finnhub": 174,
      "Yahoo": 11,
-     "Google News": 19,
+     "Google News": 18,
      "Nasdaq": 11,
      "Seeking Alpha": 13
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Are We Launching Too Many Satellites Into Space?",
+      "src": "Yahoo Finance",
+      "url": "https://thehustle.videonest.co/videos/1786817/are-we-launching-too-many-satellites-into-space-d6EYkTXpZE?.tsrc=rss",
+      "pub": "2026-12-03T00:42:48.000Z",
+      "sum": "A silent land grab is unfolding thousands of miles above Earth – in an area known as low Earth orbit. From satellites powering GPS and weather forecasting to massive constellations like Starlink and Project Kuiper, our low Earth orbit is getting crowded — fast. *How Do Billionaires Buy Influence? Check Out Our Report Here:* 🔗 https://clickhubspot.com/cc0164In 2024 alone, the US launched more than 2k objects into Earth's orbit and beyond.But here’s the catch: no one technically owns space — at least not on paper. Today, private companies like SpaceX and Amazon are carving out their own…"
+     },
+     {
+      "hd": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
+      "pub": "2026-12-03T00:04:00.000Z",
+      "sum": ""
+     },
      {
       "hd": "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
       "src": "Yahoo Finance",
@@ -16046,13 +16059,6 @@
       "url": "https://finnhub.io/api/news?id=2973010666147efc763aaf7f17f232dc3948837c723ce5760e4d5a6f53b6634f",
       "pub": "2026-12-02T20:30:06.000Z",
       "sum": "Quick Read Kimbal Musk believes combining Tesla and SpaceX could give Elon Musk a stronger chance of becoming one of the few major winners in artificial intelligence. He pointed to Tesla’s Optimus robots and Cybercab program, alongside SpaceX’s potential space-based..."
-     },
-     {
-      "hd": "Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=05bae6116348b6ef8dbc2f58df5dae983f9c84e658efd293c15b54bf56567a01",
-      "pub": "2026-12-02T20:22:33.000Z",
-      "sum": "Key TakeawaysTesla has reportedly held talks with Intel about making its AI chips if Terafab, its chipmaking venture with SpaceX, falls behind schedule. Terafab’s talks with TSMC are reportedly unlikely to lead to a deal, and a big outside customer like Tesla is exactly what Intel’s 14A process needs."
      },
      {
       "hd": "A Tesla/SpaceX Merger Would Create The Dominant Force In AI Physical Infrastructure",
@@ -16165,18 +16171,11 @@
       "url": "https://finnhub.io/api/news?id=49f1eeebfe638cb7ab85efb2846074bba4d1e09fd96939119cd533a7774fb63f",
       "pub": "2026-12-01T15:07:29.000Z",
       "sum": "Bloom Energy's two-day surge of 38.8% on SpaceX fuel-cell plans is its largest since November 2024, leaving the ICLN clean energy ETF far behind."
-     },
-     {
-      "hd": "Tesla Stock Moves Higher: What's Going On?",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=12e0a1ce38df653a7d72917a9d8eb88869f34e68fed7c0ba0dc350aea6b67c68",
-      "pub": "2026-12-01T13:27:39.000Z",
-      "sum": "Tesla Inc (NASDAQ:TSLA) shares are climbing Tuesday. Reports suggest Tesla and Space Exploration Technologies Corp (NASDAQ:SPCX) are nearing an all-stock merger."
      }
     ],
     "fetched": {
      "Finnhub": 174,
-     "Yahoo": 12,
+     "Yahoo": 13,
      "Google News": 34,
      "Nasdaq": 0,
      "Seeking Alpha": 22
@@ -16184,6 +16183,13 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't.",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=efa92d8129b070f9607a522c249c54b425febc46bd313bf208c4016964e23bf7",
+      "pub": "2026-12-03T00:58:02.000Z",
+      "sum": "Anthropic's research doesn't directly threaten Bitcoin, but a powerful enough quantum computer could someday."
+     },
      {
       "hd": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
       "src": "WSJ",
@@ -16208,42 +16214,42 @@
      {
       "hd": "Anthropic: Historic Growth & A Bullish IPO Setup",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-historic-growth-bullish-ipo-210700687.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=9da45cad8f103351d395e07c49e127025ed1be5de355e95cead102a9ff14cd93",
       "pub": "2026-12-02T21:07:00.000Z",
       "sum": "By prioritizing high-margin enterprise workflows and agentic coding over broad consumer appeal, Anthropic has built an unmatched revenue engine backed by a $200 billion cash fortress."
      },
      {
       "hd": "Anthropic CFO sells $75M in stock after IPO",
       "src": "Yahoo Finance",
-      "url": "https://www.cfodive.com/news/anthropic-cfo-sells-75m-stock-ipo-compensation-ai-ipo/876201/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=ae44a278bc9968a478a88cf83da5265753994d2bba250384876fad9a22a1c5dc",
       "pub": "2026-12-02T20:18:08.000Z",
       "sum": "Anthropic CFO Krishna Rao exercised stock options eight days after the Claude operator went public in a historic debut."
      },
      {
       "hd": "Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/google-overtook-anthropic-in-ai-model-spending-on-openrouter-for-the-first-time-in-2026-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261202-fvp9qgch&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=89e79817fea3189652d0843ecb943dde5356e54ebad79f056dcf14c52fba09f2",
       "pub": "2026-12-02T20:16:17.000Z",
       "sum": "Key TakeawaysOn Sunday, Google’s models took 51. 5% of what OpenRouter users spent on Google and Anthropic models, passing Anthropic there for the first time this year."
      },
      {
       "hd": "Anthropic IPO: 3 ETFs That Could Soon Include ANT Stock",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/02/anthropic-ipo-3-etfs-could-soon-include-ant-stock/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=d7059982a121ddf7fd88398bf3ff39b1d3505ffd5da060e5e3311d0da90c749c",
       "pub": "2026-12-02T19:37:11.000Z",
       "sum": "Index funds add new stocks on different timetables, and the starting stakes are usually small. Here's how much Anthropic you may own through three popular ETFs."
      },
      {
       "hd": "Anthropic Stock (ANT) Forecast: Baird Assigns a Buy Rating Despite Certain Risks",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stock-ant-forecast-baird-193000563.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=c1bc7546eda84d873a15ed9094fea77d19445030fe5315c0c9690f42739edeff",
       "pub": "2026-12-02T19:30:00.000Z",
       "sum": "Claude maker Anthropic (ANT) continues to win more bullish ratings from Wall Street analysts. Baird analyst Robert Oliver initiated coverage of the AI company with a Buy rating and a price target of $125. While the analyst acknowledged risks such as increased competition and capital intensity and said that “the stock is no less controversial,” he contends that investor sentiment on AI is too bearish and expects 2027 to bring strong growth in AI adoption and spending. Meanwhile, JPMorgan expects"
      },
      {
       "hd": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-anthropic-mega-ipos-usher-192613243.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=b9b00f64a1d01a08cd1aa0fcd4f18714cc697ee7a48005aa3781051e1b3e4d4a",
       "pub": "2026-12-02T19:26:13.000Z",
       "sum": "International and retail investors carried a massive year for initial public offerings, and will continue to underpin equity capital markets going forward, according to Evercore Inc.’s Kristen Grippi."
      },
@@ -16257,16 +16263,9 @@
      {
       "hd": "OpenAI's cash burn raises the stakes before its own IPO",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/openai-cash-burn-ipo-stakes-anthropic?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=7a7ba4d03479b94e0cf2cbf402e25b0326d24c9d4245de345d23b0ee8cf435e3",
       "pub": "2026-12-02T19:00:22.000Z",
       "sum": "Anthropic’s record Nasdaq debut set the bar for the next big listing. A new report shows how OpenAI’s finances measure up against it."
-     },
-     {
-      "hd": "Anthropic Just Rallied 34% in a Week. The Bulls Say ANT Stock Will Never Touch $100 Again. Are They Right?",
-      "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/02/anthropic-just-rallied-34-in-a-week-the-bulls-say-ant-stock-will-never-touch-100-again-are-they-right/?.tsrc=rss",
-      "pub": "2026-12-02T18:53:54.000Z",
-      "sum": "Analysts, price models, and a looming futures launch all back the bulls, yet the stock already cracked $100 once. Insider sales and lock-up expirations could decide whether this level holds when new supply and new traders arrive."
      },
      {
       "hd": "AWS brings Anthropic's Claude agents to Bedrock in public preview",
@@ -16361,7 +16360,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 138,
+     "Finnhub": 146,
      "Yahoo": 9,
      "Google News": 33,
      "Nasdaq": 12,
@@ -16369,12 +16368,26 @@
     }
    }
   },
-  "asOf": "2026-12-03T00:45:12.562Z",
-  "lastAttempt": "2026-12-03T00:45:12.562Z",
+  "asOf": "2026-12-03T01:45:16.789Z",
+  "lastAttempt": "2026-12-03T01:45:16.789Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
+    "pub": "2026-12-03T01:33:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump says U.S. doesn't need a deal with Iran to end the war",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+    "pub": "2026-12-03T01:30:39.000Z",
+    "sum": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\""
+   },
    {
     "hd": "Strike in Kyiv kills 10, damages another European diplomatic building",
     "src": "The Washington Post",
@@ -16390,13 +16403,6 @@
     "sum": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\"."
    },
    {
-    "hd": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone in Kuwait, Army says",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
-    "pub": "2026-12-02T23:57:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
@@ -16408,6 +16414,13 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTM2YzRlWUczVEZacnN5SXJ4SFdSRGY5TERnWU1iSFBvNGN5dy1HekNkTTU4OW9vZWdteDNLdElZdXdPYXVZNmdUZ3p3MURoSkpkbmo3ZzFWVWpMNTRuQmllWTRKTm56eFUxTUVwU01ZZWRieDIwc29oLVhXem54WGNHVm1GWW9kVTVkNDJtTWQ2ekNnc0RQVHY0NEtqWUVta0llZnFXMkhBNjZhczVTNVNHanc4QQ?oc=5",
     "pub": "2026-12-02T23:50:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFF3dGR5YnB6Wk0zbUdRRGFEU1lzWm12bzRpQzUyN3Rwb0NObElzSUtiX0t1cDZCVjc4eFpfVGRvdHBBOGF6Mmdsb0hfbVV3NGh6c2JtQVlvazl6Rk1nZE43cmxtSUN0OEZpb2hfc2plNjh0RmZQcGRiWTFHWjlMN1IycldJci12MmhpR2VOUWNYbWU0aFc4OEJ3R0U3ZEpjd29oc0pPaWpDbno2TlRHbks0alFVNUQ1dncw?oc=5",
+    "pub": "2026-12-02T23:49:33.000Z",
     "sum": ""
    },
    {
@@ -16439,11 +16452,11 @@
     "sum": ""
    },
    {
-    "hd": "Trump says U.S. doesn't need a deal with Iran to end the war",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-    "pub": "2026-12-02T22:33:36.000Z",
-    "sum": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\""
+    "hd": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhERjNLVVg1ZTRKenZfTGJmWkgzQm92Q2JqQ3Z3dElMSEVubGIzUmNSd0dwWC1lS3lBNFozQU9wWm5nSy1MYkpZSFdkNUc4YmJ0M2RGSzBnN3pvZ25OYnYxb25zR3kwbFRrS3FxQnF5WWk3Ykc5TWw5MjVwSkloVlNMR1B2ak9tcnBFWkdieHBQQWExS3hNc0NMaHFRcHpndUdJTw?oc=5",
+    "pub": "2026-12-02T22:33:00.000Z",
+    "sum": ""
    },
    {
     "hd": "NATO’s fear of escalation divides allies on responding to Russia",
@@ -16451,13 +16464,6 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdVFiZFRTWVEzcDdSN3FUU3dGTVVtdDBjZ2U3aUpabGg0dlRmRVhQSHZOZlczcW9vNnYzcC14SnZ2S3h3ODNBWnladHF2SWdLMHpvMmdUQTZHS01ZN0RaVXZoeHJDSlViUTNHRm53UjB2VHBHR1ZEOHVOc0FmZXFBTThuN29rY0doVHZaLXZnSzJpaThHZXdXd0ZFWFloOHBfcTlzSC1MOA?oc=5",
     "pub": "2026-12-02T22:33:00.000Z",
     "sum": "Some alliance members seek preemptive measures. Others are prioritizing caution."
-   },
-   {
-    "hd": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhERjNLVVg1ZTRKenZfTGJmWkgzQm92Q2JqQ3Z3dElMSEVubGIzUmNSd0dwWC1lS3lBNFozQU9wWm5nSy1MYkpZSFdkNUc4YmJ0M2RGSzBnN3pvZ25OYnYxb25zR3kwbFRrS3FxQnF5WWk3Ykc5TWw5MjVwSkloVlNMR1B2ak9tcnBFWkdieHBQQWExS3hNc0NMaHFRcHpndUdJTw?oc=5",
-    "pub": "2026-12-02T22:33:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families",
@@ -16558,13 +16564,6 @@
     "sum": ""
    },
    {
-    "hd": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNME9SSzY4TVZ5NG8tcTl2SmVTazdNRVdvR3dhNEVrNEFJQzEzeW9uYVMxV0VFLXk1YkNlTGkxSVRfbHVJcGVjel94UFBXVGtiaG9MVEtrU1A3YVZpVEgwR0VGUDRXc2lHNXZoZVg5SDFTRFZINzRFNWMzYW8zdVUydENSZzdfcXo1NGtPQzFwMW5WZzlSQTVGc3BzeGZTdk11Q3dnbEFhand4SXJOaGFnYVVKa2ZRUC1GSFZyMnV3UQ?oc=5",
-    "pub": "2026-12-02T17:41:11.000Z",
-    "sum": ""
-   },
-   {
     "hd": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
     "src": "DW",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZU9sMVl0YzhWRV9oV00zeF9kX0JKaEY3RGpSM3M1TjNreUMxY0c3ZzkwYl9MQnp5eEo0b0U2MjJBSHRIeS1oX2lJR1pZY2s1MVZaeTRIZHlIV0RRSnBIc2g5dWxWaEJHUDUwdHViX21DUG04SEV4Mm5wMFVfZmVjMkV5Sl80bkhHN2EwQ191b1A0NHBKT1BvQl9kMFJfTlB3b2c?oc=5",
@@ -16602,8 +16601,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-03T01:15:11.893Z",
-  "lastAttempt": "2026-12-03T01:15:11.893Z",
+  "asOf": "2026-12-03T01:45:16.789Z",
+  "lastAttempt": "2026-12-03T01:45:16.789Z",
   "lastError": null
  }
 }
