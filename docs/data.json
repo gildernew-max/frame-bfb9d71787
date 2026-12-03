@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T10:45:13.609Z",
+ "generatedAt": "2026-12-03T11:00:14.614Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -465,8 +465,8 @@
     "season": "2026"
    }
   ],
-  "asOf": "2026-12-02T11:00:12.660Z",
-  "lastAttempt": "2026-12-02T11:00:12.660Z",
+  "asOf": "2026-12-03T11:00:14.614Z",
+  "lastAttempt": "2026-12-03T11:00:14.614Z",
   "lastError": null
  },
  "news": {
@@ -7501,14 +7501,11 @@
   "closeFetchedFor": "2026-12-02"
  },
  "lastRun": {
-  "at": "2026-12-03T10:45:13.609Z",
+  "at": "2026-12-03T11:00:14.614Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "stockNews",
-   "worldNews",
-   "world",
+   "nfl",
+   "rates",
    "extended",
    "futures",
    "usTempGrid"
@@ -7522,16 +7519,16 @@
     "id": "DGS10",
     "name": "10-Year Treasury",
     "latest": {
+     "date": "2026-12-01",
+     "v": 5.06
+    },
+    "prior": {
      "date": "2026-11-30",
      "v": 4.93
     },
-    "prior": {
-     "date": "2026-11-27",
-     "v": 4.94
-    },
     "yearAgo": {
-     "date": "2025-11-28",
-     "v": 4.02
+     "date": "2025-12-01",
+     "v": 4.09
     },
     "history5y": [
      [
@@ -8579,8 +8576,8 @@
       4.94
      ],
      [
-      "2026-11-30",
-      4.93
+      "2026-12-01",
+      5.06
      ]
     ],
     "history10y": [
@@ -10673,8 +10670,8 @@
       4.94
      ],
      [
-      "2026-11-30",
-      4.93
+      "2026-12-01",
+      5.06
      ]
     ]
    },
@@ -10682,16 +10679,16 @@
     "id": "DGS7",
     "name": "7-Year Treasury",
     "latest": {
+     "date": "2026-12-01",
+     "v": 4.96
+    },
+    "prior": {
      "date": "2026-11-30",
      "v": 4.83
     },
-    "prior": {
-     "date": "2026-11-27",
-     "v": 4.82
-    },
     "yearAgo": {
-     "date": "2025-11-28",
-     "v": 3.78
+     "date": "2025-12-01",
+     "v": 3.86
     },
     "history5y": [
      [
@@ -11739,8 +11736,8 @@
       4.82
      ],
      [
-      "2026-11-30",
-      4.83
+      "2026-12-01",
+      4.96
      ]
     ],
     "history10y": [
@@ -13833,8 +13830,8 @@
       4.82
      ],
      [
-      "2026-11-30",
-      4.83
+      "2026-12-01",
+      4.96
      ]
     ]
    },
@@ -13842,15 +13839,15 @@
     "id": "DFF",
     "name": "Fed funds (effective)",
     "latest": {
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "v": 3.89
     },
     "prior": {
-     "date": "2026-11-29",
-     "v": 3.88
+     "date": "2026-11-30",
+     "v": 3.89
     },
     "yearAgo": {
-     "date": "2025-11-30",
+     "date": "2025-12-01",
      "v": 3.89
     }
    },
@@ -13871,68 +13868,68 @@
     }
    }
   },
-  "asOf": "2026-12-02T11:00:12.660Z",
-  "lastAttempt": "2026-12-02T11:00:12.660Z",
+  "asOf": "2026-12-03T11:00:14.614Z",
+  "lastAttempt": "2026-12-03T11:00:14.614Z",
   "lastError": null
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-03T10:45:13.609Z",
-  "lastAttempt": "2026-12-03T10:45:13.609Z",
+  "asOf": "2026-12-03T11:00:14.614Z",
+  "lastAttempt": "2026-12-03T11:00:14.614Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7368.25,
-    "lastTime": 1796294126,
+    "last": 7370.5,
+    "lastTime": 1796295009,
     "settle": 7414,
     "settleDate": "2026-12-02",
     "indexClose": 7401.26,
-    "change": -45.75,
-    "changePct": -0.6170758025357431,
-    "expectedOpen": 7355.588615457244,
+    "change": -43.5,
+    "changePct": -0.5867278122471,
+    "expectedOpen": 7357.834749123281,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27271,
-    "lastTime": 1796294127,
+    "last": 27296,
+    "lastTime": 1796295017,
     "settle": 27414.75,
     "settleDate": "2026-12-02",
     "indexClose": 24689.012,
-    "change": -143.75,
-    "changePct": -0.5243527663028115,
-    "expectedOpen": 24559.554482605166,
+    "change": -118.75,
+    "changePct": -0.4331609808588442,
+    "expectedOpen": 24582.06883345644,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 51012,
-    "lastTime": 1796294126,
+    "last": 50993,
+    "lastTime": 1796295008,
     "settle": 51321,
     "settleDate": "2026-12-02",
     "indexClose": 51257.32,
-    "change": -309,
-    "changePct": -0.6020927105863096,
-    "expectedOpen": 50948.703412638104,
+    "change": -328,
+    "changePct": -0.6391145924670213,
+    "expectedOpen": 50929.726988172486,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2778.3,
-    "lastTime": 1796294126,
+    "last": 2777.3,
+    "lastTime": 1796295012,
     "settle": 2785.300048828125,
     "settleDate": "2026-12-02",
     "indexClose": null,
-    "change": -7.000048828124818,
-    "changePct": -0.2513211756510753,
+    "change": -8.000048828124818,
+    "changePct": -0.28722395030620573,
     "expectedOpen": null,
     "valid": true
    }
@@ -14425,8 +14422,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-03T10:45:13.609Z",
-  "lastAttempt": "2026-12-03T10:45:13.609Z",
+  "asOf": "2026-12-03T11:00:14.614Z",
+  "lastAttempt": "2026-12-03T11:00:14.614Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15371,8 +15368,8 @@
    13.2
   ],
   "asOf": "2026-12-03T00:45:12.562Z",
-  "lastAttempt": "2026-12-03T10:45:13.609Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-03T11:00:14.614Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -15582,44 +15579,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-03T10:45:13.609Z",
-  "lastAttempt": "2026-12-03T10:45:13.609Z",
+  "asOf": "2026-12-03T11:00:14.614Z",
+  "lastAttempt": "2026-12-03T11:00:14.614Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 149.02,
-    "time": 1796294716,
+    "price": 148.58,
+    "time": 1796295614,
     "ref": 151.72,
     "refTime": 1796245200,
-    "change": -2.6999999999999886,
-    "changePct": -1.7795939889269634
+    "change": -3.1399999999999864,
+    "changePct": -2.069601898233579
    },
    "TSLA": {
     "session": "pre",
-    "price": 419.25,
-    "time": 1796294712,
+    "price": 419.171,
+    "time": 1796295612,
     "ref": 424.59,
     "refTime": 1796245200,
-    "change": -5.339999999999975,
-    "changePct": -1.2576838832756247
+    "change": -5.418999999999983,
+    "changePct": -1.2762900680656595
    },
    "SPCX": {
     "session": "pre",
-    "price": 138.71,
-    "time": 1796294715,
+    "price": 138.25,
+    "time": 1796295618,
     "ref": 139.87,
     "refTime": 1796245200,
-    "change": -1.1599999999999966,
-    "changePct": -0.8293415314220324
+    "change": -1.6200000000000045,
+    "changePct": -1.158218345606638
    },
    "ANT": {
     "session": "pre",
-    "price": 116.49,
-    "time": 1796294726,
+    "price": 115.9556,
+    "time": 1796295618,
     "ref": 111.78,
     "refTime": 1796245201,
-    "change": 4.709999999999994,
-    "changePct": 4.213633923778846
+    "change": 4.175600000000003,
+    "changePct": 3.735551977097874
    }
   }
  },
