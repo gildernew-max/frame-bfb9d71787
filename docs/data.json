@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T00:00:24.405Z",
+ "generatedAt": "2026-12-03T00:15:16.167Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "National Weather Service",
@@ -7194,9 +7194,11 @@
   "closeFetchedFor": "2026-12-02"
  },
  "lastRun": {
-  "at": "2026-12-03T00:00:24.405Z",
+  "at": "2026-12-03T00:15:16.167Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13565,62 +13567,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-03T00:00:24.405Z",
-  "lastAttempt": "2026-12-03T00:00:24.405Z",
+  "asOf": "2026-12-03T00:15:16.167Z",
+  "lastAttempt": "2026-12-03T00:15:16.167Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7382.75,
-    "lastTime": 1796255424,
-    "settle": 7414,
+    "last": 7386.25,
+    "lastTime": 1796256328,
+    "settle": 7414.25,
     "settleDate": "2026-12-02",
     "indexClose": 7401.26,
-    "change": -31.25,
-    "changePct": -0.4214998651200431,
-    "expectedOpen": 7370.063699082816,
+    "change": -28,
+    "changePct": -0.37765114475503253,
+    "expectedOpen": 7373.309056883704,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27250.25,
-    "lastTime": 1796255426,
+    "last": 27261.25,
+    "lastTime": 1796256327,
     "settle": 27414.75,
     "settleDate": "2026-12-02",
     "indexClose": 24689.012,
-    "change": -164.5,
-    "changePct": -0.6000419482213042,
-    "expectedOpen": 24540.867571398605,
+    "change": -153.5,
+    "changePct": -0.5599175626259586,
+    "expectedOpen": 24550.773885773167,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 51095,
-    "lastTime": 1796255419,
-    "settle": 51321,
+    "last": 51121,
+    "lastTime": 1796256313,
+    "settle": 51322,
     "settleDate": "2026-12-02",
     "indexClose": 51257.32,
-    "change": -226,
-    "changePct": -0.4403655423705696,
-    "expectedOpen": 51031.60042477738,
+    "change": -201,
+    "changePct": -0.39164490861618795,
+    "expectedOpen": 51056.57331592689,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2776.4,
-    "lastTime": 1796255403,
+    "last": 2777.9,
+    "lastTime": 1796256320,
     "settle": 2785.300048828125,
     "settleDate": "2026-12-02",
     "indexClose": null,
-    "change": -8.900048828124909,
-    "changePct": -0.31953644749582644,
+    "change": -7.400048828124909,
+    "changePct": -0.2656822855131307,
     "expectedOpen": null,
     "valid": true
    }
@@ -14113,8 +14115,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-03T00:00:24.405Z",
-  "lastAttempt": "2026-12-03T00:00:24.405Z",
+  "asOf": "2026-12-03T00:15:16.167Z",
+  "lastAttempt": "2026-12-03T00:15:16.167Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15059,8 +15061,8 @@
    30.2
   ],
   "asOf": "2026-12-01T19:15:15.055Z",
-  "lastAttempt": "2026-12-03T00:00:24.405Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-03T00:15:16.167Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -15270,44 +15272,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-03T00:00:24.405Z",
-  "lastAttempt": "2026-12-03T00:00:24.405Z",
+  "asOf": "2026-12-03T00:15:16.167Z",
+  "lastAttempt": "2026-12-03T00:15:16.167Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 150.1,
-    "time": 1796256020,
+    "price": 150.14,
+    "time": 1796256929,
     "ref": 151.72,
     "refTime": 1796245200,
-    "change": -1.6200000000000045,
-    "changePct": -1.0677563933561853
+    "change": -1.5800000000000125,
+    "changePct": -1.04139203796468
    },
    "TSLA": {
     "session": "post",
-    "price": 421.7372,
-    "time": 1796255995,
+    "price": 422.3,
+    "time": 1796256918,
     "ref": 424.59,
     "refTime": 1796245200,
-    "change": -2.852800000000002,
-    "changePct": -0.6718952401139928
+    "change": -2.2899999999999636,
+    "changePct": -0.5393438375844847
    },
    "SPCX": {
     "session": "post",
-    "price": 138.23,
-    "time": 1796256001,
+    "price": 138.3825,
+    "time": 1796256869,
     "ref": 139.87,
     "refTime": 1796245200,
-    "change": -1.6400000000000148,
-    "changePct": -1.1725173375277147
+    "change": -1.4875000000000114,
+    "changePct": -1.063487524129557
    },
    "ANT": {
     "session": "post",
-    "price": 110.54,
-    "time": 1796256019,
+    "price": 110.1,
+    "time": 1796256921,
     "ref": 111.78,
     "refTime": 1796245201,
-    "change": -1.2399999999999949,
-    "changePct": -1.1093218822687374
+    "change": -1.6800000000000068,
+    "changePct": -1.502952227589915
    }
   }
  },
@@ -15323,6 +15325,13 @@
       "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
       "pub": "2026-12-02T23:40:01.000Z",
       "sum": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday."
+     },
+     {
+      "hd": "Jensen Huang made his first public remarks since the Nvidia scandal began. He did it in front of the friendliest crowd in DC",
+      "src": "Yahoo Finance",
+      "url": "https://www.cnn.com/2026/12/02/tech/jensen-huang-surprise-gtc-conference?.tsrc=rss",
+      "pub": "2026-12-02T23:30:29.000Z",
+      "sum": "It’s been a polarizing week for Nvidia CEO Jensen Huang."
      },
      {
       "hd": "China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs",
@@ -15365,13 +15374,6 @@
       "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
       "pub": "2026-12-02T22:16:27.000Z",
       "sum": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
-     },
-     {
-      "hd": "Salesforce (CRM) Unveils Missionforce Foundry For Sovereign AI",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-crm-unveils-missionforce-foundry-221619872.html?.tsrc=rss",
-      "pub": "2026-12-02T22:16:19.000Z",
-      "sum": "Salesforce (NYSE:CRM) has launched Missionforce Foundry, a sovereign AI platform aimed at government and regulated industry clients. The new service lets organizations build custom AI applications while retaining full ownership of their data and model assets. Salesforce expanded its partnership with NVIDIA to plug advanced AI capabilities into Missionforce Foundry for sector specific workloads. Emergency management firm EMBERPOINT is adopting Missionforce Foundry to run autonomous agents..."
      },
      {
       "hd": "Nvidia’s Huang Feted at GTC While Top Company Lawyer Gets Probed",
@@ -15495,9 +15497,9 @@
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 11,
-     "Google News": 69,
-     "Nasdaq": 13,
+     "Yahoo": 10,
+     "Google News": 70,
+     "Nasdaq": 12,
      "Seeking Alpha": 28
     }
    },
@@ -15697,6 +15699,13 @@
       "sum": "Investors should stay patient and see what happens before making a decision about either of these stocks."
      },
      {
+      "hd": "Elon Musk Just Helped Nancy Pelosi Make 2.87x Her Congressional Salary With One SpaceX Announcement",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-helped-nancy-230006817.html?.tsrc=rss",
+      "pub": "2026-12-02T23:00:06.000Z",
+      "sum": "Quick Read Bloom Energy shares jumped 17.3% after the company announced a $24 billion partnership with SpaceX to supply 4.3 gigawatts of fuel cells for a data center near SpaceX’s Starbase facility in Texas. The rally boosted the value of..."
+     },
+     {
       "hd": "What We Now Know About SpaceX's Space Data Centers, aka the Million-Satellite Starmind",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=f218d350eb82c3533342d70b493c7e5ce2188fd3b8e3b0728740f92be691fab3",
@@ -15737,13 +15746,6 @@
       "url": "https://finnhub.io/api/news?id=05bae6116348b6ef8dbc2f58df5dae983f9c84e658efd293c15b54bf56567a01",
       "pub": "2026-12-02T20:22:33.000Z",
       "sum": "Key TakeawaysTesla has reportedly held talks with Intel about making its AI chips if Terafab, its chipmaking venture with SpaceX, falls behind schedule. Terafab’s talks with TSMC are reportedly unlikely to lead to a deal, and a big outside customer like Tesla is exactly what Intel’s 14A process needs."
-     },
-     {
-      "hd": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b9b00f64a1d01a08cd1aa0fcd4f18714cc697ee7a48005aa3781051e1b3e4d4a",
-      "pub": "2026-12-02T19:26:13.000Z",
-      "sum": "International and retail investors carried a massive year for initial public offerings, and will continue to underpin equity capital markets going forward, according to Evercore Inc.’s Kristen Grippi."
      },
      {
       "hd": "A Tesla/SpaceX Merger Would Create The Dominant Force In AI Physical Infrastructure",
@@ -15867,7 +15869,7 @@
     ],
     "fetched": {
      "Finnhub": 174,
-     "Yahoo": 11,
+     "Yahoo": 12,
      "Google News": 33,
      "Nasdaq": 0,
      "Seeking Alpha": 22
@@ -15875,6 +15877,13 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5",
+      "pub": "2026-12-03T00:03:52.000Z",
+      "sum": ""
+     },
      {
       "hd": "Anthropic: Compute Costs Will Cannibalize AI Labs",
       "src": "Seeking Alpha",
@@ -15916,13 +15925,6 @@
       "url": "https://www.fool.com/investing/2026/12/02/anthropic-ipo-3-etfs-could-soon-include-ant-stock/?.tsrc=rss",
       "pub": "2026-12-02T19:37:11.000Z",
       "sum": "Index funds add new stocks on different timetables, and the starting stakes are usually small. Here's how much Anthropic you may own through three popular ETFs."
-     },
-     {
-      "hd": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5",
-      "pub": "2026-12-02T19:33:50.000Z",
-      "sum": ""
      },
      {
       "hd": "Anthropic Stock (ANT) Forecast: Baird Assigns a Buy Rating Despite Certain Risks",
@@ -16052,7 +16054,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 139,
+     "Finnhub": 138,
      "Yahoo": 10,
      "Google News": 33,
      "Nasdaq": 12,
@@ -16060,17 +16062,38 @@
     }
    }
   },
-  "asOf": "2026-12-02T23:45:12.198Z",
-  "lastAttempt": "2026-12-02T23:45:12.198Z",
+  "asOf": "2026-12-03T00:15:16.167Z",
+  "lastAttempt": "2026-12-03T00:15:16.167Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
-    "hd": "Rubio warns Ukraine war risks spreading into other countries",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-02T23:41:16.000Z",
+    "hd": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
+    "pub": "2026-12-02T23:55:41.000Z",
+    "sum": "The former official, Bassam al-Hassan, said Syrian leader Bashar al-Assad ordered the killing of Tice. Hassan was arrested on a French warrant tied to a 2013 attack."
+   },
+   {
+    "hd": "Strike in Kyiv kills 10, damages another European diplomatic building",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
+    "pub": "2026-12-02T23:54:35.000Z",
+    "sum": "The German Embassy was damaged by a strike one day after shrapnel hit the residence of the British ambassador, the latest diplomatic facilities caught in Russia's air assault on Ukraine's capital."
+   },
+   {
+    "hd": "Eisenkot says he’s close to forming an Israeli government. There are still obstacles",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTM2YzRlWUczVEZacnN5SXJ4SFdSRGY5TERnWU1iSFBvNGN5dy1HekNkTTU4OW9vZWdteDNLdElZdXdPYXVZNmdUZ3p3MURoSkpkbmo3ZzFWVWpMNTRuQmllWTRKTm56eFUxTUVwU01ZZWRieDIwc29oLVhXem54WGNHVm1GWW9kVTVkNDJtTWQ2ekNnc0RQVHY0NEtqWUVta0llZnFXMkhBNjZhczVTNVNHanc4QQ?oc=5",
+    "pub": "2026-12-02T23:50:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
+    "pub": "2026-12-02T23:48:43.000Z",
     "sum": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
    },
    {
@@ -16079,13 +16102,6 @@
     "url": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/",
     "pub": "2026-12-02T23:28:27.000Z",
     "sum": "CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war."
-   },
-   {
-    "hd": "Strike in Kyiv kills 10, damages another European diplomatic building",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
-    "pub": "2026-12-02T23:10:47.000Z",
-    "sum": "The German Embassy was hit by shrapnel just one day after the same thing happened to the residence of the British ambassador, the latest diplomatic sites caught in the Kremlin’s ongoing air assault on the capital."
    },
    {
     "hd": "Trump says U.S. doesn't need a deal with Iran to end the war",
@@ -16099,6 +16115,13 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhERjNLVVg1ZTRKenZfTGJmWkgzQm92Q2JqQ3Z3dElMSEVubGIzUmNSd0dwWC1lS3lBNFozQU9wWm5nSy1MYkpZSFdkNUc4YmJ0M2RGSzBnN3pvZ25OYnYxb25zR3kwbFRrS3FxQnF5WWk3Ykc5TWw5MjVwSkloVlNMR1B2ak9tcnBFWkdieHBQQWExS3hNc0NMaHFRcHpndUdJTw?oc=5",
     "pub": "2026-12-02T22:33:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families",
+    "src": "CBS News",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUpESkJmNEVrOFRtaWFVTkVsZkNnZmRtbmUtRzdqVEhPNTR5d1hVQ19PTFNkQmdOWDIydzlhZGZidzk3QmxaTVM2VndKZTRiMnpDb2Q0MURiWl81RHJ3UWhyYVVMSnQtcFhaamhsSmt5ZFg5cnE4X0dBYnVsYzZrN2gwTGlLeWhTTmthUjJwQWZ4YW1UcEJGeg?oc=5",
+    "pub": "2026-12-02T22:28:00.000Z",
     "sum": ""
    },
    {
@@ -16228,13 +16251,6 @@
     "sum": ""
    },
    {
-    "hd": "Poverty in France reaches record levels as millions struggle ahead of presidential election",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2V3dW51OExFUVV5bmVQOFA3eHFtN1ZTb3FuXzJBV0ZsellBS2RxRjVmUG1lY19Ca1NsMURoWlNaNHEtRFhSazBTRG1wd0w4X0NFeFZ1YXNfaEk5TEIzNFNGS1lscDktcnk2TXBnckJjNWI5bThZVnpZcUxYbC1XbTJ0WWE3ZDZDR2ZKbkxSVWtUUGxSNF9TRVZILUtGTnJ0QVJIZEtFbXZZTm9nZXFoZmpiSQ?oc=5",
-    "pub": "2026-12-02T17:38:00.000Z",
-    "sum": "Poverty in metropolitan France has reached its highest level in 20 years, affecting 5.6 million people"
-   },
-   {
     "hd": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
@@ -16249,32 +16265,18 @@
     "sum": ""
    },
    {
+    "hd": "Ukrainian Drone Attacks Keep Hitting Russian Refineries. Moscow's Gasoline Output Plunged in November.",
+    "src": "International Business Times",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUk41aEdmNmRLZFFnb05tRjBvS2VLNml3OVNaWDgwT0NPWm1aZVEyRi0zSmVEUG5VZTRfVnBrMnNJQzdZX3pNbG5xMWF1QkZUblRMeWRlLXZobnBPazdDdjdHdzJITEtVWnRoa2FZLXhlUFRZaFJaRmtIYTB3S0VSLThyc3BrQWV3eEVHOWQxVHdyOEU?oc=5",
+    "pub": "2026-12-02T17:28:02.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Russia pounds Ukraine with waves of drones, kills at least 17",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
     "pub": "2026-12-02T16:55:30.000Z",
     "sum": "Russia has fired drones and missiles at Kyiv and other Ukrainian cities"
-   },
-   {
-    "hd": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-    "pub": "2026-12-02T16:28:19.000Z",
-    "sum": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production."
-   },
-   {
-    "hd": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-02T16:12:07.000Z",
-    "sum": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
-   },
-   {
-    "hd": "Romania and Bulgaria discuss Black Sea security following a series of deadly drone attacks",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/romania-bulgaria-discuss-black-sea-security-series-deadly-138600990",
-    "pub": "2026-12-02T15:44:34.000Z",
-    "sum": "Romanian President Nicușor Dan has hosted Bulgarian President Iliana Yotova for talks on strengthening Black Sea security"
    }
   ],
   "feeds": [
@@ -16293,8 +16295,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-02T23:45:12.198Z",
-  "lastAttempt": "2026-12-02T23:45:12.198Z",
+  "asOf": "2026-12-03T00:15:16.167Z",
+  "lastAttempt": "2026-12-03T00:15:16.167Z",
   "lastError": null
  }
 }
