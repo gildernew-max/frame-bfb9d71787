@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T18:45:11.782Z",
+ "generatedAt": "2026-12-05T19:00:09.358Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,15 +10,15 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 71,
-     "i": "sun",
-     "cond": "Mostly clear",
-     "windMph": 7,
+     "temp": 73,
+     "i": "partly",
+     "cond": "Partly cloudy",
+     "windMph": 6,
      "windDir": "NW",
-     "observed": "2026-12-05T13:00"
+     "observed": "2026-12-05T14:00"
     },
     "today": {
-     "h": 72,
+     "h": 73,
      "l": 62,
      "sunrise": "07:27",
      "sunset": "17:28"
@@ -58,7 +58,7 @@
       "d": "Sat",
       "i": "rain",
       "text": "Drizzle",
-      "h": 72,
+      "h": 73,
       "l": 62,
       "pop": 27
      },
@@ -119,23 +119,16 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-05T13:00",
-      "i": "sun",
-      "text": "Mostly clear",
-      "temp": 71,
-      "pop": 0
-     },
-     {
       "t": "2026-12-05T14:00",
-      "i": "sun",
-      "text": "Mostly clear",
-      "temp": 72,
+      "i": "partly",
+      "text": "Partly cloudy",
+      "temp": 73,
       "pop": 0
      },
      {
       "t": "2026-12-05T15:00",
-      "i": "sun",
-      "text": "Mostly clear",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 72,
       "pop": 0
      },
@@ -157,7 +150,7 @@
       "t": "2026-12-05T18:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 67,
+      "temp": 68,
       "pop": 0
      },
      {
@@ -176,27 +169,34 @@
      },
      {
       "t": "2026-12-05T21:00",
-      "i": "sun",
-      "text": "Clear",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 64,
       "pop": 0
      },
      {
       "t": "2026-12-05T22:00",
       "i": "sun",
-      "text": "Clear",
-      "temp": 63,
+      "text": "Mostly clear",
+      "temp": 64,
       "pop": 1
      },
      {
       "t": "2026-12-05T23:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 62,
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 63,
       "pop": 1
      },
      {
       "t": "2026-12-06T00:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 62,
+      "pop": 1
+     },
+     {
+      "t": "2026-12-06T01:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 62,
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 42,
+     "temp": 43,
      "i": "cloud",
      "cond": "Overcast",
      "windMph": 6,
      "windDir": "ENE",
-     "observed": "2026-12-05T12:00"
+     "observed": "2026-12-05T13:00"
     },
     "today": {
      "h": 43,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-05T12:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 42,
-      "pop": 2
-     },
-     {
       "t": "2026-12-05T13:00",
       "i": "cloud",
       "text": "Overcast",
@@ -369,14 +362,14 @@
       "t": "2026-12-05T19:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 43,
+      "temp": 42,
       "pop": 2
      },
      {
       "t": "2026-12-05T20:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 43,
+      "temp": 42,
       "pop": 3
      },
      {
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 43,
       "pop": 3
+     },
+     {
+      "t": "2026-12-06T00:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 43,
+      "pop": 4
      }
     ]
    }
   },
-  "asOf": "2026-12-05T18:00:10.156Z",
-  "lastAttempt": "2026-12-05T18:00:10.156Z",
+  "asOf": "2026-12-05T19:00:09.358Z",
+  "lastAttempt": "2026-12-05T19:00:09.358Z",
   "lastError": null
  },
  "nfl": {
@@ -7521,13 +7521,13 @@
   "closeFetchedFor": "2026-12-04"
  },
  "lastRun": {
-  "at": "2026-12-05T18:45:11.782Z",
+  "at": "2026-12-05T19:00:09.358Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "news",
-   "world",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14422,8 +14422,8 @@
     }
    }
   ],
-  "asOf": "2026-12-05T18:45:11.782Z",
-  "lastAttempt": "2026-12-05T18:45:11.782Z",
+  "asOf": "2026-12-05T19:00:09.358Z",
+  "lastAttempt": "2026-12-05T19:00:09.358Z",
   "lastError": null
  },
  "alerts": {
@@ -14434,8 +14434,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-05T18:45:11.782Z",
-  "lastAttempt": "2026-12-05T18:45:11.782Z",
+  "asOf": "2026-12-05T19:00:09.358Z",
+  "lastAttempt": "2026-12-05T19:00:09.358Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14514,9 +14514,9 @@
     "id": "401858318",
     "start": "2026-12-05T17:00Z",
     "state": "in",
-    "status": "Halftime",
-    "period": 2,
-    "clock": "0:00",
+    "status": "Q3 13:41",
+    "period": 3,
+    "clock": "13:41",
     "completed": false,
     "away": {
      "name": "Wake Forest Demon Deacons",
@@ -14644,8 +14644,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-05T18:45:11.782Z",
-  "lastAttempt": "2026-12-05T18:45:11.782Z",
+  "asOf": "2026-12-05T19:00:09.358Z",
+  "lastAttempt": "2026-12-05T19:00:09.358Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15380,7 +15380,7 @@
    17.6
   ],
   "asOf": "2026-12-04T22:00:25.091Z",
-  "lastAttempt": "2026-12-05T18:45:11.782Z",
+  "lastAttempt": "2026-12-05T19:00:09.358Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16388,6 +16388,13 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+    "pub": "2026-12-05T18:50:40.000Z",
+    "sum": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests."
+   },
+   {
     "hd": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
@@ -16414,13 +16421,6 @@
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHY2aW0yNkFMRldJcmtGSGJ2SVRnSkVNVnNSdWg1aHJqTlRXSU16ZTZwQjY3TXBGZTNlYnozb2U1RmVTekpKcENfZFJ5bDVsTHYxYzd6TnJDOEMwRnoxVllFMkd3SUE5M3JBRm9lc1Myek9VdUFHWUlMelFWSjg2WS1UUmllY2hoYk1kMzdpdlpEb0p4Z1J0ZG1IdWlIZ3p3STh0Y0FDdVVTd1JFWnpEY3pQSTcxVFJ2MmYw?oc=5",
     "pub": "2026-12-05T17:59:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "pub": "2026-12-05T17:49:13.000Z",
-    "sum": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests."
    },
    {
     "hd": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
@@ -16472,17 +16472,17 @@
     "sum": ""
    },
    {
+    "hd": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
+    "pub": "2026-12-05T15:28:31.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Regional leaders warn of stalemate as US-Iran war drags on",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
     "pub": "2026-12-05T15:26:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
-    "pub": "2026-12-05T15:25:00.000Z",
     "sum": ""
    },
    {
@@ -16502,7 +16502,7 @@
    {
     "hd": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHJwWkJuYWtobTdaMXF1TldCdERTZHRRN2dwcVZBNzJ3ZU5CdW9vNjNpc2FDNGU2VG9iRkd5dmlkdDNFb0xMbGJudXJpVVdCc2luSW1NLU1Hdm41WGJCTWZUOGU2cXNLS2NKTmFpTW5tV2hDam56bFNDSVFQSnRIZ0lDVzFPVTFXOEdnbkZyeEJpa2Q1?oc=5",
     "pub": "2026-12-05T15:13:11.000Z",
     "sum": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia."
    },
@@ -16549,6 +16549,13 @@
     "sum": "A provincial official blamed the attack, in which at least five people were killed, on separatist militants"
    },
    {
+    "hd": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5",
+    "pub": "2026-12-05T13:05:43.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
@@ -16575,13 +16582,6 @@
     "url": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
     "pub": "2026-12-05T12:25:57.000Z",
     "sum": "Saudi Arabia and Houthi rebels have traded strikes, escalating tensions in the region"
-   },
-   {
-    "hd": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5",
-    "pub": "2026-12-05T11:58:22.000Z",
-    "sum": ""
    },
    {
     "hd": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
@@ -16614,8 +16614,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-05T18:30:11.002Z",
-  "lastAttempt": "2026-12-05T18:30:11.002Z",
+  "asOf": "2026-12-05T19:00:09.358Z",
+  "lastAttempt": "2026-12-05T19:00:09.358Z",
   "lastError": null
  }
 }
