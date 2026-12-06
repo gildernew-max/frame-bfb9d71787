@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T07:30:09.702Z",
+ "generatedAt": "2026-12-06T07:45:11.890Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7521,13 +7521,12 @@
   "closeFetchedFor": "2026-12-04"
  },
  "lastRun": {
-  "at": "2026-12-06T07:30:09.702Z",
+  "at": "2026-12-06T07:45:11.890Z",
   "ran": [
    "alerts",
    "cfbScoreboard",
-   "news",
-   "stockNews",
-   "world"
+   "worldNews",
+   "usTempGrid"
   ]
  },
  "rates": {
@@ -14433,8 +14432,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-06T07:30:09.702Z",
-  "lastAttempt": "2026-12-06T07:30:09.702Z",
+  "asOf": "2026-12-06T07:45:11.890Z",
+  "lastAttempt": "2026-12-06T07:45:11.890Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14643,8 +14642,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-06T07:30:09.702Z",
-  "lastAttempt": "2026-12-06T07:30:09.702Z",
+  "asOf": "2026-12-06T07:45:11.890Z",
+  "lastAttempt": "2026-12-06T07:45:11.890Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15379,8 +15378,8 @@
    17
   ],
   "asOf": "2026-12-06T07:00:10.206Z",
-  "lastAttempt": "2026-12-06T07:00:10.206Z",
-  "lastError": null
+  "lastAttempt": "2026-12-06T07:45:11.890Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16387,10 +16386,24 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-06T07:26:23.000Z",
+    "sum": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike."
+   },
+   {
     "hd": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZ5OVduN3BLLWNpd2lnZ3VqbExYRGhQVzJNRFliSWNqUTVVRHlOU2lwTkdVeWRZVjNfTmVpeTloMTI0QkplaGNyOGVVdGRBUU9IbGcyYXctUWh6UTk1ckJBZWVRb2hxbm1jdDlYak9pTmhXbHFFbjJEMkdDS2NldjdTcjFOaFRvWGdQNVpjYTRvaFJCVF9RbGdHcGpFOTZaOVY1OVd6Q2pib3QtNHp3?oc=5",
     "pub": "2026-12-06T06:09:41.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "The NATO Theft, the Russian Agent and the Fake Spy Ring",
+    "src": "Politico",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNU10RzdDM3A0U1V6Y25zNmxEVU5jeFpMcHlURWRoTF9zWFB3SGZXRVZoVkhFMlBKMEtMVlBVS09VY0NNODdwNUpSN2R4b2RORVBZNHA1ejRqbWdpUEYxUmFwWEdMQ3gtNzF4R0xtbkRBeHl2eFY4akg3blh2Ym42TUQ0UW5ud2M3X1RXb25YX1piRG9mWG5MRHBsMA?oc=5",
+    "pub": "2026-12-06T05:01:00.000Z",
     "sum": ""
    },
    {
@@ -16581,20 +16594,6 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlBSZFJfdkI3eE5XejFycHZmcUxWT2tmUmpJb0Yxc3ZhaEtRcnllc085ZTRvTkh4UnRnc3dDd0xmaFZtd3dXV09pN3BFWV9pYWZjT1F0a1dESkNxYXpYbGJPUnRWNU1UazRaek1wb3k2dFN1WGNXMzRvN29hWWdiVWRaVWpJUGE4bTU3cmRRUE91UTdwSE9lME5DX1RUYVItMTR1OEVydHNoMlFQWGxtZ1ByUjhNNHZNdEdvd1Fxbw?oc=5",
     "pub": "2026-12-05T16:23:19.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
-    "src": "NBC News",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN1pMOXJPcHc0ZWJyVXdKUzU0aWpTSzZ0OFZpLXpMdGRmZUxQVW0xLXhUek5TbjhKZG9rQU5sRFcwY0h2V2lLa1Y4a1RWZzYtSGp2ZzR4ck9qNFpYZF9LbzlSSmI0Z1R2RHoxV3QxZnVSRm5mNXRBM1BqYmZhazNUdVpjbEllOXh0VjJKSV9uZjdnSm56eVVyQkZsdEpwSTQ2Q0pDcXYxWW4tal9FQXZtWmJsZXZicXEwRENr?oc=5",
-    "pub": "2026-12-05T16:00:06.000Z",
-    "sum": "Dramatic footage captured from the southeastern Ukrainian city of Zaporizhzhia on Saturday appeared to show a drone blast hitting a number of people gathered by a large Christmas tree."
-   },
-   {
-    "hd": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-05T15:39:33.000Z",
-    "sum": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
    }
   ],
   "feeds": [
@@ -16613,8 +16612,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-06T06:45:09.978Z",
-  "lastAttempt": "2026-12-06T06:45:09.978Z",
+  "asOf": "2026-12-06T07:45:11.890Z",
+  "lastAttempt": "2026-12-06T07:45:11.890Z",
   "lastError": null
  }
 }
