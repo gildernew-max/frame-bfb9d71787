@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T04:30:14.994Z",
+ "generatedAt": "2026-12-06T04:45:11.988Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -699,8 +699,8 @@
   "feedErrors": [
    "VentureBeat: HTTP 429 from venturebeat.com"
   ],
-  "asOf": "2026-12-06T03:45:09.182Z",
-  "lastAttempt": "2026-12-06T03:45:09.182Z",
+  "asOf": "2026-12-06T04:45:11.988Z",
+  "lastAttempt": "2026-12-06T04:45:11.988Z",
   "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
   "lastError": null
  },
@@ -7521,12 +7521,14 @@
   "closeFetchedFor": "2026-12-04"
  },
  "lastRun": {
-  "at": "2026-12-06T04:30:14.994Z",
+  "at": "2026-12-06T04:45:11.988Z",
   "ran": [
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "stockNews",
+   "news",
+   "worldNews",
+   "world",
    "usTempGrid"
   ]
  },
@@ -14421,8 +14423,8 @@
     }
    }
   ],
-  "asOf": "2026-12-06T04:30:14.994Z",
-  "lastAttempt": "2026-12-06T04:30:14.994Z",
+  "asOf": "2026-12-06T04:45:11.988Z",
+  "lastAttempt": "2026-12-06T04:45:11.988Z",
   "lastError": null
  },
  "alerts": {
@@ -14433,8 +14435,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-06T04:30:14.994Z",
-  "lastAttempt": "2026-12-06T04:30:14.994Z",
+  "asOf": "2026-12-06T04:45:11.988Z",
+  "lastAttempt": "2026-12-06T04:45:11.988Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14545,11 +14547,11 @@
    {
     "id": "401869534",
     "start": "2026-12-06T01:00Z",
-    "state": "in",
-    "status": "Q4 1:35",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "1:35",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "UCLA Bruins",
      "short": "UCLA",
@@ -14557,7 +14559,7 @@
      "abbrev": "UCLA",
      "score": "21",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-     "record": "10-2",
+     "record": "10-3",
      "winner": false,
      "color": "#2774ae",
      "rank": 15
@@ -14569,8 +14571,8 @@
      "abbrev": "IU",
      "score": "31",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-     "record": "10-2",
-     "winner": false,
+     "record": "11-2",
+     "winner": true,
      "color": "#970310",
      "rank": 10
     }
@@ -14643,8 +14645,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-06T04:30:14.994Z",
-  "lastAttempt": "2026-12-06T04:30:14.994Z",
+  "asOf": "2026-12-06T04:45:11.988Z",
+  "lastAttempt": "2026-12-06T04:45:11.988Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15379,30 +15381,30 @@
    17.6
   ],
   "asOf": "2026-12-04T22:00:25.091Z",
-  "lastAttempt": "2026-12-06T04:30:14.994Z",
+  "lastAttempt": "2026-12-06T04:45:11.988Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
+   {
+    "src": "Reuters",
+    "hd": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+    "pub": "2026-12-06T04:07:43.000Z"
+   },
    {
     "src": "BBC News",
     "hd": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "pub": "2026-12-06T03:21:21.000Z"
    },
    {
-    "src": "Reuters",
-    "hd": "Surfer killed in shark attack in Australia's New South Wales",
-    "pub": "2026-12-06T02:16:05.000Z"
-   },
-   {
     "src": "AP News",
-    "hd": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
-    "pub": "2026-12-05T23:48:00.000Z"
+    "hd": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+    "pub": "2026-12-06T02:36:00.000Z"
    }
   ],
   "feedErrors": [],
-  "asOf": "2026-12-06T03:45:09.182Z",
-  "lastAttempt": "2026-12-06T03:45:09.182Z",
+  "asOf": "2026-12-06T04:45:11.988Z",
+  "lastAttempt": "2026-12-06T04:45:11.988Z",
   "lastError": null
  },
  "movers": {
@@ -16387,6 +16389,20 @@
  "worldNews": {
   "items": [
    {
+    "hd": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZ5OVduN3BLLWNpd2lnZ3VqbExYRGhQVzJNRFliSWNqUTVVRHlOU2lwTkdVeWRZVjNfTmVpeTloMTI0QkplaGNyOGVVdGRBUU9IbGcyYXctUWh6UTk1ckJBZWVRb2hxbm1jdDlYak9pTmhXbHFFbjJEMkdDS2NldjdTcjFOaFRvWGdQNVpjYTRvaFJCVF9RbGdHcGpFOTZaOVY1OVd6Q2pib3QtNHp3?oc=5",
+    "pub": "2026-12-06T04:39:41.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+    "pub": "2026-12-06T04:07:43.000Z",
+    "sum": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+   },
+   {
     "hd": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
@@ -16415,6 +16431,13 @@
     "sum": ""
    },
    {
+    "hd": "Brazil ex-president Bolsonaro released from hospital",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcjJBZkc0WXV0N01lTmJ5U1c2ZG40Yk10YTlZV1BXYXk2QzdzWmlBbHlhTnBvY0pDR2x0dEZYRW1tWU5zUFdxdTRGOGVjTE1DbXpsTEk5Y3NINGwtMzkzLWpVc0hITHlaOWlIcGx6MHJPV3NhWVhmeE9zSm5aVGRhekFCUFdQTmxRbkZOU3ZRMlNtTTZLWGdDZGtqZXJlSW8?oc=5",
+    "pub": "2026-12-06T00:06:43.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
@@ -16429,13 +16452,6 @@
     "sum": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\""
    },
    {
-    "hd": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-    "pub": "2026-12-05T22:52:01.000Z",
-    "sum": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
-   },
-   {
     "hd": "Hegseth, shadowed by Iran war, tones down his trademark bravado",
     "src": "Politico",
     "url": "https://www.politico.com/news/2026/12/05/hegseth-speech-reagan-forum-01194962",
@@ -16446,7 +16462,7 @@
     "hd": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "pub": "2026-12-05T22:08:10.000Z",
+    "pub": "2026-12-05T22:08:11.000Z",
     "sum": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed."
    },
    {
@@ -16581,20 +16597,6 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
     "pub": "2026-12-05T15:26:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-    "pub": "2026-12-05T15:23:42.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmFPc05NZUVHenkySjk1SVpMRjZ4Z2xkQktjZlZHTVk0WTgyc3VlWXhHQVRaQ054THhrYko2RTl4WjI5X3l4WU43MkNzN1JCbzRzZTdIMlM3enZ6Sk5tWFZBLTdRTjI1Ukt2NEZKQy1vVEpGQlA0NFpra002eWlRMFN1TE14V2xpMjhUSVRnYzZ6M2t5YVNZY0pB?oc=5",
-    "pub": "2026-12-05T15:19:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -16613,8 +16615,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-06T03:45:09.182Z",
-  "lastAttempt": "2026-12-06T03:45:09.182Z",
+  "asOf": "2026-12-06T04:45:11.988Z",
+  "lastAttempt": "2026-12-06T04:45:11.988Z",
   "lastError": null
  }
 }
