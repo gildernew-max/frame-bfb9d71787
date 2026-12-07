@@ -1,52 +1,206 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T00:00:13.413Z",
+ "generatedAt": "2026-12-07T00:15:09.830Z",
  "timezone": "America/New_York",
  "weather": {
-  "provider": "National Weather Service",
-  "credit": "Weather: NWS",
+  "provider": "Open-Meteo",
+  "credit": "Weather: Open-Meteo",
   "cities": {
    "atlanta": {
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
      "temp": 69,
-     "i": "rain",
-     "cond": "Thunderstorms and Rain and Fog/Mist",
-     "windMph": null,
-     "windDir": "",
-     "observed": "2026-12-06T22:21:00+00:00"
+     "i": "cloud",
+     "cond": "Overcast",
+     "windMph": 12,
+     "windDir": "SSW",
+     "observed": "2026-12-06T19:15"
     },
     "today": {
-     "h": null,
-     "l": 56,
+     "h": 70,
+     "l": 58,
      "sunrise": "07:28",
-     "sunset": "17:29"
+     "sunset": "17:28"
     },
     "forecast": [
      {
       "date": "2026-12-07",
       "d": "Mon",
-      "i": "partly",
-      "text": "Mostly Sunny",
-      "h": 61,
-      "l": 39
+      "i": "rain",
+      "text": "Drizzle",
+      "h": 68,
+      "l": 41,
+      "pop": 29
      },
      {
       "date": "2026-12-08",
       "d": "Tue",
-      "i": "partly",
-      "text": "Mostly Sunny",
-      "h": 58,
-      "l": 42
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 61,
+      "l": 37,
+      "pop": 0
      },
      {
       "date": "2026-12-09",
       "d": "Wed",
       "i": "rain",
-      "text": "Chance Rain Showers",
-      "h": 53,
-      "l": 43
+      "text": "Light rain",
+      "h": 51,
+      "l": 48,
+      "pop": 60
+     }
+    ],
+    "days7": [
+     {
+      "date": "2026-12-06",
+      "d": "Sun",
+      "i": "rain",
+      "text": "Heavy rain",
+      "h": 70,
+      "l": 58,
+      "pop": 96
+     },
+     {
+      "date": "2026-12-07",
+      "d": "Mon",
+      "i": "rain",
+      "text": "Drizzle",
+      "h": 68,
+      "l": 41,
+      "pop": 29
+     },
+     {
+      "date": "2026-12-08",
+      "d": "Tue",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 61,
+      "l": 37,
+      "pop": 0
+     },
+     {
+      "date": "2026-12-09",
+      "d": "Wed",
+      "i": "rain",
+      "text": "Light rain",
+      "h": 51,
+      "l": 48,
+      "pop": 60
+     },
+     {
+      "date": "2026-12-10",
+      "d": "Thu",
+      "i": "rain",
+      "text": "Drizzle",
+      "h": 56,
+      "l": 47,
+      "pop": 60
+     },
+     {
+      "date": "2026-12-11",
+      "d": "Fri",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 55,
+      "l": 41,
+      "pop": 2
+     },
+     {
+      "date": "2026-12-12",
+      "d": "Sat",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 61,
+      "l": 44,
+      "pop": 0
+     }
+    ],
+    "hourly": [
+     {
+      "t": "2026-12-06T20:00",
+      "i": "rain",
+      "text": "Rain",
+      "temp": 69,
+      "pop": 78
+     },
+     {
+      "t": "2026-12-06T21:00",
+      "i": "rain",
+      "text": "Heavy rain",
+      "temp": 69,
+      "pop": 93
+     },
+     {
+      "t": "2026-12-06T22:00",
+      "i": "rain",
+      "text": "Drizzle",
+      "temp": 68,
+      "pop": 68
+     },
+     {
+      "t": "2026-12-06T23:00",
+      "i": "rain",
+      "text": "Drizzle",
+      "temp": 68,
+      "pop": 55
+     },
+     {
+      "t": "2026-12-07T00:00",
+      "i": "rain",
+      "text": "Drizzle",
+      "temp": 68,
+      "pop": 29
+     },
+     {
+      "t": "2026-12-07T01:00",
+      "i": "rain",
+      "text": "Drizzle",
+      "temp": 68,
+      "pop": 17
+     },
+     {
+      "t": "2026-12-07T02:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 67,
+      "pop": 12
+     },
+     {
+      "t": "2026-12-07T03:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 66,
+      "pop": 8
+     },
+     {
+      "t": "2026-12-07T04:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 62,
+      "pop": 3
+     },
+     {
+      "t": "2026-12-07T05:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 60,
+      "pop": 2
+     },
+     {
+      "t": "2026-12-07T06:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 58,
+      "pop": 2
+     },
+     {
+      "t": "2026-12-07T07:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 56,
+      "pop": 0
      }
     ]
    },
@@ -54,50 +208,203 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 39,
-     "i": "partly",
-     "cond": "Mostly Clear",
-     "windMph": null,
-     "windDir": "",
-     "observed": "2026-12-06T22:00:00+00:00"
+     "temp": 33,
+     "i": "sun",
+     "cond": "Clear",
+     "windMph": 11,
+     "windDir": "NW",
+     "observed": "2026-12-06T18:15"
     },
     "today": {
-     "h": 44,
-     "l": 26,
+     "h": 43,
+     "l": 32,
      "sunrise": "07:35",
-     "sunset": "16:31"
+     "sunset": "16:30"
     },
     "forecast": [
      {
       "date": "2026-12-07",
       "d": "Mon",
       "i": "sun",
-      "text": "Sunny",
-      "h": 43,
-      "l": 27
+      "text": "Mostly clear",
+      "h": 42,
+      "l": 31,
+      "pop": 0
      },
      {
       "date": "2026-12-08",
       "d": "Tue",
-      "i": "sun",
-      "text": "Sunny",
-      "h": 43,
-      "l": 29
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 44,
+      "l": 29,
+      "pop": 0
      },
      {
       "date": "2026-12-09",
       "d": "Wed",
-      "i": "partly",
-      "text": "Mostly Sunny",
+      "i": "cloud",
+      "text": "Overcast",
       "h": 46,
-      "l": 32
+      "l": 35,
+      "pop": 13
+     }
+    ],
+    "days7": [
+     {
+      "date": "2026-12-06",
+      "d": "Sun",
+      "i": "rain",
+      "text": "Drizzle",
+      "h": 43,
+      "l": 32,
+      "pop": 20
+     },
+     {
+      "date": "2026-12-07",
+      "d": "Mon",
+      "i": "sun",
+      "text": "Mostly clear",
+      "h": 42,
+      "l": 31,
+      "pop": 0
+     },
+     {
+      "date": "2026-12-08",
+      "d": "Tue",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 44,
+      "l": 29,
+      "pop": 0
+     },
+     {
+      "date": "2026-12-09",
+      "d": "Wed",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 46,
+      "l": 35,
+      "pop": 13
+     },
+     {
+      "date": "2026-12-10",
+      "d": "Thu",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 41,
+      "l": 34,
+      "pop": 15
+     },
+     {
+      "date": "2026-12-11",
+      "d": "Fri",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 46,
+      "l": 33,
+      "pop": 1
+     },
+     {
+      "date": "2026-12-12",
+      "d": "Sat",
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 46,
+      "l": 36,
+      "pop": 10
+     }
+    ],
+    "hourly": [
+     {
+      "t": "2026-12-06T19:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-06T20:00",
+      "i": "sun",
+      "text": "Mostly clear",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-06T21:00",
+      "i": "sun",
+      "text": "Mostly clear",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-06T22:00",
+      "i": "partly",
+      "text": "Partly cloudy",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-06T23:00",
+      "i": "partly",
+      "text": "Partly cloudy",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-07T00:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-07T01:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 31,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-07T02:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 31,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-07T03:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 31,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-07T04:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 31,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-07T05:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-07T06:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-06T23:15:20.330Z",
-  "lastAttempt": "2026-12-06T23:15:20.330Z",
-  "note": "Open-Meteo failed: HTTP 429 from api.open-meteo.com",
+  "asOf": "2026-12-07T00:15:09.830Z",
+  "lastAttempt": "2026-12-07T00:15:09.830Z",
   "lastError": null
  },
  "nfl": {
@@ -7214,10 +7521,12 @@
   "closeFetchedFor": "2026-12-04"
  },
  "lastRun": {
-  "at": "2026-12-07T00:00:13.413Z",
+  "at": "2026-12-07T00:15:09.830Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13577,62 +13886,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-07T00:00:13.413Z",
-  "lastAttempt": "2026-12-07T00:00:13.413Z",
+  "asOf": "2026-12-07T00:15:09.830Z",
+  "lastAttempt": "2026-12-07T00:15:09.830Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7330.25,
-    "lastTime": 1796601013,
+    "last": 7327.5,
+    "lastTime": 1796601916,
     "settle": 7303,
     "settleDate": "2026-12-04",
     "indexClose": 7297.07,
-    "change": 27.25,
-    "changePct": 0.3731343283582089,
-    "expectedOpen": 7324.297873134328,
+    "change": 24.5,
+    "changePct": 0.3354785704504998,
+    "expectedOpen": 7321.550106120772,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27112.5,
-    "lastTime": 1796601013,
+    "last": 27082.5,
+    "lastTime": 1796601917,
     "settle": 26924.5,
     "settleDate": "2026-12-04",
     "indexClose": 24186.78,
-    "change": 188,
-    "changePct": 0.6982488068487809,
-    "expectedOpen": 24355.66390276514,
+    "change": 158,
+    "changePct": 0.5868261249048264,
+    "expectedOpen": 24328.71434381325,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50899,
-    "lastTime": 1796601009,
+    "last": 50890,
+    "lastTime": 1796601908,
     "settle": 50800,
     "settleDate": "2026-12-04",
     "indexClose": 50760.79,
-    "change": 99,
-    "changePct": 0.19488188976377951,
-    "expectedOpen": 50859.71358681102,
+    "change": 90,
+    "changePct": 0.17716535433070865,
+    "expectedOpen": 50850.72053346456,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2783.2,
-    "lastTime": 1796601009,
+    "last": 2780.9,
+    "lastTime": 1796601920,
     "settle": 2773,
     "settleDate": "2026-12-04",
     "indexClose": null,
-    "change": 10.199999999999818,
-    "changePct": 0.3678326721961709,
+    "change": 7.900000000000091,
+    "changePct": 0.2848900108186113,
     "expectedOpen": null,
     "valid": true
    }
@@ -13651,78 +13960,12 @@
   ],
   "games": [
    {
-    "id": "401873103",
-    "start": "2026-12-06T21:05Z",
-    "state": "in",
-    "status": "Q4 1:06",
-    "period": 4,
-    "clock": "1:06",
-    "completed": false,
-    "away": {
-     "name": "Miami Dolphins",
-     "short": "Dolphins",
-     "id": "15",
-     "abbrev": "MIA",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-     "record": "1-10",
-     "winner": false,
-     "color": "#008e97",
-     "rank": null
-    },
-    "home": {
-     "name": "Denver Broncos",
-     "short": "Broncos",
-     "id": "7",
-     "abbrev": "DEN",
-     "score": "41",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-     "record": "8-3",
-     "winner": false,
-     "color": "#0a2343",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873104",
-    "start": "2026-12-06T21:05Z",
-    "state": "in",
-    "status": "Q4 2:00",
-    "period": 4,
-    "clock": "2:00",
-    "completed": false,
-    "away": {
-     "name": "Philadelphia Eagles",
-     "short": "Eagles",
-     "id": "21",
-     "abbrev": "PHI",
-     "score": "38",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-     "record": "4-7",
-     "winner": false,
-     "color": "#06424d",
-     "rank": null
-    },
-    "home": {
-     "name": "Arizona Cardinals",
-     "short": "Cardinals",
-     "id": "22",
-     "abbrev": "ARI",
-     "score": "36",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-     "record": "3-9",
-     "winner": false,
-     "color": "#a40227",
-     "rank": null
-    }
-   },
-   {
     "id": "401873105",
     "start": "2026-12-06T21:25Z",
     "state": "in",
-    "status": "Q4 11:18",
+    "status": "Q4 4:38",
     "period": 4,
-    "clock": "11:18",
+    "clock": "4:38",
     "completed": false,
     "away": {
      "name": "Buffalo Bills",
@@ -13741,7 +13984,7 @@
      "short": "Patriots",
      "id": "17",
      "abbrev": "NE",
-     "score": "23",
+     "score": "26",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
      "record": "6-5",
      "winner": false,
@@ -13753,16 +13996,16 @@
     "id": "401873106",
     "start": "2026-12-06T21:25Z",
     "state": "in",
-    "status": "Q4 9:21",
+    "status": "Q4 5:46",
     "period": 4,
-    "clock": "9:21",
+    "clock": "5:46",
     "completed": false,
     "away": {
      "name": "Carolina Panthers",
      "short": "Panthers",
      "id": "29",
      "abbrev": "CAR",
-     "score": "11",
+     "score": "17",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
      "record": "6-5",
      "winner": false,
@@ -13774,7 +14017,7 @@
      "short": "Vikings",
      "id": "16",
      "abbrev": "MIN",
-     "score": "27",
+     "score": "30",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
      "record": "8-3",
      "winner": false,
@@ -14111,10 +14354,76 @@
      "color": "#4495d2",
      "rank": null
     }
+   },
+   {
+    "id": "401873103",
+    "start": "2026-12-06T21:05Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Miami Dolphins",
+     "short": "Dolphins",
+     "id": "15",
+     "abbrev": "MIA",
+     "score": "10",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+     "record": "1-11",
+     "winner": false,
+     "color": "#008e97",
+     "rank": null
+    },
+    "home": {
+     "name": "Denver Broncos",
+     "short": "Broncos",
+     "id": "7",
+     "abbrev": "DEN",
+     "score": "41",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+     "record": "9-3",
+     "winner": true,
+     "color": "#0a2343",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873104",
+    "start": "2026-12-06T21:05Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Philadelphia Eagles",
+     "short": "Eagles",
+     "id": "21",
+     "abbrev": "PHI",
+     "score": "38",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+     "record": "4-8",
+     "winner": false,
+     "color": "#06424d",
+     "rank": null
+    },
+    "home": {
+     "name": "Arizona Cardinals",
+     "short": "Cardinals",
+     "id": "22",
+     "abbrev": "ARI",
+     "score": "39",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+     "record": "4-9",
+     "winner": true,
+     "color": "#a40227",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-07T00:00:13.413Z",
-  "lastAttempt": "2026-12-07T00:00:13.413Z",
+  "asOf": "2026-12-07T00:15:09.830Z",
+  "lastAttempt": "2026-12-07T00:15:09.830Z",
   "lastError": null
  },
  "alerts": {
@@ -14126,13 +14435,13 @@
   },
   "items": [
    {
-    "id": "urn:oid:2.49.0.1.840.0.691c20047d57967da5818658701bd3820001e17e.001.1",
+    "id": "urn:oid:2.49.0.1.840.0.02d192b2ac975289da0c49bb9a1e9ea35569109a.002.1",
     "event": "Severe Thunderstorm Warning",
-    "headline": "Severe Thunderstorm Warning issued December 6 at 6:41PM EST until December 6 at 7:30PM EST by NWS Peachtree City GA",
+    "headline": "Severe Thunderstorm Warning issued December 6 at 7:13PM EST until December 6 at 7:30PM EST by NWS Peachtree City GA",
     "severity": "Severe",
     "status": "Actual",
     "ends": "2026-12-06T19:30:00-05:00",
-    "onset": "2026-12-06T18:41:00-05:00"
+    "onset": "2026-12-06T19:13:00-05:00"
    },
    {
     "id": "urn:oid:2.49.0.1.840.0.5bc6d3a5af0648a15c4d65dfd0e04885655705e4.001.2",
@@ -14144,8 +14453,8 @@
     "onset": "2026-12-06T17:43:00-05:00"
    }
   ],
-  "asOf": "2026-12-07T00:00:13.413Z",
-  "lastAttempt": "2026-12-07T00:00:13.413Z",
+  "asOf": "2026-12-07T00:15:09.830Z",
+  "lastAttempt": "2026-12-07T00:15:09.830Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15090,7 +15399,7 @@
    17
   ],
   "asOf": "2026-12-06T07:00:10.206Z",
-  "lastAttempt": "2026-12-07T00:00:13.413Z",
+  "lastAttempt": "2026-12-07T00:15:09.830Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16105,6 +16414,13 @@
     "sum": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
    },
    {
+    "hd": "In Poland, the Ukraine War Feels Closer Than Ever Before",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
+    "pub": "2026-12-06T23:14:01.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnFWY3MyZi1jaE8ycmZEV3MwekwydXgxTlZqYThKVW1NcWVxWDBUTkVXclFPVTF1ZEFjSzNpXzBFNUxEOXpyaV9xYzh5RmYtejAxUHpJUHZXd18yVmlKUUs5Y0d5ejRxbFUxZXlMLU53T0xfdTdoeWFmNWUyeERnV0dDTTRHaXV5Q2lYT2k0ZWN6UWNUbjdvOWZUUEdYOFZEQVVPZFJUWFp4MHA1N3ZkMkhnaWx6a2h5Zm93djBB?oc=5",
@@ -16299,13 +16615,6 @@
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSENxYTBpbnhqbnpoTWZUVU1UaXo5X3FFaHRsMzNCSnB2dDVYc2N0VWl4MzczRUdGWWpMSk16REJWazlydG5KR2UtbU5pbGhURWtOTWlyR2lScnBqclVuam1fYnZjM0VrV3g3S3hHUnpuNVh0LWhGS2NJalNCVV9Odm1KempoUzJBeGRRdUI5QWwzQjg3Q0dRX1NsZXR0bGRqWnVCXzJRTklSYVRXb0t3bTZR?oc=5",
     "pub": "2026-12-06T18:08:46.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Israel says it killed senior Hamas leader in Gaza strike",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
-    "pub": "2026-12-06T17:59:24.000Z",
-    "sum": "Nafez Sbaih is the fifth head of Hamas’s military wing to be killed since the war began, according to Israeli leaders."
    }
   ],
   "feeds": [
@@ -16324,8 +16633,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-06T23:45:09.593Z",
-  "lastAttempt": "2026-12-06T23:45:09.593Z",
+  "asOf": "2026-12-07T00:15:09.830Z",
+  "lastAttempt": "2026-12-07T00:15:09.830Z",
   "lastError": null
  }
 }
