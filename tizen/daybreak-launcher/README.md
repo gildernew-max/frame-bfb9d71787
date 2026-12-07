@@ -14,6 +14,8 @@ Home Assistant uses that request. The app id is `packageId.name` from `config.xm
 
 Until the board loads, `index.html` stays on screen: dark background, the text "Opening Daybreak", and the board URL. A blocked or failed navigation stays on that page instead of a black screen.
 
+The hosted board cannot call Tizen APIs, so remote keys have to be registered in this packaged page before the navigation. `index.html` registers Play, Pause, Play/Pause, Channel Up, Channel Down, Fast Forward, Rewind, and the red key. `config.xml` declares `http://tizen.org/privilege/tv.inputdevice`. Arrow keys, OK, and Back are delivered without registration.
+
 `tizen:allow-navigation` lists `gildernew-max.github.io` and `192.168.68.84`. The second host is Home Assistant, which serves the family scoreboards the board's tiles open. Subresources (tiles, fonts, scripts) are covered by `access origin="*"`.
 
 ## What Dave does by hand
