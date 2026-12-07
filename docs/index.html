@@ -57,8 +57,6 @@
     font:300 342px/.91 Inter,"SF Pro Display",system-ui,sans-serif;margin:26px 0 0 -10px;
     font-feature-settings:"tnum" 1,"lnum" 1}
   .time .colon{color:var(--gold);opacity:.75;padding:0 .005em}
-  .time .ampm{align-self:flex-start;font:400 70px/1 Inter,sans-serif;letter-spacing:.06em;
-    color:var(--muted);margin:53px 0 0 27px}
   .date{font:400 70px/1.1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.026em;margin-top:20px;white-space:nowrap}
   .date em{font-style:normal;color:var(--gold);margin-right:19px}
   .market-status{display:inline-flex;align-items:center;gap:16px;align-self:flex-start;margin-top:25px;
@@ -495,7 +493,6 @@
   /* Inter restore: relax tight serif tracking */
   .clock,.now .temp,.spot-price,.quote-card .quote-value,.secondary-temp,.nfl-record{letter-spacing:-.02em!important}
   .time{font-weight:200!important;letter-spacing:-.02em!important}
-  .time .ampm{font-weight:300!important;letter-spacing:.04em!important}
   .date em{font-family:"Cormorant Garamond",Georgia,serif!important;font-style:italic;font-weight:400!important}
   .panel-title,.date,.spot-name,.business-feature .hd,.nfl-name,.secondary-title{letter-spacing:-.01em!important;font-weight:300!important}
 
@@ -807,7 +804,7 @@
       <div class="clock-top"><span class="kicker" id="greeting">Good morning</span><span class="folio">Daybreak <span style="color:var(--gold);margin:0 10px">/</span> 01</span></div>
       <div class="clock-body">
         <div class="clock-main">
-          <div class="time" id="time">9<span class="colon">:</span>16<span class="ampm">AM</span></div>
+          <div class="time" id="time">9<span class="colon">:</span>16</div>
           <div class="date" id="date"><em>Sunday,</em> November 15, 2026</div>
           <div class="market-status"><span class="dot"></span><span id="ms-text">Markets closed · opens Mon 9:30</span><span class="note" id="ms-note">sample</span></div>
         </div>
@@ -1383,7 +1380,7 @@ const TZ='America/New_York'; // Canonical Eastern Time IANA zone for Atlanta, GA
 function nyParts(now){
   const parts=new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit',hour12:true}).formatToParts(now);
   const g=t=>parts.find(p=>p.type===t)?.value||'';
-  return {hour:g('hour'),minute:g('minute'),ampm:g('dayPeriod')};
+  return {hour:g('hour'),minute:g('minute')};
 }
 function updateSun(now){
   // Sunrise/sunset: sample inputs until live weather loads (SUN is updated by applyLive).
@@ -1400,7 +1397,7 @@ function updateSun(now){
 }
 function tick(){
   const now=new Date(),p=nyParts(now);
-  $('time').innerHTML=`${p.hour}<span class="colon">:</span>${p.minute}<span class="ampm">${p.ampm}</span>`;
+  $('time').innerHTML=`${p.hour}<span class="colon">:</span>${p.minute}`;
   const wd=new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'long'}).format(now);
   const md=new Intl.DateTimeFormat('en-US',{timeZone:TZ,month:'long',day:'numeric',year:'numeric'}).format(now);
   $('date').innerHTML=`<em>${wd},</em> ${md}`;
