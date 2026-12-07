@@ -2721,18 +2721,21 @@ async function loadApRanks(){
 const SB_CACHE_KEY='frame-sb-cache-v1';
 function sbLeagueKey(league){return league==='cfb'?'cfb':'nfl';}
 function sbDataKey(league){return league==='cfb'?'cfbScoreboard':'nflScoreboard';}
+function scoreboardUsable(board){
+  return !!(board&&Array.isArray(board.games)&&(board.games.length||board.week!=null));
+}
 function readSbCache(league){
   try{
     var raw=localStorage.getItem(SB_CACHE_KEY);
     if(!raw)return null;
     var all=JSON.parse(raw);
     var hit=all&&all[sbLeagueKey(league)];
-    if(hit&&hit.board&&hit.board.games&&hit.board.games.length)return hit;
+    if(hit&&scoreboardUsable(hit.board))return hit;
     return null;
   }catch(e){return null;}
 }
 function writeSbCache(league,board,asOf){
-  if(!board||!board.games||!board.games.length)return;
+  if(!scoreboardUsable(board))return;
   try{
     var all={};
     try{all=JSON.parse(localStorage.getItem(SB_CACHE_KEY)||'{}')||{};}catch(e2){all={};}
@@ -2743,7 +2746,7 @@ function writeSbCache(league,board,asOf){
 function pickFresherBoard(a,b){
   var at=a?Date.parse(a.asOf||(a.board&&a.board.asOf)||'')||0:0;
   var bt=b?Date.parse(b.asOf||(b.board&&b.board.asOf)||'')||0:0;
-  if(bt>at)return b;
+  if(b&&bt>=at)return b;
   return a||b||null;
 }
 async function loadScoreboard(league){
@@ -2756,16 +2759,16 @@ async function loadScoreboard(league){
     var r2=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
     if(r2.ok){
       var d=await r2.json();
-      if(d&&d[fbKey]&&d[fbKey].games&&d[fbKey].games.length){
+      if(d&&scoreboardUsable(d[fbKey])){
         fb=d[fbKey];
         if(!LIVE_DATA)LIVE_DATA={};
         LIVE_DATA[fbKey]=fb;
       }
     }
   }catch(e2){}
-  var fromData=fb&&fb.games&&fb.games.length?{board:fb,asOf:fb.asOf}:null;
+  var fromData=scoreboardUsable(fb)?{board:fb,asOf:fb.asOf}:null;
   var chosen=pickFresherBoard(cached,fromData);
-  if(chosen&&chosen.board&&chosen.board.games&&chosen.board.games.length){
+  if(chosen&&scoreboardUsable(chosen.board)){
     writeSbCache(league,chosen.board,chosen.asOf||chosen.board.asOf);
     if(!cfb&&typeof syncNflPanelFromScoreboard==='function')syncNflPanelFromScoreboard(chosen.board);
     return {source:'data.json',data:chosen.board,asOf:chosen.asOf||chosen.board.asOf,fallback:false};
@@ -2787,7 +2790,7 @@ function renderNflScoreboard(board,meta){
   const cfb=scoreboardLeague==='cfb';
   const week=board&&board.week!=null?('Week '+board.week):'This week';
   const src='ESPN';
-  const fallback=meta&&(meta.fallback||(meta.source&&meta.source!=='espn'));
+  const fallback=!!(meta&&meta.fallback);
   const as=fallback&&meta&&meta.asOf?(' · As of '+fmtTime(meta.asOf)):'';
   const byes=board&&board.byes?board.byes:[];
   const bye=!cfb&&byes.length?(' · Bye '+byes.join(', ')):'';
@@ -2806,7 +2809,7 @@ function renderNflScoreboard(board,meta){
 function lastGoodScoreboard(league){
   var cached=readSbCache(league);
   var fb=LIVE_DATA&&LIVE_DATA[sbDataKey(league)];
-  var fromData=fb&&fb.games&&fb.games.length?{board:fb,asOf:fb.asOf}:null;
+  var fromData=scoreboardUsable(fb)?{board:fb,asOf:fb.asOf}:null;
   return pickFresherBoard(cached,fromData);
 }
 async function refreshNflOverlay(){
@@ -2817,7 +2820,7 @@ async function refreshNflOverlay(){
   }catch(e){
     console.warn('scoreboard',e);
     var last=lastGoodScoreboard(scoreboardLeague);
-    if(last&&last.board&&last.board.games&&last.board.games.length){
+    if(last&&scoreboardUsable(last.board)){
       renderNflScoreboard(last.board,{source:'cache',asOf:last.asOf||last.board.asOf,fallback:true});
       return;
     }
