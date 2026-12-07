@@ -6,6 +6,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <meta name="theme-color" content="#101114">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>Frame · Daybreak</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +56,7 @@
   .clock-top .folio{font-size:30px}
   .time{display:flex;align-items:baseline;white-space:nowrap;letter-spacing:-.065em;
     font:300 342px/.91 Inter,"SF Pro Display",system-ui,sans-serif;margin:26px 0 0 -10px;
+    font-size:min(342px, calc(100cqi / 2.9));
     font-feature-settings:"tnum" 1,"lnum" 1}
   .time .colon{color:var(--gold);opacity:.75;padding:0 .005em}
   .date{font:400 70px/1.1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.026em;margin-top:20px;white-space:nowrap}
@@ -66,15 +68,15 @@
   .market-status .dot{height:12px;width:12px;background:var(--gold);border-radius:50%;opacity:.9}
   .market-status .note{color:var(--hint);font-size:30px;letter-spacing:.12em;text-transform:uppercase;margin-left:12px}
   .clock-accent{position:absolute;right:64px;bottom:46px;width:114px;height:1px;background:var(--gold);opacity:.4;pointer-events:none}
-  .clock-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,36%);gap:12px 64px;align-items:stretch}
-  .clock-main{display:flex;flex-direction:column;min-width:0}
-  #treasury{display:flex;flex-direction:column;min-width:0;min-height:0;justify-content:flex-end;padding:16px 0 18px}
+  .clock-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,30%);gap:12px 40px;align-items:stretch}
+  .clock-main{display:flex;flex-direction:column;min-width:0;container-type:inline-size;overflow:hidden}
+  #treasury{display:flex;flex-direction:column;min-width:0;min-height:0;justify-content:flex-end;padding:16px 0 18px;overflow:hidden}
   #treasury[hidden]{display:none}
   .ty-kicker{font-size:30px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-  .ty-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-top:2px}
-  .ty-value{font:200 96px/.9 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.03em;
+  .ty-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;column-gap:16px;row-gap:2px;margin-top:2px}
+  .ty-value{flex:0 1 auto;font:200 96px/.9 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.03em;
     font-feature-settings:"tnum" 1,"lnum" 1;white-space:nowrap;color:#EDE6D8}
-  .ty-meta{text-align:right;min-width:0}
+  .ty-meta{flex:1 1 9em;text-align:right;min-width:min(100%,9em)}
   .ty-date{font-size:30px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-weight:500}
   .ty-chg{font-size:30px;color:var(--hint);letter-spacing:.06em;margin-top:7px;white-space:nowrap}
   .ty-chg .up{color:var(--up)}.ty-chg .down{color:var(--down)}
@@ -1475,10 +1477,13 @@ function applyWeather(w){
       $('sunrise-time').textContent=ampm(a.today.sunrise);$('sunset-time').textContent=ampm(a.today.sunset);
       $('sunrise-label').textContent='Sunrise';$('sunset-label').textContent='Sunset';
       document.querySelector('.sun-journey').setAttribute('aria-label',`Atlanta daylight path from sunrise at ${ampm(a.today.sunrise)} to sunset at ${ampm(a.today.sunset)}`);}
-    document.querySelector('.weather-panel').setAttribute('aria-label','Atlanta, Georgia weather, with Saint Paul, Minnesota secondary weather');
-    document.querySelector('.atlanta-cards').setAttribute('aria-label','Atlanta current conditions and three-day forecast');
-    document.querySelector('.atlanta-now').setAttribute('aria-label',`Atlanta: ${a.now.temp} degrees, ${a.now.cond}`);
   }
+  document.querySelector('.weather-panel').setAttribute('aria-label','Atlanta, Georgia weather, with Saint Paul, Minnesota secondary weather');
+  document.querySelector('.atlanta-cards').setAttribute('aria-label','Atlanta current conditions and three-day forecast');
+  document.querySelector('.atlanta-now').setAttribute('aria-label',`Atlanta: ${a.now.temp} degrees, ${a.now.cond}`);
+  document.querySelector('.secondary-weather').setAttribute('aria-label','Saint Paul, Minnesota current weather and three-day forecast');
+  $('forecast').setAttribute('aria-label','Atlanta three-day forecast');
+  $('saint-forecast').setAttribute('aria-label','Saint Paul three-day forecast');
   $('wx-deck').textContent=`Main location · ${w.credit||'Weather: Open-Meteo'}${ao.stale?' · stale':''}`;
   const nowStamp=(w.asOf?fmtTime(w.asOf):'')+(ao.stale?' · stale':'');
   $('wx-now-note').textContent=nowStamp; $('sp-note').textContent=nowStamp;
@@ -1545,20 +1550,8 @@ function parseEspnNextEvent(raw,code){
     state:st||'pre'
   };
 }
-async function lookupNflNextGame(teamId,code){
-  if(!teamId||!code)return null;
-  var urls=[
-    'https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/'+teamId+'?t='+Date.now(),
-    'https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/'+teamId+'/schedule?t='+Date.now()
-  ];
-  for(var i=0;i<urls.length;i++){
-    try{
-      var r=await fetch(urls[i],{cache:'no-store'});
-      if(!r.ok)continue;
-      var nxt=parseEspnNextEvent(await r.json(),code);
-      if(nxt)return nxt;
-    }catch(e){console.warn('next game',code,e);}
-  }
+async function lookupNflNextGame(){
+  // ESPN blocks browser CORS. Next games are already on each team in data.json.
   return null;
 }
 var nflPanelSyncing=false;
@@ -1608,9 +1601,9 @@ function paintNflPanel(f){
   if(!f||!f.teams||!f.teams.length)return;
   const ao=asOf(f,30);
   const rows=f.teams.map(t=>({team:t.team,code:t.code,color:t.color,gold:t.gold,record:t.record,rank:t.rank||'—',streak:t.streak,next:nextGame(t.next)}));
-  if(changed('nfl',rows)){DATA.nfl=rows;renderNFL(rows);
-    document.querySelector('.nfl-panel').setAttribute('aria-label','NFL standings for Pittsburgh Steelers, Minnesota Vikings, and Green Bay Packers');
-    $('nfl').setAttribute('aria-label','NFL team records, division ranks, streaks and next games');}
+  if(changed('nfl',rows)){DATA.nfl=rows;renderNFL(rows);}
+  document.querySelector('.nfl-panel').setAttribute('aria-label','NFL standings for Pittsburgh Steelers, Minnesota Vikings, and Green Bay Packers');
+  $('nfl').setAttribute('aria-label','NFL team records, division ranks, streaks and next games');
   $('nfl-deck').textContent=`Three teams · ESPN${ao.stale?' · stale':''}`;
   $('nfl-foot').textContent=`Standings via ESPN · ${ao.text}`;
 }
@@ -1636,7 +1629,9 @@ function applyStocks(st){
     if(st&&st.status==='key-pending'){$('ms-note').textContent='quotes pending';$('mk-deck').textContent='Finnhub key pending · example data';}
     return;
   }
-  const maxH=open?0.75:96, ao=asOf(st,maxH);
+  const maxH=open?0.75:96;
+  const quoteError=st&&st.lastError&&!/No Finnhub key configured/i.test(st.lastError)?st.lastError:null;
+  const ao=asOf(Object.assign({},st,{lastError:quoteError}),maxH);
   const lastT=Math.max(...Object.values(qs).filter(q=>q.t).map(q=>q.t))*1000;
   const closeLabel=`${new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'long'}).format(new Date(lastT))} close`;
   const hint=open?`as of ${fmtTime(st.asOf)}`:'Last close';
@@ -2726,18 +2721,21 @@ async function loadApRanks(){
 const SB_CACHE_KEY='frame-sb-cache-v1';
 function sbLeagueKey(league){return league==='cfb'?'cfb':'nfl';}
 function sbDataKey(league){return league==='cfb'?'cfbScoreboard':'nflScoreboard';}
+function scoreboardUsable(board){
+  return !!(board&&Array.isArray(board.games)&&(board.games.length||board.week!=null));
+}
 function readSbCache(league){
   try{
     var raw=localStorage.getItem(SB_CACHE_KEY);
     if(!raw)return null;
     var all=JSON.parse(raw);
     var hit=all&&all[sbLeagueKey(league)];
-    if(hit&&hit.board&&hit.board.games&&hit.board.games.length)return hit;
+    if(hit&&scoreboardUsable(hit.board))return hit;
     return null;
   }catch(e){return null;}
 }
 function writeSbCache(league,board,asOf){
-  if(!board||!board.games||!board.games.length)return;
+  if(!scoreboardUsable(board))return;
   try{
     var all={};
     try{all=JSON.parse(localStorage.getItem(SB_CACHE_KEY)||'{}')||{};}catch(e2){all={};}
@@ -2748,56 +2746,34 @@ function writeSbCache(league,board,asOf){
 function pickFresherBoard(a,b){
   var at=a?Date.parse(a.asOf||(a.board&&a.board.asOf)||'')||0:0;
   var bt=b?Date.parse(b.asOf||(b.board&&b.board.asOf)||'')||0:0;
-  if(bt>at)return b;
+  if(b&&bt>=at)return b;
   return a||b||null;
 }
 async function loadScoreboard(league){
   var cfb=league==='cfb';
-  var url=cfb?ESPN_CFB_SB+'?groups=80&limit=300&t='+Date.now():ESPN_NFL_SB+'?t='+Date.now();
   var fbKey=sbDataKey(league);
-  var liveErr=null;
-  try{
-    var r=await fetch(url,{cache:'no-store'});
-    if(!r.ok)throw new Error(r.status);
-    var parsed=parseEspnScoreboard(await r.json());
-    if(cfb){
-      var ap=null;
-      try{ap=await loadApRanks();}catch(e){console.warn('AP ranks',e);}
-      parsed.games=selectCfbByAp(parsed.games,ap);
-      parsed.poll=ap&&ap.length?'AP':(parsed.games.length?'ranked':'');
-    }
-    if(!(parsed.games&&parsed.games.length)&&parsed.week==null)throw new Error('empty scoreboard');
-    if(parsed.games&&parsed.games.length){
-      if(!LIVE_DATA)LIVE_DATA={};
-      LIVE_DATA[fbKey]=parsed;
-      writeSbCache(league,parsed,parsed.asOf||new Date().toISOString());
-    }
-    var liveRes={source:'espn',data:parsed,asOf:new Date().toISOString(),fallback:false};
-    if(!cfb&&typeof syncNflPanelFromScoreboard==='function')syncNflPanelFromScoreboard(parsed);
-    return liveRes;
-  }catch(e){liveErr=e;}
-
+  // ESPN's scoreboard rejects browser CORS. The fetcher already stores the board in data.json.
   var cached=readSbCache(league);
   var fb=LIVE_DATA&&LIVE_DATA[fbKey];
   try{
     var r2=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
     if(r2.ok){
       var d=await r2.json();
-      if(d&&d[fbKey]&&d[fbKey].games&&d[fbKey].games.length){
+      if(d&&scoreboardUsable(d[fbKey])){
         fb=d[fbKey];
         if(!LIVE_DATA)LIVE_DATA={};
         LIVE_DATA[fbKey]=fb;
       }
     }
   }catch(e2){}
-  var fromData=fb&&fb.games&&fb.games.length?{board:fb,asOf:fb.asOf}:null;
+  var fromData=scoreboardUsable(fb)?{board:fb,asOf:fb.asOf}:null;
   var chosen=pickFresherBoard(cached,fromData);
-  if(chosen&&chosen.board&&chosen.board.games&&chosen.board.games.length){
+  if(chosen&&scoreboardUsable(chosen.board)){
     writeSbCache(league,chosen.board,chosen.asOf||chosen.board.asOf);
     if(!cfb&&typeof syncNflPanelFromScoreboard==='function')syncNflPanelFromScoreboard(chosen.board);
-    return {source:'cache',data:chosen.board,asOf:chosen.asOf||chosen.board.asOf,fallback:true,error:liveErr};
+    return {source:'data.json',data:chosen.board,asOf:chosen.asOf||chosen.board.asOf,fallback:false};
   }
-  throw liveErr||new Error('no scoreboard');
+  throw new Error('no scoreboard');
 }
 function setLeagueToggle(){
   const nfl=$('league-nfl'),cfb=$('league-cfb');
@@ -2814,7 +2790,7 @@ function renderNflScoreboard(board,meta){
   const cfb=scoreboardLeague==='cfb';
   const week=board&&board.week!=null?('Week '+board.week):'This week';
   const src='ESPN';
-  const fallback=meta&&(meta.fallback||(meta.source&&meta.source!=='espn'));
+  const fallback=!!(meta&&meta.fallback);
   const as=fallback&&meta&&meta.asOf?(' · As of '+fmtTime(meta.asOf)):'';
   const byes=board&&board.byes?board.byes:[];
   const bye=!cfb&&byes.length?(' · Bye '+byes.join(', ')):'';
@@ -2833,7 +2809,7 @@ function renderNflScoreboard(board,meta){
 function lastGoodScoreboard(league){
   var cached=readSbCache(league);
   var fb=LIVE_DATA&&LIVE_DATA[sbDataKey(league)];
-  var fromData=fb&&fb.games&&fb.games.length?{board:fb,asOf:fb.asOf}:null;
+  var fromData=scoreboardUsable(fb)?{board:fb,asOf:fb.asOf}:null;
   return pickFresherBoard(cached,fromData);
 }
 async function refreshNflOverlay(){
@@ -2844,7 +2820,7 @@ async function refreshNflOverlay(){
   }catch(e){
     console.warn('scoreboard',e);
     var last=lastGoodScoreboard(scoreboardLeague);
-    if(last&&last.board&&last.board.games&&last.board.games.length){
+    if(last&&scoreboardUsable(last.board)){
       renderNflScoreboard(last.board,{source:'cache',asOf:last.asOf||last.board.asOf,fallback:true});
       return;
     }
@@ -5031,8 +5007,11 @@ function nflWatchWindow(){
 async function pollLiveNflScores(){
   let games=null;
   try{
-    const r=await fetch(ESPN_NFL_SB+'?t='+Date.now(),{cache:'no-store'});
-    if(r.ok)games=parseEspnScoreboard(await r.json()).games;
+    const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
+    if(r.ok){
+      const d=await r.json();
+      if(d.nflScoreboard&&d.nflScoreboard.games)games=d.nflScoreboard.games;
+    }
   }catch(e){console.warn('nfl watch',e);}
   if(!games&&LIVE_DATA&&LIVE_DATA.nflScoreboard&&LIVE_DATA.nflScoreboard.games)games=LIVE_DATA.nflScoreboard.games;
   if(games&&games.length){
