@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T02:15:18.628Z",
+ "generatedAt": "2026-12-07T02:30:12.415Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -690,18 +690,18 @@
    "Ars Technica",
    "CNBC",
    "The Information",
-   "Wired",
-   "Google News",
-   "Reuters",
-   "Bloomberg",
-   "Axios"
+   "Wired"
   ],
   "feedErrors": [
-   "VentureBeat: HTTP 429 from venturebeat.com"
+   "VentureBeat: HTTP 429 from venturebeat.com",
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "Bloomberg (Google News): HTTP 503 from news.google.com",
+   "Axios (Google News): HTTP 503 from news.google.com"
   ],
-  "asOf": "2026-12-07T01:30:13.617Z",
-  "lastAttempt": "2026-12-07T01:30:13.617Z",
-  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
+  "asOf": "2026-12-07T02:30:12.415Z",
+  "lastAttempt": "2026-12-07T02:30:12.415Z",
+  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired",
   "lastError": null
  },
  "stocks": {
@@ -7521,13 +7521,13 @@
   "closeFetchedFor": "2026-12-04"
  },
  "lastRun": {
-  "at": "2026-12-07T02:15:18.628Z",
+  "at": "2026-12-07T02:30:12.415Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "cfbScoreboard",
-   "worldNews",
+   "news",
+   "stockNews",
+   "world",
    "futures",
    "usTempGrid"
   ]
@@ -13887,15 +13887,15 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-07T02:15:18.628Z",
-  "lastAttempt": "2026-12-07T02:15:18.628Z",
+  "asOf": "2026-12-07T02:30:12.415Z",
+  "lastAttempt": "2026-12-07T02:30:12.415Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
     "last": 7298,
-    "lastTime": 1796609118,
+    "lastTime": 1796610122,
     "settle": 7303,
     "settleDate": "2026-12-04",
     "indexClose": 7297.07,
@@ -13908,41 +13908,41 @@
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26921.5,
-    "lastTime": 1796609118,
+    "last": 26928,
+    "lastTime": 1796610123,
     "settle": 26924.5,
     "settleDate": "2026-12-04",
     "indexClose": 24186.78,
-    "change": -3,
-    "changePct": -0.01114226819439544,
-    "expectedOpen": 24184.08504410481,
+    "change": 3.5,
+    "changePct": 0.012999312893461346,
+    "expectedOpen": 24189.924115211055,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50676,
-    "lastTime": 1796609115,
+    "last": 50675,
+    "lastTime": 1796610095,
     "settle": 50800,
     "settleDate": "2026-12-04",
     "indexClose": 50760.79,
-    "change": -124,
-    "changePct": -0.2440944881889764,
-    "expectedOpen": 50636.88570944882,
+    "change": -125,
+    "changePct": -0.24606299212598426,
+    "expectedOpen": 50635.88648129921,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2766.4,
-    "lastTime": 1796609107,
+    "last": 2766.7,
+    "lastTime": 1796610069,
     "settle": 2773,
     "settleDate": "2026-12-04",
     "indexClose": null,
-    "change": -6.599999999999909,
-    "changePct": -0.23800937612693507,
+    "change": -6.300000000000182,
+    "changePct": -0.22719076812117497,
     "expectedOpen": null,
     "valid": true
    }
@@ -13964,9 +13964,9 @@
     "id": "401873107",
     "start": "2026-12-07T01:20Z",
     "state": "in",
-    "status": "Q2 8:43",
+    "status": "Q2 2:00",
     "period": 2,
-    "clock": "8:43",
+    "clock": "2:00",
     "completed": false,
     "away": {
      "name": "Houston Texans",
@@ -14423,8 +14423,8 @@
     }
    }
   ],
-  "asOf": "2026-12-07T02:15:18.628Z",
-  "lastAttempt": "2026-12-07T02:15:18.628Z",
+  "asOf": "2026-12-07T02:30:12.415Z",
+  "lastAttempt": "2026-12-07T02:30:12.415Z",
   "lastError": null
  },
  "alerts": {
@@ -14445,8 +14445,8 @@
     "onset": "2026-12-06T20:18:00-05:00"
    }
   ],
-  "asOf": "2026-12-07T02:15:18.628Z",
-  "lastAttempt": "2026-12-07T02:15:18.628Z",
+  "asOf": "2026-12-07T02:30:12.415Z",
+  "lastAttempt": "2026-12-07T02:30:12.415Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15391,30 +15391,33 @@
    17
   ],
   "asOf": "2026-12-06T07:00:10.206Z",
-  "lastAttempt": "2026-12-07T02:15:18.628Z",
+  "lastAttempt": "2026-12-07T02:30:12.415Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
    {
     "src": "BBC News",
+    "hd": "Eisenkot says he's ready to form Israeli government",
+    "pub": "2026-12-07T01:32:32.000Z"
+   },
+   {
+    "src": "NPR",
+    "hd": "Israel's Gadi Eisenkot announces formation of government",
+    "pub": "2026-12-06T22:49:07.000Z"
+   },
+   {
+    "src": "BBC News",
     "hd": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
     "pub": "2026-12-07T00:45:21.000Z"
-   },
-   {
-    "src": "Reuters",
-    "hd": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term",
-    "pub": "2026-12-07T00:09:20.000Z"
-   },
-   {
-    "src": "The New York Times",
-    "hd": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-    "pub": "2026-12-06T23:34:57.000Z"
    }
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-07T01:30:13.617Z",
-  "lastAttempt": "2026-12-07T01:30:13.617Z",
+  "feedErrors": [
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters: HTTP 503 from news.google.com"
+  ],
+  "asOf": "2026-12-07T02:30:12.415Z",
+  "lastAttempt": "2026-12-07T02:30:12.415Z",
   "lastError": null
  },
  "movers": {
@@ -15650,23 +15653,51 @@
    "NVDA": {
     "items": [
      {
-      "hd": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+      "hd": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+      "pub": "2026-12-07T02:25:49.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
-      "pub": "2026-12-07T01:18:22.000Z",
-      "sum": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus."
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "pub": "2026-12-07T02:19:23.000Z",
+      "sum": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline."
+     },
+     {
+      "hd": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+      "pub": "2026-12-07T02:01:58.000Z",
+      "sum": "The week's developments shed light on AI’s gaming influence in financial markets and space infrastructure to cybersecurity, creating fresh catalysts for investor attention."
+     },
+     {
+      "hd": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
+      "pub": "2026-12-07T01:53:57.000Z",
+      "sum": "CoreWeave lists Nvidia’s B300 at $18.80 per GPU-hour on demand, nearly double Nebius’s $9.50 rate."
+     },
+     {
+      "hd": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html?.tsrc=rss",
+      "pub": "2026-12-07T01:31:08.000Z",
+      "sum": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law."
      },
      {
       "hd": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3b8f64e9d876f992e053b69baabbf76b3b5eb95008b7cb7f186db3b8a9d619b9",
       "pub": "2026-12-07T00:30:06.000Z",
       "sum": "Investing.com-- U.S. stock index futures rose slightly on Sunday evening after the U.S. justice department flagged no evidence of criminal activity by Nvidia or CEO Jensen Huang in an ongoing probe over illegal chip shipments to China."
      },
      {
       "hd": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/zscaler-zs-unveils-ai-guard-001138553.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3d11a1b2cd34afdf73a611dd3bf400c950759e7120b32932871d3b5801d9df27",
       "pub": "2026-12-07T00:11:38.000Z",
       "sum": "Zscaler (NasdaqGS: ZS) introduced AI Guard, a real-time audio inspection tool for enterprise AI security. The product uses NVIDIA Nemotron 3.5 ASR to transcribe and inspect audio streams directly on Zscaler's platform. AI Guard targets emerging threats that use audio files and voice inputs as a path into corporate AI workflows. The launch of AI Guard with NVIDIA Nemotron 3.5 ASR is only one part of the broader Zscaler story for investors. We have also spotted 1 warning sign worth knowing..."
      },
@@ -15704,27 +15735,6 @@
       "url": "https://finnhub.io/api/news?id=541982b6dd6f8674190832c2ee452b07a4cba229ae115ce1b1bd9a0458e29f22",
       "pub": "2026-12-06T23:13:15.000Z",
       "sum": "Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal revenue targets, triggering a sector-wide semiconductor sell-off. The sell-off followed concern that OpenAI's slower than expected sales could signal more cautious AI infrastructure spending by major customers. Traders also reacted to renewed regulatory scrutiny of the AI supply chain, including Nvidia and key chip suppliers such as Broadcom. The OpenAI revenue miss and associated semiconductor slump sit..."
-     },
-     {
-      "hd": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=8f0c75386a4f425f33b2e251f40493e5a3022ef3263cc4f7cdf0bd9f6fc5a5dd",
-      "pub": "2026-12-06T23:00:00.000Z",
-      "sum": "Jim Cramer says Huang needs a Trump pardon after Senate testimony, and he is steering investors toward AMD over Nvidia."
-     },
-     {
-      "hd": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f94dde3265f19adbaede6a822147982f1473c8f56eacb1c9425d14ab7a71a9dd",
-      "pub": "2026-12-06T22:20:02.000Z",
-      "sum": "Aschenbrenner sees Anthropic and SK Hynix as big winners."
-     },
-     {
-      "hd": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=121dcbdbb21d347fc4e47d0882e418cba4fb02605e4f9e1b18427b9fa93f366f",
-      "pub": "2026-12-06T22:06:25.000Z",
-      "sum": "Key Takeaways$1,000 put into Nvidia 10 years ago is now worth $62,810, against $3,329 in the S&P 500 index, even after a 42% fall since October. AI data centers drove the gain: revenue grew about 46% a year to $215."
      },
      {
       "hd": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
@@ -15816,25 +15826,27 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
       "pub": "2026-12-06T00:19:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
-      "pub": "2026-12-05T19:16:29.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 118,
-     "Yahoo": 10,
-     "Google News": 83,
+     "Yahoo": 11,
      "Nasdaq": 13,
-     "Seeking Alpha": 22
-    }
+     "Seeking Alpha": 23
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=e35719264b7376080731ec6e20779ff8617bb73366c6ef1efa79a2768563f95c",
+      "pub": "2026-12-06T23:52:53.000Z",
+      "sum": "Alef Aeronautics CEO Jim Dukhovny says his startup is a '90% safety company' and warns Tesla still faces years of testing after its hovering Roadster showcase."
+     },
      {
       "hd": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
       "src": "Yahoo Finance",
@@ -15883,13 +15895,6 @@
       "url": "https://finnhub.io/api/news?id=8126683485d8836185fa48feec7077d73cb20a5b28fa039fa32d2bba3c0433c9",
       "pub": "2026-12-06T11:09:09.000Z",
       "sum": "Tesla (NasdaqGS:TSLA) CEO Elon Musk outlined new goals for Full Self-Driving \"Superintelligence\", Cybercab and Optimus at the latest shareholder meeting. Musk said Tesla plans to scale down the Cybertruck platform to create a purpose built Cybercab aimed at robotaxi style services. Management confirmed fresh timelines for the Optimus humanoid robot project, positioning it as a future pillar of Tesla's robotics efforts. Tesla gained partial regulatory approval in China for advanced driver..."
-     },
-     {
-      "hd": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=32c66e7aca88463203b5e128a6fc9f722a73728ea971f90484c214bb78d85919",
-      "pub": "2026-12-06T07:50:02.000Z",
-      "sum": "Any merger won't be cleared quickly, and investors need to consider how current end-demand conditions could change over time."
      },
      {
       "hd": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
@@ -16014,13 +16019,29 @@
     "fetched": {
      "Finnhub": 180,
      "Yahoo": 14,
-     "Google News": 32,
      "Nasdaq": 11,
      "Seeking Alpha": 18
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+      "pub": "2026-12-07T02:01:58.000Z",
+      "sum": "The week's developments shed light on AI’s gaming influence in financial markets and space infrastructure to cybersecurity, creating fresh catalysts for investor attention."
+     },
+     {
+      "hd": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=48b84d7614abfcbc03af75548198c98743d003b4f968f26ad67d3afd89e0268c",
+      "pub": "2026-12-07T01:53:57.000Z",
+      "sum": "CoreWeave lists Nvidia’s B300 at $18.80 per GPU-hour on demand, nearly double Nebius’s $9.50 rate."
+     },
      {
       "hd": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
       "src": "Yahoo Finance",
@@ -16062,20 +16083,6 @@
       "url": "https://finnhub.io/api/news?id=fec12359e2c7de7a0a2df0ddcbbdc52dee41564c70069d26f385856fe555bf24",
       "pub": "2026-12-06T19:06:34.000Z",
       "sum": "Elon Musk says Google wants to rent more computing power from SpaceX. Nothing is signed, and the share price already relies on a lot of growth."
-     },
-     {
-      "hd": "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4fe2695e85acbc4508e4b4e4ec9401e85fcc84657f38f2d1835724b7fcbc86c5",
-      "pub": "2026-12-06T18:35:02.000Z",
-      "sum": "Most of SpaceX's record spending went into AI data centers, not rockets. Here's how to tell whether that bet is paying off."
-     },
-     {
-      "hd": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7255d94c9d5a8e8b6496ff6931b8d8a418a3eb130ec27c07260f6f918fcdf88f",
-      "pub": "2026-12-06T18:07:00.000Z",
-      "sum": "SpaceX is offering discounted Starlink hardware and a free month of unlimited roaming to Tesla owners. The offer expires on Dec. 31."
      },
      {
       "hd": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet",
@@ -16200,10 +16207,12 @@
     "fetched": {
      "Finnhub": 163,
      "Yahoo": 16,
-     "Google News": 31,
      "Nasdaq": 0,
      "Seeking Alpha": 17
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "ANT": {
     "items": [
@@ -16385,15 +16394,17 @@
     ],
     "fetched": {
      "Finnhub": 118,
-     "Yahoo": 15,
-     "Google News": 31,
+     "Yahoo": 0,
      "Nasdaq": 11,
      "Seeking Alpha": 20
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    }
   },
-  "asOf": "2026-12-07T01:30:13.617Z",
-  "lastAttempt": "2026-12-07T01:30:13.617Z",
+  "asOf": "2026-12-07T02:30:12.415Z",
+  "lastAttempt": "2026-12-07T02:30:12.415Z",
   "lastError": null
  },
  "worldNews": {
