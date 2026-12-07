@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T00:30:12.449Z",
+ "generatedAt": "2026-12-07T00:45:11.940Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7521,13 +7521,11 @@
   "closeFetchedFor": "2026-12-04"
  },
  "lastRun": {
-  "at": "2026-12-07T00:30:12.449Z",
+  "at": "2026-12-07T00:45:11.940Z",
   "ran": [
    "alerts",
    "nflScoreboard",
-   "news",
-   "stockNews",
-   "world",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13887,62 +13885,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-07T00:30:12.449Z",
-  "lastAttempt": "2026-12-07T00:30:12.449Z",
+  "asOf": "2026-12-07T00:45:11.940Z",
+  "lastAttempt": "2026-12-07T00:45:11.940Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7316.5,
-    "lastTime": 1796602814,
+    "last": 7306.5,
+    "lastTime": 1796603720,
     "settle": 7303,
     "settleDate": "2026-12-04",
     "indexClose": 7297.07,
-    "change": 13.5,
-    "changePct": 0.18485553881966316,
-    "expectedOpen": 7310.559038066547,
+    "change": 3.5,
+    "changePct": 0.047925510064357114,
+    "expectedOpen": 7300.567158017253,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27019.25,
-    "lastTime": 1796602815,
+    "last": 26948.25,
+    "lastTime": 1796603716,
     "settle": 26924.5,
     "settleDate": "2026-12-04",
     "indexClose": 24186.78,
-    "change": 94.75,
-    "changePct": 0.3519099704729893,
-    "expectedOpen": 24271.895690356363,
+    "change": 23.75,
+    "changePct": 0.08820962320563056,
+    "expectedOpen": 24208.115067503575,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50821,
-    "lastTime": 1796602814,
+    "last": 50770,
+    "lastTime": 1796603711,
     "settle": 50800,
     "settleDate": "2026-12-04",
     "indexClose": 50760.79,
-    "change": 21,
-    "changePct": 0.04133858267716535,
-    "expectedOpen": 50781.773791141735,
+    "change": -30,
+    "changePct": -0.05905511811023622,
+    "expectedOpen": 50730.81315551181,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2776.4,
-    "lastTime": 1796602810,
+    "last": 2773.4,
+    "lastTime": 1796603711,
     "settle": 2773,
     "settleDate": "2026-12-04",
     "indexClose": null,
-    "change": 3.400000000000091,
-    "changePct": 0.12261089073206242,
+    "change": 0.40000000000009095,
+    "changePct": 0.01442481067436318,
     "expectedOpen": null,
     "valid": true
    }
@@ -13960,72 +13958,6 @@
    "BAL"
   ],
   "games": [
-   {
-    "id": "401873105",
-    "start": "2026-12-06T21:25Z",
-    "state": "in",
-    "status": "Q4 0:33",
-    "period": 4,
-    "clock": "0:33",
-    "completed": false,
-    "away": {
-     "name": "Buffalo Bills",
-     "short": "Bills",
-     "id": "2",
-     "abbrev": "BUF",
-     "score": "24",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-     "record": "10-1",
-     "winner": false,
-     "color": "#00338d",
-     "rank": null
-    },
-    "home": {
-     "name": "New England Patriots",
-     "short": "Patriots",
-     "id": "17",
-     "abbrev": "NE",
-     "score": "26",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-     "record": "6-5",
-     "winner": false,
-     "color": "#002a5c",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873106",
-    "start": "2026-12-06T21:25Z",
-    "state": "in",
-    "status": "Q4 2:00",
-    "period": 4,
-    "clock": "2:00",
-    "completed": false,
-    "away": {
-     "name": "Carolina Panthers",
-     "short": "Panthers",
-     "id": "29",
-     "abbrev": "CAR",
-     "score": "17",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-     "record": "6-5",
-     "winner": false,
-     "color": "#0085ca",
-     "rank": null
-    },
-    "home": {
-     "name": "Minnesota Vikings",
-     "short": "Vikings",
-     "id": "16",
-     "abbrev": "MIN",
-     "score": "30",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-     "record": "8-3",
-     "winner": false,
-     "color": "#4f2683",
-     "rank": null
-    }
-   },
    {
     "id": "401873107",
     "start": "2026-12-07T01:20Z",
@@ -14421,10 +14353,76 @@
      "color": "#a40227",
      "rank": null
     }
+   },
+   {
+    "id": "401873105",
+    "start": "2026-12-06T21:25Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Buffalo Bills",
+     "short": "Bills",
+     "id": "2",
+     "abbrev": "BUF",
+     "score": "24",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+     "record": "10-2",
+     "winner": false,
+     "color": "#00338d",
+     "rank": null
+    },
+    "home": {
+     "name": "New England Patriots",
+     "short": "Patriots",
+     "id": "17",
+     "abbrev": "NE",
+     "score": "26",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+     "record": "7-5",
+     "winner": true,
+     "color": "#002a5c",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873106",
+    "start": "2026-12-06T21:25Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Carolina Panthers",
+     "short": "Panthers",
+     "id": "29",
+     "abbrev": "CAR",
+     "score": "17",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+     "record": "6-6",
+     "winner": false,
+     "color": "#0085ca",
+     "rank": null
+    },
+    "home": {
+     "name": "Minnesota Vikings",
+     "short": "Vikings",
+     "id": "16",
+     "abbrev": "MIN",
+     "score": "30",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+     "record": "9-3",
+     "winner": true,
+     "color": "#4f2683",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-07T00:30:12.449Z",
-  "lastAttempt": "2026-12-07T00:30:12.449Z",
+  "asOf": "2026-12-07T00:45:11.940Z",
+  "lastAttempt": "2026-12-07T00:45:11.940Z",
   "lastError": null
  },
  "alerts": {
@@ -14436,17 +14434,17 @@
   },
   "items": [
    {
-    "id": "urn:oid:2.49.0.1.840.0.5bc6d3a5af0648a15c4d65dfd0e04885655705e4.001.2",
+    "id": "urn:oid:2.49.0.1.840.0.fa9f8e5ade8c04e228d5b3c93fe53a5c00d24296.002.1",
     "event": "Tornado Watch",
-    "headline": "Tornado Watch issued December 6 at 5:43PM EST until December 7 at 1:00AM EST by NWS Peachtree City GA",
+    "headline": "Tornado Watch issued December 6 at 7:35PM EST until December 7 at 1:00AM EST by NWS Peachtree City GA",
     "severity": "Extreme",
     "status": "Actual",
     "ends": "2026-12-07T01:00:00-05:00",
-    "onset": "2026-12-06T17:43:00-05:00"
+    "onset": "2026-12-06T19:35:00-05:00"
    }
   ],
-  "asOf": "2026-12-07T00:30:12.449Z",
-  "lastAttempt": "2026-12-07T00:30:12.449Z",
+  "asOf": "2026-12-07T00:45:11.940Z",
+  "lastAttempt": "2026-12-07T00:45:11.940Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15391,7 +15389,7 @@
    17
   ],
   "asOf": "2026-12-06T07:00:10.206Z",
-  "lastAttempt": "2026-12-07T00:30:12.449Z",
+  "lastAttempt": "2026-12-07T00:45:11.940Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16399,6 +16397,27 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+    "pub": "2026-12-07T00:25:00.000Z",
+    "sum": "Former military chief Gadi Eisenkot said Sunday he had formed a government and would seek parliament’s approval, bringing him a step closer to replacing Benjamin Netanyahu, Israel’s longest-serving prime minister."
+   },
+   {
+    "hd": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW9FOVFxQ2VMdUdXMDMxbXlIWTMzWm53SEh2UElLblp2c0RsaEZaYzA0R3FHQzJoVUYwSUdfSy1leVNXNjhLb2F1OS1OZGwtVERwRXRZbERuNllNNS1GUUpTcjlkWFZKR3JDZERVYi05c2VNZTVfQkxKbDF2clRBYlo1bV93TXFKeTFreDRwSVBBR1lxSlJPamdIalY?oc=5",
+    "pub": "2026-12-06T23:44:01.000Z",
+    "sum": "The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament."
+   },
+   {
+    "hd": "In Poland, the Ukraine War Feels Closer Than Ever Before",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
+    "pub": "2026-12-06T23:41:14.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
@@ -16406,11 +16425,11 @@
     "sum": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
    },
    {
-    "hd": "In Poland, the Ukraine War Feels Closer Than Ever Before",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
-    "pub": "2026-12-06T23:14:01.000Z",
-    "sum": ""
+    "hd": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+    "pub": "2026-12-06T23:17:07.000Z",
+    "sum": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
    },
    {
     "hd": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
@@ -16439,13 +16458,6 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUlqMmZrQ0VPLUQ0QTJQMEMtdkQwNXdlb1JWZmxhbi12Z1JwV1NCanYxNUhpaEN1d0R3NUQ1dHRzOGNRX3pBWkUwbUoyRlh4MlRaeFNSdzZJR2dYRDhFcVQyUThhcXE2ekxpVFdSQi1IRWlwc1BPZjRnTzBYQXdFWjZDOHp0RnRka0NISGdSUGk1OElCb09PQTRfOHU2c25SUm50a3VFTVRnUkhramxNcTRib2E?oc=5",
     "pub": "2026-12-06T22:14:59.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-    "pub": "2026-12-06T22:06:00.000Z",
-    "sum": "Former military chief Gadi Eisenkot said Sunday he had formed a government and would seek parliament’s approval, bringing him a step closer to replacing Benjamin Netanyahu, Israel’s longest-serving prime minister."
    },
    {
     "hd": "Israeli opposition leader Eisenkot says he's formed new government",
@@ -16593,20 +16605,6 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN0UtU0lYNmM2ck1vRkQwTm9ZMlBtZnIwUkc2T1JsU2JmYk54LW9pZlFRQnEteU5FbFRYd3lJUjJzMldZTE01UF9zZEpxMXktLUtmMGFsdkltb01FbFdKTUdPRjM5Q2NBcGxoRlJ1cHN0MjJHWnZlUko2Uk0wQi1OaXZ6dGRKejFIRXNWUzU4c1JnbE1GUGZBYWJCTTQ0LXJsYnUtY0MtMnh1aG9hRjhsbFF6czhNajVROWtQbzJMaWo5d2lR?oc=5",
     "pub": "2026-12-06T18:13:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "US government plane lands in Moscow for unannounced visit",
-    "src": "The Independent",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGtveFR4SE9xZ2E5aHoxYnBlNnlXY19Yb0l6bUJ1ODZnNTcxRDV4Q2J3R3I1YnZsNUtvaDJuTzNrZWw2aXo5ZzFDVHBGR3BzbEZzZG1HQkFWemhKRU9hNEp5LUNVZktjTHFjYTJhRDlhZEtEX25PdF9mRzVPVG9hWndMRGZ1LVVlVU5lU0FOcl9ZU3REb0VLWUJmVUt3TmNyOEh0OGdER3B5TE5Wci1iU1ZHS2p5QQ?oc=5",
-    "pub": "2026-12-06T18:10:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
-    "src": "Bloomberg",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSENxYTBpbnhqbnpoTWZUVU1UaXo5X3FFaHRsMzNCSnB2dDVYc2N0VWl4MzczRUdGWWpMSk16REJWazlydG5KR2UtbU5pbGhURWtOTWlyR2lScnBqclVuam1fYnZjM0VrV3g3S3hHUnpuNVh0LWhGS2NJalNCVV9Odm1KempoUzJBeGRRdUI5QWwzQjg3Q0dRX1NsZXR0bGRqWnVCXzJRTklSYVRXb0t3bTZR?oc=5",
-    "pub": "2026-12-06T18:08:46.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -16625,8 +16623,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-07T00:15:09.830Z",
-  "lastAttempt": "2026-12-07T00:15:09.830Z",
+  "asOf": "2026-12-07T00:45:11.940Z",
+  "lastAttempt": "2026-12-07T00:45:11.940Z",
   "lastError": null
  }
 }
