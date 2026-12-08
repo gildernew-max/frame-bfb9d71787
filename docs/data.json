@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T05:15:11.407Z",
+ "generatedAt": "2026-12-08T05:30:15.743Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7537,9 +7537,10 @@
   "closeFetchedFor": "2026-12-07"
  },
  "lastRun": {
-  "at": "2026-12-08T05:15:11.407Z",
+  "at": "2026-12-08T05:30:15.743Z",
   "ran": [
    "alerts",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13899,62 +13900,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-08T05:15:11.407Z",
-  "lastAttempt": "2026-12-08T05:15:11.407Z",
+  "asOf": "2026-12-08T05:30:15.743Z",
+  "lastAttempt": "2026-12-08T05:30:15.743Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7252,
-    "lastTime": 1796705999,
+    "last": 7255.25,
+    "lastTime": 1796707226,
     "settle": 7231.5,
     "settleDate": "2026-12-07",
     "indexClose": 7222.54,
-    "change": 20.5,
-    "changePct": 0.28348198852243656,
-    "expectedOpen": 7243.014600013828,
+    "change": 23.75,
+    "changePct": 0.32842425499550576,
+    "expectedOpen": 7246.2605731867525,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26655.75,
-    "lastTime": 1796705999,
+    "last": 26684.25,
+    "lastTime": 1796707225,
     "settle": 26488.5,
     "settleDate": "2026-12-07",
     "indexClose": 23826.035,
-    "change": 167.25,
-    "changePct": 0.6314060818845915,
-    "expectedOpen": 23976.47403406195,
+    "change": 195.75,
+    "changePct": 0.7389999433716519,
+    "expectedOpen": 24002.10938515771,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50518,
-    "lastTime": 1796706305,
+    "last": 50533,
+    "lastTime": 1796707223,
     "settle": 50477,
     "settleDate": "2026-12-07",
     "indexClose": 50420.61,
-    "change": 41,
-    "changePct": 0.0812251124274422,
-    "expectedOpen": 50461.56419715911,
+    "change": 56,
+    "changePct": 0.1109416169740674,
+    "expectedOpen": 50476.54744002219,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2732.4,
-    "lastTime": 1796705999,
+    "last": 2733.3,
+    "lastTime": 1796707200,
     "settle": 2729.300048828125,
     "settleDate": "2026-12-07",
     "indexClose": null,
-    "change": 3.099951171875091,
-    "changePct": 0.11358044613695412,
+    "change": 3.999951171875182,
+    "changePct": 0.14655593376743734,
     "expectedOpen": null,
     "valid": true
    }
@@ -14447,8 +14448,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-08T05:15:11.407Z",
-  "lastAttempt": "2026-12-08T05:15:11.407Z",
+  "asOf": "2026-12-08T05:30:15.743Z",
+  "lastAttempt": "2026-12-08T05:30:15.743Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15194,7 +15195,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-08T05:15:11.407Z",
+  "lastAttempt": "2026-12-08T05:30:15.743Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16202,6 +16203,20 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Australia's federal police arrest a man they accuse of compiling spy dossiers for China",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/australias-federal-police-arrest-man-accuse-compiling-spy-138741889",
+    "pub": "2026-12-08T05:04:49.000Z",
+    "sum": "Australian authorities have arrested a man in Sydney for allegedly collecting information for China's Ministry of State Security"
+   },
+   {
+    "hd": "Australian Arrested on Suspicion of Collecting Information for China",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+    "pub": "2026-12-08T04:44:52.000Z",
+    "sum": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency."
+   },
+   {
     "hd": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
@@ -16209,11 +16224,11 @@
     "sum": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way."
    },
    {
-    "hd": "Australian accountant arrested on suspicion of spying for China",
+    "hd": "China's trade surplus hits record $1.16 trillion as exports stay strong",
     "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE?oc=5",
-    "pub": "2026-12-08T03:30:32.000Z",
-    "sum": "The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency."
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+    "pub": "2026-12-08T03:14:21.000Z",
+    "sum": ""
    },
    {
     "hd": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
@@ -16237,10 +16252,17 @@
     "sum": ""
    },
    {
+    "hd": "German parties back unified candidate in state vote to block far-right AfD",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYm1mWW9GbmVOMXMxOG1WcmlPeHd1ckxPdUlJdkxabW1TaDhxdk9nRTdJUi1CbU9DLU9reVItbFdmWjlUcVhodHROOXU4T1k4UzZFQzA5c0U3Y240N0RmVDJDNVlxS3psWURoakxQT0dTd0l0aWV4NDNXODRFRGU5R3d5RHB5NzBLWlFRTXBua0dmNUZyeG9RNHdVOHV3Y3RTUmpXWWVPYkdZaXlISVBxQ0R6NV8xd9IBuwFBVV95cUxQdDJVMW95NTRiMC0zYXRZM0VqcnpOaGNoRzVCX1pxZXhGNUpiVzZZcmphSnl2djNReHNjaVlOd2lwRVhrUVlfVzNoOFp2aEs0a3QxZ2otallNMC1VQTR0RjhFVDFfRkU1cmZYNEdfRi1iQ1ZaMzdnWkxaVkcyUkMtMEJwbm4wY2NzOExNRDBkZkJpSWhadU1DOURJM2plNFhPUnhrUEs0NF9rTjJvNE5vUTVsRDUwYmQtLWdZ?oc=5",
+    "pub": "2026-12-08T01:35:56.000Z",
+    "sum": ""
+   },
+   {
     "hd": "In Poland, the Ukraine War Feels Closer Than Ever Before",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
-    "pub": "2026-12-08T01:01:05.000Z",
+    "pub": "2026-12-08T01:31:06.000Z",
     "sum": ""
    },
    {
@@ -16300,6 +16322,13 @@
     "sum": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky."
    },
    {
+    "hd": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
+    "src": "PBS",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2I0QkNkZEZpRGpfaTdkMVFxXzBzLVJxT01QTFZFV1NHOXNCWk1VbkpCdFpmVG1NNTB3VlRRLW15U3E5c2U2aVduemxIeDFuUEl6eDY5RGZWMWhHdWFGZkVWbk9OeWdiQkNYQ1FwNVNLYUJsSXVRM2UwNGZ5NlprQnR5T0NJcEQ5MjNxbkpoc2FKc0ZsVWRUVzdxR1BTTUZ3elFyRG9ZY3FvS3Uzb0RNVFN5SdIBuAFBVV95cUxPLUZPYUNZQ1NENWtCeFhPYkI5OWF3dVZuOUdtdGNXVUtwZWQySElWbHYtVENYdHRVelpkNDNwUUgwd29jX3ltVmc3MEJhSk1YTDZmVHVkY2M0RUpGZHpuMGJGOE1JemxhREFyTXp1SkdEMndaXzZsR1RteTlLaVl6NURFNDlMYm5SVkYxMExjeHZ0bWtEVGY4aVhfM2ttd0tRbEFQQWJmeHlic3V5VUhKeVp6NmdxczdS?oc=5",
+    "pub": "2026-12-07T23:43:54.000Z",
+    "sum": ""
+   },
+   {
     "hd": "More than 100 states pledge to uphold rules of war at Jordan conference",
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkZCd0VUTzZGdF84MmJmUXpldFlIOWZHdldCX1owS3hWSjhRYkJWcTV6Q1I0cEh0LThKdmhCQkdmc2pSTHJQN1ltWTc0NWJpcUVBZ3dwRTFmZ3hIaVg1c25GY2NIbFR3UVJrZTd5Uk42SmdzRzBLOVZfaTU2TVNGdDBYeFVtSlVteV9NcW1mTkFsZ09FWmplT0tPXzNoTGp3ZTJpQXJMWjZWNGoxXzFabWJB0gG3AUFVX3lxTE5EN3JITEZtVTNDUTctQWxVVGNWbkp4bHFNMzh0N1M2U2YxNVNZM2xpN09jc1ZmSHUwTjFSWWozQ0d2dGQ1V2hIOEs3ZnkzbTdkSXh0X1pFaFdoMndPZFV4UEdydWd4el9NcXVOQzA1R21uOGxlUlZaMUg0Y21SWnhPTHpkc2xZWE4ybGtxVkFKZ2ZadElpRDJVNUZLNEZ1cHM5djJfRGY2RGZqOUppSFd5aDNFZ2R6dw?oc=5",
@@ -16316,7 +16345,7 @@
    {
     "hd": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
     "src": "NBC News",
-    "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdWx4b1VQejNEVFEtWHNCSVhNMTJ6bHh3YkdwSXhrbUFqNFVBQ1RXZE1GZUFodEJNaFdjSXZPQzllZ1M5QkdkSFZHVW85WmY0MXcwVkI1b2M2QmxibFB5M1RyRTRXeWFacXMweEpiSjJOVEkyeVRWUjVaYmNnbkhXQkpmdW9RQmlRQ19Oel9pZGptdHMxdEJKQTNiYWdyOUEybmJSRWJMUFA0UWcxVG9Za2UydGc1VmFRdVdmeS1GNHNZeVFJ?oc=5",
     "pub": "2026-12-07T23:09:47.000Z",
     "sum": "LONDON — Britain will supply Kyiv with a “significant package” of long-range cruise missiles starting next month, Prime Minister Andy Burnham said Monday as visiting Ukrainian President Volodymyr Zelenskyy called for tougher sanctions on Russia and help with air defense."
    },
@@ -16382,37 +16411,10 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XT0J1dG5NR1VEWjVzZTRxNjByTXdYMzhEdmU5RzZwOXdhaTRicXgzWDAwVkNTanVSZy1lczhwc2gtRkZocjFlS3B3dnk5cUxtM3dmbGhWYk9kR0hOQ193Z1JHR1pDZlE?oc=5",
     "pub": "2026-12-07T20:34:17.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Zelensky, in London, wins pledge of missiles to be rushed from Britain",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/",
-    "pub": "2026-12-07T19:40:00.000Z",
-    "sum": "The Ukrainian prime minister also warned that ongoing British help was likely to make the U.K. a Russian target."
-   },
-   {
-    "hd": "Trump spent almost his entire campaign war chest on midterms but could not stave off historic losses",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZnVLekpLMGRjaTgxZTFzRTdXVU53UnZIVU1MS09Jb3pncmx2Q0RxYUZnbnVLa0xTVUR1WWd1S2tjbERnRVpuTE5jcE9XUFBoa1ZtR0d6ampLY0RHbUZIbUlocnNDOGdBQ0o2aVRoUDNJcHloazYtYWJTZ2syUDJ2LXM0Y1JROFNhTUppaGZKRmFuckFld2pnNFdVa1NDbzZ1MGhXWA?oc=5",
-    "pub": "2026-12-07T18:38:26.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Israel's Eisenkot says he's formed a government, vote expected this week",
-    "src": "Axios",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
-    "pub": "2026-12-07T18:32:23.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Counterterrorism police investigate 3 suspicious packages sent to UK military barracks",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjNCOFlnZDRZbUJobHlJTUxScnEzdFFjTGE4Vl9MWW9XNGxJTjF5UlhPMWZRNTgwOGt0Z081eTJrNmxCSHJuLU90RzUwcXBTODRLVVprOGxqNWZHMHdKYjF6dTR2MVAtdThZbkVkc3E1dVdKQlJiRmItSFNlWW91VjgxTEo2MnBLN2diWjNoQU5scUdfenQwbUNVWQ?oc=5",
-    "pub": "2026-12-07T18:27:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
+   "Google News",
    "AP",
    "Reuters",
    "WSJ",
@@ -16426,11 +16428,9 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [
-   "Google News: HTTP 429 from news.google.com"
-  ],
-  "asOf": "2026-12-08T04:30:14.201Z",
-  "lastAttempt": "2026-12-08T04:30:14.201Z",
+  "feedErrors": [],
+  "asOf": "2026-12-08T05:30:15.743Z",
+  "lastAttempt": "2026-12-08T05:30:15.743Z",
   "lastError": null
  }
 }
