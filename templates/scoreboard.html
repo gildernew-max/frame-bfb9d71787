@@ -518,6 +518,46 @@
   .roi-notes{flex:none;font-size:var(--t1);line-height:1.35;font-weight:400;color:var(--muted);
     display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;max-height:calc(2 * 1.35em)}
 
+  /* Marist top-25 chart — stage px, halved on a 1080p Frame. Counts only. */
+  #top25{flex:1;min-height:0;display:flex;flex-direction:column;gap:20px;overflow:hidden;
+    --t25-title:92px;--t25-rank:36px;--t25-year:42px;--t25-stat:100px;--t25-of:44px;
+    --t25-name:48px;--t25-count:60px;--t25-bar:36px;--t25-note:48px}
+  .t25-head{flex:none;min-width:0}
+  .t25-head h2{margin:8px 0 0;font:300 var(--t25-title)/1.05 Inter,"SF Pro Display",system-ui,sans-serif;
+    letter-spacing:-.03em;color:var(--ink)}
+  .t25-rank{margin-top:8px;font-size:var(--t25-rank);font-weight:500;color:var(--muted);letter-spacing:.02em}
+  .t25-stats{flex:none;display:grid;gap:16px}
+  .t25-stat{min-width:0;padding:18px 22px 20px;border:1px solid var(--hair);border-radius:12px;background:var(--panel)}
+  .t25-stat.partial{border-color:rgba(255,210,74,.55)}
+  .t25-stat.total{border-color:rgba(201,168,106,.75);background:rgba(201,168,106,.1)}
+  .t25-year{display:flex;align-items:center;gap:12px;font-size:var(--t25-year);font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  .t25-year em{font-style:normal;font-size:.72em;letter-spacing:.12em;font-weight:700;color:#1A1508;
+    background:#FFD24A;padding:6px 12px;border-radius:8px}
+  .t25-fig{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 14px;margin-top:8px;min-width:0}
+  .t25-fig b{font:300 var(--t25-stat)/0.95 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink)}
+  .t25-fig span{font-size:var(--t25-of);font-weight:500;color:var(--muted);white-space:nowrap}
+  .t25-list-h{flex:none;font-size:28px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .t25-list{flex:1;min-height:0;display:grid;gap:4px 36px;align-content:stretch}
+  .t25-row{min-width:0;min-height:0;display:grid;grid-template-columns:78px minmax(0,1.7fr) minmax(100px,.9fr) 92px;
+    gap:16px;align-items:center;overflow:hidden}
+  .t25-rk{font-size:calc(var(--t25-name) * .85);font-weight:600;color:var(--gold);text-align:right;
+    font-variant-numeric:tabular-nums}
+  .t25-name{min-width:0;font-size:var(--t25-name);font-weight:500;line-height:1.1;color:var(--ink);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .t25-bar{height:var(--t25-bar);border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+  .t25-bar span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#F0D7A2,#C9A86A)}
+  .t25-num{font:600 var(--t25-count)/1 Inter,"SF Pro Display",system-ui,sans-serif;text-align:right;color:var(--ink);
+    font-variant-numeric:tabular-nums}
+  .t25-note{flex:none;margin:0;padding-top:12px;border-top:1px solid var(--hair);
+    font-size:var(--t25-note);line-height:1.3;font-weight:500;color:var(--ink)}
+  .t25-ind{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:500;letter-spacing:.12em;
+    color:var(--dim);white-space:nowrap}
+  .t25-ind[hidden]{display:none!important}
+  .t25-ind i{display:block;width:12px;height:12px;border-radius:6px;background:rgba(240,237,230,.4)}
+  .t25-ind i.on{width:28px;background:var(--gold)}
+  .t25-ind b{font-weight:500;color:var(--ink);margin-left:6px}
+
   /* Korean Watch mode -- up to 10 picks in 1-2 rows of 5; genre icon chips */
   .kw-sub{margin:8px 0 0;font-size:28px;font-weight:400;color:var(--muted);letter-spacing:.02em;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:48vw}
@@ -589,8 +629,9 @@
     </div>
   </div>
   <div id="roi" hidden></div>
+  <div id="top25" hidden></div>
   <div class="also" id="also" hidden></div>
-  <div class="foot"><div class="hints" id="hints"></div><div id="foot-r"></div></div>
+  <div class="foot"><div class="hints" id="hints"></div><div id="foot-r"><div class="t25-ind" id="t25-ind" hidden></div></div></div>
 </div>
 <script>
 (function(){
@@ -630,11 +671,17 @@
     {key:'unsorted',label:'Unsorted',rgb:'173,168,160'}
   ];
   var DATE_RE=/^\d{4}-\d{2}-\d{2}$/;
-  // cols/focus for school cards; chipFocus for ROI chip; view 'board'|'detail'|'roi'.
+  // cols/focus for school cards; chipFocus for ROI chip; view 'board'|'detail'|'roi'|'top25'.
   // cardFocus: index into detail .d-card nodes; popupOpen: detail section overlay.
-  var state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,chipFocus:false,view:'board',
+  var state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,view:'board',
     cardFocus:0,popupOpen:false,mode:'admissions',kwFocus:0,sgSortKey:'gpa',sgSortDir:'desc',sgSortFocus:null,sgFilter:'all',
     detailOpenBaselineMs:null};
+  // Unattended board/chart rotation. A remote key holds the board so slots keep working.
+  var ROTATE_BOARD_MS=90*1000;
+  var ROTATE_CHART_MS=45*1000;
+  var ROTATE_HOLD_MS=90*1000;
+  var rotateTimer=null;
+  var rotateHoldUntil=0;
 
   function $(id){return document.getElementById(id);}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -660,6 +707,7 @@
     $('stage').style.transform='translate(-50%,-50%) scale('+s+')';
     if(state.mode==='kw'){layoutKwBoard();if(state.popupOpen)layoutKwPopup();return;}
     if(state.view==='detail')layoutDetail();
+    else if(state.view==='top25')layoutTop25();
     else if(state.view==='board')layoutBoard();
   }
 
@@ -2121,6 +2169,85 @@
     }
     return out;
   }
+  function cleanCount(v){
+    if(typeof v!=='number'||!isFinite(v)||v<0)return null;
+    return Math.round(v);
+  }
+  // Drop links and handles. School names and the footnote are the only strings shown.
+  function top25Text(v, lim){
+    var s=str(v);
+    if(!s)return '';
+    if(/https?:\/\//i.test(s)||/^www\./i.test(s)||/@/.test(s))return '';
+    if(lim&&s.length>lim)s=s.slice(0,lim);
+    return s;
+  }
+  function cleanMaristTop25(raw){
+    var classes, schools, outClasses, outSchools, i, c, s, tot, bc, year, n, by, totalTop, totalGrads;
+    if(!raw||typeof raw!=='object'||Array.isArray(raw))return null;
+    outClasses=[];
+    classes=Array.isArray(raw.classes)?raw.classes:[];
+    for(i=0;i<classes.length&&outClasses.length<8;i++){
+      c=classes[i];
+      if(!c||typeof c!=='object')continue;
+      year=str(c.year);
+      if(!/^\d{4}$/.test(year))continue;
+      tot=cleanCount(c.top25);
+      n=cleanCount(c.grads_reported);
+      if(tot==null||n==null)continue;
+      outClasses.push({year:year, top25:tot, grads:n, partial:c.partial===true});
+    }
+    outSchools=[];
+    schools=Array.isArray(raw.schools)?raw.schools:[];
+    for(i=0;i<schools.length&&i<40;i++){
+      s=schools[i];
+      if(!s||typeof s!=='object')continue;
+      if(!top25Text(s.school, 120))continue;
+      tot=cleanCount(s.total);
+      by={};
+      bc=s.by_class&&typeof s.by_class==='object'&&!Array.isArray(s.by_class)?s.by_class:null;
+      if(bc){
+        for(year in bc){
+          if(!Object.prototype.hasOwnProperty.call(bc, year))continue;
+          if(!/^\d{4}$/.test(year))continue;
+          n=cleanCount(bc[year]);
+          if(n==null)continue;
+          by[year]=n;
+        }
+      }
+      if(tot==null){
+        tot=0;
+        for(year in by)if(Object.prototype.hasOwnProperty.call(by, year))tot+=by[year];
+      }
+      if(!(tot>0))continue;
+      outSchools.push({rank:cleanCount(s.rank), school:top25Text(s.school, 120), total:tot});
+    }
+    if(!outClasses.length&&!outSchools.length)return null;
+    outSchools.sort(function(a,b){
+      if(a.rank!=null&&b.rank!=null&&a.rank!==b.rank)return a.rank-b.rank;
+      if(a.rank!=null&&b.rank==null)return -1;
+      if(a.rank==null&&b.rank!=null)return 1;
+      return b.total-a.total||a.school.localeCompare(b.school);
+    });
+    totalTop=cleanCount(raw.total_top25);
+    totalGrads=cleanCount(raw.total_grads);
+    if(totalTop==null){
+      totalTop=0;
+      for(i=0;i<outClasses.length;i++)totalTop+=outClasses[i].top25;
+    }
+    if(totalGrads==null){
+      totalGrads=0;
+      for(i=0;i<outClasses.length;i++)totalGrads+=outClasses[i].grads;
+    }
+    return {
+      title:top25Text(raw.title, 120)||'Marist grads at US News top 25',
+      ranking:top25Text(raw.ranking, 160),
+      footnote:str(raw.footnote),
+      classes:outClasses,
+      totalTop:totalTop,
+      totalGrads:totalGrads,
+      schools:outSchools
+    };
+  }
   function clean(raw){
     if(!raw||typeof raw!=='object'||raw.schema_version!==1||!Array.isArray(raw.schools))return null;
     var out=[];
@@ -2188,7 +2315,8 @@
       coco_point:cleanCocoPoint(raw.coco_point),
       schools:out,
       roi:cleanRoi(raw.roi),
-      also:cleanAlso(raw.also_active)
+      also:cleanAlso(raw.also_active),
+      top25:cleanMaristTop25(raw.marist_top25)
     };
   }
   // Tizen Date parsing of ISO with offsets can fail; parse by hand into a UTC Date.
@@ -2436,9 +2564,12 @@
     if(state.mode==='kw'){
       if(state.popupOpen)h='<span><b>\u25c0\u25b6</b>Titles</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span>';
       else h='<span><b>\u25c0\u25b6</b>Move</span><span><b>OK</b>Details</span><span><b>Back</b>Daybreak</span>';
-      $('hints').innerHTML=h;return;
+      $('hints').innerHTML=h;paintRotateInd();
+      if($('stage'))$('stage').setAttribute('data-view','kw');
+      return;
     }
-    if(state.view==='roi')h='<span><b>Back</b>Board</span>';
+    if(state.view==='top25')h='<span><b>Back</b>Board</span>';
+    else if(state.view==='roi')h='<span><b>Back</b>Board</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows()&&state.sgSortFocus)h='<span><b>\u25c0\u25b6</b>Sort / Filter</span><span><b>OK</b>Choose</span><span><b>\u25bc</b>List</span><span><b>Back</b>Close</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows())h='<span><b>\u25c0\u25b6</b>Cards</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span><span><b>\u25b2</b>(top) Sort</span>';
     else if(state.view==='detail'&&state.popupOpen)h='<span><b>\u25c0\u25b6</b>Cards</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span>';
@@ -2447,6 +2578,19 @@
     else if(state.chipFocus)h='<span><b>OK</b>ROI Ladder</span><span><b>\u25bc</b>Schools</span><span><b>Back</b>Daybreak</span>';
     else h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Move</span>'+(focusedSchool()&&focusedSchool().hasDetail?'<span><b>OK</b>Details</span>':'')+(state.roi?'<span><b>\u25b2</b>ROI</span>':'')+'<span><b>Back</b>Daybreak</span>';
     $('hints').innerHTML=h;
+    paintRotateInd();
+    if($('stage'))$('stage').setAttribute('data-view', state.mode==='kw'?'kw':state.view);
+  }
+  function paintRotateInd(){
+    var el=$('t25-ind'), chart;
+    if(!el)return;
+    if(!(state.top25&&state.mode==='admissions'&&(state.view==='board'||state.view==='top25'))){
+      el.hidden=true;el.innerHTML='';return;
+    }
+    chart=state.view==='top25';
+    el.hidden=false;
+    el.innerHTML='<i class="'+(chart?'':'on')+'"></i><i class="'+(chart?'on':'')+'"></i><b>'+
+      (chart?'2 / 2':'1 / 2')+'</b>';
   }
 
   function renderBoard(){
@@ -3477,9 +3621,12 @@
     if(!on){state.chipFocus=false;chip.classList.remove('focus');}
   }
   function showRoi(on){
+    var head=document.querySelector('.head');
     if(on&&!state.roi)return;
     if(on&&state.view==='detail')showDetail(false);
     state.view=on?'roi':'board';
+    if($('top25'))$('top25').hidden=true;
+    if(head)head.hidden=false;
     if(on){
       state.chipFocus=true;
       renderRoiPage();
@@ -3501,6 +3648,7 @@
       paintFocus();
     }
     setHints();
+    scheduleRotate();
   }
 
   function showDetail(on){
@@ -3521,6 +3669,9 @@
     if(s)renderDetail(s);else{$('detail').innerHTML='';closeCardPopup();}
     $('detail').hidden=!s;
     $('cols').hidden=!!s;
+    if($('top25'))$('top25').hidden=true;
+    var headEl=document.querySelector('.head');
+    if(headEl)headEl.hidden=false;
     if($('roi'))$('roi').hidden=true;
     if($('also')){
       if(s)$('also').hidden=true;
@@ -3531,6 +3682,159 @@
     syncRoiChip();
     if(!s){renderBoard();paintFocus();}
     setHints();
+    scheduleRotate();
+  }
+
+  function rotateTestMode(){return param('rotatetest')==='1';}
+  function top25Pinned(){return param('view')==='top25';}
+  function boardPinned(){return param('view')==='board'||param('norotate')==='1';}
+  function stopRotate(){
+    if(rotateTimer){clearTimeout(rotateTimer);rotateTimer=null;}
+  }
+  function holdRotation(){
+    rotateHoldUntil=Date.now()+(rotateTestMode()?500:ROTATE_HOLD_MS);
+  }
+  function scheduleRotate(){
+    var delay;
+    stopRotate();
+    if(top25Pinned()||boardPinned())return;
+    if(state.mode!=='admissions'||!state.top25)return;
+    if(state.view==='detail'||state.view==='roi'||isUiBusy()||Date.now()<rotateHoldUntil){
+      delay=rotateTestMode()?250:2000;
+    }else if(state.view==='top25'){
+      delay=rotateTestMode()?1800:ROTATE_CHART_MS;
+    }else{
+      delay=rotateTestMode()?1800:ROTATE_BOARD_MS;
+    }
+    rotateTimer=setTimeout(rotateTick, delay);
+  }
+  function rotateTick(){
+    rotateTimer=null;
+    if(state.mode!=='admissions'||!state.top25||top25Pinned()||boardPinned())return;
+    if(state.view==='detail'||state.view==='roi'||isUiBusy()||Date.now()<rotateHoldUntil){
+      scheduleRotate();
+      return;
+    }
+    if(state.view==='top25')showTop25(false);
+    else if(state.view==='board')showTop25(true);
+  }
+  function clearTop25Chrome(){
+    var head=document.querySelector('.head');
+    stopRotate();
+    if($('top25')){$('top25').hidden=true;$('top25').innerHTML='';}
+    if(head)head.hidden=false;
+    if($('t25-ind')){$('t25-ind').hidden=true;$('t25-ind').innerHTML='';}
+  }
+  function renderTop25(){
+    var d=state.top25, i, schools, max, cols, rows, pct, stats, list, s, note;
+    if(!d||!$('top25'))return;
+    schools=d.schools||[];
+    max=1;
+    for(i=0;i<schools.length;i++)if(schools[i].total>max)max=schools[i].total;
+    stats='';
+    for(i=0;i<d.classes.length;i++){
+      s=d.classes[i];
+      stats+='<div class="t25-stat'+(s.partial?' partial':'')+'">'+
+        '<div class="t25-year">'+esc(s.year)+(s.partial?'<em>So far</em>':'')+'</div>'+
+        '<div class="t25-fig"><b>'+esc(String(s.top25))+'</b><span>of '+esc(String(s.grads))+' grads</span></div>'+
+        '</div>';
+    }
+    stats+='<div class="t25-stat total"><div class="t25-year">Four years</div>'+
+      '<div class="t25-fig"><b>'+esc(String(d.totalTop))+'</b><span>of '+esc(String(d.totalGrads))+' grads</span></div></div>';
+    cols=schools.length>8?2:1;
+    rows=Math.max(1, Math.ceil(schools.length/cols)||1);
+    list='';
+    for(i=0;i<schools.length;i++){
+      s=schools[i];
+      pct=Math.max(8, Math.min(100, (s.total/max)*100));
+      list+='<div class="t25-row">'+
+        '<div class="t25-rk">'+(s.rank!=null?esc(String(s.rank)):'')+'</div>'+
+        '<div class="t25-name">'+esc(s.school)+'</div>'+
+        '<div class="t25-bar" aria-hidden="true"><span style="width:'+pct.toFixed(1)+'%"></span></div>'+
+        '<div class="t25-num">'+esc(String(s.total))+'</div></div>';
+    }
+    note=d.footnote?'<p class="t25-note">'+esc(d.footnote)+'</p>':'';
+    $('top25').setAttribute('data-chart','marist-top25');
+    $('top25').innerHTML=
+      '<div class="t25-head"><div class="eyebrow">Daybreak</div><h2>'+esc(d.title)+'</h2>'+
+      (d.ranking?'<div class="t25-rank">'+esc(d.ranking)+'</div>':'')+'</div>'+
+      '<div class="t25-stats" style="grid-template-columns:repeat('+(d.classes.length+1)+',minmax(0,1fr))">'+stats+'</div>'+
+      (schools.length?'<div class="t25-list-h">Grads by school</div>'+
+        '<div class="t25-list" style="grid-template-columns:repeat('+cols+',minmax(0,1fr));grid-template-rows:repeat('+rows+',minmax(0,1fr));grid-auto-flow:column">'+
+        list+'</div>':'')+
+      note;
+  }
+  function layoutTop25(){
+    var root=$('top25'), names, stats, ofs, notes, ni, si;
+    if(!root||root.hidden)return;
+    names=[52,48,44,40,36,32];
+    stats=[100,88,76];
+    ofs=[44,40,36];
+    notes=[48,44,40];
+    function apply(nameIdx, statIdx){
+      root.style.setProperty('--t25-name', names[nameIdx]+'px');
+      root.style.setProperty('--t25-count', Math.max(44, Math.round(names[nameIdx]*1.25))+'px');
+      root.style.setProperty('--t25-bar', Math.max(28, Math.round(names[nameIdx]*0.72))+'px');
+      root.style.setProperty('--t25-stat', stats[statIdx]+'px');
+      root.style.setProperty('--t25-of', ofs[statIdx]+'px');
+      root.style.setProperty('--t25-note', notes[statIdx]+'px');
+    }
+    function nameOverflow(){
+      var els=root.querySelectorAll('.t25-name'), k;
+      for(k=0;k<els.length;k++)if(els[k].scrollWidth>els[k].clientWidth+2)return true;
+      return false;
+    }
+    function boxOverflow(){
+      var rows=root.querySelectorAll('.t25-row'), k, noteEl;
+      if(root.scrollHeight>root.clientHeight+4)return true;
+      for(k=0;k<rows.length;k++)if(rows[k].scrollHeight>rows[k].clientHeight+2)return true;
+      noteEl=root.querySelector('.t25-note');
+      if(noteEl&&noteEl.getBoundingClientRect().bottom>root.getBoundingClientRect().bottom+1)return true;
+      return false;
+    }
+    ni=0; si=0;
+    apply(0, 0);
+    while(nameOverflow()&&ni<names.length-1){ni++;apply(ni, si);}
+    while(boxOverflow()&&(ni<names.length-1||si<stats.length-1)){
+      if(ni<names.length-1)ni++;
+      else si++;
+      apply(ni, si);
+    }
+  }
+  function showTop25(on){
+    var head=document.querySelector('.head');
+    if(on&&!state.top25)on=false;
+    if(on){
+      state.view='top25';
+      state.chipFocus=false;
+      renderTop25();
+      $('top25').hidden=false;
+      $('cols').hidden=true;
+      $('detail').hidden=true;
+      if($('roi'))$('roi').hidden=true;
+      if($('also'))$('also').hidden=true;
+      if(head)head.hidden=true;
+      syncRoiChip();
+      layoutTop25();
+      setTimeout(layoutTop25, 60);
+      setTimeout(layoutTop25, 500);
+    }else{
+      if(state.view==='top25')state.view='board';
+      if($('top25'))$('top25').hidden=true;
+      if(head)head.hidden=false;
+      $('cols').hidden=false;
+      document.querySelector('.head-r').style.visibility='';
+      $('title').style.display='';
+      syncRoiChip();
+      if($('also')&&state.data&&state.data.also&&state.data.also.length){
+        $('also').hidden=false;
+        if(!$('also').innerHTML)$('also').innerHTML=alsoHtml(state.data.also);
+      }
+      layoutBoard();
+      paintFocus();
+    }
+    setHints();
+    scheduleRotate();
   }
 
   function render(d){
@@ -3547,6 +3851,8 @@
     state.mode='admissions';
     state.data=d;
     state.roi=d.roi||null;
+    state.top25=d.top25||null;
+    if(!state.top25)stopRotate();
     kwSub=document.getElementById('kw-sub');
     if(kwSub){kwSub.hidden=true;kwSub.textContent='';}
     $('cols').className='cols';
@@ -3567,8 +3873,14 @@
       if($('roi')){$('roi').hidden=true;$('roi').innerHTML='';}
     }
     syncRoiChip();
+    if(wasView==='top25'){
+      $('cols').hidden=false;
+      if(document.querySelector('.head'))document.querySelector('.head').hidden=false;
+    }
     renderBoard();
-    if(wasView==='roi'&&state.roi)showRoi(true);
+    if(wasView==='top25'&&state.top25)showTop25(true);
+    else if((top25Pinned()&&state.top25&&wasView!=='detail'&&wasView!=='roi'))showTop25(true);
+    else if(wasView==='roi'&&state.roi)showRoi(true);
     else if(wasView==='detail'&&wasDetail){
       softRestoreDetail(wasDetail, {
         ckey:keepCkey,
@@ -3576,18 +3888,26 @@
         focusIdx:keepFocus,
         popup:wasPopup
       });
+      scheduleRotate();
     }else{
+      if(wasView==='top25'){
+        if($('top25')){$('top25').hidden=true;$('top25').innerHTML='';}
+        if(document.querySelector('.head'))document.querySelector('.head').hidden=false;
+        $('cols').hidden=false;
+      }
       state.chipFocus=!!(keepChip&&state.roi);
       paintFocus();
+      scheduleRotate();
     }
   }
   function blank(){
     // Never wipe the screen while a popup is open (failed refresh stays put).
     if(isUiBusy())return;
-    state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,chipFocus:false,view:'board',
+    state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,view:'board',
       cardFocus:0,popupOpen:false,mode:'admissions',kwFocus:0,sgSortKey:'gpa',sgSortDir:'desc',sgSortFocus:null,sgFilter:'all',
       detailOpenBaselineMs:null};
     closeCardPopup();
+    clearTop25Chrome();
     $('stage').hidden=true;
     $('cols').innerHTML='';$('cols').className='cols';$('detail').innerHTML='';$('detail').hidden=true;$('cols').hidden=false;
     if($('roi')){$('roi').innerHTML='';$('roi').hidden=true;}
@@ -4016,6 +4336,7 @@
   }
   function softRenderKoreanWatch(d){
     var i, cards='', headL, sub, rowsClass, scroll=0, body=$('d-pop-body'), keepFocus=state.kwFocus|0;
+    clearTop25Chrome();
     if(body)scroll=body.scrollTop;
     state.mode='kw';
     state.data=d;
@@ -4056,6 +4377,7 @@
   }
   function renderKoreanWatch(d){
     var i, cards='', headL, sub, rowsClass;
+    clearTop25Chrome();
     // Soft path: data refresh while a KW title popup is open.
     if(state.mode==='kw'&&isUiBusy()){
       softRenderKoreanWatch(d);
@@ -4252,7 +4574,7 @@
   // Detail or scattergram stays on that view type; board only moves the highlight.
   function channelStep(dir){
     var slots, i, next, keepSg, s, tries, n;
-    if(state.mode==='kw'||state.view==='roi')return false;
+    if(state.mode==='kw'||state.view==='roi'||state.view==='top25')return false;
     slots=boardSchoolSlots();
     if(!slots.length)return false;
     i=currentBoardIndex();
@@ -4302,6 +4624,16 @@
     var code=e.keyCode||e.which;
     var isBack=code===10009||code===27||code===8||e.key==='Escape'||e.key==='Backspace'||e.key==='XF86Back'||e.key==='GoBack';
     var dir;
+    if(state.view==='top25'){
+      e.preventDefault();
+      if(!top25Pinned())holdRotation();
+      showTop25(false);
+      return;
+    }
+    if(state.mode!=='kw'&&state.top25&&!top25Pinned()&&!boardPinned()){
+      holdRotation();
+      scheduleRotate();
+    }
     // TV ChannelUp/Down (427/428); PageUp/PageDown (33/34) for headless tests.
     if(code===427||code===33){e.preventDefault();channelStep(-1);return;}
     if(code===428||code===34){e.preventDefault();channelStep(1);return;}
@@ -4379,6 +4711,16 @@
   });
   document.addEventListener('click',function(e){
     var chip, el, card, pop, cards, i, nav, kw, btn, items, sortEl;
+    if(state.view==='top25'&&state.mode!=='kw'){
+      e.preventDefault();
+      if(!top25Pinned())holdRotation();
+      showTop25(false);
+      return;
+    }
+    if(state.mode!=='kw'&&state.top25&&!top25Pinned()&&!boardPinned()){
+      holdRotation();
+      scheduleRotate();
+    }
     // Popup open: edge arrows switch cards; any other click on the overlay closes it.
     if(state.popupOpen){
       pop=$('d-pop');
