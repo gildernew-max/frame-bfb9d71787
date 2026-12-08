@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T04:06:06.398Z",
+ "generatedAt": "2026-12-08T04:15:10.768Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7537,8 +7537,11 @@
   "closeFetchedFor": "2026-12-07"
  },
  "lastRun": {
-  "at": "2026-12-08T04:06:06.398Z",
+  "at": "2026-12-08T04:15:10.768Z",
   "ran": [
+   "alerts",
+   "nflScoreboard",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13897,49 +13900,49 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-08T04:00:12.555Z",
-  "lastAttempt": "2026-12-08T04:00:12.555Z",
+  "asOf": "2026-12-08T04:15:10.768Z",
+  "lastAttempt": "2026-12-08T04:15:10.768Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7247,
-    "lastTime": 1796701816,
+    "last": 7244.75,
+    "lastTime": 1796702708,
     "settle": 7231.5,
     "settleDate": "2026-12-07",
     "indexClose": 7222.54,
-    "change": 15.5,
-    "changePct": 0.21434004010233007,
-    "expectedOpen": 7238.020795132406,
+    "change": 13.25,
+    "changePct": 0.18322616331328218,
+    "expectedOpen": 7235.773582935767,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26660.5,
-    "lastTime": 1796701813,
-    "settle": 26488.5,
+    "last": 26638.5,
+    "lastTime": 1796702704,
+    "settle": 26490.75,
     "settleDate": "2026-12-07",
     "indexClose": 23826.035,
-    "change": 172,
-    "changePct": 0.6493383921324348,
-    "expectedOpen": 23980.74659257791,
+    "change": 147.75,
+    "changePct": 0.5577418532884121,
+    "expectedOpen": 23958.922769174143,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50483,
-    "lastTime": 1796701810,
-    "settle": 50477,
+    "last": 50469,
+    "lastTime": 1796702708,
+    "settle": 50475,
     "settleDate": "2026-12-07",
     "indexClose": 50420.61,
-    "change": 6,
-    "changePct": 0.011886601818650078,
-    "expectedOpen": 50426.60329714524,
+    "change": -6,
+    "changePct": -0.01188707280832095,
+    "expectedOpen": 50414.6164653789,
     "valid": true
    },
    "RUT": {
@@ -13947,7 +13950,7 @@
     "label": "RTY",
     "name": "Russell 2000",
     "last": 2730.4,
-    "lastTime": 1796701810,
+    "lastTime": 1796702658,
     "settle": 2729.300048828125,
     "settleDate": "2026-12-07",
     "indexClose": null,
@@ -13970,39 +13973,6 @@
    "BAL"
   ],
   "games": [
-   {
-    "id": "401873108",
-    "start": "2026-12-08T01:15Z",
-    "state": "in",
-    "status": "Q4 2:20",
-    "period": 4,
-    "clock": "2:20",
-    "completed": false,
-    "away": {
-     "name": "Dallas Cowboys",
-     "short": "Cowboys",
-     "id": "6",
-     "abbrev": "DAL",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-     "record": "5-7",
-     "winner": false,
-     "color": "#002a5c",
-     "rank": null
-    },
-    "home": {
-     "name": "Seattle Seahawks",
-     "short": "Seahawks",
-     "id": "26",
-     "abbrev": "SEA",
-     "score": "36",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-     "record": "6-5",
-     "winner": false,
-     "color": "#002a5c",
-     "rank": null
-    }
-   },
    {
     "id": "401873096",
     "start": "2026-12-04T01:15Z",
@@ -14431,10 +14401,43 @@
      "color": "#000000",
      "rank": null
     }
+   },
+   {
+    "id": "401873108",
+    "start": "2026-12-08T01:15Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Dallas Cowboys",
+     "short": "Cowboys",
+     "id": "6",
+     "abbrev": "DAL",
+     "score": "10",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+     "record": "5-8",
+     "winner": false,
+     "color": "#002a5c",
+     "rank": null
+    },
+    "home": {
+     "name": "Seattle Seahawks",
+     "short": "Seahawks",
+     "id": "26",
+     "abbrev": "SEA",
+     "score": "36",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+     "record": "7-5",
+     "winner": true,
+     "color": "#002a5c",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-08T04:00:12.555Z",
-  "lastAttempt": "2026-12-08T04:00:12.555Z",
+  "asOf": "2026-12-08T04:15:10.768Z",
+  "lastAttempt": "2026-12-08T04:15:10.768Z",
   "lastError": null
  },
  "alerts": {
@@ -14445,8 +14448,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-08T04:00:12.555Z",
-  "lastAttempt": "2026-12-08T04:00:12.555Z",
+  "asOf": "2026-12-08T04:15:10.768Z",
+  "lastAttempt": "2026-12-08T04:15:10.768Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15192,7 +15195,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-08T04:06:06.398Z",
+  "lastAttempt": "2026-12-08T04:15:10.768Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
