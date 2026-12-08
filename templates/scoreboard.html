@@ -2568,7 +2568,7 @@
       if($('stage'))$('stage').setAttribute('data-view','kw');
       return;
     }
-    if(state.view==='top25')h='<span><b>Back</b>Board</span>';
+    if(state.view==='top25')h='<span><b>Back</b>'+(top25Pinned()?'Daybreak':'Board')+'</span>';
     else if(state.view==='roi')h='<span><b>Back</b>Board</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows()&&state.sgSortFocus)h='<span><b>\u25c0\u25b6</b>Sort / Filter</span><span><b>OK</b>Choose</span><span><b>\u25bc</b>List</span><span><b>Back</b>Close</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows())h='<span><b>\u25c0\u25b6</b>Cards</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span><span><b>\u25b2</b>(top) Sort</span>';
@@ -4626,6 +4626,8 @@
     var dir;
     if(state.view==='top25'){
       e.preventDefault();
+      // Pinned chart (?view=top25) has no board step; Back returns to Daybreak.
+      if(isBack&&top25Pinned()){location.href=backUrl();return;}
       if(!top25Pinned())holdRotation();
       showTop25(false);
       return;
