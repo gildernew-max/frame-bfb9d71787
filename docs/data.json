@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T08:15:13.487Z",
+ "generatedAt": "2026-12-09T08:30:25.673Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7547,9 +7547,11 @@
   "closeFetchedFor": "2026-12-08"
  },
  "lastRun": {
-  "at": "2026-12-09T08:15:13.487Z",
+  "at": "2026-12-09T08:30:25.673Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13901,62 +13903,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T08:15:13.487Z",
-  "lastAttempt": "2026-12-09T08:15:13.487Z",
+  "asOf": "2026-12-09T08:30:25.673Z",
+  "lastAttempt": "2026-12-09T08:30:25.673Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7222,
-    "lastTime": 1796803513,
+    "last": 7226.25,
+    "lastTime": 1796804425,
     "settle": 7262.5,
     "settleDate": "2026-12-08",
     "indexClose": 7257.08,
-    "change": -40.5,
-    "changePct": -0.5576592082616179,
-    "expectedOpen": 7216.610225129088,
+    "change": -36.25,
+    "changePct": -0.4991394148020655,
+    "expectedOpen": 7220.857053356282,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26458.75,
-    "lastTime": 1796803511,
+    "last": 26473.5,
+    "lastTime": 1796804425,
     "settle": 26716.5,
     "settleDate": "2026-12-08",
     "indexClose": 24026.105,
-    "change": -257.75,
-    "changePct": -0.9647596054872457,
-    "expectedOpen": 23794.31084418805,
+    "change": -243,
+    "changePct": -0.9095502779181406,
+    "expectedOpen": 23807.575495199595,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50544,
-    "lastTime": 1796803512,
+    "last": 50573,
+    "lastTime": 1796804424,
     "settle": 50781,
     "settleDate": "2026-12-08",
     "indexClose": 50738.8,
-    "change": -237,
-    "changePct": -0.4667099899568736,
-    "expectedOpen": 50501.996951615765,
+    "change": -208,
+    "changePct": -0.40960201650223504,
+    "expectedOpen": 50530.97285205097,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2708.9,
-    "lastTime": 1796803513,
+    "last": 2710.8,
+    "lastTime": 1796804427,
     "settle": 2719.199951171875,
     "settleDate": "2026-12-08",
     "indexClose": null,
-    "change": -10.299951171874909,
-    "changePct": -0.3787860899098652,
+    "change": -8.399951171874818,
+    "changePct": -0.3089125964515684,
     "expectedOpen": null,
     "valid": true
    }
@@ -14449,8 +14451,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T08:15:13.487Z",
-  "lastAttempt": "2026-12-09T08:15:13.487Z",
+  "asOf": "2026-12-09T08:30:25.673Z",
+  "lastAttempt": "2026-12-09T08:30:25.673Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15196,7 +15198,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T08:15:13.487Z",
+  "lastAttempt": "2026-12-09T08:30:25.673Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15455,46 +15457,60 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
+      "pub": "2026-12-09T08:00:00.000Z",
+      "sum": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks Live demonstration recreates part of SK Telecom’s 5G network in a virtual environment, bringing network simulation closer to real-world conditions by comparing simulated performance with field measurementsEnables network changes to be tested virtually before deployment, helping operators reduce drive testing, costs and deployment riskDemonstrates how Nokia’s RAN Digital Twin complements its"
+     },
+     {
+      "hd": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+      "pub": "2026-12-09T07:50:17.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=949e12f37105a35e0a91f9d4bd00e9c320e39f796b9e1dff4d421698b209b069",
+      "pub": "2026-12-09T07:26:49.000Z",
+      "sum": "Analyst Gene Munster said that Nvidia could earn an Apple-like valuation if customers return for faster chips in five years."
+     },
+     {
       "hd": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/months-of-scrutiny-and-headline-risks-jp-morgan-reportedly-maintains-underweight-on-nvda-stock-analyst-flags-financial-risks-building/cN5jVJyR9vF?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=93211d19e47313fb31bbffcb04547c1f3434d74ab1a76c54a158152f382ba4fe",
       "pub": "2026-12-09T06:50:28.000Z",
       "sum": "NVDA has tumbled nearly 15% already this month, taking its year-to-date fall to 30%."
      },
      {
       "hd": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=aedb15648fb1184fa77ebd42400a6d37a0772005d5911a02a8c2b870c50832ea",
       "pub": "2026-12-09T06:50:02.000Z",
       "sum": "While most people focus on what Jensen Huang's return means for chip stocks, the implications for the healthcare sector should not be overlooked."
      },
      {
       "hd": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=7990ff86739c2fff2e6bac5b96f227d3638b69fd7a253a5b3a146464f0661408",
       "pub": "2026-12-09T05:58:55.000Z",
       "sum": "ARK Investment Management bought shares in X-Energy worth $1.3 million even as it sold off shares in multiple technology companies, including Nvidia, Meta Platforms and CrowdStrike."
      },
      {
       "hd": "Stock Market: Will S&P 500 Open Up or Down Today?",
       "src": "Yahoo Finance",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=b1431d00fae25cbc70d00a51eb47985b49e7e2424297be606852c183f62a8610",
       "pub": "2026-12-09T05:58:20.000Z",
       "sum": "U.S. stock futures are sliding early Wednesday, led by a pullback in technology stocks, as Wall Street braces for the Federal Reserve’s final interest rate decision of 2026, Nvidia Corp.’s (NASDAQ:NVDA) deadline to file its delayed 10-Q, and quarterly results..."
      },
      {
       "hd": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=79c7fdbd3c227e4bf1e1415dce37b53b1b1737b90894d9654da01c1c450f2096",
       "pub": "2026-12-09T05:53:04.000Z",
       "sum": "Morgan Stanley is arranging the proposed loan to expand Gorilla Technology’s India AI project."
-     },
-     {
-      "hd": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
-      "pub": "2026-12-09T04:50:17.000Z",
-      "sum": ""
      },
      {
       "hd": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
@@ -15504,25 +15520,11 @@
       "sum": "Investing.com -- NVIDIA Corporation (NVDA) faces a Wednesday, Dec 9 deadline to file its Form 10-Q for the October quarter, after the company announced a delay last week and received a five-day extension."
      },
      {
-      "hd": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=43de6704c5f5168dd53436c43f24e6549e88239836e4f88ed52559b5dc8941f1",
-      "pub": "2026-12-09T04:21:08.000Z",
-      "sum": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips."
-     },
-     {
       "hd": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
       "pub": "2026-12-09T04:06:29.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "pub": "2026-12-09T04:05:55.000Z",
-      "sum": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
      },
      {
       "hd": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
@@ -15632,7 +15634,7 @@
     ],
     "fetched": {
      "Finnhub": 135,
-     "Yahoo": 8,
+     "Yahoo": 10,
      "Google News": 82,
      "Nasdaq": 12,
      "Seeking Alpha": 27
@@ -15643,7 +15645,7 @@
      {
       "hd": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
       "src": "Yahoo Finance",
-      "url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a79ef084023410e73c8b385e48aceda4c75a820772c7e118bcda33a70de70c6e",
       "pub": "2026-12-09T07:12:12.000Z",
       "sum": "SpaceX (NASDAQ:SPCX) is targeting a sharp increase in rocket launches and artificial intelligence computing capacity, Chief Financial Officer Bret Johnsen said at the Wells Fargo TMT Summit, outlining plans that depend on progress in rocket reuse, power supply and infrastructure construction. Johns"
      },
@@ -15827,9 +15829,16 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation. SpaceX Is Worth About $1.8 Trillion",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=9ee0bd7ef3fe843e9df919603ff962a046584b17a9430b3b68b41d1fd1c44c31",
+      "pub": "2026-12-09T07:50:16.000Z",
+      "sum": "Key TakeawaysSpaceX (SPCX) is worth approximately $1. 8 trillion, reflecting its established launch business, growing Starlink subscriber base, and expanding AI operations."
+     },
+     {
       "hd": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
       "src": "Yahoo Finance",
-      "url": "https://www.marketbeat.com/instant-alerts/event-spacex-targets-10-gigawatt-ai-expansion-cites-valuation-gap-in-dropped-tesla-deal-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a79ef084023410e73c8b385e48aceda4c75a820772c7e118bcda33a70de70c6e",
       "pub": "2026-12-09T07:12:12.000Z",
       "sum": "SpaceX (NASDAQ:SPCX) is targeting a sharp increase in rocket launches and artificial intelligence computing capacity, Chief Financial Officer Bret Johnsen said at the Wells Fargo TMT Summit, outlining plans that depend on progress in rocket reuse, power supply and infrastructure construction. Johns"
      },
@@ -15888,13 +15897,6 @@
       "url": "https://finnhub.io/api/news?id=50bd45bb024ea4586635b8e3b8c8967cb3fc1322a531a25999376fa90c5cbf14",
       "pub": "2026-12-09T00:25:02.000Z",
       "sum": "SpaceX promised 1 million AI satellites. Amazon said it would take \"centuries.\" Elon Musk said he'll do it in 14 years."
-     },
-     {
-      "hd": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=990635a4dc696fd2fbe3ed423b3a3c2df1e2a05ca7164c4e64938cd9f7c9d4ba",
-      "pub": "2026-12-08T23:54:44.000Z",
-      "sum": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
      },
      {
       "hd": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
@@ -16004,10 +16006,10 @@
     ],
     "fetched": {
      "Finnhub": 175,
-     "Yahoo": 13,
-     "Google News": 34,
+     "Yahoo": 14,
+     "Google News": 33,
      "Nasdaq": 0,
-     "Seeking Alpha": 20
+     "Seeking Alpha": 19
     }
    },
    "ANT": {
@@ -16193,16 +16195,30 @@
      "Yahoo": 13,
      "Google News": 39,
      "Nasdaq": 14,
-     "Seeking Alpha": 18
+     "Seeking Alpha": 17
     }
    }
   },
-  "asOf": "2026-12-09T07:30:12.014Z",
-  "lastAttempt": "2026-12-09T07:30:12.014Z",
+  "asOf": "2026-12-09T08:30:25.673Z",
+  "lastAttempt": "2026-12-09T08:30:25.673Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+    "pub": "2026-12-09T08:14:44.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+    "pub": "2026-12-09T07:32:46.000Z",
+    "sum": ""
+   },
    {
     "hd": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
     "src": "Reuters",
@@ -16225,17 +16241,31 @@
     "sum": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports."
    },
    {
-    "hd": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
-    "pub": "2026-12-09T06:17:46.000Z",
-    "sum": ""
-   },
-   {
     "hd": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHY2aW0yNkFMRldJcmtGSGJ2SVRnSkVNVnNSdWg1aHJqTlRXSU16ZTZwQjY3TXBGZTNlYnozb2U1RmVTekpKcENfZFJ5bDVsTHYxYzd6TnJDOEMwRnoxVllFMkd3SUE5M3JBRm9lc1Myek9VdUFHWUlMelFWSjg2WS1UUmllY2hoYk1kMzdpdlpEb0p4Z1J0ZG1IdWlIZ3p3STh0Y0FDdVVTd1JFWnpEY3pQSTcxVFJ2MmYw?oc=5",
     "pub": "2026-12-09T06:00:46.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-09T05:54:58.000Z",
+    "sum": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead."
+   },
+   {
+    "hd": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+    "pub": "2026-12-09T05:46:03.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDR6aHgxYU8tazBDZFRsZVNkVUNGVGJDSVppdENhekNpT1RQMC1wLUJLa0VyWlZTbDdQT0JocUtGN3RlSGFlY05VYlFuMFdkNklYTmhDQUVRN0hvM0FIZUxQMEgwZUNKYWc4T2xtd2Fqc09RaFZWLTB0SG9VUl9hd0VrNGlfdWlBR1lpZUJPNUxvUjl3bmg5Qw?oc=5",
+    "pub": "2026-12-09T05:03:00.000Z",
     "sum": ""
    },
    {
@@ -16260,25 +16290,11 @@
     "sum": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade."
    },
    {
-    "hd": "Taiwan clears deputy Shanghai mayor to visit for annual city forum",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUotOWUzWG9UOWJwekc3NjV1Tkh6S2xBNTUzbTF1MDgxMWpRWHJEd2o0am52YWxIMlk0S0hRaldVdkZ2MmNfVC1PdmViSFpod1FyQUNBWWN0dmRzMVR3VTZlZjBZQXltRU1iazdkSmNIX20wYy03Q2k5S0RrcTNsNlU3N0FRYklIOFBUbTdRRUthNlpENW4xWGV5MEhtSkFiLWFONlg0MV8wejQ?oc=5",
-    "pub": "2026-12-09T03:12:24.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
     "pub": "2026-12-09T02:48:13.000Z",
     "sum": "The legislation does not require the administration to stop using its preferred name for the Defense Department, but it does prevent the change from becoming permanent."
-   },
-   {
-    "hd": "South Korean trade minister says US chip investment decisions should be left to firms",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
-    "pub": "2026-12-09T01:43:45.000Z",
-    "sum": ""
    },
    {
     "hd": "Robot Soldiers, Satellites Help China Push Boundaries of Military Tech",
@@ -16398,20 +16414,6 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmFsZlR1Ml84VkZQUjc5UlhteDZFQmtSaEItNThWR0tvZWhKb2Y4Z19tM3Y3a1pyRFgzelBVN3RaSjRQNDh1T3p6SGVaMGZZY3FndGIwazlvMWh4LW9haC1LbTFMalNJZHFNSzZYeF9SU3ZPYTY2SjR6ZEJvZDkwbXI2Y21LUXhMYmgyX2dmNTUwNy1COWthMDZiU2xRQ3NFQjEyT2V6cw?oc=5",
     "pub": "2026-12-08T21:16:43.000Z",
     "sum": ""
-   },
-   {
-    "hd": "U.S.-Israeli security plan likely to be cut from Pentagon policy bill",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/",
-    "pub": "2026-12-08T21:11:24.000Z",
-    "sum": "The proposals, seeking to expand intelligence sharing and further integrate the two countries’ defense sectors, have encountered skepticism in Congress."
-   },
-   {
-    "hd": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-    "pub": "2026-12-08T20:59:21.000Z",
-    "sum": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service."
    }
   ],
   "feeds": [
@@ -16430,8 +16432,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-09T07:30:12.014Z",
-  "lastAttempt": "2026-12-09T07:30:12.014Z",
+  "asOf": "2026-12-09T08:30:25.673Z",
+  "lastAttempt": "2026-12-09T08:30:25.673Z",
   "lastError": null
  }
 }
