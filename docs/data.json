@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T05:15:11.079Z",
+ "generatedAt": "2026-12-09T05:30:12.547Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7547,9 +7547,11 @@
   "closeFetchedFor": "2026-12-08"
  },
  "lastRun": {
-  "at": "2026-12-09T05:15:11.079Z",
+  "at": "2026-12-09T05:30:12.547Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13901,62 +13903,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T05:15:11.079Z",
-  "lastAttempt": "2026-12-09T05:15:11.079Z",
+  "asOf": "2026-12-09T05:30:12.547Z",
+  "lastAttempt": "2026-12-09T05:30:12.547Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7215.5,
-    "lastTime": 1796792397,
+    "last": 7213.75,
+    "lastTime": 1796793623,
     "settle": 7262.5,
     "settleDate": "2026-12-08",
     "indexClose": 7257.08,
-    "change": -47,
-    "changePct": -0.6471600688468159,
-    "expectedOpen": 7210.115076075731,
+    "change": -48.75,
+    "changePct": -0.6712564543889845,
+    "expectedOpen": 7208.366382099828,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26435.75,
-    "lastTime": 1796792398,
+    "last": 26400.25,
+    "lastTime": 1796793621,
     "settle": 26715.75,
     "settleDate": "2026-12-08",
     "indexClose": 24026.105,
-    "change": -280,
-    "changePct": -1.048070894509793,
-    "expectedOpen": 23774.29438641064,
+    "change": -315.5,
+    "changePct": -1.1809513114922845,
+    "expectedOpen": 23742.368397901988,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50515,
-    "lastTime": 1796792666,
+    "last": 50523,
+    "lastTime": 1796793612,
     "settle": 50783,
     "settleDate": "2026-12-08",
     "indexClose": 50738.8,
-    "change": -268,
-    "changePct": -0.5277356595711163,
-    "expectedOpen": 50471.03325916154,
+    "change": -260,
+    "changePct": -0.5119823563003367,
+    "expectedOpen": 50479.02629620149,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2707.1,
-    "lastTime": 1796792383,
+    "last": 2706.4,
+    "lastTime": 1796793622,
     "settle": 2719.199951171875,
     "settleDate": "2026-12-08",
     "indexClose": null,
-    "change": -12.099951171875091,
-    "changePct": -0.44498203108088674,
+    "change": -12.799951171874909,
+    "changePct": -0.4707248970918303,
     "expectedOpen": null,
     "valid": true
    }
@@ -14449,8 +14451,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T05:15:11.079Z",
-  "lastAttempt": "2026-12-09T05:15:11.079Z",
+  "asOf": "2026-12-09T05:30:12.547Z",
+  "lastAttempt": "2026-12-09T05:30:12.547Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15196,7 +15198,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T05:15:11.079Z",
+  "lastAttempt": "2026-12-09T05:30:12.547Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15458,6 +15460,27 @@
    "NVDA": {
     "items": [
      {
+      "hd": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+      "pub": "2026-12-09T04:50:17.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
+      "pub": "2026-12-09T04:25:59.000Z",
+      "sum": "Investing.com -- NVIDIA Corporation (NVDA) faces a Wednesday, Dec 9 deadline to file its Form 10-Q for the October quarter, after the company announced a delay last week and received a five-day extension."
+     },
+     {
+      "hd": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
+      "pub": "2026-12-09T04:21:08.000Z",
+      "sum": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips."
+     },
+     {
       "hd": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
@@ -15500,13 +15523,6 @@
       "sum": "A 320-stock fund sounds like a safe way to own all of tech, and its fee is only 0.09%. But the real price of VGT never shows up on a fee table, and retirees drawing income may feel it first."
      },
      {
-      "hd": "Nvidia: 10-Q Delay Wash Out",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975983-nvidia-10-q-delay-wash-out?source=feed_symbol_NVDA",
-      "pub": "2026-12-09T01:00:08.000Z",
-      "sum": "(RTTNews) - Chipmaker Nvidia Corp. (NVDA) is racing to complete its delayed quarterly regulatory filing by Wednesday, even as some board members reportedly favor taking more time to address concerns over financial reporting and internal controls."
-     },
-     {
       "hd": "Daily Nvidia Revelations Expose Huang’s Deep Failure",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHhhdzh1ck9ZWTZhdTlKenkxZWZ5WnVJcjhuekZTeU5jcTdEN2o2TVNBYUduVHdHNjhaRU9GVlJUTGx0eEM2N1I3aFBVcU9Sbk4tZ05sVTVhZU42cmdwc21nd3I3RW4xYi1nSHFNYkllYWZ4YW9FcThlcWZFcUdXSF9LUjNVRUxLMExSQTVEYjVWeGZ3MmVPSTRkalNtNGptNnV0V2wtQm5Hdw?oc=5",
@@ -15535,32 +15551,11 @@
       "sum": ""
      },
      {
-      "hd": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=5b3e0d7d4e559eae4962717633fbd16ad9325aae8c57ddea7030cf596aba8e3f",
-      "pub": "2026-12-09T00:07:38.000Z",
-      "sum": "Pompliano says anyone who dismisses Bitcoin should dump their AI stocks too, because both bets run on the same scarce resource. The comparison sounds airtight until you follow the money, and one side of it has a gap he never mentions."
-     },
-     {
       "hd": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
       "pub": "2026-12-09T00:07:21.000Z",
       "sum": "The indictment is another blow for Nvidia, after CEO Jensen Huang admitted to having an affair with a former Megaspeed executive."
-     },
-     {
-      "hd": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
-      "pub": "2026-12-09T00:06:08.000Z",
-      "sum": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser."
-     },
-     {
-      "hd": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
-      "pub": "2026-12-08T23:40:16.000Z",
-      "sum": ""
      },
      {
       "hd": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
@@ -15631,12 +15626,19 @@
       "url": "https://finnhub.io/api/news?id=df71a6bb4b6359e8f3b27af9990dde49f84fb53a5bed96fe26c9a59d25ee3b47",
       "pub": "2026-12-08T19:05:46.000Z",
       "sum": "Dec. 8 most active S&P 500 stocks by volume included NVIDIA, AT&T, Sandisk, Ford, Intel, Tesla, Super Micro, Bank of America, Oracle and Cisco."
+     },
+     {
+      "hd": "Nvidia Board Weighs Further Delay In Overdue Quarterly Filing",
+      "src": "Nasdaq",
+      "url": "https://www.nasdaq.com/articles/nvidia-board-weighs-further-delay-overdue-quarterly-filing",
+      "pub": "2026-12-08T18:41:48.000Z",
+      "sum": "(RTTNews) - Chipmaker Nvidia Corp. (NVDA) is racing to complete its delayed quarterly regulatory filing by Wednesday, even as some board members reportedly favor taking more time to address concerns over financial reporting and internal controls."
      }
     ],
     "fetched": {
      "Finnhub": 137,
      "Yahoo": 4,
-     "Google News": 81,
+     "Google News": 82,
      "Nasdaq": 13,
      "Seeking Alpha": 27
     }
@@ -15805,18 +15807,18 @@
       "sum": "U.S. stocks fell Monday as tech shares slid; CNN Fear & Greed index dropped to 32, staying in the Fear zone."
      },
      {
+      "hd": "Watch Tesla, (TSLA) SpaceX (SPCX) Deal Could Still Happen, Dan Ives Says",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHE0YTktYURGX2lqR3B2NGhRTENlcG9jTjFpNkxlREhLd09HbFZwMk9OZnp6SDA1RHk5N1F2WExzdzZ5VWZVMlllOWdWaXZQNFpUci02UUp0Q3UzanJiMEZjRmlKUF9QNWFucG1DTUo0VUxtYzN5TGJURkhQM05rSXMyMXBmMGZzY0NwenphOVlRaURiNkJnWUtqNTFzeGJBRENWUmRQa3Q?oc=5",
+      "pub": "2026-12-08T00:00:00.000Z",
+      "sum": "Dan Ives, Yorkville Ives partner and senior managing director, joins 'Closing Bell' to talk the state of the tech trade, SpaceX and Tesla merger in limbo, Nvidia shares under pressure, and more."
+     },
+     {
       "hd": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
       "pub": "2026-12-07T23:33:35.000Z",
       "sum": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker."
-     },
-     {
-      "hd": "Tesla-SpaceX Deal Unravels in Matter of Days Over Price Disputes",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWM5RjhfYUhUZG9lWUJhLURuNS1vVENGU0Rnbmp2aU82cEMyUlpRdUlBTW1mbm5uME95U3o3Rm5oTWxXOE9mVGRiVnlDRTdGMW1pZl9zMU5fZHlsakpma19TZkhWUHR0MHlwckVxVDRiR0l6VmUwSkRSM213c1FBY0N2b0ZRTGxCTTBBSUtmMTI1SDBqU2RRdEYteGxxU2tnYXJsWE5OOFFYRDR5X1FldUtLZkZSZw?oc=5",
-      "pub": "2026-12-07T22:55:02.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
@@ -16008,7 +16010,7 @@
     "fetched": {
      "Finnhub": 174,
      "Yahoo": 13,
-     "Google News": 38,
+     "Google News": 37,
      "Nasdaq": 0,
      "Seeking Alpha": 20
     }
@@ -16194,18 +16196,25 @@
     "fetched": {
      "Finnhub": 115,
      "Yahoo": 13,
-     "Google News": 39,
+     "Google News": 40,
      "Nasdaq": 14,
      "Seeking Alpha": 18
     }
    }
   },
-  "asOf": "2026-12-09T04:30:10.367Z",
-  "lastAttempt": "2026-12-09T04:30:10.367Z",
+  "asOf": "2026-12-09T05:30:12.547Z",
+  "lastAttempt": "2026-12-09T05:30:12.547Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHY2aW0yNkFMRldJcmtGSGJ2SVRnSkVNVnNSdWg1aHJqTlRXSU16ZTZwQjY3TXBGZTNlYnozb2U1RmVTekpKcENfZFJ5bDVsTHYxYzd6TnJDOEMwRnoxVllFMkd3SUE5M3JBRm9lc1Myek9VdUFHWUlMelFWSjg2WS1UUmllY2hoYk1kMzdpdlpEb0p4Z1J0ZG1IdWlIZ3p3STh0Y0FDdVVTd1JFWnpEY3pQSTcxVFJ2MmYw?oc=5",
+    "pub": "2026-12-09T04:30:46.000Z",
+    "sum": ""
+   },
    {
     "hd": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say",
     "src": "Reuters",
@@ -16228,18 +16237,18 @@
     "sum": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
    },
    {
-    "hd": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHY2aW0yNkFMRldJcmtGSGJ2SVRnSkVNVnNSdWg1aHJqTlRXSU16ZTZwQjY3TXBGZTNlYnozb2U1RmVTekpKcENfZFJ5bDVsTHYxYzd6TnJDOEMwRnoxVllFMkd3SUE5M3JBRm9lc1Myek9VdUFHWUlMelFWSjg2WS1UUmllY2hoYk1kMzdpdlpEb0p4Z1J0ZG1IdWlIZ3p3STh0Y0FDdVVTd1JFWnpEY3pQSTcxVFJ2MmYw?oc=5",
-    "pub": "2026-12-09T03:00:46.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
     "pub": "2026-12-09T02:48:13.000Z",
     "sum": "The legislation does not require the administration to stop using its preferred name for the Defense Department, but it does prevent the change from becoming permanent."
+   },
+   {
+    "hd": "South Korean trade minister says US chip investment decisions should be left to firms",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
+    "pub": "2026-12-09T01:43:45.000Z",
+    "sum": ""
    },
    {
     "hd": "Robot Soldiers, Satellites Help China Push Boundaries of Military Tech",
@@ -16323,13 +16332,6 @@
     "src": "The Guardian",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5",
     "pub": "2026-12-08T23:55:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-    "pub": "2026-12-08T23:37:40.000Z",
     "sum": ""
    },
    {
@@ -16433,8 +16435,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-09T04:30:10.367Z",
-  "lastAttempt": "2026-12-09T04:30:10.367Z",
+  "asOf": "2026-12-09T05:30:12.547Z",
+  "lastAttempt": "2026-12-09T05:30:12.547Z",
   "lastError": null
  }
 }
