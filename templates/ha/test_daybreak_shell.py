@@ -150,9 +150,12 @@ def main():
         fail("page does not offer update-all")
     if 'data-act="snap"' in home:
         fail("per-camera update button is still rendered")
-    for bit in ('data-act="light-on"', 'data-act="light-off"', 'data-act="lights-all-on"', 'data-act="lights-all-off"', "All On", "All Off"):
+    for bit in ('data-act="light-on"', 'data-act="light-off"'):
         if bit not in home:
             fail("page missing %s" % bit)
+    for bit in ('data-act="lights-all-on"', 'data-act="lights-all-off"', "All On", "All Off", 'id="light-bar"', ">Lights</h2>"):
+        if bit in home:
+            fail("lights bar still on the page: %s" % bit)
     if 'data-act="toggle"' in home:
         fail("light card still uses a single toggle")
     print("shell commands ok")
