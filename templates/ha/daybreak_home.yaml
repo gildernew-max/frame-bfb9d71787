@@ -17,14 +17,9 @@
 # camera.garage_live_view, or the disabled *_last_recording entities.
 # Garage and Basement have no event entity; the board shows the last snapshot time.
 #
-# camera.snapshot can write only under allowlist_external_dirs. This package
-# adds /config/www/daybreak-cams. If configuration.yaml already sets
-# allowlist_external_dirs, a package list may not extend that list: add the
-# same path there too.
-
-homeassistant:
-  allowlist_external_dirs:
-    - /config/www/daybreak-cams
+# Snapshots are written under /config/www/daybreak-cams. /config/www is already
+# on Home Assistant's default allowlist, so this package does not set
+# homeassistant: allowlist_external_dirs.
 
 template:
   - sensor:
