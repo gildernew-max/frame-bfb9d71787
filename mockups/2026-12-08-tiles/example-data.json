@@ -1,5 +1,5 @@
 {
-  "note": "Fake example figures for a visual mockup. Not a live car, thermostat, lights, or cameras. No real names, addresses, or photos.",
+  "note": "Fake example figures for a visual mockup. Not a live thermostat, lights, or cameras. No real names, addresses, or photos.",
   "banner": "Mockup, example data",
   "tiles": [
     {"id": "adm-tile", "label": "Admissions", "icon": "open book"},
@@ -7,30 +7,19 @@
     {"id": "t25-tile", "label": "T25", "icon": "graduation cap"},
     {"id": "home-tile", "label": "Home", "icon": "house", "selected": true}
   ],
-  "publicBoard": "The public board shows icon and label only. Tesla, Nest, lights, and cameras appear on the private Home board.",
+  "publicBoard": "The public board shows icon and label only. Thermostats, lights, and cameras are example figures on the private Home board.",
   "home": {
     "title": "Home",
-    "updated": "Example",
-    "tesla": {
-      "batteryPct": 78,
-      "rangeMiles": 241,
-      "state": "Charging, 11 kW, full by 6:40 AM",
-      "chargeLimitPct": 80
-    },
-    "nest": {
-      "nowF": 70,
-      "setF": 72,
-      "mode": "Heating",
-      "modes": ["Heating", "Cooling", "Idle"],
-      "focused": "plus"
-    },
+    "back": "Back to Daybreak",
+    "clock": "8:41 PM",
+    "upstairs": {"nowF": 71, "setF": 69, "status": "Heating", "focused": "plus"},
+    "downstairs": {"nowF": 68, "setF": 68, "status": "Idle"},
     "lights": [
-      {"name": "Key Light", "on": true, "brightness": 75},
-      {"name": "Light Strip", "on": false, "brightness": 0},
-      {"name": "Ring Light", "on": true, "brightness": 40}
+      {"name": "El Gato Key Light", "on": true, "brightness": 72, "warmthK": 3200},
+      {"name": "Key Light Mini", "on": false, "brightness": 35, "warmthK": 4500},
+      {"name": "Key Light", "on": true, "brightness": 58, "warmthK": 5200}
     ],
     "ring": {
-      "updated": "8:41 PM",
       "cameras": [
         {"name": "Front Door", "event": "Doorbell", "time": "4:12 PM"},
         {"name": "Garage", "event": "Motion", "time": "3:41 PM"},
