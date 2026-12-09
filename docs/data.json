@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T04:30:10.367Z",
+ "generatedAt": "2026-12-09T04:45:20.336Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -473,6 +473,13 @@
   "kind": "ai",
   "items": [
    {
+    "hd": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+    "pub": "2026-12-09T03:58:35.000Z",
+    "sum": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions."
+   },
+   {
     "hd": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "src": "CNBC",
     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
@@ -548,13 +555,6 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
     "pub": "2026-12-09T01:05:49.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-    "src": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-    "pub": "2026-12-09T00:45:54.000Z",
-    "sum": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions."
    },
    {
     "hd": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
@@ -690,18 +690,18 @@
    "Ars Technica",
    "CNBC",
    "The Information",
-   "Wired",
-   "Google News",
-   "Reuters",
-   "Bloomberg",
-   "Axios"
+   "Wired"
   ],
   "feedErrors": [
-   "VentureBeat: HTTP 429 from venturebeat.com"
+   "VentureBeat: HTTP 429 from venturebeat.com",
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "Bloomberg (Google News): HTTP 503 from news.google.com",
+   "Axios (Google News): HTTP 503 from news.google.com"
   ],
-  "asOf": "2026-12-09T03:52:18.360Z",
-  "lastAttempt": "2026-12-09T03:52:18.360Z",
-  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
+  "asOf": "2026-12-09T04:45:20.336Z",
+  "lastAttempt": "2026-12-09T04:45:20.336Z",
+  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired",
   "lastError": null
  },
  "stocks": {
@@ -7547,11 +7547,11 @@
   "closeFetchedFor": "2026-12-08"
  },
  "lastRun": {
-  "at": "2026-12-09T04:30:10.367Z",
+  "at": "2026-12-09T04:45:20.336Z",
   "ran": [
    "alerts",
-   "stockNews",
-   "worldNews",
+   "news",
+   "world",
    "futures",
    "usTempGrid"
   ]
@@ -13903,62 +13903,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T04:30:10.367Z",
-  "lastAttempt": "2026-12-09T04:30:10.367Z",
+  "asOf": "2026-12-09T04:45:20.336Z",
+  "lastAttempt": "2026-12-09T04:45:20.336Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7215.25,
-    "lastTime": 1796790021,
+    "last": 7215.5,
+    "lastTime": 1796790955,
     "settle": 7262.5,
     "settleDate": "2026-12-08",
     "indexClose": 7257.08,
-    "change": -47.25,
-    "changePct": -0.6506024096385542,
-    "expectedOpen": 7209.865262650602,
+    "change": -47,
+    "changePct": -0.6471600688468159,
+    "expectedOpen": 7210.115076075731,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26412.75,
-    "lastTime": 1796790022,
-    "settle": 26715.75,
+    "last": 26429,
+    "lastTime": 1796790954,
+    "settle": 26716.5,
     "settleDate": "2026-12-08",
     "indexClose": 24026.105,
-    "change": -303,
-    "changePct": -1.1341624322730974,
-    "expectedOpen": 23753.60994315151,
+    "change": -287.5,
+    "changePct": -1.0761140119401869,
+    "expectedOpen": 23767.556717571537,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50533,
-    "lastTime": 1796790011,
-    "settle": 50783,
+    "last": 50515,
+    "lastTime": 1796790944,
+    "settle": 50781,
     "settleDate": "2026-12-08",
     "indexClose": 50738.8,
-    "change": -250,
-    "changePct": -0.49229072721186223,
-    "expectedOpen": 50489.01759250143,
+    "change": -266,
+    "changePct": -0.5238179634115121,
+    "expectedOpen": 50473.02105118056,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2707.6,
-    "lastTime": 1796790011,
+    "last": 2706.8,
+    "lastTime": 1796790828,
     "settle": 2719.199951171875,
     "settleDate": "2026-12-08",
     "indexClose": null,
-    "change": -11.599951171875091,
-    "changePct": -0.4265942696444937,
+    "change": -12.399951171874818,
+    "changePct": -0.4560146879427126,
     "expectedOpen": null,
     "valid": true
    }
@@ -14451,8 +14451,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T04:30:10.367Z",
-  "lastAttempt": "2026-12-09T04:30:10.367Z",
+  "asOf": "2026-12-09T04:45:20.336Z",
+  "lastAttempt": "2026-12-09T04:45:20.336Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15198,30 +15198,33 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T04:30:10.367Z",
+  "lastAttempt": "2026-12-09T04:45:20.336Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
    {
-    "src": "Reuters",
-    "hd": "US House set to consider defense bill with new China chip restrictions",
-    "pub": "2026-12-09T03:32:57.000Z"
-   },
-   {
-    "src": "PBS",
-    "hd": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
-    "pub": "2026-12-09T00:29:17.000Z"
-   },
-   {
     "src": "NPR",
     "hd": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
     "pub": "2026-12-08T23:15:44.000Z"
+   },
+   {
+    "src": "BBC News",
+    "hd": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "pub": "2026-12-08T18:58:15.000Z"
+   },
+   {
+    "src": "NPR",
+    "hd": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+    "pub": "2026-12-08T20:34:56.000Z"
    }
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-09T03:52:18.360Z",
-  "lastAttempt": "2026-12-09T03:52:18.360Z",
+  "feedErrors": [
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters: HTTP 503 from news.google.com"
+  ],
+  "asOf": "2026-12-09T04:45:20.336Z",
+  "lastAttempt": "2026-12-09T04:45:20.336Z",
   "lastError": null
  },
  "movers": {
