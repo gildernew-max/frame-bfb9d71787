@@ -164,6 +164,7 @@
     font:500 var(--t1)/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
   .roi-chip[hidden]{display:none!important}
   .roi-chip.focus{box-shadow:0 0 0 2px rgba(201,168,106,.9)}
+  .t25-chip.focus,.t25-back.focus{box-shadow:0 0 0 6px var(--focus-ring),0 0 28px 8px rgba(230,184,76,.35)}
 
   /* Detail */
   #detail{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;--line-size:24px;--lab-size:20px;--lab-w:200px;position:relative;overflow:visible}
@@ -523,6 +524,8 @@
     --t25-title:92px;--t25-rank:36px;--t25-year:42px;--t25-stat:100px;--t25-of:44px;
     --t25-name:48px;--t25-count:60px;--t25-bar:36px;--t25-note:48px}
   .t25-head{flex:none;min-width:0}
+  .t25-head-top{display:flex;align-items:flex-start;justify-content:space-between;gap:32px}
+  .t25-back{flex:none;margin-top:18px;padding:18px 36px;border-radius:12px;font-size:36px}
   .t25-head h2{margin:8px 0 0;font:300 var(--t25-title)/1.05 Inter,"SF Pro Display",system-ui,sans-serif;
     letter-spacing:-.03em;color:var(--ink)}
   .t25-rank{margin-top:8px;font-size:var(--t25-rank);font-weight:500;color:var(--muted);letter-spacing:.02em}
@@ -612,6 +615,7 @@
     <div class="head-l">
       <div><div class="eyebrow">Daybreak / 02</div><h1 id="title">College Application Board</h1></div>
       <button type="button" class="roi-chip" id="roi-chip" hidden>ROI</button>
+      <button type="button" class="roi-chip t25-chip" id="t25-chip" hidden>Top 25</button>
     </div>
     <div class="head-r"><div class="counts" id="counts"></div><div class="updated"><b>Updated</b><span id="updated"></span></div></div>
   </div>
@@ -673,7 +677,7 @@
   var DATE_RE=/^\d{4}-\d{2}-\d{2}$/;
   // cols/focus for school cards; chipFocus for ROI chip; view 'board'|'detail'|'roi'|'top25'.
   // cardFocus: index into detail .d-card nodes; popupOpen: detail section overlay.
-  var state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,view:'board',
+  var state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,t25Focus:false,view:'board',
     cardFocus:0,popupOpen:false,mode:'admissions',kwFocus:0,sgSortKey:'gpa',sgSortDir:'desc',sgSortFocus:null,sgFilter:'all',
     detailOpenBaselineMs:null};
   // Unattended board/chart rotation. A remote key holds the board so slots keep working.
@@ -2512,7 +2516,7 @@
       return;
     }
     function fits(from){var h=0,n=0;for(var j=from;j<hs.length;j++){var add=hs[j]+(n?gap:0);if(h+add>avail&&n)break;h+=add;n++;}return n;}
-    var f=state.focus&&state.focus.col===ci&&!state.chipFocus?state.focus.idx:-1;
+    var f=state.focus&&state.focus.col===ci&&!state.chipFocus&&!state.t25Focus?state.focus.idx:-1;
     if(f>=0&&f<col.first)col.first=f;
     while(f>=0&&f>=col.first+fits(col.first)&&col.first<f)col.first++;
     if(col.first>Math.max(0,hs.length-1))col.first=Math.max(0,hs.length-1);
@@ -2541,10 +2545,11 @@
   function paintFocus(){
     var on=document.querySelectorAll('.card.focus'), i, el, colsEl, hasCard;
     for(i=0;i<on.length;i++)on[i].classList.remove('focus');
-    var chip=$('roi-chip');
+    var chip=$('roi-chip'), t25chip=$('t25-chip');
     if(chip)chip.classList.toggle('focus',!!(state.chipFocus&&state.roi&&state.view==='board'));
+    if(t25chip)t25chip.classList.toggle('focus',!!(state.t25Focus&&state.top25&&state.view==='board'));
     hasCard=false;
-    if(!state.chipFocus&&state.focus){
+    if(!state.chipFocus&&!state.t25Focus&&state.focus){
       el=document.querySelector('.card[data-c="'+state.focus.col+'"][data-i="'+state.focus.idx+'"]');
       if(el){el.classList.add('focus');hasCard=true;}
     }
@@ -2568,15 +2573,16 @@
       if($('stage'))$('stage').setAttribute('data-view','kw');
       return;
     }
-    if(state.view==='top25')h='<span><b>Back</b>'+(top25Pinned()?'Daybreak':'Board')+'</span>';
+    if(state.view==='top25')h='<span><b>OK</b>Admissions</span><span><b>Back</b>Admissions</span>';
     else if(state.view==='roi')h='<span><b>Back</b>Board</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows()&&state.sgSortFocus)h='<span><b>\u25c0\u25b6</b>Sort / Filter</span><span><b>OK</b>Choose</span><span><b>\u25bc</b>List</span><span><b>Back</b>Close</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows())h='<span><b>\u25c0\u25b6</b>Cards</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span><span><b>\u25b2</b>(top) Sort</span>';
     else if(state.view==='detail'&&state.popupOpen)h='<span><b>\u25c0\u25b6</b>Cards</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span>';
     else if(state.view==='detail'&&updateBtnFocused())h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Cards</span><span><b>OK</b>Update</span><span><b>Back</b>Board</span>';
     else if(state.view==='detail')h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Cards</span><span><b>OK</b>Expand</span><span><b>Back</b>Board</span>';
-    else if(state.chipFocus)h='<span><b>OK</b>ROI Ladder</span><span><b>\u25bc</b>Schools</span><span><b>Back</b>Daybreak</span>';
-    else h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Move</span>'+(focusedSchool()&&focusedSchool().hasDetail?'<span><b>OK</b>Details</span>':'')+(state.roi?'<span><b>\u25b2</b>ROI</span>':'')+'<span><b>Back</b>Daybreak</span>';
+    else if(state.t25Focus)h='<span><b>OK</b>Top 25</span><span><b>\u25bc</b>Schools</span>'+(state.roi?'<span><b>\u25c4</b>ROI</span>':'')+'<span><b>Back</b>Daybreak</span>';
+    else if(state.chipFocus)h='<span><b>OK</b>ROI Ladder</span><span><b>\u25bc</b>Schools</span>'+(state.top25?'<span><b>\u25ba</b>Top 25</span>':'')+'<span><b>Back</b>Daybreak</span>';
+    else h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Move</span>'+(focusedSchool()&&focusedSchool().hasDetail?'<span><b>OK</b>Details</span>':'')+(state.roi?'<span><b>\u25b2</b>ROI</span>':(state.top25?'<span><b>\u25b2</b>Top 25</span>':''))+'<span><b>Back</b>Daybreak</span>';
     $('hints').innerHTML=h;
     paintRotateInd();
     if($('stage'))$('stage').setAttribute('data-view', state.mode==='kw'?'kw':state.view);
@@ -3612,6 +3618,13 @@
         '<span class="item"><i class="dash-mark"></i>Cost partly estimated</span>'+
       '</div>'+(notes?'<div class="roi-notes">'+notes+'</div>':'');
   }
+  function syncT25Chip(){
+    var chip=$('t25-chip');
+    if(!chip)return;
+    var on=!!(state.top25&&state.mode==='admissions'&&state.view==='board');
+    chip.hidden=!on;
+    if(!on){state.t25Focus=false;chip.classList.remove('focus');}
+  }
   function syncRoiChip(){
     var chip=$('roi-chip');
     if(!chip)return;
@@ -3619,6 +3632,7 @@
     var on=!!(state.roi&&state.view==='board');
     chip.hidden=!on;
     if(!on){state.chipFocus=false;chip.classList.remove('focus');}
+    syncT25Chip();
   }
   function showRoi(on){
     var head=document.querySelector('.head');
@@ -3629,12 +3643,14 @@
     if(head)head.hidden=false;
     if(on){
       state.chipFocus=true;
+      state.t25Focus=false;
       renderRoiPage();
       $('roi').hidden=false;$('cols').hidden=true;$('detail').hidden=true;
       if($('also'))$('also').hidden=true;
       document.querySelector('.head-r').style.visibility='hidden';
       $('title').style.display='none';
       $('roi-chip').hidden=true;
+      if($('t25-chip'))$('t25-chip').hidden=true;
     }else{
       $('roi').hidden=true;$('roi').innerHTML='';$('cols').hidden=false;
       document.querySelector('.head-r').style.visibility='';
@@ -3644,6 +3660,7 @@
         $('also').hidden=false;$('also').innerHTML=alsoHtml(state.data.also);
       }
       state.chipFocus=true;
+      state.t25Focus=false;
       layoutBoard();
       paintFocus();
     }
@@ -3655,7 +3672,7 @@
     var s=on?focusedSchool():null;
     if(on&&!(s&&s.hasDetail))return;
     if(on){
-      state.chipFocus=false;state.view='detail';state.detailPage=1;state.cardFocus=0;
+      state.chipFocus=false;state.t25Focus=false;state.view='detail';state.detailPage=1;state.cardFocus=0;
       // Capture last-opened BEFORE recording this visit so detail-row NEW stays correct.
       state.detailOpenBaselineMs=getSchoolLastOpenedMs(s);
       // Persist last-opened so the board NEW flag clears after return / reload.
@@ -3686,7 +3703,29 @@
   }
 
   function rotateTestMode(){return param('rotatetest')==='1';}
-  function top25Pinned(){return param('view')==='top25';}
+  // Set when the viewer leaves a ?view=top25 chart. The query pin would otherwise
+  // reopen the chart on the next admissions JSON refresh.
+  var top25PinDismissed=false;
+  function top25Pinned(){return !top25PinDismissed&&param('view')==='top25';}
+  function dismissTop25Pin(){
+    var raw, parts, out, i, pair, k;
+    top25PinDismissed=true;
+    try{
+      if(!window.history||!history.replaceState)return;
+      raw=location.search.charAt(0)==='?'?location.search.slice(1):location.search;
+      parts=raw?raw.split('&'):[];
+      out=[];
+      for(i=0;i<parts.length;i++){
+        pair=parts[i];
+        if(!pair)continue;
+        k=pair.split('=')[0];
+        try{k=decodeURIComponent(k.replace(/\+/g,' '));}catch(_){}
+        if(k==='view')continue;
+        out.push(pair);
+      }
+      history.replaceState(null,'',location.pathname+(out.length?'?'+out.join('&'):'')+location.hash);
+    }catch(e){}
+  }
   function boardPinned(){return param('view')==='board'||param('norotate')==='1';}
   function stopRotate(){
     if(rotateTimer){clearTimeout(rotateTimer);rotateTimer=null;}
@@ -3756,8 +3795,9 @@
     note=d.footnote?'<p class="t25-note">'+esc(d.footnote)+'</p>':'';
     $('top25').setAttribute('data-chart','marist-top25');
     $('top25').innerHTML=
-      '<div class="t25-head"><div class="eyebrow">Daybreak</div><h2>'+esc(d.title)+'</h2>'+
+      '<div class="t25-head"><div class="t25-head-top"><div><div class="eyebrow">Daybreak</div><h2>'+esc(d.title)+'</h2>'+
       (d.ranking?'<div class="t25-rank">'+esc(d.ranking)+'</div>':'')+'</div>'+
+      '<button type="button" class="roi-chip t25-back focus" id="t25-back">Admissions</button></div></div>'+
       '<div class="t25-stats" style="grid-template-columns:repeat('+(d.classes.length+1)+',minmax(0,1fr))">'+stats+'</div>'+
       (schools.length?'<div class="t25-list-h">Grads by school</div>'+
         '<div class="t25-list" style="grid-template-columns:repeat('+cols+',minmax(0,1fr));grid-template-rows:repeat('+rows+',minmax(0,1fr));grid-auto-flow:column">'+
@@ -3819,12 +3859,15 @@
       setTimeout(layoutTop25, 60);
       setTimeout(layoutTop25, 500);
     }else{
+      dismissTop25Pin();
       if(state.view==='top25')state.view='board';
       if($('top25'))$('top25').hidden=true;
       if(head)head.hidden=false;
       $('cols').hidden=false;
       document.querySelector('.head-r').style.visibility='';
       $('title').style.display='';
+      state.t25Focus=!!state.top25;
+      state.chipFocus=false;
       syncRoiChip();
       if($('also')&&state.data&&state.data.also&&state.data.also.length){
         $('also').hidden=false;
@@ -3903,7 +3946,7 @@
   function blank(){
     // Never wipe the screen while a popup is open (failed refresh stays put).
     if(isUiBusy())return;
-    state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,view:'board',
+    state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,t25Focus:false,view:'board',
       cardFocus:0,popupOpen:false,mode:'admissions',kwFocus:0,sgSortKey:'gpa',sgSortDir:'desc',sgSortFocus:null,sgFilter:'all',
       detailOpenBaselineMs:null};
     closeCardPopup();
@@ -3913,6 +3956,7 @@
     if($('roi')){$('roi').innerHTML='';$('roi').hidden=true;}
     if($('also')){$('also').innerHTML='';$('also').hidden=true;}
     if($('roi-chip')){$('roi-chip').hidden=true;$('roi-chip').classList.remove('focus');}
+    if($('t25-chip')){$('t25-chip').hidden=true;$('t25-chip').classList.remove('focus');}
     $('counts').innerHTML='';$('updated').textContent='';$('hints').innerHTML='';
     document.querySelector('.head-r').style.visibility='';$('title').style.display='';
     $('title').textContent='College Application Board';
@@ -4347,6 +4391,7 @@
     $('updated').textContent=fmtUpdated(d.updated)||'\u2014';
     $('counts').innerHTML='';
     if($('roi-chip')){$('roi-chip').hidden=true;$('roi-chip').classList.remove('focus');}
+    if($('t25-chip')){$('t25-chip').hidden=true;$('t25-chip').classList.remove('focus');}
     if($('roi')){$('roi').hidden=true;$('roi').innerHTML='';}
     if($('also')){$('also').hidden=true;$('also').innerHTML='';}
     // Keep popup open; do not clear detail chrome that KW does not use.
@@ -4395,6 +4440,7 @@
     $('updated').textContent=fmtUpdated(d.updated)||'\u2014';
     $('counts').innerHTML='';
     if($('roi-chip')){$('roi-chip').hidden=true;$('roi-chip').classList.remove('focus');}
+    if($('t25-chip')){$('t25-chip').hidden=true;$('t25-chip').classList.remove('focus');}
     if($('roi')){$('roi').hidden=true;$('roi').innerHTML='';}
     if($('also')){$('also').hidden=true;$('also').innerHTML='';}
     $('detail').hidden=true;$('detail').innerHTML='';
@@ -4500,16 +4546,24 @@
     }, reloadPollMs());
   }
 
+  function leaveHeader(){
+    state.chipFocus=false;
+    state.t25Focus=false;
+    if(!state.focus){
+      for(var i=0;i<state.cols.length;i++)if(state.cols[i].items.length){state.focus={col:i,idx:0};break;}
+    }
+    if(state.focus)layoutCol(state.focus.col);
+    paintFocus();
+  }
   function move(dir){
-    if(state.chipFocus){
-      if(dir==='down'||dir==='left'||dir==='right'){
-        state.chipFocus=false;
-        if(!state.focus){
-          for(var i=0;i<state.cols.length;i++)if(state.cols[i].items.length){state.focus={col:i,idx:0};break;}
-        }
-        if(state.focus)layoutCol(state.focus.col);
-        paintFocus();
+    if(state.chipFocus||state.t25Focus){
+      if(dir==='right'&&state.chipFocus&&state.top25&&state.view==='board'){
+        state.chipFocus=false;state.t25Focus=true;paintFocus();return;
       }
+      if(dir==='left'&&state.t25Focus&&state.roi&&state.view==='board'){
+        state.t25Focus=false;state.chipFocus=true;paintFocus();return;
+      }
+      if(dir==='down')leaveHeader();
       return;
     }
     var f=state.focus;
@@ -4517,7 +4571,8 @@
     if(dir==='up'||dir==='down'){
       var n=state.cols[f.col].items.length, to=f.idx+(dir==='down'?1:-1);
       if(to<0){
-        if(state.roi){state.chipFocus=true;paintFocus();}
+        if(state.roi){state.chipFocus=true;state.t25Focus=false;paintFocus();}
+        else if(state.top25&&state.mode==='admissions'){state.t25Focus=true;paintFocus();}
         return;
       }
       if(to>=n)return;
@@ -4595,6 +4650,7 @@
       }
       if(!s||!s.hasDetail||(keepSg&&!schoolHasScattergram(s)))return false;
       state.chipFocus=false;
+      state.t25Focus=false;
       state.focus={col:slots[next].col, idx:slots[next].idx};
       layoutCol(slots[next].col);
       closeCardPopup();
@@ -4604,6 +4660,7 @@
     }
     next=(i+dir+n*10)%n;
     state.chipFocus=false;
+    state.t25Focus=false;
     state.focus={col:slots[next].col, idx:slots[next].idx};
     layoutCol(slots[next].col);
     paintFocus();
@@ -4626,8 +4683,8 @@
     var dir;
     if(state.view==='top25'){
       e.preventDefault();
-      // Pinned chart (?view=top25) has no board step; Back returns to Daybreak.
-      if(isBack&&top25Pinned()){location.href=backUrl();return;}
+      // Arrows stay on the Admissions control. Enter and Back return to the board.
+      if(!(isBack||code===13||e.key==='Enter'))return;
       if(!top25Pinned())holdRotation();
       showTop25(false);
       return;
@@ -4704,7 +4761,8 @@
     }
     if(code===13||e.key==='Enter'){
       e.preventDefault();
-      if(state.chipFocus)showRoi(true);
+      if(state.t25Focus)showTop25(true);
+      else if(state.chipFocus)showRoi(true);
       else showDetail(true);
       return;
     }
@@ -4754,6 +4812,10 @@
       }
       return;
     }
+    chip=e.target.closest?e.target.closest('#t25-chip'):null;
+    if(chip&&state.top25&&state.mode==='admissions'&&state.view==='board'){
+      e.preventDefault();state.t25Focus=true;state.chipFocus=false;paintFocus();showTop25(true);return;
+    }
     chip=e.target.closest?e.target.closest('#roi-chip'):null;
     if(chip&&state.roi&&state.view==='board'){
       e.preventDefault();state.chipFocus=true;paintFocus();showRoi(true);return;
@@ -4781,6 +4843,7 @@
     el=e.target.closest?e.target.closest('.card'):null;
     if(!el||state.view!=='board')return;
     state.chipFocus=false;
+    state.t25Focus=false;
     state.focus={col:+el.getAttribute('data-c'),idx:+el.getAttribute('data-i')};
     paintFocus();showDetail(true);
   });
