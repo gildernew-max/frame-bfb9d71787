@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Daybreak - Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#F6F1E8; --muted:#C4B6A6; --dim:rgba(246,241,232,.55);
+    --amber:#E8B15A; --sage:#A9C7B0; --cool:#8FB4D4;
+    --line:rgba(255,244,230,.16);
+  }
+  *{box-sizing:border-box}
+  html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#100e0c}
+  body{font-family:Inter,"SF Pro Text",system-ui,sans-serif;color:var(--ink);
+    -webkit-font-smoothing:antialiased}
+  #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center;
+    display:flex;flex-direction:column;padding:32px 44px 22px;overflow:hidden;
+    background:
+      radial-gradient(980px 460px at 50% -12%, rgba(236,176,96,.46), transparent 68%),
+      radial-gradient(560px 280px at 50% 0%, rgba(255,220,170,.16), transparent 72%),
+      linear-gradient(180deg,#1c1814 0%, #141210 42%, #100e0c 100%)}
+  [hidden]{display:none!important}
+  .top{flex:none;display:flex;align-items:flex-end;justify-content:space-between;gap:32px;
+    padding-bottom:16px;border-bottom:1px solid rgba(255,244,230,.12)}
+  .brand{min-width:0}
+  .note{margin:0 0 6px;font-size:18px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+  .brand-row{display:flex;align-items:flex-end;gap:22px}
+  h1{margin:0;font:500 84px/0.86 "Cormorant Garamond",Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:var(--ink)}
+  .back{margin:0 0 6px;padding:16px 22px;border-radius:999px;border:1px solid rgba(232,177,90,.5);
+    background:rgba(232,177,90,.1);color:var(--ink);cursor:pointer;
+    font:600 22px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+  .clock{text-align:right;min-width:280px}
+  .clock-time{font:300 72px/0.9 Inter,system-ui,sans-serif;letter-spacing:-.03em}
+  .clock-sub{margin-top:6px;font-size:22px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .banner{flex:1;min-height:0;margin-top:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;border-radius:28px;border:1px solid var(--line);
+    background:rgba(255,248,240,.05);box-shadow:0 18px 48px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.06)}
+  .banner h2{margin:0;font:500 72px/1 "Cormorant Garamond",Georgia,serif;font-weight:500}
+  .banner p{margin:16px 0 0;font-size:32px;color:var(--muted)}
+  .grid{flex:1;min-height:0;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px}
+  .card{min-width:0;min-height:0;display:flex;flex-direction:column;padding:22px 26px 18px;border-radius:28px;
+    border:1px solid var(--line);background:rgba(255,248,240,.055);
+    box-shadow:0 18px 46px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.08);
+    overflow:hidden}
+  .card h2{margin:0;flex:none;font:600 26px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+  .card-h{flex:none;display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+  .stamp{font-size:22px;font-weight:500;color:var(--muted);letter-spacing:.02em}
+  .unlinked{flex:1;display:flex;align-items:center;justify-content:center;
+    font:500 48px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--muted)}
+  .thermo-mid{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center}
+  .now{font:500 132px/0.86 "Cormorant Garamond",Georgia,serif;letter-spacing:-.03em}
+  .status{display:flex;align-items:baseline;gap:16px;margin-top:6px}
+  .status b{font-size:32px;font-weight:600;letter-spacing:.04em}
+  .status b.heat{color:var(--amber)}
+  .status b.cool{color:var(--cool)}
+  .status b.idle{color:var(--muted)}
+  .status span{font-size:26px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+  .setrow{flex:none;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:8px}
+  .setpt{text-align:center;min-width:0}
+  .setpt span{display:block;font-size:20px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .setpt b{display:block;margin-top:2px;font:500 54px/1 "Cormorant Garamond",Georgia,serif;font-weight:500}
+  .tbtn{width:108px;height:96px;border-radius:24px;display:flex;align-items:center;justify-content:center;
+    font:400 64px/1 Georgia,"Times New Roman",serif;color:var(--ink);
+    border:1px solid rgba(255,244,230,.22);background:rgba(255,248,240,.06);cursor:pointer}
+  .lights{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;margin-top:12px}
+  .cams{flex:1;min-height:0;margin-top:10px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:8px 14px}
+  .light{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:3px}
+  .light-top{display:flex;align-items:center;gap:14px;min-width:0}
+  .lname{flex:1;min-width:0;font:500 32px/1.1 Inter,system-ui,sans-serif;letter-spacing:-.02em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tog{flex:none;min-width:92px;height:48px;padding:0 16px;border-radius:24px;display:flex;align-items:center;justify-content:center;
+    font:700 20px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;
+    border:1px solid rgba(255,255,255,.16);color:var(--muted);background:rgba(255,255,255,.04)}
+  .tog.on{color:#14281c;background:var(--sage);border-color:var(--sage)}
+  .ctrl{display:grid;grid-template-columns:168px minmax(0,1fr) 118px;gap:12px;align-items:center}
+  .ctrl-lab{font-size:18px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+  .ctrl-val{text-align:right;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .slider{position:relative;height:18px;border-radius:99px;background:rgba(255,255,255,.1);cursor:pointer}
+  .slider i{position:absolute;left:0;top:0;bottom:0;border-radius:inherit;
+    background:linear-gradient(90deg,#F3D7A6,#E8B15A)}
+  .slider em{position:absolute;top:50%;width:30px;height:30px;margin-left:-15px;border-radius:50%;
+    background:#F6F1E8;box-shadow:0 2px 8px rgba(0,0,0,.45);transform:translateY(-50%)}
+  .cam{min-width:0;min-height:0;display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:8px;align-items:center}
+  .shot{width:84px;height:56px;border-radius:10px;overflow:hidden;background:#2a2723;border:1px solid rgba(255,255,255,.08)}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block;background:#2a2723}
+  .shot img.is-broken{visibility:hidden}
+  .cmeta{min-width:0}
+  .cname{font:600 20px/1.1 Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cevent{margin-top:2px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+  .cevent.none{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:500}
+  .cevent.bad{color:#E7A090;letter-spacing:0;text-transform:none;font-weight:600}
+  .ctime{margin-top:1px;font-size:16px;font-weight:500;color:var(--ink)}
+  .upd{min-width:0;height:40px;padding:0 10px;border-radius:12px;cursor:pointer;
+    border:1px solid rgba(232,177,90,.45);background:rgba(232,177,90,.1);color:var(--ink);
+    font:700 14px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+  .empty{flex:1;display:flex;align-items:center;justify-content:center;font-size:32px;color:var(--muted)}
+  .fx{outline:none}
+  .fx.focus{position:relative;z-index:2;
+    box-shadow:0 0 0 4px var(--amber), 0 0 22px 4px rgba(232,177,90,.48)}
+  .slider.fx.focus{box-shadow:0 0 0 4px var(--amber), 0 0 18px 2px rgba(232,177,90,.45)}
+  .hints{flex:none;display:flex;align-items:center;gap:0;margin-top:12px;
+    font-size:20px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+  .hints b{font-weight:700;color:var(--amber);margin-right:8px}
+  .hints span+span::before{content:"\00b7";margin:0 14px;color:rgba(255,244,230,.28)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <header class="top">
+    <div class="brand">
+      <div class="note" id="note" hidden>EXAMPLE DATA</div>
+      <div class="brand-row">
+        <h1>Home</h1>
+        <div class="fx back" id="back-btn" data-key="back" data-act="back" tabindex="-1" role="button">Back to Daybreak</div>
+      </div>
+    </div>
+    <div class="clock" id="clock" aria-hidden="true"></div>
+  </header>
+  <div class="banner" id="banner" hidden>
+    <h2>No data yet</h2>
+    <p>This board will fill in when the house file is ready.</p>
+  </div>
+  <div class="grid" id="grid" hidden></div>
+  <div class="hints" id="hints"></div>
+</div>
+<script>
+(function(){
+  'use strict';
+  var TZ='America/New_York';
+  var BACK='https://gildernew-max.github.io/frame-bfb9d71787/';
+  var HOME_URL='/local/daybreak-home.json';
+  var HOME_REFRESH_MS=30*1000;
+  var RELOAD_POLL_MS=5*60*1000;
+  var RELOAD_IDLE_MS=2*60*1000;
+  var SLIDER_DEBOUNCE_MS=600;
+  var LIGHT_HOLD_MS=20000;
+  var lastKeyMs=Date.now();
+  var htmlHashBaseline=null;
+  var htmlReloadPending=false;
+  var busyUntil=0;
+  var homeLoadGen=0;
+  var camBase=0;
+  var camBaseSeen=0;
+  var state={data:null, focus:''};
+  var lightPend={};
+  var tempHold={};
+  var camTok={};
+  var camShown={};
+  var snapUntil={};
+
+  function $(id){return document.getElementById(id);}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function numOrNull(v){return typeof v==='number'&&isFinite(v)?v:null;}
+  function cleanWebhook(v){
+    if(typeof v!=='string')return '';
+    return /^[A-Za-z0-9_-]{1,128}$/.test(v)?v:'';
+  }
+  // "Elgato Key Light Mini F884" -> "Key Light Mini"
+  // "Elgato Key Light 7897" -> "Key Light"
+  // "El Gato Key Light" stays (prefix is only the one word Elgato; Mini has no digit).
+  function cleanLightName(name){
+    var s=String(name||'').replace(/\s+/g,' ').trim();
+    var parts, tail, i, digit;
+    if(s.toLowerCase().indexOf('elgato ')===0)s=s.slice(7).trim();
+    parts=s?s.split(' '):[];
+    tail=parts.length?parts[parts.length-1]:'';
+    digit=false;
+    if(tail.length===4 && /^[A-Za-z0-9]{4}$/.test(tail)){
+      for(i=0;i<tail.length;i++)if(tail.charAt(i)>='0'&&tail.charAt(i)<='9')digit=true;
+      if(digit)parts.pop();
+    }
+    s=parts.join(' ').trim();
+    return s||String(name||'').trim();
+  }
+  function deg(n){
+    var r, s;
+    if(typeof n!=='number'||!isFinite(n))return '--';
+    r=Math.round(n*10)/10;
+    s=(Math.abs(r-Math.round(r))<0.05)?String(Math.round(r)):String(r);
+    return s+'\u00b0';
+  }
+  function hvacActionLabel(a){
+    a=String(a||'').toLowerCase();
+    if(a==='heating'||a==='heat')return 'Heating';
+    if(a==='cooling'||a==='cool')return 'Cooling';
+    return 'Idle';
+  }
+  function hvacActionClass(a){
+    a=String(a||'').toLowerCase();
+    if(a==='heating'||a==='heat')return 'heat';
+    if(a==='cooling'||a==='cool')return 'cool';
+    return 'idle';
+  }
+  function hvacModeLabel(m){
+    m=String(m||'').toLowerCase();
+    if(m==='heat'||m==='heating')return 'Heat';
+    if(m==='cool'||m==='cooling')return 'Cool';
+    if(m==='heat_cool'||m==='auto')return 'Heat Cool';
+    if(m==='off')return 'Off';
+    if(!m)return '';
+    return m.charAt(0).toUpperCase()+m.slice(1);
+  }
+  function cleanThermo(x){
+    var key;
+    if(!x||typeof x!=='object')return null;
+    key=x.key==='upstairs'||x.key==='downstairs'?x.key:'';
+    if(!key)return null;
+    return {
+      key:key,
+      name:key==='upstairs'?'Upstairs':'Downstairs',
+      current_temp:numOrNull(x.current_temp),
+      set_temp:numOrNull(x.set_temp),
+      hvac_action:typeof x.hvac_action==='string'?x.hvac_action:'',
+      hvac_mode:typeof x.hvac_mode==='string'?x.hvac_mode:'',
+      unit:x.unit==='C'?'C':'F'
+    };
+  }
+  function cleanLight(x){
+    var eid, mn, mx, bri, k, swap;
+    if(!x||typeof x!=='object')return null;
+    eid=typeof x.entity_id==='string'?x.entity_id:'';
+    if(!/^light\.[A-Za-z0-9_]+$/.test(eid))return null;
+    mn=numOrNull(x.min_kelvin); mx=numOrNull(x.max_kelvin);
+    if(mn==null||mn<1000||mn>20000)mn=2900;
+    if(mx==null||mx<1000||mx>20000)mx=7000;
+    mn=Math.round(mn); mx=Math.round(mx);
+    if(mx<mn){swap=mn;mn=mx;mx=swap;}
+    bri=numOrNull(x.brightness_pct);
+    if(bri!=null){bri=Math.round(bri);if(bri<0)bri=0;if(bri>100)bri=100;}
+    k=numOrNull(x.color_temp_kelvin);
+    if(k!=null)k=Math.round(k);
+    return {
+      entity_id:eid,
+      name:String(x.name||eid).slice(0,80),
+      on:x.on===true,
+      brightness_pct:bri,
+      color_temp_kelvin:k,
+      min_kelvin:mn,
+      max_kelvin:mx
+    };
+  }
+  function cleanCam(x){
+    var slug, name, ev, t, snap, ok;
+    if(!x||typeof x!=='object')return null;
+    slug=typeof x.slug==='string'?x.slug:'';
+    if(!/^[A-Za-z0-9_-]{1,64}$/.test(slug))return null;
+    name=String(x.name||slug).trim();
+    if(name.length>80)name=name.slice(0,80);
+    ev=x.last_event==='Doorbell'||x.last_event==='Motion'?x.last_event:null;
+    t=typeof x.last_event_time==='string'&&x.last_event_time?x.last_event_time:null;
+    if(t&&isNaN(+new Date(t)))t=null;
+    if(!t)ev=null;
+    if(!ev)t=null;
+    snap=typeof x.snapshot_time==='string'&&x.snapshot_time?x.snapshot_time:null;
+    if(snap&&isNaN(+new Date(snap)))snap=null;
+    ok=x.snapshot_ok===false?false:true;
+    return {slug:slug, name:name||slug, last_event:ev, last_event_time:t, snapshot_time:snap, snapshot_ok:ok};
+  }
+  function cleanHome(raw){
+    var thermos=[], lights=[], cams=[], i, item, srcT, srcL, srcC;
+    if(!raw||typeof raw!=='object'||raw.schema_version!==1)return null;
+    srcT=Array.isArray(raw.thermostats)?raw.thermostats:[];
+    srcL=Array.isArray(raw.lights)?raw.lights:[];
+    srcC=Array.isArray(raw.cams)?raw.cams:[];
+    for(i=0;i<srcT.length&&thermos.length<4;i++){
+      item=cleanThermo(srcT[i]);
+      if(item)thermos.push(item);
+    }
+    for(i=0;i<srcL.length&&lights.length<8;i++){
+      item=cleanLight(srcL[i]);
+      if(item)lights.push(item);
+    }
+    for(i=0;i<srcC.length&&cams.length<8;i++){
+      item=cleanCam(srcC[i]);
+      if(item)cams.push(item);
+    }
+    return {
+      updated:typeof raw.updated==='string'?raw.updated:'',
+      webhook:cleanWebhook(raw.home_webhook),
+      camsUpdated:typeof raw.cams_updated==='string'?raw.cams_updated:'',
+      note:raw.note==='EXAMPLE DATA'?'EXAMPLE DATA':'',
+      thermostats:thermos,
+      lights:lights,
+      cams:cams
+    };
+  }
+  function thermoByKey(key){
+    var list, i;
+    list=state.data&&state.data.thermostats||[];
+    for(i=0;i<list.length;i++)if(list[i].key===key)return list[i];
+    return null;
+  }
+  function lightById(eid){
+    var list, i;
+    list=state.data&&state.data.lights||[];
+    for(i=0;i<list.length;i++)if(list[i].entity_id===eid)return list[i];
+    return null;
+  }
+  function allowedLight(eid){return !!lightById(eid);}
+  function partsOf(iso, withDate){
+    var d, parts, o, i, ap;
+    d=iso?new Date(iso):new Date();
+    if(iso && (typeof iso!=='string'||isNaN(+d)))return null;
+    parts=new Intl.DateTimeFormat('en-US',{
+      timeZone:TZ, weekday:'short', month:'short', day:'numeric',
+      hour:'numeric', minute:'2-digit', hour12:true
+    }).formatToParts(d);
+    o={};
+    for(i=0;i<parts.length;i++)if(parts[i].type!=='literal')o[parts[i].type]=parts[i].value;
+    ap=String(o.dayPeriod||'').toUpperCase();
+    if(ap!=='AM'&&ap!=='PM')ap='';
+    return {
+      time:(o.hour||'')+':'+(o.minute||'')+(ap?' '+ap:''),
+      date:(o.weekday||'')+', '+(o.month||'')+' '+(o.day||''),
+      day:(o.month||'')+' '+(o.day||'')
+    };
+  }
+  function fmtWhen(iso){
+    var when, nowp;
+    when=partsOf(iso, true);
+    if(!when)return '';
+    nowp=partsOf(null, true);
+    if(nowp && when.date===nowp.date)return when.time;
+    return when.day+'  '+when.time;
+  }
+  function paintClock(){
+    var p=partsOf(null, true);
+    if(!p||!$('clock'))return;
+    $('clock').innerHTML='<div class="clock-time">'+esc(p.time)+'</div><div class="clock-sub">'+esc(p.date)+'</div>';
+  }
+  function fit(){
+    var w=window.innerWidth||document.documentElement.clientWidth;
+    var h=window.innerHeight||document.documentElement.clientHeight;
+    var s=Math.min(w/1920, h/1080);
+    if(!(s>0)){setTimeout(fit,500);return;}
+    $('stage').style.transform='translate(-50%,-50%) scale('+s+')';
+  }
+  function shownSet(th){
+    var hold=tempHold[th.key];
+    if(hold && Date.now()<hold.until)return hold.value;
+    return th.set_temp;
+  }
+  function sliderHtml(key, kind, value, min, max, label, display, eid){
+    var span=max-min, pos=0, p;
+    if(span>0)pos=((value-min)/span)*100;
+    if(pos<0)pos=0;
+    if(pos>100)pos=100;
+    p=pos.toFixed(1);
+    return '<div class="ctrl">'+
+      '<div class="ctrl-lab">'+esc(label)+'</div>'+
+      '<div class="fx slider" role="slider" data-key="'+esc(key)+'" data-act="slider" data-kind="'+kind+'" data-entity="'+esc(eid)+'" tabindex="-1" aria-valuemin="'+min+'" aria-valuemax="'+max+'" aria-valuenow="'+Math.round(value)+'">'+
+        '<i style="width:'+p+'%"></i><em style="left:'+p+'%"></em></div>'+
+      '<div class="ctrl-val">'+esc(display)+'</div></div>';
+  }
+  function lightHtml(L){
+    var eid=L.entity_id, p=lightPend[eid]||{}, on, bri, k, mn, mx, name, briShow, kShow, briVal, kVal;
+    on=p.on!=null?p.on:!!L.on;
+    bri=p.brightness_pct!=null?p.brightness_pct:L.brightness_pct;
+    k=p.color_temp_kelvin!=null?p.color_temp_kelvin:L.color_temp_kelvin;
+    mn=L.min_kelvin; mx=L.max_kelvin;
+    name=cleanLightName(L.name||eid);
+    briShow=(typeof bri==='number')?String(Math.round(bri))+'%':'--';
+    kShow=(typeof k==='number')?String(Math.round(k))+' K':'--';
+    briVal=(typeof bri==='number')?bri:1;
+    kVal=(typeof k==='number')?k:mn;
+    return '<div class="light">'+
+      '<div class="light-top">'+
+        '<div class="fx tog'+(on?' on':'')+'" data-key="tog:'+esc(eid)+'" data-act="toggle" data-entity="'+esc(eid)+'" tabindex="-1" role="button">'+(on?'On':'Off')+'</div>'+
+        '<div class="lname">'+esc(name)+'</div></div>'+
+      sliderHtml('bri:'+eid,'bri',briVal,1,100,'Brightness',briShow,eid)+
+      sliderHtml('warm:'+eid,'warm',kVal,mn,mx,'Warmth',kShow,eid)+
+    '</div>';
+  }
+  function thermoHtml(key, title){
+    var t=thermoByKey(key), body, setShown, act;
+    if(!t){
+      body='<div class="unlinked">Not linked yet</div>';
+    }else{
+      setShown=shownSet(t);
+      act=hvacActionLabel(t.hvac_action);
+      body='<div class="thermo-mid"><div class="now">'+deg(t.current_temp)+'</div>'+
+        '<div class="status"><b class="'+hvacActionClass(t.hvac_action)+'">'+esc(act)+'</b>'+
+        (t.hvac_mode?'<span>'+esc(hvacModeLabel(t.hvac_mode))+'</span>':'')+'</div></div>'+
+        '<div class="setrow">'+
+          '<div class="fx tbtn" data-key="'+key+'-minus" data-act="temp" data-which="'+key+'" data-delta="-1" tabindex="-1" role="button">-</div>'+
+          '<div class="setpt"><span>Set</span><b>'+deg(setShown)+'</b></div>'+
+          '<div class="fx tbtn" data-key="'+key+'-plus" data-act="temp" data-which="'+key+'" data-delta="1" tabindex="-1" role="button">+</div>'+
+        '</div>';
+    }
+    return '<section class="card"><h2>'+esc(title)+'</h2>'+body+'</section>';
+  }
+  function camToken(c){
+    var n;
+    if(c.snapshot_time){
+      n=Date.parse(c.snapshot_time);
+      if(n)return n;
+    }
+    return camTok[c.slug]||camBase||0;
+  }
+  function camHtml(c){
+    var waiting=snapUntil[c.slug]&&Date.now()<snapUntil[c.slug];
+    var failed=c.snapshot_ok===false&&!waiting;
+    var whenSrc=c.last_event_time||c.snapshot_time;
+    var when=whenSrc?fmtWhen(whenSrc):'';
+    var label='', cls='';
+    if(failed){label="Couldn't update";cls='cevent bad';}
+    else if(c.last_event){label=c.last_event;cls='cevent';}
+    else if(!when){label='No recent event';cls='cevent none';}
+    var src='/local/daybreak-cams/'+encodeURIComponent(c.slug)+'.jpg?t='+camToken(c);
+    var shown=camShown[c.slug]||'';
+    var initial=(failed&&shown)?shown:src;
+    return '<div class="cam">'+
+      '<div class="shot"><img alt="" data-slug="'+esc(c.slug)+'" data-src="'+esc(src)+'" data-failed="'+(failed?'1':'0')+'" src="'+esc(initial)+'"></div>'+
+      '<div class="cmeta"><div class="cname">'+esc(c.name)+'</div>'+
+        (label?'<div class="'+cls+'">'+esc(label)+'</div>':'')+
+        (when?'<div class="ctime">'+esc(when)+'</div>':'')+'</div>'+
+      '<div class="fx upd" data-key="snap:'+esc(c.slug)+'" data-act="snap" data-slug="'+esc(c.slug)+'" tabindex="-1" role="button">'+(waiting?'Updating':'Update')+'</div>'+
+    '</div>';
+  }
+  function ringStamp(){
+    var s=state.data&&state.data.camsUpdated;
+    var t=s?fmtWhen(s):'';
+    return t?'<div class="stamp">Updated '+esc(t)+'</div>':'';
+  }
+  function render(){
+    var d=state.data, note, lights, cams, i, html;
+    note=$('note');
+    if(note){
+      if(d&&d.note){note.hidden=false;note.textContent=d.note;}
+      else note.hidden=true;
+    }
+    if(!d){
+      $('banner').hidden=false;
+      $('grid').hidden=true;
+      $('grid').innerHTML='';
+      setHints();
+      return;
+    }
+    $('banner').hidden=true;
+    $('grid').hidden=false;
+    lights=d.lights||[];
+    cams=d.cams||[];
+    html=thermoHtml('upstairs','Upstairs')+thermoHtml('downstairs','Downstairs');
+    html+='<section class="card"><h2>Lights</h2><div class="lights">';
+    if(!lights.length)html+='<div class="empty">No lights</div>';
+    for(i=0;i<lights.length;i++)html+=lightHtml(lights[i]);
+    html+='</div></section>';
+    html+='<section class="card"><div class="card-h"><h2>Ring Cameras</h2>'+ringStamp()+'</div><div class="cams">';
+    if(!cams.length)html+='<div class="empty">No cameras</div>';
+    for(i=0;i<cams.length;i++)html+=camHtml(cams[i]);
+    html+='</div></section>';
+    $('grid').innerHTML=html;
+    wireImages();
+    ensureFocus();
+  }
+  function wireImages(){
+    var imgs, i;
+    if(!$('grid'))return;
+    imgs=$('grid').querySelectorAll('.shot img');
+    for(i=0;i<imgs.length;i++){
+      (function(img){
+        var slug=img.getAttribute('data-slug');
+        var next=img.getAttribute('data-src');
+        var failed=img.getAttribute('data-failed')==='1';
+        var probe=new Image();
+        probe.onload=function(){
+          camShown[slug]=next;
+          img.src=next;
+          img.classList.remove('is-broken');
+        };
+        probe.onerror=function(){
+          if(camShown[slug])img.src=camShown[slug];
+          else img.classList.add('is-broken');
+          var meta=img.parentNode&&img.parentNode.parentNode;
+          var lab=meta?meta.querySelector('.cevent,.cevent.bad,.cevent.none'):null;
+          if(!lab&&meta){
+            var host=meta.querySelector('.cmeta');
+            if(host){
+              lab=document.createElement('div');
+              var timeEl=host.querySelector('.ctime');
+              if(timeEl)host.insertBefore(lab, timeEl);
+              else host.appendChild(lab);
+            }
+          }
+          if(lab){lab.className='cevent bad';lab.textContent="Couldn't update";}
+        };
+        if(failed&&camShown[slug]){img.src=camShown[slug];return;}
+        probe.src=next;
+      })(imgs[i]);
+    }
+  }
+  function focusables(){
+    var all=document.querySelectorAll('.fx'), out=[], i;
+    for(i=0;i<all.length;i++){
+      if(all[i].offsetParent!==null)out.push(all[i]);
+    }
+    return out;
+  }
+  function focused(){
+    var els=focusables(), i;
+    for(i=0;i<els.length;i++)if(els[i].getAttribute('data-key')===state.focus)return els[i];
+    return null;
+  }
+  function paintFocus(){
+    var els=focusables(), i, el;
+    for(i=0;i<els.length;i++)els[i].classList.remove('focus');
+    el=focused();
+    if(el)el.classList.add('focus');
+    setHints();
+  }
+  function ensureFocus(){
+    var els, i, k, prefer, j;
+    els=focusables();
+    if(state.focus){
+      for(i=0;i<els.length;i++)if(els[i].getAttribute('data-key')===state.focus){paintFocus();return;}
+    }
+    prefer=['upstairs-minus','downstairs-minus'];
+    for(j=0;j<prefer.length;j++){
+      for(i=0;i<els.length;i++)if(els[i].getAttribute('data-key')===prefer[j]){state.focus=prefer[j];paintFocus();return;}
+    }
+    for(i=0;i<els.length;i++){
+      k=els[i].getAttribute('data-key')||'';
+      if(k.indexOf('tog:')===0){state.focus=k;paintFocus();return;}
+    }
+    for(i=0;i<els.length;i++){
+      k=els[i].getAttribute('data-key')||'';
+      if(k.indexOf('snap:')===0){state.focus=k;paintFocus();return;}
+    }
+    if(els.length)state.focus=els[0].getAttribute('data-key')||'';
+    paintFocus();
+  }
+  function setHints(){
+    var el=focused(), act=el?el.getAttribute('data-act'):'', h;
+    h='<span><b>Up Down</b>Move</span>';
+    if(act==='slider')h+='<span><b>Left Right</b>Adjust</span><span><b>OK</b>Toggle</span>';
+    else if(act==='toggle')h+='<span><b>OK</b>Toggle</span>';
+    else if(act==='temp')h+='<span><b>OK</b>Set</span>';
+    else if(act==='snap')h+='<span><b>OK</b>Update</span>';
+    else if(act==='back')h+='<span><b>OK</b>Daybreak</span>';
+    h+='<span><b>Back</b>Daybreak</span>';
+    if($('hints'))$('hints').innerHTML=h;
+  }
+  function neighbor(from, dir){
+    var a=from.getBoundingClientRect();
+    var acx=(a.left+a.right)/2, acy=(a.top+a.bottom)/2;
+    var els=focusables(), i, best=null, bestScore=1e15;
+    for(i=0;i<els.length;i++){
+      var el=els[i], b, gap, cross, centre, score, overlap;
+      if(el===from)continue;
+      b=el.getBoundingClientRect();
+      if(dir==='left'||dir==='right'){
+        gap=dir==='right'?b.left-a.right:a.left-b.right;
+        if(gap<-8)continue;
+        overlap=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);
+        cross=overlap>0?0:Math.abs(((b.top+b.bottom)/2)-acy);
+        centre=Math.abs(((b.top+b.bottom)/2)-acy);
+      }else{
+        gap=dir==='down'?b.top-a.bottom:a.top-b.bottom;
+        if(gap<-8)continue;
+        overlap=Math.min(a.right,b.right)-Math.max(a.left,b.left);
+        cross=overlap>0?0:Math.abs(((b.left+b.right)/2)-acx);
+        centre=Math.abs(((b.left+b.right)/2)-acx);
+      }
+      score=Math.max(0,gap)+2*cross+0.05*centre;
+      if(score<bestScore){bestScore=score;best=el;}
+    }
+    return best;
+  }
+  function stepNum(cur, dir, step, min, max){
+    var n=(typeof cur==='number'&&isFinite(cur))?cur:min;
+    n=n+(dir==='right'?step:-step);
+    if(n<min)n=min;
+    if(n>max)n=max;
+    return Math.round(n);
+  }
+  function post(obj){
+    var id=state.data&&state.data.webhook;
+    if(!id)return;
+    busyUntil=Math.max(busyUntil, Date.now()+3000);
+    try{
+      fetch('/api/webhook/'+id,{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify(obj),
+        cache:'no-store'
+      }).catch(function(){});
+    }catch(err){}
+  }
+  function holdLight(p){
+    p.until=Date.now()+LIGHT_HOLD_MS;
+  }
+  function queueLight(eid, patch){
+    var p=lightPend[eid];
+    if(!p)p=lightPend[eid]={};
+    if(patch.brightness_pct!=null){p.brightness_pct=patch.brightness_pct;p.dirtyB=true;}
+    if(patch.color_temp_kelvin!=null){p.color_temp_kelvin=patch.color_temp_kelvin;p.dirtyK=true;}
+    holdLight(p);
+    if(p.timer)clearTimeout(p.timer);
+    p.timer=setTimeout(function(){sendLight(eid);}, SLIDER_DEBOUNCE_MS);
+    render();
+  }
+  function sendLight(eid){
+    var p=lightPend[eid], body;
+    if(!p)return;
+    p.timer=null;
+    holdLight(p);
+    if(!allowedLight(eid))return;
+    body={action:'set_light', entity_id:eid};
+    if(p.dirtyB)body.brightness_pct=p.brightness_pct;
+    if(p.dirtyK)body.color_temp_kelvin=p.color_temp_kelvin;
+    p.dirtyB=false;
+    p.dirtyK=false;
+    if(body.brightness_pct==null && body.color_temp_kelvin==null)return;
+    post(body);
+    setTimeout(loadHome, 2000);
+  }
+  function nudge(el, dir){
+    var eid=el.getAttribute('data-entity');
+    var kind=el.getAttribute('data-kind');
+    var L=lightById(eid), p, cur, n, mn, mx, curk, nk;
+    if(!L)return;
+    p=lightPend[eid]||{};
+    if(kind==='bri'){
+      cur=p.brightness_pct!=null?p.brightness_pct:(L.brightness_pct!=null?L.brightness_pct:1);
+      n=stepNum(cur, dir, 10, 1, 100);
+      queueLight(eid, {brightness_pct:n});
+    }else{
+      mn=L.min_kelvin; mx=L.max_kelvin;
+      curk=p.color_temp_kelvin!=null?p.color_temp_kelvin:(L.color_temp_kelvin!=null?L.color_temp_kelvin:mn);
+      nk=stepNum(curk, dir, 200, mn, mx);
+      queueLight(eid, {color_temp_kelvin:nk});
+    }
+  }
+  function toggleLight(eid){
+    var L, p, cur;
+    if(!allowedLight(eid))return;
+    L=lightById(eid);
+    p=lightPend[eid];
+    if(!p)p=lightPend[eid]={};
+    cur=p.on!=null?p.on:!!L.on;
+    p.on=!cur;
+    holdLight(p);
+    render();
+    post({action:'toggle_light', entity_id:eid});
+    setTimeout(loadHome, 2000);
+  }
+  function bumpTemp(key, delta){
+    var t=thermoByKey(key), base, next, lo, hi;
+    if(!t)return;
+    delta=delta<0?-1:1;
+    base=shownSet(t);
+    if(typeof base!=='number')base=t.unit==='C'?21:70;
+    lo=t.unit==='C'?15:60;
+    hi=t.unit==='C'?27:80;
+    next=Math.round(base+delta);
+    if(next<lo)next=lo;
+    if(next>hi)next=hi;
+    tempHold[key]={value:next, until:Date.now()+20000};
+    render();
+    post({action:'set_temp', key:key, delta:delta});
+    setTimeout(loadHome, 2000);
+  }
+  function snap(slug){
+    if(!/^[A-Za-z0-9_-]{1,64}$/.test(slug))return;
+    if(snapUntil[slug]&&Date.now()<snapUntil[slug])return;
+    snapUntil[slug]=Date.now()+8000;
+    busyUntil=Math.max(busyUntil, Date.now()+9000);
+    post({action:'snapshot', slug:slug});
+    render();
+    setTimeout(function(){
+      snapUntil[slug]=0;
+      loadHome();
+    }, 8000);
+  }
+  function activate(el){
+    var act;
+    if(!el)return;
+    act=el.getAttribute('data-act');
+    if(act==='back'){location.href=BACK;return;}
+    if(act==='temp'){bumpTemp(el.getAttribute('data-which'), +el.getAttribute('data-delta')||0);return;}
+    if(act==='toggle'){toggleLight(el.getAttribute('data-entity'));return;}
+    if(act==='snap'){snap(el.getAttribute('data-slug'));return;}
+    if(act==='slider'){toggleLight(el.getAttribute('data-entity'));return;}
+  }
+  function reconcile(d){
+    var i, L, p, eid, t, hold;
+    for(i=0;i<(d.lights||[]).length;i++){
+      L=d.lights[i]; eid=L.entity_id; p=lightPend[eid];
+      if(!p||p.timer)continue;
+      if(p.until && Date.now()>=p.until){delete lightPend[eid];continue;}
+      if(p.on!=null && !!L.on===!!p.on)p.on=null;
+      if(p.brightness_pct!=null && L.brightness_pct!=null && Math.round(L.brightness_pct)===Math.round(p.brightness_pct))p.brightness_pct=null;
+      if(p.color_temp_kelvin!=null && L.color_temp_kelvin!=null && Math.round(L.color_temp_kelvin)===Math.round(p.color_temp_kelvin))p.color_temp_kelvin=null;
+      if(p.on==null && p.brightness_pct==null && p.color_temp_kelvin==null && !p.dirtyB && !p.dirtyK)delete lightPend[eid];
+    }
+    for(i=0;i<(d.thermostats||[]).length;i++){
+      t=d.thermostats[i]; hold=tempHold[t.key];
+      if(!hold)continue;
+      if(Date.now()>=hold.until || (t.set_temp!=null && Math.round(t.set_temp)===Math.round(hold.value)))delete tempHold[t.key];
+    }
+  }
+  function noteCamBase(stamp){
+    var n=stamp?Date.parse(stamp):NaN;
+    if(!n){
+      if(!camBase)camBase=Date.now();
+      return;
+    }
+    if(n!==camBaseSeen){camBaseSeen=n; camBase=n;}
+  }
+  function loadHome(){
+    var gen=++homeLoadGen;
+    fetch(HOME_URL+'?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+      .then(function(raw){
+        var clean;
+        if(gen!==homeLoadGen)return;
+        clean=cleanHome(raw);
+        if(!clean)throw new Error('schema');
+        reconcile(clean);
+        state.data=clean;
+        noteCamBase(clean.camsUpdated);
+        render();
+      })
+      .catch(function(){
+        if(gen!==homeLoadGen)return;
+        if(!state.data)render();
+      });
+  }
+  function onKey(e){
+    var code=e.keyCode||e.which;
+    var isBack=code===10009||code===27||code===8||e.key==='Escape'||e.key==='Backspace'||e.key==='XF86Back'||e.key==='GoBack';
+    var isEnter=code===13||e.key==='Enter';
+    var dir=code===37?'left':code===39?'right':code===38?'up':code===40?'down':'';
+    var el, nxt;
+    lastKeyMs=Date.now();
+    if(isBack){e.preventDefault();location.href=BACK;return;}
+    if(dir){
+      e.preventDefault();
+      el=focused();
+      if(el && el.getAttribute('data-act')==='slider' && (dir==='left'||dir==='right')){nudge(el, dir);return;}
+      if(!el){ensureFocus();return;}
+      nxt=neighbor(el, dir);
+      if(nxt){state.focus=nxt.getAttribute('data-key');paintFocus();}
+      return;
+    }
+    if(isEnter){
+      e.preventDefault();
+      el=focused();
+      if(!el){ensureFocus();return;}
+      activate(el);
+    }
+  }
+  function reloadTestMode(){
+    var m=new RegExp('[?&]reloadtest=([^&#]*)').exec(location.search);
+    return !!(m&&decodeURIComponent(m[1])==='1');
+  }
+  function reloadPollMs(){return reloadTestMode()?2000:RELOAD_POLL_MS;}
+  function reloadIdleMs(){return reloadTestMode()?3000:RELOAD_IDLE_MS;}
+  function isUiBusy(){
+    var k;
+    if(Date.now()<busyUntil)return true;
+    for(k in lightPend){
+      if(lightPend.hasOwnProperty(k) && lightPend[k] && lightPend[k].timer)return true;
+    }
+    return false;
+  }
+  function cheapHash(s){
+    var h=5381, i;
+    if(!s)return '0';
+    for(i=0;i<s.length;i++)h=((h<<5)+h)^s.charCodeAt(i);
+    return String(h>>>0);
+  }
+  function pageHtmlPollUrl(){
+    var path=location.pathname||'';
+    if(!path||path.charAt(path.length-1)==='/')path=(path||'/')+'daybreak-home.html';
+    return path+'?v='+Date.now();
+  }
+  function tryHtmlReload(){
+    if(!htmlReloadPending)return;
+    if(isUiBusy())return;
+    if((Date.now()-lastKeyMs)<reloadIdleMs())return;
+    htmlReloadPending=false;
+    location.reload();
+  }
+  function pollHtmlVersion(){
+    var xhr;
+    try{
+      xhr=new XMLHttpRequest();
+      xhr.open('GET', pageHtmlPollUrl(), true);
+      xhr.onreadystatechange=function(){
+        var text, h;
+        if(xhr.readyState!==4)return;
+        if(xhr.status!==200)return;
+        text=xhr.responseText||'';
+        if(text.length<=1500)return;
+        h=cheapHash(text);
+        if(!h)return;
+        if(htmlHashBaseline==null){htmlHashBaseline=h;return;}
+        if(h!==htmlHashBaseline){htmlReloadPending=true;tryHtmlReload();}
+      };
+      xhr.onerror=function(){};
+      xhr.send(null);
+    }catch(e){}
+  }
+  function startHtmlReloadWatch(){
+    pollHtmlVersion();
+    setInterval(function(){pollHtmlVersion();tryHtmlReload();}, reloadPollMs());
+  }
+
+  document.addEventListener('keydown', onKey);
+  document.addEventListener('click', function(e){
+    var el=e.target&&e.target.closest?e.target.closest('.fx'):null;
+    if(!el)return;
+    e.preventDefault();
+    state.focus=el.getAttribute('data-key')||'';
+    paintFocus();
+    if(el.getAttribute('data-act')==='slider')return;
+    activate(el);
+  });
+  window.addEventListener('resize', fit);
+  fit();
+  paintClock();
+  setInterval(paintClock, 1000);
+  render();
+  loadHome();
+  setInterval(loadHome, HOME_REFRESH_MS);
+  startHtmlReloadWatch();
+})();
+</script>
+</body>
+</html>

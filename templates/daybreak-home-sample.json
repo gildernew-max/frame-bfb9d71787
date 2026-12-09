@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "note": "EXAMPLE DATA",
+  "updated": "2026-12-08T18:41:00-05:00",
+  "cams_updated": "2026-12-08T18:41:00-05:00",
+  "thermostats": [
+    {
+      "key": "upstairs",
+      "name": "Upstairs",
+      "current_temp": 72,
+      "set_temp": 70,
+      "hvac_action": "heating",
+      "hvac_mode": "heat",
+      "unit": "F"
+    },
+    {
+      "key": "downstairs",
+      "name": "Downstairs",
+      "current_temp": 68,
+      "set_temp": 68,
+      "hvac_action": "idle",
+      "hvac_mode": "heat",
+      "unit": "F"
+    }
+  ],
+  "lights": [
+    {
+      "entity_id": "light.example_mini",
+      "name": "Elgato Key Light Mini F884",
+      "on": true,
+      "brightness_pct": 72,
+      "color_temp_kelvin": 4500,
+      "min_kelvin": 2900,
+      "max_kelvin": 7000
+    },
+    {
+      "entity_id": "light.example_key",
+      "name": "Elgato Key Light 7897",
+      "on": true,
+      "brightness_pct": 40,
+      "color_temp_kelvin": 3200,
+      "min_kelvin": 2900,
+      "max_kelvin": 7000
+    },
+    {
+      "entity_id": "light.example_cw",
+      "name": "El Gato Key Light",
+      "on": false,
+      "brightness_pct": null,
+      "color_temp_kelvin": null,
+      "min_kelvin": 2900,
+      "max_kelvin": 7000
+    }
+  ],
+  "cams": [
+    {
+      "slug": "front_door",
+      "name": "Front Door",
+      "last_event": "Doorbell",
+      "last_event_time": "2026-12-08T18:36:00-05:00",
+      "snapshot_time": "2026-12-08T18:41:00-05:00",
+      "snapshot_ok": true
+    },
+    {
+      "slug": "garage",
+      "name": "Garage",
+      "last_event": null,
+      "last_event_time": null,
+      "snapshot_time": "2026-12-08T18:40:00-05:00",
+      "snapshot_ok": true
+    },
+    {
+      "slug": "side",
+      "name": "Side",
+      "last_event": "Motion",
+      "last_event_time": "2026-12-08T17:05:00-05:00",
+      "snapshot_time": "2026-12-08T18:41:00-05:00",
+      "snapshot_ok": true
+    },
+    {
+      "slug": "basement",
+      "name": "Basement",
+      "last_event": null,
+      "last_event_time": null,
+      "snapshot_time": "2026-12-08T16:12:00-05:00",
+      "snapshot_ok": true
+    },
+    {
+      "slug": "backyard",
+      "name": "Backyard",
+      "last_event": "Motion",
+      "last_event_time": "2026-12-08T15:20:00-05:00",
+      "snapshot_time": "2026-12-08T18:41:00-05:00",
+      "snapshot_ok": true
+    }
+  ]
+}
