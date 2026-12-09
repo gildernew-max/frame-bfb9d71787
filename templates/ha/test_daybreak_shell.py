@@ -102,28 +102,59 @@ def main():
     if "light.elgato_cw30k1a04430" not in text or "light.elgato_key_light_7897" not in text:
         fail("the two kept lights are missing")
     hook = doc["automation"][2]
-    found_all = False
-    found_one = False
+
+    def branch_actions(seq):
+        found = []
+        for step in seq or []:
+            if not isinstance(step, dict):
+                continue
+            if step.get("action"):
+                found.append(step["action"])
+            repeat = step.get("repeat") or {}
+            if repeat.get("for_each"):
+                found.append("for_each:" + str(repeat.get("for_each")))
+            found.extend(branch_actions(repeat.get("sequence")))
+            for nested in step.get("choose") or []:
+                found.extend(branch_actions(nested.get("sequence")))
+        return found
+
+    seen = {}
     for step in hook["actions"]:
         for branch in step.get("choose") or []:
             cond = ""
             for item in branch.get("conditions") or []:
                 cond += item.get("value_template") or ""
-            seq = branch.get("sequence") or []
-            actions = [s.get("action") for s in seq if isinstance(s, dict)]
-            if "snapshot_all" in cond and "script.daybreak_snapshot_all" in actions:
-                found_all = True
-            if "action == 'snapshot'" in cond and "script.daybreak_snapshot_one" in actions:
-                found_one = True
-    if not found_all:
-        fail("webhook missing snapshot_all")
-    if not found_one:
-        fail("per-camera snapshot action was removed")
+            seen[cond] = branch_actions(branch.get("sequence"))
+    checks = [
+        ("snapshot_all", "script.daybreak_snapshot_all"),
+        ("action == 'snapshot'", "script.daybreak_snapshot_one"),
+        ("action == 'toggle_light'", "light.toggle"),
+        ("action == 'set_light'", "light.turn_on"),
+        ("action == 'light_on'", "light.turn_on"),
+        ("action == 'light_off'", "light.turn_off"),
+        ("action == 'lights_all_on'", "light.turn_on"),
+        ("action == 'lights_all_off'", "light.turn_off"),
+    ]
+    for needle, action in checks:
+        matched = [acts for cond, acts in seen.items() if needle in cond]
+        if not matched or action not in matched[0]:
+            fail("webhook missing %s -> %s" % (needle, action))
+        if needle in ("action == 'light_on'", "action == 'light_off'", "action == 'toggle_light'"):
+            if "body.entity_id in allowed" not in "".join(k for k in seen if needle in k):
+                fail("%s must stay inside the allowed list" % needle)
+        if needle in ("action == 'lights_all_on'", "action == 'lights_all_off'"):
+            if "for_each:{{ allowed }}" not in matched[0]:
+                fail("%s must iterate the allowed lights" % needle)
     home = open("templates/home.html", encoding="utf-8").read()
     if "snapshot_all" not in home or "Update all cameras" not in home:
         fail("page does not offer update-all")
     if 'data-act="snap"' in home:
         fail("per-camera update button is still rendered")
+    for bit in ('data-act="light-on"', 'data-act="light-off"', 'data-act="lights-all-on"', 'data-act="lights-all-off"', "All On", "All Off"):
+        if bit not in home:
+            fail("page missing %s" % bit)
+    if 'data-act="toggle"' in home:
+        fail("light card still uses a single toggle")
     print("shell commands ok")
 
 
