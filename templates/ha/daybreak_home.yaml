@@ -257,6 +257,8 @@ automation:
           - event.front_door_motion
           - event.side_motion
           - event.backyard_motion
+          - climate.your_upstairs
+          - climate.your_downstairs
     actions:
       - action: script.daybreak_home_publish
 
