@@ -364,6 +364,14 @@
     if(nowp && when.date===nowp.date)return when.time;
     return when.day+'  '+when.time;
   }
+  function eventIsRecent(iso){
+    var n, age;
+    if(!iso)return false;
+    n=Date.parse(iso);
+    if(!n)return false;
+    age=Date.now()-n;
+    return age>=0 && age<=12*60*60*1000;
+  }
   function paintClock(){
     var p=partsOf(null, true);
     if(!p||!$('clock'))return;
@@ -474,12 +482,14 @@
   }
   function camHtml(c, hero){
     var failed=c.snapshot_ok===false;
-    var whenSrc=c.last_event_time||c.snapshot_time;
-    var when=whenSrc?fmtWhen(whenSrc):'';
+    var updated=c.snapshot_time?fmtWhen(c.snapshot_time):'';
+    var eventWhen=c.last_event_time?fmtWhen(c.last_event_time):'';
     var label='', cls='';
     if(failed){label="Couldn't update";cls='cevent bad';}
-    else if(c.last_event){label=c.last_event;cls='cevent';}
-    else if(!when){label='No recent event';cls='cevent none';}
+    else if(c.last_event && eventWhen && eventIsRecent(c.last_event_time)){
+      label=c.last_event+' '+eventWhen;
+      cls='cevent';
+    }
     var src='/local/daybreak-cams/'+encodeURIComponent(c.slug)+'.jpg?t='+camToken(c);
     var shown=camShown[c.slug]||'';
     var initial=(failed&&shown)?shown:src;
@@ -487,7 +497,7 @@
       '<div class="shot"><img alt="" data-slug="'+esc(c.slug)+'" data-src="'+esc(src)+'" data-failed="'+(failed?'1':'0')+'" src="'+esc(initial)+'"></div>'+
       '<div class="cmeta"><div class="cname">'+esc(c.name)+'</div>'+
         (label?'<div class="'+cls+'">'+esc(label)+'</div>':'')+
-        (when?'<div class="ctime">'+esc(when)+'</div>':'')+'</div>'+
+        (updated?'<div class="ctime">Updated '+esc(updated)+'</div>':'')+'</div>'+
     '</div>';
   }
   function paintStamp(){
