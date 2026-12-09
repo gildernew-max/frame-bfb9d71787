@@ -146,6 +146,33 @@
     font-size:20px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
   .hints b{font-weight:700;color:var(--amber);margin-right:8px}
   .hints span+span::before{content:"\00b7";margin:0 14px;color:rgba(255,244,230,.28)}
+  .radar.fx.focus,.cam.fx.focus{z-index:4;outline:4px solid var(--amber);
+    box-shadow:0 0 0 4px var(--amber), 0 0 22px 4px rgba(232,177,90,.48)}
+  .expand{display:none;position:absolute;left:0;top:0;right:0;bottom:0;z-index:30;
+    padding:40px 56px 28px;background:rgba(16,14,12,.96)}
+  .expand.open{display:-webkit-box;display:-webkit-flex;display:flex;
+    -webkit-box-orient:vertical;-webkit-box-direction:normal;
+    -webkit-flex-direction:column;flex-direction:column}
+  .expand-sheet{display:-webkit-box;display:-webkit-flex;display:flex;
+    -webkit-box-orient:vertical;-webkit-box-direction:normal;
+    -webkit-flex-direction:column;flex-direction:column;
+    -webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;
+    width:100%;min-width:0;min-height:0}
+  .expand-sheet h2{margin:0 0 18px;flex:none;font:600 40px/1 Inter,"SF Pro Text",system-ui,sans-serif;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+  .expand-fit{position:relative;-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;min-width:0;min-height:0}
+  .expand-fit img{position:absolute;left:50%;top:50%;display:block;max-width:100%;max-height:100%;width:auto;height:auto;
+    -webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);
+    -webkit-object-fit:contain;object-fit:contain;
+    -webkit-object-position:center center;object-position:center center}
+  .expand-fit img.is-radar{-webkit-filter:invert(1) hue-rotate(180deg);filter:invert(1) hue-rotate(180deg)}
+  .expand-fit img.is-broken{display:none}
+  .expand-miss{display:none;position:absolute;left:0;right:0;top:50%;text-align:center;
+    -webkit-transform:translateY(-50%);transform:translateY(-50%);
+    font:500 40px/1.3 Inter,"SF Pro Text",system-ui,sans-serif;color:var(--muted)}
+  .expand-fit.is-broken .expand-miss{display:block}
+  .expand-cap{flex:none;min-height:52px;margin-top:16px;font:600 40px/1.2 Inter,"SF Pro Text",system-ui,sans-serif;color:var(--ink)}
+  .expand-cap.stale{color:var(--amber)}
 </style>
 </head>
 <body>
@@ -169,6 +196,16 @@
   </div>
   <div class="grid" id="grid" hidden></div>
   <div class="hints" id="hints"></div>
+  <div id="expand" class="expand" aria-hidden="true">
+    <div class="expand-sheet">
+      <h2 id="expand-title"></h2>
+      <div class="expand-fit" id="expand-fit">
+        <img id="expand-img" alt="">
+        <div class="expand-miss">Radar unavailable</div>
+      </div>
+      <div id="expand-cap" class="expand-cap"></div>
+    </div>
+  </div>
 </div>
 <script>
 (function(){
@@ -176,7 +213,7 @@
   var TZ='America/New_York';
   var BACK='https://gildernew-max.github.io/frame-bfb9d71787/';
   var HOME_URL='/local/daybreak-home.json';
-  var HOME_REFRESH_MS=30*1000;
+  var HOME_REFRESH_MS=5*1000;
   var RELOAD_POLL_MS=5*60*1000;
   var RELOAD_IDLE_MS=2*60*1000;
   var SLIDER_DEBOUNCE_MS=600;
@@ -188,6 +225,10 @@
   var htmlReloadPending=false;
   var busyUntil=0;
   var homeLoadGen=0;
+  var homeBusy=false;
+  var expandOn=false;
+  var expandKind='';
+  var expandId='';
   var camBase=0;
   var camBaseSeen=0;
   var state={data:null, focus:''};
@@ -544,7 +585,7 @@
     var src='/local/daybreak-cams/'+encodeURIComponent(c.slug)+'.jpg?t='+camToken(c);
     var shown=camShown[c.slug]||'';
     var initial=(failed&&shown)?shown:src;
-    return '<div class="cam'+(hero?' cam-hero':'')+'">'+
+    return '<div class="cam fx'+(hero?' cam-hero':'')+'" data-key="cam:'+esc(c.slug)+'" data-act="expand" data-kind="cam" data-slug="'+esc(c.slug)+'" tabindex="-1" role="button">'+
       '<div class="shot"><img alt="" data-slug="'+esc(c.slug)+'" data-src="'+esc(src)+'" data-failed="'+(failed?'1':'0')+'" src="'+esc(initial)+'"></div>'+
       '<div class="cmeta"><div class="cname">'+esc(c.name)+'</div>'+
         (label?'<div class="'+cls+'">'+esc(label)+'</div>':'')+
@@ -626,7 +667,7 @@
     }
   }
   function refreshRadars(){
-    var imgs, i, img, key;
+    var imgs, i, img, key, big;
     radarStamp=Date.now();
     imgs=document.querySelectorAll('img[data-radar-key]');
     for(i=0;i<imgs.length;i++){
@@ -635,9 +676,13 @@
       if(key!=='atl'&&key!=='us')continue;
       img.src=radarSrc(key);
     }
+    if(expandOn && expandKind==='radar' && (expandId==='atl'||expandId==='us')){
+      big=$('expand-img');
+      if(big)big.src=radarSrc(expandId);
+    }
   }
   function radarSection(key, title){
-    return '<section class="card radar" id="radar-'+key+'"><h2>'+esc(title)+'</h2>'+
+    return '<section class="card radar fx" id="radar-'+key+'" data-key="radar:'+key+'" data-act="expand" data-kind="radar" data-radar="'+key+'" tabindex="-1" role="button"><h2>'+esc(title)+'</h2>'+
       '<div class="radar-stage" data-radar-slot="'+key+'">'+
       '<div class="radar-fit"></div>'+
       '<div class="radar-fallback">Radar unavailable</div></div></section>';
@@ -696,6 +741,7 @@
     paintCams(d.cams||[]);
     wireImages();
     ensureFocus();
+    syncExpand();
   }
   function wireImages(){
     var imgs, i;
@@ -711,6 +757,7 @@
           camShown[slug]=next;
           img.src=next;
           img.classList.remove('is-broken');
+          syncExpand();
         };
         probe.onerror=function(){
           if(camShown[slug])img.src=camShown[slug];
@@ -781,8 +828,10 @@
     else if(act==='light-off')h+='<span><b>OK</b>Off</span>';
     else if(act==='temp')h+='<span><b>OK</b>Set</span>';
     else if(act==='snap'||act==='snapall')h+='<span><b>OK</b>Update</span>';
+    else if(act==='expand')h+='<span><b>OK</b>Open</span>';
     else if(act==='back')h+='<span><b>OK</b>Daybreak</span>';
-    h+='<span><b>Back</b>Daybreak</span>';
+    if(expandOn)h='<span><b>OK</b>Close</span><span><b>Back</b>Close</span>';
+    else h+='<span><b>Back</b>Daybreak</span>';
     if($('hints'))$('hints').innerHTML=h;
   }
   function neighbor(from, dir){
@@ -962,6 +1011,7 @@
     if(act==='toggle'){toggleLight(el.getAttribute('data-entity'));return;}
     if(act==='light-on'){setLightPower(el.getAttribute('data-entity'), true);return;}
     if(act==='light-off'){setLightPower(el.getAttribute('data-entity'), false);return;}
+    if(act==='expand'){openExpand(el);return;}
     if(act==='snapall'){snapAll();return;}
     if(act==='snap'){snap(el.getAttribute('data-slug'));return;}
     if(act==='slider'){toggleLight(el.getAttribute('data-entity'));return;}
@@ -992,7 +1042,10 @@
     if(n!==camBaseSeen){camBaseSeen=n; camBase=n;}
   }
   function loadHome(){
-    var gen=++homeLoadGen;
+    var gen;
+    if(homeBusy)return;
+    homeBusy=true;
+    gen=++homeLoadGen;
     fetch(HOME_URL+'?t='+Date.now(),{cache:'no-store'})
       .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
       .then(function(raw){
@@ -1009,7 +1062,122 @@
       .catch(function(){
         if(gen!==homeLoadGen)return;
         if(!state.data)render();
-      });
+      })
+      .then(function(){if(gen===homeLoadGen)homeBusy=false;}, function(){if(gen===homeLoadGen)homeBusy=false;});
+  }
+  function camBySlug(slug){
+    var list, i;
+    list=state.data&&state.data.cams||[];
+    for(i=0;i<list.length;i++)if(list[i].slug===slug)return list[i];
+    return null;
+  }
+  function fitExpandImg(img){
+    var fit, fw, fh, nw, nh, s, w, h;
+    if(!img)return;
+    fit=img.parentNode;
+    if(!fit)return;
+    fw=fit.clientWidth;
+    fh=fit.clientHeight;
+    nw=img.naturalWidth;
+    nh=img.naturalHeight;
+    if(!fw||!fh||!nw||!nh)return;
+    s=Math.min(fw/nw, fh/nh);
+    w=Math.max(1, Math.floor(nw*s));
+    h=Math.max(1, Math.floor(nh*s));
+    img.style.left='50%';
+    img.style.top='50%';
+    img.style.right='auto';
+    img.style.bottom='auto';
+    img.style.width=w+'px';
+    img.style.height=h+'px';
+    img.style.webkitTransform='translate(-50%,-50%)';
+    img.style.transform='translate(-50%,-50%)';
+  }
+  function expandMiss(on){
+    var fit=$('expand-fit');
+    var img=$('expand-img');
+    if(fit){
+      if(on)fit.className='expand-fit is-broken';
+      else fit.className='expand-fit';
+    }
+    if(img){
+      if(on)img.classList.add('is-broken');
+      else img.classList.remove('is-broken');
+    }
+  }
+  function bindExpand(img){
+    img.onload=function(){
+      expandMiss(false);
+      fitExpandImg(img);
+    };
+    img.onerror=function(){
+      if(expandKind==='radar')expandMiss(true);
+    };
+  }
+  function srcKey(s){
+    var m, path;
+    s=String(s||'');
+    m=/[?&]t=([^&#]+)/.exec(s);
+    path=s.split('?')[0].split('/').pop();
+    return path+'|'+(m?m[1]:'');
+  }
+  function showExpand(){
+    var box=$('expand'), img=$('expand-img'), title=$('expand-title'), cap=$('expand-cap');
+    var c, pic, tile, src;
+    if(!box||!img)return;
+    if(!img.getAttribute('data-bound')){
+      bindExpand(img);
+      img.setAttribute('data-bound','1');
+    }
+    expandMiss(false);
+    if(expandKind==='radar'){
+      title.textContent=expandId==='us'?'US radar':'Atlanta radar';
+      cap.textContent='';
+      cap.className='expand-cap';
+      img.className='is-radar';
+      src=radarSrc(expandId);
+    }else{
+      c=camBySlug(expandId);
+      if(!c){closeExpand();return;}
+      title.textContent=c.name||'';
+      pic=c.snapshot_time?pictureFrom(c.snapshot_time):{text:'',stale:false};
+      cap.textContent=pic.text||'';
+      cap.className='expand-cap'+(pic.stale?' stale':'');
+      img.className='';
+      tile=document.querySelector('.shot img[data-slug="'+expandId+'"]');
+      src=(tile&&tile.getAttribute('src'))||camShown[expandId]||'';
+      if(!src)src='/local/daybreak-cams/'+encodeURIComponent(expandId)+'.jpg?t='+camToken(c);
+    }
+    box.className='expand open';
+    box.setAttribute('aria-hidden','false');
+    if(src && srcKey(img.src)!==srcKey(src))img.src=src;
+    if(img.complete && img.naturalWidth)fitExpandImg(img);
+    setHints();
+  }
+  function openExpand(el){
+    var kind, id;
+    if(!el)return;
+    kind=el.getAttribute('data-kind');
+    id=kind==='radar'?el.getAttribute('data-radar'):el.getAttribute('data-slug');
+    if((kind!=='radar'&&kind!=='cam')||!id)return;
+    expandOn=true;
+    expandKind=kind;
+    expandId=id;
+    state.focus=el.getAttribute('data-key')||state.focus;
+    showExpand();
+  }
+  function closeExpand(){
+    var box=$('expand');
+    expandOn=false;
+    if(box){
+      box.className='expand';
+      box.setAttribute('aria-hidden','true');
+    }
+    paintFocus();
+  }
+  function syncExpand(){
+    if(!expandOn)return;
+    showExpand();
   }
   function onKey(e){
     var code=e.keyCode||e.which;
@@ -1018,6 +1186,11 @@
     var dir=code===37?'left':code===39?'right':code===38?'up':code===40?'down':'';
     var el, nxt;
     lastKeyMs=Date.now();
+    if(expandOn){
+      e.preventDefault();
+      if(isBack||isEnter)closeExpand();
+      return;
+    }
     if(isBack){e.preventDefault();location.href=BACK;return;}
     if(dir){
       e.preventDefault();
@@ -1094,7 +1267,13 @@
 
   document.addEventListener('keydown', onKey);
   document.addEventListener('click', function(e){
-    var el=e.target&&e.target.closest?e.target.closest('.fx'):null;
+    var el;
+    if(expandOn){
+      e.preventDefault();
+      closeExpand();
+      return;
+    }
+    el=e.target&&e.target.closest?e.target.closest('.fx'):null;
     if(!el)return;
     e.preventDefault();
     state.focus=el.getAttribute('data-key')||'';
@@ -1102,7 +1281,7 @@
     if(el.getAttribute('data-act')==='slider')return;
     activate(el);
   });
-  window.addEventListener('resize', function(){fit();fitRadarImgs();});
+  window.addEventListener('resize', function(){fit();fitRadarImgs();fitExpandImg($('expand-img'));});
   window.addEventListener('orientationchange', function(){fit();setTimeout(fit,250);});
   window.addEventListener('pageshow', fit);
   if(window.visualViewport)window.visualViewport.addEventListener('resize', fit);
