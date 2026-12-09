@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T21:19:15.600Z",
+ "generatedAt": "2026-12-09T21:30:11.025Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7557,9 +7557,13 @@
   "closeFetchedFor": "2026-12-09"
  },
  "lastRun": {
-  "at": "2026-12-09T21:19:15.600Z",
+  "at": "2026-12-09T21:30:11.025Z",
   "ran": [
-   "cfbScoreboard",
+   "alerts",
+   "stockNews",
+   "worldNews",
+   "extended",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13926,62 +13930,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T21:15:10.909Z",
-  "lastAttempt": "2026-12-09T21:15:10.909Z",
+  "asOf": "2026-12-09T21:30:11.025Z",
+  "lastAttempt": "2026-12-09T21:30:11.025Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7268.75,
-    "lastTime": 1796850315,
+    "last": 7273,
+    "lastTime": 1796851222,
     "settle": 7264.5,
     "settleDate": "2026-12-09",
     "indexClose": 7258.07,
-    "change": 4.25,
-    "changePct": 0.058503682290591226,
-    "expectedOpen": 7262.316238213229,
+    "change": 8.5,
+    "changePct": 0.11700736458118245,
+    "expectedOpen": 7266.562476426457,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26904.5,
-    "lastTime": 1796850310,
+    "last": 26908.5,
+    "lastTime": 1796851222,
     "settle": 26885.5,
     "settleDate": "2026-12-09",
     "indexClose": 24063.383,
-    "change": 19,
-    "changePct": 0.07067006378903126,
-    "expectedOpen": 24080.3886081159,
+    "change": 23,
+    "changePct": 0.0855479719551431,
+    "expectedOpen": 24083.9687361403,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50798,
-    "lastTime": 1796850312,
+    "last": 50792,
+    "lastTime": 1796851219,
     "settle": 50790,
     "settleDate": "2026-12-09",
     "indexClose": 50735.17,
-    "change": 8,
-    "changePct": 0.015751132112620594,
-    "expectedOpen": 50743.16136365427,
+    "change": 2,
+    "changePct": 0.003937783028155149,
+    "expectedOpen": 50737.16784091357,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2738.5,
-    "lastTime": 1796850318,
+    "last": 2738.7,
+    "lastTime": 1796851222,
     "settle": 2738.699951171875,
     "settleDate": "2026-12-09",
     "indexClose": null,
-    "change": -0.199951171875,
-    "changePct": -0.0073009521101222484,
+    "change": 0.00004882812481810106,
+    "changePct": 0.0000017828942815443424,
     "expectedOpen": null,
     "valid": true
    }
@@ -14505,8 +14509,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T21:15:10.909Z",
-  "lastAttempt": "2026-12-09T21:15:10.909Z",
+  "asOf": "2026-12-09T21:30:11.025Z",
+  "lastAttempt": "2026-12-09T21:30:11.025Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15252,7 +15256,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T21:19:15.600Z",
+  "lastAttempt": "2026-12-09T21:30:11.025Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15463,44 +15467,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T21:15:10.909Z",
-  "lastAttempt": "2026-12-09T21:15:10.909Z",
+  "asOf": "2026-12-09T21:30:11.025Z",
+  "lastAttempt": "2026-12-09T21:30:11.025Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 132.7,
-    "time": 1796850915,
+    "price": 132.34,
+    "time": 1796851822,
     "ref": 132.82,
     "refTime": 1796850001,
-    "change": -0.12000000000000455,
-    "changePct": -0.09034783918084968
+    "change": -0.47999999999998977,
+    "changePct": -0.36139135672337735
    },
    "TSLA": {
     "session": "post",
-    "price": 349.6068,
-    "time": 1796850915,
+    "price": 350.75,
+    "time": 1796851814,
     "ref": 349.02,
     "refTime": 1796850000,
-    "change": 0.5868000000000393,
-    "changePct": 0.1681279009798978
+    "change": 1.7300000000000182,
+    "changePct": 0.49567360036674635
    },
    "SPCX": {
     "session": "post",
-    "price": 138.0214,
-    "time": 1796850916,
+    "price": 137.9,
+    "time": 1796851819,
     "ref": 137.98,
     "refTime": 1796850001,
-    "change": 0.041400000000010095,
-    "changePct": 0.03000434845630533
+    "change": -0.07999999999998408,
+    "changePct": -0.057979417306844534
    },
    "ANT": {
     "session": "post",
-    "price": 118.8802,
-    "time": 1796850913,
+    "price": 118.7148,
+    "time": 1796851820,
     "ref": 118.47,
     "refTime": 1796850001,
-    "change": 0.41020000000000323,
-    "changePct": 0.34624799527306765
+    "change": 0.2447999999999979,
+    "changePct": 0.20663459103570347
    }
   }
  },
@@ -15511,11 +15515,32 @@
    "NVDA": {
     "items": [
      {
+      "hd": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+      "pub": "2026-12-09T21:20:19.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html?.tsrc=rss",
+      "pub": "2026-12-09T20:56:10.000Z",
+      "sum": "(Updates with index/price moves, economic news from the first paragraph.) US equity indexes fell"
+     },
+     {
       "hd": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
       "src": "Yahoo Finance",
       "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/?.tsrc=rss",
       "pub": "2026-12-09T20:50:01.000Z",
       "sum": "The AI infrastructure build-out will keep heating up in 2027."
+     },
+     {
+      "hd": "Rubio Distances Himself From Nvidia Scandal",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/rubio-distances-himself-nvidia-scandal-205000491.html?.tsrc=rss",
+      "pub": "2026-12-09T20:50:00.000Z",
+      "sum": "When questioned about Nvidia and the diversion of chips to China, Secretary of State Marco Rubio said the decisions were up to the Commerce Department."
      },
      {
       "hd": "Cathie Wood makes a surprising shift from Nvidia to AMD",
@@ -15553,32 +15578,11 @@
       "sum": "Key TakeawaysJosh Brown said Nvidia has lost “over two trillion dollars” in market value, and the stock now trades at 9. 0x forward earnings against a five-year average of 35x."
      },
      {
-      "hd": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
-      "pub": "2026-12-09T19:50:19.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=bce77c14a5ec71d38b28606bcb14fc87a2ff5df3da225171da0e13b4f88b47a1",
-      "pub": "2026-12-09T19:33:17.000Z",
-      "sum": "During \"Squawk on the Street,\" Cramer ripped Huang for the way he conducted himself at his recent Congressional testimony."
-     },
-     {
       "hd": "Nvidia faces a new filing deadline after requesting time to address scandal’s fallout",
       "src": "AP News",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
       "pub": "2026-12-09T19:32:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=863007f361f0182ad59a3784795b380ffac806943e44baf0eb65da5d8e2b8c3b",
-      "pub": "2026-12-09T19:22:28.000Z",
-      "sum": "No new company forecast accompanied the drop; Reuters tied regional tech losses to Nvidia's overdue report and doubts about AI spending."
      },
      {
       "hd": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress",
@@ -15688,14 +15692,21 @@
     ],
     "fetched": {
      "Finnhub": 116,
-     "Yahoo": 8,
+     "Yahoo": 9,
      "Google News": 79,
-     "Nasdaq": 9,
+     "Nasdaq": 10,
      "Seeking Alpha": 27
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/rivian-s-d2-robotaxi-tackles-forgotten-phones-a-pain-point-uber-ceo-dara-khosrowshahi-raised-on-tesla-robotaxi-plans/cN5k748R9D3?.tsrc=rss",
+      "pub": "2026-12-09T21:08:35.000Z",
+      "sum": "During the company’s Autonomy & AI Day on Wednesday, Rivian CEO RJ Scaringe and Uber CEO Dara Khosrowshahi demonstrated interior cameras that scan seats and consoles after riders exit."
+     },
      {
       "hd": "Cathie Wood makes a surprising shift from Nvidia to AMD",
       "src": "Yahoo Finance",
@@ -15744,13 +15755,6 @@
       "url": "https://finnhub.io/api/news?id=db7ff8f9418c69b8a6dbf0710e171e6074906d42443c03b7a176fa3f2add56d9",
       "pub": "2026-12-09T19:46:24.000Z",
       "sum": "Key TakeawaysTesla valued its SpaceX stake at $2. 87 billion at the end of September and can sell it this month, about six months before Elon Musk’s own SpaceX shares come out of lockup in June."
-     },
-     {
-      "hd": "Samsung to Buy Modexus, SpaceX-Tesla Merger Nixed",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/samsung-buy-modexus-spacex-tesla-192633631.html?.tsrc=rss",
-      "pub": "2026-12-09T19:26:33.000Z",
-      "sum": "Bloomberg's Ryan Gould joins Guy Johnson on \"Bloomberg Deals.\" Samsung has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of about $14.5 billion. They also discuss the unravelling of the Tesla and SpaceX merger."
      },
      {
       "hd": "Tesla: The Lower It Goes, The More A SpaceX Merger Makes Sense (Rating Upgrade)",
@@ -15874,7 +15878,7 @@
     ],
     "fetched": {
      "Finnhub": 181,
-     "Yahoo": 16,
+     "Yahoo": 17,
      "Google News": 44,
      "Nasdaq": 11,
      "Seeking Alpha": 23
@@ -16061,13 +16065,20 @@
     "fetched": {
      "Finnhub": 162,
      "Yahoo": 14,
-     "Google News": 36,
+     "Google News": 34,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic initiated with Outperform rating at Evercore",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+      "pub": "2026-12-09T21:26:41.000Z",
+      "sum": ""
+     },
      {
       "hd": "Anthropic: Tokenmaxing Is The Past, Datacenter Slowdown And Volatility The Present",
       "src": "Seeking Alpha",
@@ -16235,30 +16246,58 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVljODN5MkZvNENGUFdwLUpUNEM1Q3ptRmhaakJRMlVHMjFRUU9yUXh4V25fdzh1T09XQ0xXVWpaNEkzeVBnZEJSaUpIWV84RXVyWUxJc09SQnlHN203Sks0dXZzYjhMX3MyZjVlNjE1SWZkYWNSd24xUjhEY2ZBOTJVWExYVnFmY2I1a1VaYVR1MVYwV3VNVzV1ZWZDRzJMU0hpX0lfQ2pRUC1pUk1kSg?oc=5",
       "pub": "2026-12-08T18:21:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Anthropic: The $181 Billion Revenue Hurdle Behind Its Compute Commitments",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975825-anthropic-the-181-billion-revenue-hurdle-behind-its-compute-commitments?source=feed_symbol_ANT",
-      "pub": "2026-12-08T15:23:59.000Z",
-      "sum": "The bear case on Anthropic: below $127 billion in annual compute spending, it needs about $181 billion in 2028 revenue to break even on economic FCF."
      }
     ],
     "fetched": {
      "Finnhub": 117,
-     "Yahoo": 12,
-     "Google News": 37,
+     "Yahoo": 11,
+     "Google News": 38,
      "Nasdaq": 13,
-     "Seeking Alpha": 21
+     "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-12-09T21:00:25.862Z",
-  "lastAttempt": "2026-12-09T21:00:25.862Z",
+  "asOf": "2026-12-09T21:30:11.025Z",
+  "lastAttempt": "2026-12-09T21:30:11.025Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
+    "pub": "2026-12-09T21:27:58.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+    "pub": "2026-12-09T21:14:56.000Z",
+    "sum": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region."
+   },
+   {
+    "hd": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/canadian-prime-minister-mark-carney-skip-toronto-rally-138797880",
+    "pub": "2026-12-09T21:12:46.000Z",
+    "sum": "A senior Canadian official says Prime Minister Mark Carney will skip Indian Prime Minister Narendra Modi’s rally in Toronto, a senior official in Carney’s office said Wednesday"
+   },
+   {
+    "hd": "Drone fragment found in northern Poland likely Polish, deputy minister says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUZnYkdBdjUxX0c4bkFOVDJuQ2xtOTVkYWZqTW51Y0ZfZHl2V2VDXzRwdW5CUlFKWW1xcVZuSDNBdnlGRVJmVkh2SkxiR2x0QkxmVlFnZUctUm1iVjRWVmVwWkNMLUNLc3haOFQzM0pWX2VVSlgxVGYwWnZianM2OFZlMUF3akdGRVExM1M4Zm10dmdXVXJWZGJLRVdpSnZFNXFCSGlzWW8tOEt5WTV1dUxhU2M?oc=5",
+    "pub": "2026-12-09T20:45:30.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Can the U.S.-Africa Business Summit Mend Economic Ties?",
+    "src": "Foreign Policy",
+    "url": "https://foreignpolicy.com/2026/12/09/us-africa-business-summit-mauritius-trade-economic-ties/",
+    "pub": "2026-12-09T20:45:15.000Z",
+    "sum": "The gathering comes at an awkward time, but it’s generating real optimism."
+   },
    {
     "hd": "Is World War III Closer Than We Think?",
     "src": "The New York Times",
@@ -16286,13 +16325,6 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
     "pub": "2026-12-09T19:50:34.000Z",
     "sum": "The Kingdom Tower is one of the most famous landmarks in the Saudi capital. The attack damaged its facade and injured 13 people, Saudi authorities said."
-   },
-   {
-    "hd": "Drone fragment found in northern Poland likely Polish, deputy minister says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUZnYkdBdjUxX0c4bkFOVDJuQ2xtOTVkYWZqTW51Y0ZfZHl2V2VDXzRwdW5CUlFKWW1xcVZuSDNBdnlGRVJmVkh2SkxiR2x0QkxmVlFnZUctUm1iVjRWVmVwWkNMLUNLc3haOFQzM0pWX2VVSlgxVGYwWnZianM2OFZlMUF3akdGRVExM1M4Zm10dmdXVXJWZGJLRVdpSnZFNXFCSGlzWW8tOEt5WTV1dUxhU2M?oc=5",
-    "pub": "2026-12-09T19:44:10.000Z",
-    "sum": ""
    },
    {
     "hd": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
@@ -16344,6 +16376,13 @@
     "sum": ""
    },
    {
+    "hd": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzk4TFV5aTM1S0J6cEFKMlJoeHd5SXN0d0U2NlFrd1MtaDdOLUFoUUkwMjVLdWk0NWhQc0k3Ym1ZSEZ6UExqOGp1dFJCdlJra0xyY1dvZG0zakRsQWtGU1E3YklTaUYwdVoyM2lWVUVKRm02c1lVdU1qNm0tWm1wUzFZdG1HbzVyWHJpODZaeWxkNVozQ2stYThmR2tORFVBcDhQQTlzOFBlT3pnY1o2eGNn0gG3AUFVX3lxTE9VV1V1ZjhIRllnRXdkaEdvVjU3TEh6a2szdmRmMlQxZ0hJak5ETFNtMkZBTHhOUXpoQ1RJSEVpeW0tRlFkc01tTFVsR2RPMjhRVjNKTDkxOXk4QV9QZ0diQzVsUnQxbnhSWVFlaDVJMUZQSHV1STYyVkpFN3FCWkdubnRlN2oxcFNndEZUVk1KMXNLcWR1bU11TEJWM0NmT0dQZG5kcEdkR1F6MHB0S0dKdTFLR3FkRQ?oc=5",
+    "pub": "2026-12-09T18:58:34.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
@@ -16369,13 +16408,6 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NCbDhHSGUyUkRfOGNRcFVna2o5OWo4bFdaNjY4cEg5S0twTU9OVWl3bHRWYWJOWDlNQVg5eEZiZXBhbHc0VlNCUG5NdF9IRzFpdWhMY2lGMFl1ZjdtT2VyUzV6Qk5wWU1qV3NQMHdFQjdRbnhzMWgyTF9ualRrSXY2RmpLQTBmX1ZzZ0R0UTBpOU1veF81Yk5KN24zYjFvX3I1dGxtQ3UzX3FnNGlV?oc=5",
     "pub": "2026-12-09T18:20:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
-    "pub": "2026-12-09T18:18:25.000Z",
     "sum": ""
    },
    {
@@ -16435,45 +16467,18 @@
     "sum": "Russian forces will soon launch an operation to seize the city of Zaporizhzhia in southeastern Ukraine, a key military target in President Vladimir Putin’s war, Russia’s top military commander said Wednesday."
    },
    {
-    "hd": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
-    "pub": "2026-12-09T14:54:21.000Z",
-    "sum": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region."
-   },
-   {
     "hd": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/afghanistan-struck-pakistan-retaliation-deadly-airstrikes-138778494",
     "pub": "2026-12-09T14:28:23.000Z",
     "sum": "Afghanistan says it has carried out retaliatory strikes against Pakistan"
-   },
-   {
-    "hd": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
-    "pub": "2026-12-09T14:04:38.000Z",
-    "sum": "The legislation does not require the administration to stop using its preferred name for the Defense Department, but it does prevent the change from becoming permanent."
-   },
-   {
-    "hd": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/",
-    "pub": "2026-12-09T13:52:40.000Z",
-    "sum": "North Korea's latest missile test comes days after Kim Jong Un met with China's Xi Jinping in Beijing, and before Xi meets Trump in Florida."
-   },
-   {
-    "hd": "EU tools up for prolonged trade conflict with China",
-    "src": "Financial Times",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkRTbU03QnBXaExLbjROMkZyX09hSmF5MG5UNHpoRXUydnFoTGtSOHBpTG1HSkl5RmpsQ0lDWGgwVm9ZVWVZWVROc3RxT3BBaGI4S2xhZWhSNkZUSk4zVmhILS1MM1lfSW5ld1I4X094SUVPWDBVV1VtQUNrNXUxcjBMcG4?oc=5",
-    "pub": "2026-12-09T13:30:10.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
    "Google News",
    "AP",
    "Reuters",
+   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -16484,11 +16489,9 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [
-   "WSJ (Google News): HTTP 429 from news.google.com"
-  ],
-  "asOf": "2026-12-09T21:00:25.862Z",
-  "lastAttempt": "2026-12-09T21:00:25.862Z",
+  "feedErrors": [],
+  "asOf": "2026-12-09T21:30:11.025Z",
+  "lastAttempt": "2026-12-09T21:30:11.025Z",
   "lastError": null
  }
 }
