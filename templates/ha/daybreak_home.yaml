@@ -1,0 +1,365 @@
+# Daybreak Home board. Home Assistant 2026.7 package.
+# Copy to /config/packages/daybreak_home.yaml
+# Copy templates/ha/daybreak_home_write.py to /config/scripts/daybreak_home_write.py
+#
+# secrets.yaml (not in git) needs one single-line scalar:
+#   daybreak_home_webhook: <letters, digits, underscore, hyphen>
+# !secret is used on the webhook trigger. The writer reads the same key itself
+# because a shell_command template cannot see !secret.
+#
+# When the Nest thermostats are linked, set the two attributes below
+# (climate.your_upstairs, climate.your_downstairs) and reload template entities.
+# Leave them empty until then. The board shows "Not linked yet".
+#
+# Cameras are the `cameras` attribute on the same sensor: slug, display name,
+# snapshot entity, event entities. camera.garage is the Front Door doorbell's
+# other entity, not the garage camera. Do not use camera.garage,
+# camera.garage_live_view, or the disabled *_last_recording entities.
+# Garage and Basement have no event entity; the board shows the last snapshot time.
+#
+# camera.snapshot can write only under allowlist_external_dirs. This package
+# adds /config/www/daybreak-cams. If configuration.yaml already sets
+# allowlist_external_dirs, a package list may not extend that list: add the
+# same path there too.
+
+homeassistant:
+  allowlist_external_dirs:
+    - /config/www/daybreak-cams
+
+template:
+  - sensor:
+      - name: Daybreak link
+        unique_id: daybreak_link
+        state: "ok"
+        attributes:
+          nest_upstairs: ""
+          nest_downstairs: ""
+          cameras: &daybreak_cameras
+            - slug: front_door
+              name: Front Door
+              entity_id: camera.front_door
+              events:
+                - entity_id: event.front_door_ding
+                  label: Doorbell
+                - entity_id: event.front_door_motion
+                  label: Motion
+            - slug: garage
+              name: Garage
+              entity_id: camera.garage_live_view_2
+              events: []
+            - slug: side
+              name: Side
+              entity_id: camera.side
+              events:
+                - entity_id: event.side_motion
+                  label: Motion
+            - slug: basement
+              name: Basement
+              entity_id: camera.basement_live_view
+              events: []
+            - slug: backyard
+              name: Backyard
+              entity_id: camera.backyard_live_view
+              events:
+                - entity_id: event.backyard_motion
+                  label: Motion
+
+shell_command:
+  daybreak_cams_mkdir: "mkdir -p /config/www/daybreak-cams"
+  daybreak_cam_mark: "python3 /config/scripts/daybreak_home_write.py --mark '{{ slug }}'"
+  # payload is base64 JSON. cams_updated is optional service data; blank keeps
+  # the previous stamp so a state refresh cannot wipe a newer snapshot time.
+  daybreak_home_write: |
+    {%- set up = state_attr('sensor.daybreak_link', 'nest_upstairs') | string -%}
+    {%- set dn = state_attr('sensor.daybreak_link', 'nest_downstairs') | string -%}
+    {%- set thermos = namespace(items=[]) -%}
+    {%- for pair in [('upstairs', 'Upstairs', up), ('downstairs', 'Downstairs', dn)] -%}
+      {%- set eid = pair[2] -%}
+      {%- set st = states(eid) if eid else '' -%}
+      {%- if eid and st not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
+        {%- set unit_raw = state_attr(eid, 'temperature_unit') | string -%}
+        {%- set unit = 'C' if 'C' in unit_raw else 'F' -%}
+        {%- set action_raw = state_attr(eid, 'hvac_action') -%}
+        {%- set thermos.items = thermos.items + [{
+          'key': pair[0],
+          'name': pair[1],
+          'current_temp': state_attr(eid, 'current_temperature'),
+          'set_temp': state_attr(eid, 'temperature'),
+          'hvac_action': action_raw if action_raw else 'idle',
+          'hvac_mode': st,
+          'unit': unit
+        }] -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- set light_ids = ['light.elgato_cw30k1a04430', 'light.elgato_key_light_mini_f884', 'light.elgato_key_light_7897'] -%}
+    {%- set lights = namespace(items=[]) -%}
+    {%- for eid in light_ids -%}
+      {%- set st = states(eid) -%}
+      {%- if st not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
+        {%- set bri = state_attr(eid, 'brightness') -%}
+        {%- set pct = ((bri / 255) * 100) | round(0) | int if bri is number else none -%}
+        {%- set kelvin = state_attr(eid, 'color_temp_kelvin') -%}
+        {%- set kmin = state_attr(eid, 'min_color_temp_kelvin') -%}
+        {%- set kmax = state_attr(eid, 'max_color_temp_kelvin') -%}
+        {%- set fname = state_attr(eid, 'friendly_name') -%}
+        {%- set lights.items = lights.items + [{
+          'entity_id': eid,
+          'name': fname if fname else eid,
+          'on': st == 'on',
+          'brightness_pct': pct,
+          'color_temp_kelvin': (kelvin | round(0) | int) if kelvin is number else none,
+          'min_kelvin': (kmin | round(0) | int) if kmin is number else 2900,
+          'max_kelvin': (kmax | round(0) | int) if kmax is number else 7000
+        }] -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- set cam_defs = state_attr('sensor.daybreak_link', 'cameras') or [] -%}
+    {%- set cams = namespace(items=[]) -%}
+    {%- for cdef in cam_defs -%}
+      {%- set best = namespace(t=none, label=none) -%}
+      {%- for ev in (cdef.events or []) -%}
+        {%- set evs = states(ev.entity_id) -%}
+        {%- if evs not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
+          {%- set dt = as_datetime(evs) -%}
+          {%- if dt and (best.t is none or dt > best.t) -%}
+            {%- set best.t = dt -%}
+            {%- set best.label = ev.label -%}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- set cams.items = cams.items + [{
+        'slug': cdef.slug,
+        'name': cdef.name,
+        'last_event': best.label,
+        'last_event_time': best.t.isoformat() if best.t else none
+      }] -%}
+    {%- endfor -%}
+    {%- set stamp = namespace(v='') -%}
+    {%- if cams_updated is defined and cams_updated -%}
+      {%- set stamp.v = cams_updated | string -%}
+    {%- endif -%}
+    {%- set snap = namespace(v='') -%}
+    {%- if snapshot_slug is defined and snapshot_slug -%}
+      {%- set snap.v = snapshot_slug | string -%}
+    {%- endif -%}
+    {%- set payload = {
+      'schema_version': 1,
+      'updated': now().isoformat(),
+      'cams_updated': stamp.v,
+      'snapshot_slug': snap.v,
+      'thermostats': thermos.items,
+      'lights': lights.items,
+      'cams': cams.items
+    } | to_json | base64_encode | replace('\n', '') -%}
+    python3 /config/scripts/daybreak_home_write.py '{{ payload }}'
+
+script:
+  daybreak_snapshot_one:
+    alias: Daybreak snapshot one camera
+    mode: queued
+    max: 6
+    fields:
+      slug:
+        description: Slug from the Daybreak link camera map
+        example: front_door
+    sequence:
+      - variables:
+          cam_entity: >-
+            {% set ns = namespace(eid='') %}
+            {% for item in state_attr('sensor.daybreak_link', 'cameras') or [] %}
+              {% if item.slug == slug %}
+                {% set ns.eid = item.entity_id %}
+              {% endif %}
+            {% endfor %}
+            {{ ns.eid }}
+      - condition: template
+        value_template: >-
+          {{ slug is match('^[a-z0-9_]{1,64}$')
+             and cam_entity is match('^camera\.[a-z0-9_]+$') }}
+      - action: shell_command.daybreak_cams_mkdir
+      - action: shell_command.daybreak_cam_mark
+        data:
+          slug: "{{ slug }}"
+      - action: camera.snapshot
+        continue_on_error: true
+        target:
+          entity_id: "{{ cam_entity }}"
+        data:
+          filename: "/config/www/daybreak-cams/{{ slug }}.jpg"
+      - action: shell_command.daybreak_home_write
+        data:
+          snapshot_slug: "{{ slug }}"
+          cams_updated: "{{ now().isoformat() }}"
+
+  daybreak_snapshot_all:
+    alias: Daybreak snapshot all cameras
+    mode: queued
+    max: 2
+    sequence:
+      - repeat:
+          for_each: "{{ state_attr('sensor.daybreak_link', 'cameras') | map(attribute='slug') | list }}"
+          sequence:
+            - action: script.daybreak_snapshot_one
+              data:
+                slug: "{{ repeat.item }}"
+
+automation:
+  - id: daybreak_home_refresh
+    alias: Daybreak home refresh
+    mode: queued
+    max: 3
+    triggers:
+      - trigger: time_pattern
+        minutes: "/1"
+      - trigger: state
+        entity_id:
+          - light.elgato_cw30k1a04430
+          - light.elgato_key_light_mini_f884
+          - light.elgato_key_light_7897
+          - event.front_door_ding
+          - event.front_door_motion
+          - event.side_motion
+          - event.backyard_motion
+    actions:
+      - action: shell_command.daybreak_home_write
+
+  - id: daybreak_home_snapshots
+    alias: Daybreak home camera snapshots
+    mode: queued
+    max: 2
+    triggers:
+      - trigger: time_pattern
+        minutes: "/2"
+      - trigger: state
+        entity_id: &daybreak_event_ids
+          - event.front_door_ding
+          - event.front_door_motion
+          - event.side_motion
+          - event.backyard_motion
+    actions:
+      - action: script.daybreak_snapshot_all
+
+  - id: daybreak_home_webhook
+    alias: Daybreak home webhook
+    mode: queued
+    max: 8
+    triggers:
+      - trigger: webhook
+        webhook_id: !secret daybreak_home_webhook
+        allowed_methods:
+          - POST
+        local_only: true
+    actions:
+      - condition: template
+        value_template: "{{ trigger.json is mapping }}"
+      - variables:
+          body: "{{ trigger.json }}"
+          action: "{{ trigger.json.get('action', '') }}"
+          allowed:
+            - light.elgato_cw30k1a04430
+            - light.elgato_key_light_mini_f884
+            - light.elgato_key_light_7897
+      - choose:
+          - conditions:
+              - condition: template
+                value_template: "{{ action == 'toggle_light' and body.entity_id in allowed }}"
+            sequence:
+              - action: light.toggle
+                target:
+                  entity_id: "{{ body.entity_id }}"
+          - conditions:
+              - condition: template
+                value_template: "{{ action == 'set_light' and body.entity_id in allowed and (body.brightness_pct is number or body.color_temp_kelvin is number) }}"
+            sequence:
+              - choose:
+                  - conditions:
+                      - condition: template
+                        value_template: "{{ body.brightness_pct is number and body.color_temp_kelvin is number }}"
+                    sequence:
+                      - action: light.turn_on
+                        target:
+                          entity_id: "{{ body.entity_id }}"
+                        data:
+                          brightness_pct: >-
+                            {% set n = body.brightness_pct | float(1) %}
+                            {{ 1 if n < 1 else (100 if n > 100 else (n | round(0) | int)) }}
+                          color_temp_kelvin: >-
+                            {% set raw_lo = state_attr(body.entity_id, 'min_color_temp_kelvin') %}
+                            {% set raw_hi = state_attr(body.entity_id, 'max_color_temp_kelvin') %}
+                            {% set lo = raw_lo | int if raw_lo is number else 2900 %}
+                            {% set hi = raw_hi | int if raw_hi is number else 7000 %}
+                            {% set bounds = namespace(lo=lo, hi=hi) %}
+                            {% if bounds.lo > bounds.hi %}
+                              {% set tmp = bounds.lo %}
+                              {% set bounds.lo = bounds.hi %}
+                              {% set bounds.hi = tmp %}
+                            {% endif %}
+                            {% set n = body.color_temp_kelvin | float(bounds.lo) %}
+                            {{ bounds.lo if n < bounds.lo else (bounds.hi if n > bounds.hi else (n | round(0) | int)) }}
+                  - conditions:
+                      - condition: template
+                        value_template: "{{ body.brightness_pct is number }}"
+                    sequence:
+                      - action: light.turn_on
+                        target:
+                          entity_id: "{{ body.entity_id }}"
+                        data:
+                          brightness_pct: >-
+                            {% set n = body.brightness_pct | float(1) %}
+                            {{ 1 if n < 1 else (100 if n > 100 else (n | round(0) | int)) }}
+                  - conditions:
+                      - condition: template
+                        value_template: "{{ body.color_temp_kelvin is number }}"
+                    sequence:
+                      - action: light.turn_on
+                        target:
+                          entity_id: "{{ body.entity_id }}"
+                        data:
+                          color_temp_kelvin: >-
+                            {% set raw_lo = state_attr(body.entity_id, 'min_color_temp_kelvin') %}
+                            {% set raw_hi = state_attr(body.entity_id, 'max_color_temp_kelvin') %}
+                            {% set lo = raw_lo | int if raw_lo is number else 2900 %}
+                            {% set hi = raw_hi | int if raw_hi is number else 7000 %}
+                            {% set bounds = namespace(lo=lo, hi=hi) %}
+                            {% if bounds.lo > bounds.hi %}
+                              {% set tmp = bounds.lo %}
+                              {% set bounds.lo = bounds.hi %}
+                              {% set bounds.hi = tmp %}
+                            {% endif %}
+                            {% set n = body.color_temp_kelvin | float(bounds.lo) %}
+                            {{ bounds.lo if n < bounds.lo else (bounds.hi if n > bounds.hi else (n | round(0) | int)) }}
+          - conditions:
+              - condition: template
+                value_template: >-
+                  {{ action == 'set_temp'
+                     and body.key in ['upstairs', 'downstairs']
+                     and body.delta is number
+                     and (body.delta | float(0)) == (body.delta | round(0) | int)
+                     and (body.delta | int(0)) in [-1, 1] }}
+            sequence:
+              - variables:
+                  nest_id: >-
+                    {{ state_attr('sensor.daybreak_link', 'nest_upstairs') if body.key == 'upstairs' else state_attr('sensor.daybreak_link', 'nest_downstairs') }}
+                  target_temp: >-
+                    {% set nid = state_attr('sensor.daybreak_link', 'nest_upstairs') if body.key == 'upstairs' else state_attr('sensor.daybreak_link', 'nest_downstairs') %}
+                    {% set cur = state_attr(nid, 'temperature') if nid else none %}
+                    {% set d = -1 if (body.delta | int(0)) == -1 else 1 %}
+                    {% if cur is number %}
+                    {{ [60, [80, (cur + d) | round(0) | int] | min] | max }}
+                    {% endif %}
+              - condition: template
+                value_template: >-
+                  {{ nest_id and states(nest_id) not in ['unknown', 'unavailable', 'none', 'None', ''] and (target_temp | int(-1)) >= 60 }}
+              - action: climate.set_temperature
+                target:
+                  entity_id: "{{ nest_id }}"
+                data:
+                  temperature: "{{ target_temp | int }}"
+          - conditions:
+              - condition: template
+                value_template: >-
+                  {{ action == 'snapshot' and body.slug in (state_attr('sensor.daybreak_link', 'cameras') | map(attribute='slug') | list) }}
+            sequence:
+              - action: script.daybreak_snapshot_one
+                data:
+                  slug: "{{ body.slug }}"

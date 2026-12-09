@@ -897,6 +897,11 @@
           <path d="M4 19.5h16"/><path d="M7 19.5V12"/><path d="M12 19.5V6.5"/><path d="M17 19.5V9"/>
         </svg><span>T25</span><span class="adm-ok"><b>OK</b>Open</span>
       </button>
+      <button type="button" class="adm-tile" id="home-tile" aria-label="Open home" title="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 11.2 12 4l9 7.2"/><path d="M6 10.2V20h12V10.2"/><path d="M10 20v-6h4v6"/>
+        </svg><span>Home</span><span class="adm-ok"><b>OK</b>Open</span>
+      </button>
     </div>
   </footer>
 
@@ -4724,7 +4729,7 @@ renderSlotChrome();
 });
 // Remote (D-pad) navigation over the cards that open an overlay. Quote tiles are tracked by
 // grid slot, not symbol, because rotateSpotlight rebuilds the grid every 15 s.
-var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','adm-tile','kw-tile','t25-tile'];
+var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','adm-tile','kw-tile','t25-tile','home-tile'];
 // Family boards, served by Home Assistant on the home LAN (templates/scoreboard.html).
 // HA serves /local with Cache-Control max-age=31d — bust the cache at click time so the TV always loads the latest board.
 var SCOREBOARD_BACK=encodeURIComponent(location.href);
@@ -4765,6 +4770,12 @@ $('t25-tile').addEventListener('click',function(e){
   e.preventDefault();
   e.stopPropagation();
   location.href=mergeQuery(mergeQuery(SCOREBOARD_URL,'view','top25'),'v',String(new Date().getTime()));
+});
+// Private Home board, served by Home Assistant. Cache-bust because /local/ is cached.
+$('home-tile').addEventListener('click',function(e){
+  e.preventDefault();
+  e.stopPropagation();
+  location.href='http://192.168.68.84:8123/local/daybreak-home.html?v='+String(new Date().getTime());
 });
 var NAV_IDLE_MS=10000;
 var navKey='clock-card',navShown=false,navTimer=null;
