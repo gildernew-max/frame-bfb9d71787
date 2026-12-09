@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Daybreak - Home</title>
+<title>Daybreak - Utility Room</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -30,7 +30,7 @@
   .brand{min-width:0}
   .note{margin:0 0 4px;font-size:22px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
   .brand-row{display:flex;align-items:flex-end;gap:22px}
-  h1{margin:0;font:500 56px/0.9 "Cormorant Garamond",Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:var(--ink)}
+  h1{margin:0;font:500 56px/0.9 "Cormorant Garamond",Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
   .back{margin:0 0 4px;padding:14px 22px;border-radius:999px;border:1px solid rgba(232,177,90,.5);
     background:rgba(232,177,90,.1);color:var(--ink);cursor:pointer;
     font:600 24px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
@@ -45,7 +45,7 @@
   .banner p{margin:16px 0 0;font-size:32px;color:var(--muted)}
   .grid{flex:1;min-height:0;margin-top:14px}
   .split{height:100%;min-height:0;display:flex;gap:28px}
-  .controls{flex:1;min-width:0;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1.22fr) auto minmax(0,1fr);gap:16px}
+  .controls{flex:1;min-width:0;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1.05fr);gap:16px}
   .cam-pane{flex:none;width:50%;max-width:1920px;min-width:0;min-height:0;display:flex;flex-direction:column;gap:16px}
   .cam-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
   .cam-head h2{margin:0;font:600 36px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
@@ -60,6 +60,21 @@
     box-shadow:0 18px 46px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.08);
     overflow:hidden}
   .card h2{margin:0;flex:none;font:600 28px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+  .radar-stage{position:relative;-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;min-height:0;min-width:0}
+  .radar-fit{position:absolute;left:0;top:0;right:0;bottom:0;
+    display:-webkit-box;display:-webkit-flex;display:flex;
+    -webkit-box-align:center;-webkit-align-items:center;align-items:center;
+    -webkit-box-pack:center;-webkit-justify-content:center;justify-content:center}
+  .radar-fit img{position:absolute;left:0;top:0;right:0;bottom:0;display:block;width:100%;height:100%;max-width:100%;max-height:100%;
+    -webkit-object-fit:contain;object-fit:contain;
+    -webkit-object-position:center center;object-position:center center;
+    -webkit-filter:invert(1) hue-rotate(180deg);filter:invert(1) hue-rotate(180deg)}
+  .radar-fit img.is-broken{display:none}
+  .radar-fallback{display:none;position:absolute;left:0;right:0;top:0;bottom:0;padding:0 24px;text-align:center;
+    font:500 32px/1.3 Inter,"SF Pro Text",system-ui,sans-serif;color:var(--muted);letter-spacing:.04em;
+    -webkit-box-align:center;-webkit-box-pack:center;-webkit-align-items:center;align-items:center;
+    -webkit-justify-content:center;justify-content:center}
+  .radar-stage.is-broken .radar-fallback{display:-webkit-box;display:-webkit-flex;display:flex}
   .unlinked{flex:1;display:flex;align-items:center;justify-content:center;
     font:500 64px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--muted)}
   .dialstage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
@@ -74,8 +89,8 @@
     padding:0 8% 12%;
     background:radial-gradient(circle at 50% 36%, #3a332c 0%, #1a1613 48%, #0c0b0a 100%);
     box-shadow:inset 0 0 0 2px rgba(255,244,230,.08), inset 0 -28px 48px rgba(0,0,0,.5)}
-  .dial-face .now{font:500 128px/0.86 "Cormorant Garamond",Georgia,serif;letter-spacing:-.03em}
-  .setline{margin-top:6px;font-size:32px;font-weight:600;letter-spacing:.04em;color:var(--ink)}
+  .dial-face .now{font:600 128px/0.92 Inter,"SF Pro Text",system-ui,sans-serif;letter-spacing:-.03em}
+  .setline{margin-top:8px;font:600 40px/1.15 Inter,"SF Pro Text",system-ui,sans-serif;letter-spacing:0;color:var(--ink)}
   .actline{margin-top:4px;font-size:34px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
   .actline.heat{color:var(--amber)}
   .actline.cool{color:var(--cool)}
@@ -86,14 +101,6 @@
     font:400 78px/1 Georgia,"Times New Roman",serif;color:var(--ink);
     border:1px solid rgba(255,244,230,.28);background:rgba(28,24,20,.92);cursor:pointer;
     box-shadow:0 10px 24px rgba(0,0,0,.4)}
-  .light-bar{grid-column:1 / -1;display:flex;align-items:center;gap:18px;min-height:104px}
-  .light-bar h2{margin:0;flex:none;font:600 28px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
-  .allpair{flex:1;display:flex;gap:16px;min-width:0}
-  .allbtn{flex:1;height:104px;border-radius:22px;display:flex;align-items:center;justify-content:center;cursor:pointer;
-    border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:var(--muted);
-    font:700 36px/1 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
-  .allbtn.hot.onbtn{color:#14281c;background:var(--sage);border-color:var(--sage)}
-  .allbtn.hot.offbtn{color:#1a1612;background:#E7D7C4;border-color:#E7D7C4}
   .light{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;gap:16px}
   .lname{flex:none;min-width:0;font:600 48px/1.05 Inter,system-ui,sans-serif;letter-spacing:-.02em;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -147,7 +154,7 @@
     <div class="brand">
       <div class="note" id="note" hidden>EXAMPLE DATA</div>
       <div class="brand-row">
-        <h1>Home</h1>
+        <h1>Utility Room</h1>
         <div class="fx back" id="back-btn" data-key="back" data-act="back" tabindex="-1" role="button">Back to Daybreak</div>
       </div>
     </div>
@@ -173,6 +180,8 @@
   var RELOAD_POLL_MS=5*60*1000;
   var RELOAD_IDLE_MS=2*60*1000;
   var SLIDER_DEBOUNCE_MS=600;
+  var RADAR_MS=5*60*1000;
+  var radarStamp=Date.now();
   var LIGHT_HOLD_MS=20000;
   var lastKeyMs=Date.now();
   var htmlHashBaseline=null;
@@ -446,6 +455,7 @@
     var p=lightPend[L.entity_id]||{};
     return p.on!=null?p.on:!!L.on;
   }
+  // Per-light On/Off stays in the page for the webhook contract, but it is not drawn.
   function lightHtml(L){
     var eid=L.entity_id, p=lightPend[eid]||{}, on, bri, k, mn, mx, name, briShow, kShow, briVal, kVal;
     on=lightShownOn(L);
@@ -511,7 +521,7 @@
           '<div class="fx tbtn" data-key="'+key+'-plus" data-act="temp" data-which="'+key+'" data-delta="1" tabindex="-1" role="button">+</div>'+
         '</div></div></div>';
     }
-    return '<section class="card nest"><h2>'+esc(title)+'</h2>'+body+'</section>';
+    return '<section class="card nest" id="nest-'+key+'"><h2>'+esc(title)+'</h2>'+body+'</section>';
   }
   function camToken(c){
     var n;
@@ -548,34 +558,95 @@
     t=s?fmtWhen(s):'';
     el.textContent=t?('Updated '+t):'';
   }
-  function render(){
-    var d=state.data, note, lights, cams, i, html, hero, rest;
-    note=$('note');
-    if(note){
-      if(d&&d.note){note.hidden=false;note.textContent=d.note;}
-      else note.hidden=true;
+  function radarSrc(key){
+    var base=key==='us'
+      ?'https://radar.weather.gov/ridge/standard/CONUS_loop.gif'
+      :'https://radar.weather.gov/ridge/standard/KFFC_loop.gif';
+    return base+'?t='+radarStamp;
+  }
+  function radarStageOf(img){
+    var fit=img&&img.parentNode;
+    return fit&&fit.parentNode;
+  }
+  function fitRadarImg(img){
+    var fit, fw, fh, nw, nh, s, w, h;
+    fit=img.parentNode;
+    if(!fit)return;
+    fw=fit.clientWidth;
+    fh=fit.clientHeight;
+    nw=img.naturalWidth;
+    nh=img.naturalHeight;
+    if(!fw||!fh||!nw||!nh)return;
+    s=Math.min(fw/nw, fh/nh);
+    w=Math.max(1, Math.floor(nw*s));
+    h=Math.max(1, Math.floor(nh*s));
+    img.style.left='50%';
+    img.style.top='50%';
+    img.style.right='auto';
+    img.style.bottom='auto';
+    img.style.width=w+'px';
+    img.style.height=h+'px';
+    img.style.webkitTransform='translate(-50%,-50%)';
+    img.style.transform='translate(-50%,-50%)';
+  }
+  function fitRadarImgs(){
+    var imgs, i;
+    imgs=document.querySelectorAll('img[data-radar-key]');
+    for(i=0;i<imgs.length;i++)if(!imgs[i].classList.contains('is-broken'))fitRadarImg(imgs[i]);
+  }
+  function bindRadar(img){
+    img.onload=function(){
+      img.classList.remove('is-broken');
+      var stage=radarStageOf(img);
+      if(stage)stage.classList.remove('is-broken');
+      fitRadarImg(img);
+    };
+    img.onerror=function(){
+      img.classList.add('is-broken');
+      var stage=radarStageOf(img);
+      if(stage)stage.classList.add('is-broken');
+    };
+  }
+  function mountRadars(){
+    var slots, i, slot, key, fit, img;
+    slots=document.querySelectorAll('[data-radar-slot]');
+    for(i=0;i<slots.length;i++){
+      slot=slots[i];
+      key=slot.getAttribute('data-radar-slot');
+      fit=slot.querySelector('.radar-fit');
+      if(!fit)continue;
+      img=fit.querySelector('img');
+      if(img)continue;
+      img=document.createElement('img');
+      img.alt='';
+      img.setAttribute('data-radar-key', key);
+      bindRadar(img);
+      fit.appendChild(img);
+      img.src=radarSrc(key);
     }
-    paintStamp();
-    if(!d){
-      $('banner').hidden=false;
-      $('grid').hidden=true;
-      $('grid').innerHTML='';
-      setHints();
-      return;
+  }
+  function refreshRadars(){
+    var imgs, i, img, key;
+    radarStamp=Date.now();
+    imgs=document.querySelectorAll('img[data-radar-key]');
+    for(i=0;i<imgs.length;i++){
+      img=imgs[i];
+      key=img.getAttribute('data-radar-key');
+      if(key!=='atl'&&key!=='us')continue;
+      img.src=radarSrc(key);
     }
-    $('banner').hidden=true;
-    $('grid').hidden=false;
-    lights=d.lights||[];
-    cams=d.cams||[];
-    html='<div class="split"><div class="controls">';
-    html+=thermoHtml('upstairs','Upstairs')+thermoHtml('downstairs','Downstairs');
-    html+=lightsBar(lights);
-    if(!lights.length)html+='<section class="card"><div class="empty">No lights</div></section>';
-    for(i=0;i<lights.length;i++){
-      html+='<section class="card">'+lightHtml(lights[i])+'</section>';
-    }
-    html+='</div><div class="cam-pane">';
-    html+='<div class="cam-head"><h2>Cameras</h2>';
+  }
+  function radarSection(key, title){
+    return '<section class="card radar" id="radar-'+key+'"><h2>'+esc(title)+'</h2>'+
+      '<div class="radar-stage" data-radar-slot="'+key+'">'+
+      '<div class="radar-fit"></div>'+
+      '<div class="radar-fallback">Radar unavailable</div></div></section>';
+  }
+  function paintCams(cams){
+    var html, i, hero, rest, pane;
+    pane=$('cam-pane');
+    if(!pane)return;
+    html='<div class="cam-head"><h2>Cameras</h2>';
     html+='<div class="fx snapall" data-key="snap-all" data-act="snapall" tabindex="-1" role="button">'+(snapAllWaiting()?'Updating...':'Update all cameras')+'</div></div>';
     html+='<div class="cam-fit">';
     if(!cams.length){
@@ -591,8 +662,38 @@
       for(i=0;i<rest.length;i++)html+=camHtml(rest[i], false);
       html+='</div></div>';
     }
-    html+='</div></div></div>';
-    $('grid').innerHTML=html;
+    html+='</div>';
+    pane.innerHTML=html;
+  }
+  function render(){
+    var d=state.data, note, shell;
+    note=$('note');
+    if(note){
+      if(d&&d.note){note.hidden=false;note.textContent=d.note;}
+      else note.hidden=true;
+    }
+    paintStamp();
+    if(!d){
+      $('banner').hidden=false;
+      $('grid').hidden=true;
+      $('grid').innerHTML='';
+      setHints();
+      return;
+    }
+    $('banner').hidden=true;
+    $('grid').hidden=false;
+    if(!$('controls')||!$('radar-atl')||!$('radar-us')||!$('cam-pane')){
+      shell='<div class="split"><div class="controls" id="controls">';
+      shell+=thermoHtml('upstairs','Upstairs')+thermoHtml('downstairs','Downstairs');
+      shell+=radarSection('atl','Atlanta radar')+radarSection('us','US radar');
+      shell+='</div><div class="cam-pane" id="cam-pane"></div></div>';
+      $('grid').innerHTML=shell;
+      mountRadars();
+    }else{
+      if($('nest-upstairs'))$('nest-upstairs').outerHTML=thermoHtml('upstairs','Upstairs');
+      if($('nest-downstairs'))$('nest-downstairs').outerHTML=thermoHtml('downstairs','Downstairs');
+    }
+    paintCams(d.cams||[]);
     wireImages();
     ensureFocus();
   }
@@ -676,8 +777,8 @@
     var el=focused(), act=el?el.getAttribute('data-act'):'', h;
     h='<span><b>Up Down</b>Move</span>';
     if(act==='slider')h+='<span><b>Left Right</b>Adjust</span><span><b>OK</b>Toggle</span>';
-    else if(act==='toggle'||act==='light-on'||act==='lights-all-on')h+='<span><b>OK</b>On</span>';
-    else if(act==='light-off'||act==='lights-all-off')h+='<span><b>OK</b>Off</span>';
+    else if(act==='toggle'||act==='light-on')h+='<span><b>OK</b>On</span>';
+    else if(act==='light-off')h+='<span><b>OK</b>Off</span>';
     else if(act==='temp')h+='<span><b>OK</b>Set</span>';
     else if(act==='snap'||act==='snapall')h+='<span><b>OK</b>Update</span>';
     else if(act==='back')h+='<span><b>OK</b>Daybreak</span>';
@@ -775,19 +876,6 @@
       queueLight(eid, {color_temp_kelvin:nk});
     }
   }
-  function lightsBar(lights){
-    var i, on=0, off=0, allOn, allOff;
-    for(i=0;i<lights.length;i++){
-      if(lightShownOn(lights[i]))on++;
-      else off++;
-    }
-    allOn=lights.length&&on===lights.length;
-    allOff=lights.length&&off===lights.length;
-    return '<div class="light-bar"><h2>Lights</h2><div class="allpair">'+
-      '<div class="fx allbtn onbtn'+(allOn?' hot':'')+'" data-key="lights-all-on" data-act="lights-all-on" tabindex="-1" role="button">All On</div>'+
-      '<div class="fx allbtn offbtn'+(allOff?' hot':'')+'" data-key="lights-all-off" data-act="lights-all-off" tabindex="-1" role="button">All Off</div>'+
-      '</div></div>';
-  }
   function setLightPower(eid, on){
     var p;
     if(!allowedLight(eid))return;
@@ -797,21 +885,6 @@
     holdLight(p);
     render();
     post({action:on?'light_on':'light_off', entity_id:eid});
-    setTimeout(loadHome, 2000);
-  }
-  function setAllLights(on){
-    var lights, i, L, p;
-    lights=(state.data&&state.data.lights)||[];
-    for(i=0;i<lights.length;i++){
-      L=lights[i];
-      if(!allowedLight(L.entity_id))continue;
-      p=lightPend[L.entity_id];
-      if(!p)p=lightPend[L.entity_id]={};
-      p.on=!!on;
-      holdLight(p);
-    }
-    render();
-    post({action:on?'lights_all_on':'lights_all_off'});
     setTimeout(loadHome, 2000);
   }
   function toggleLight(eid){
@@ -889,8 +962,6 @@
     if(act==='toggle'){toggleLight(el.getAttribute('data-entity'));return;}
     if(act==='light-on'){setLightPower(el.getAttribute('data-entity'), true);return;}
     if(act==='light-off'){setLightPower(el.getAttribute('data-entity'), false);return;}
-    if(act==='lights-all-on'){setAllLights(true);return;}
-    if(act==='lights-all-off'){setAllLights(false);return;}
     if(act==='snapall'){snapAll();return;}
     if(act==='snap'){snap(el.getAttribute('data-slug'));return;}
     if(act==='slider'){toggleLight(el.getAttribute('data-entity'));return;}
@@ -1031,18 +1102,19 @@
     if(el.getAttribute('data-act')==='slider')return;
     activate(el);
   });
-  window.addEventListener('resize', fit);
+  window.addEventListener('resize', function(){fit();fitRadarImgs();});
   window.addEventListener('orientationchange', function(){fit();setTimeout(fit,250);});
   window.addEventListener('pageshow', fit);
   if(window.visualViewport)window.visualViewport.addEventListener('resize', fit);
   fit();
-  setTimeout(fit, 250);
-  setTimeout(fit, 1000);
+  setTimeout(function(){fit();fitRadarImgs();}, 250);
+  setTimeout(function(){fit();fitRadarImgs();}, 1000);
   paintClock();
   setInterval(paintClock, 1000);
   render();
   loadHome();
   setInterval(loadHome, HOME_REFRESH_MS);
+  setInterval(refreshRadars, RADAR_MS);
   startHtmlReloadWatch();
 })();
 </script>
