@@ -585,6 +585,15 @@
   .kw-meta{flex:none;display:flex;flex-direction:column;gap:2px;min-width:0}
   .kw-meta .kw-line{font-size:var(--kw-meta);line-height:1.2;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .kw-meta .kw-line b{font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-right:8px;font-size:.88em}
+  /* Service names only. Viki's brand blue (#1F4FBF) disappears on this board, so the blue is lifted. */
+  .kw-svc-netflix{color:#E50914}
+  .kw-svc-viki{color:#6B8CFF}
+  .kw-svc-hulu{color:#1CE783}
+  .kw-svc-prime{color:#3FB8F5}
+  .d-pop-body .txt.kw-svc-netflix{color:#E50914}
+  .d-pop-body .txt.kw-svc-viki{color:#6B8CFF}
+  .d-pop-body .txt.kw-svc-hulu{color:#1CE783}
+  .d-pop-body .txt.kw-svc-prime{color:#3FB8F5}
   /* 3 tags: wrap to 2+1 so DOCUMENTARY etc. get ~half-card width (equal thirds are too narrow at >=20px). */
   .kw-genres{flex:none;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:6px 8px;width:100%;
     overflow:visible;padding-top:2px}
@@ -2803,7 +2812,7 @@
       var cls='line'+(x.tone?' '+x.tone:'')+(hasLab?'':' nolab');
       // Labeled Academics/etc: .lab is the only accent lead — never accentLeadHtml on value.
       h+='<div class="'+cls+'">'+(hasLab?'<span class="lab">'+esc(x.label)+'</span>':'')+
-        '<span class="txt">'+richText(x.text, hasLab)+'</span></div>';
+        '<span class="txt'+(x.svcClass?' '+x.svcClass:'')+'">'+richText(x.text, hasLab)+'</span></div>';
     }
     return h+'</div>';
   }
@@ -4138,6 +4147,18 @@
       picks:picks
     };
   }
+  function kwServiceClass(name){
+    var s=String(name||'').toLowerCase();
+    if(s.indexOf('netflix')>=0)return 'kw-svc-netflix';
+    if(s.indexOf('viki')>=0)return 'kw-svc-viki';
+    if(s.indexOf('hulu')>=0)return 'kw-svc-hulu';
+    if(s.indexOf('prime')>=0)return 'kw-svc-prime';
+    return '';
+  }
+  function kwServiceHtml(name){
+    var cls=kwServiceClass(name);
+    return '<span'+(cls?' class="'+cls+'"':'')+'>'+esc(name)+'</span>';
+  }
   function kwCardHtml(pick, idx){
     var hasRt=(pick.rt.tomatometer!=null)||(pick.rt.popcornmeter!=null), scoresHtml, meta='', release='';
     if(!hasRt&&pick.imdb.rating!=null){
@@ -4145,7 +4166,7 @@
     }else{
       scoresHtml=esc(kwScoresCardLine(pick.rt, pick.imdb));
     }
-    if(pick.service)meta+='<div class="kw-line"><b>Service</b>'+esc(pick.service)+'</div>';
+    if(pick.service)meta+='<div class="kw-line"><b>Service</b>'+kwServiceHtml(pick.service)+'</div>';
     meta+='<div class="kw-line"><b>Type</b>'+esc(pick.type==='series'?'Series':'Movie')+'</div>';
     if(pick.us_release)release='<div class="kw-release"><b>Release</b>'+esc(fmtDate(pick.us_release, true))+'</div>';
     return '<button type="button" class="kw-card" data-kw="'+idx+'" tabindex="-1">'+
@@ -4285,7 +4306,7 @@
     if(!pick)return '';
     chips=kwGenreChipsHtml(pick.genre_tags, true);
     rows.push({label:'Type', text:pick.type==='series'?'Series':'Movie'});
-    if(pick.service)rows.push({label:'Service', text:pick.service});
+    if(pick.service)rows.push({label:'Service', text:pick.service, svcClass:kwServiceClass(pick.service)});
     release='';
     if(pick.us_release)release=fmtDate(pick.us_release, true);
     // Popup: keep release note short (~120) so long HA notes do not blow the modal.
