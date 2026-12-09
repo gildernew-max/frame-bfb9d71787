@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T03:18:19.613Z",
+ "generatedAt": "2026-12-09T03:30:10.617Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7547,8 +7547,12 @@
   "closeFetchedFor": "2026-12-08"
  },
  "lastRun": {
-  "at": "2026-12-09T03:18:19.613Z",
+  "at": "2026-12-09T03:30:10.617Z",
   "ran": [
+   "alerts",
+   "stockNews",
+   "worldNews",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13899,62 +13903,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T03:15:11.315Z",
-  "lastAttempt": "2026-12-09T03:15:11.315Z",
+  "asOf": "2026-12-09T03:30:10.617Z",
+  "lastAttempt": "2026-12-09T03:30:10.617Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7224.25,
-    "lastTime": 1796785510,
+    "last": 7226.25,
+    "lastTime": 1796786419,
     "settle": 7262.5,
     "settleDate": "2026-12-08",
     "indexClose": 7257.08,
-    "change": -38.25,
-    "changePct": -0.5266781411359724,
-    "expectedOpen": 7218.85854595525,
+    "change": -36.25,
+    "changePct": -0.4991394148020655,
+    "expectedOpen": 7220.857053356282,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26456.5,
-    "lastTime": 1796785510,
-    "settle": 26716.5,
+    "last": 26473.25,
+    "lastTime": 1796786420,
+    "settle": 26715.75,
     "settleDate": "2026-12-08",
     "indexClose": 24026.105,
-    "change": -260,
-    "changePct": -0.9731813673198211,
-    "expectedOpen": 23792.287422847305,
+    "change": -242.5,
+    "changePct": -0.9077042568522313,
+    "expectedOpen": 23808.019022159213,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50633,
-    "lastTime": 1796785491,
-    "settle": 50781,
+    "last": 50631,
+    "lastTime": 1796786423,
+    "settle": 50783,
     "settleDate": "2026-12-08",
     "indexClose": 50738.8,
-    "change": -148,
-    "changePct": -0.2914475886650519,
-    "expectedOpen": 50590.92299088242,
+    "change": -152,
+    "changePct": -0.2993127621448122,
+    "expectedOpen": 50586.93229624087,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2711.2,
-    "lastTime": 1796785484,
+    "last": 2711,
+    "lastTime": 1796786414,
     "settle": 2719.199951171875,
     "settleDate": "2026-12-08",
     "indexClose": null,
-    "change": -7.999951171875182,
-    "changePct": -0.29420238730246734,
+    "change": -8.199951171875,
+    "changePct": -0.30155749187701786,
     "expectedOpen": null,
     "valid": true
    }
@@ -14447,8 +14451,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T03:15:11.315Z",
-  "lastAttempt": "2026-12-09T03:15:11.315Z",
+  "asOf": "2026-12-09T03:30:10.617Z",
+  "lastAttempt": "2026-12-09T03:30:10.617Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15194,7 +15198,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T03:18:19.613Z",
+  "lastAttempt": "2026-12-09T03:30:10.617Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15456,8 +15460,15 @@
       "hd": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "pub": "2026-12-09T02:28:06.000Z",
+      "pub": "2026-12-09T03:20:26.000Z",
       "sum": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
+     },
+     {
+      "hd": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
+      "pub": "2026-12-09T02:30:19.000Z",
+      "sum": ""
      },
      {
       "hd": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
@@ -15619,19 +15630,12 @@
       "url": "https://finnhub.io/api/news?id=df71a6bb4b6359e8f3b27af9990dde49f84fb53a5bed96fe26c9a59d25ee3b47",
       "pub": "2026-12-08T19:05:46.000Z",
       "sum": "Dec. 8 most active S&P 500 stocks by volume included NVIDIA, AT&T, Sandisk, Ford, Intel, Tesla, Super Micro, Bank of America, Oracle and Cisco."
-     },
-     {
-      "hd": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
-      "pub": "2026-12-08T18:19:13.000Z",
-      "sum": "The embattled AI chip maker notified the Securities and Exchange Commission of its inability to file its 10-Q on time in a filing late Friday."
      }
     ],
     "fetched": {
      "Finnhub": 140,
-     "Yahoo": 8,
-     "Google News": 83,
+     "Yahoo": 6,
+     "Google News": 82,
      "Nasdaq": 13,
      "Seeking Alpha": 27
     }
@@ -15817,7 +15821,7 @@
     "fetched": {
      "Finnhub": 188,
      "Yahoo": 12,
-     "Google News": 38,
+     "Google News": 41,
      "Nasdaq": 11,
      "Seeking Alpha": 24
     }
@@ -15865,6 +15869,13 @@
       "url": "https://finnhub.io/api/news?id=0089979d19f39235ae1558d75d044c0821a4ba1cbad76faebde04aab9bebd82c",
       "pub": "2026-12-08T22:35:28.000Z",
       "sum": "Key TakeawaysTesla and SpaceX ended their merger talks on Dec. 7."
+     },
+     {
+      "hd": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+      "src": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPamU5WHlzNzdXMWRKb1hmSTFhSGpleGV2THZtN245YWJCYkdOR0FQMTRwVVFCMThxYkNkLXAxbXhTbHJfX2gwclJmWWRCcGd4ZFlNUl9HUkdiTGxxNWYzdGVHVi1qbTlNTTNjUFBnVXFNc2ZIRk9FUlZpc3VNS3M2R1phODVHLUdrRWU5Y2xXY3BjcHpadkRIRlB6Vmw0U3JOSTBCZFJjaFhMUlFMZXl2WjBmNUZtenoxaXdrQlpmc2pXdlE5M2NoTklmOXRUSTF4UExWbEd0Q3VPMEdaVm5kdFBR?oc=5",
+      "pub": "2026-12-08T22:24:00.000Z",
+      "sum": "SpaceX stock looks like a coin flip with asymmetric outcomes."
      },
      {
       "hd": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says",
@@ -15991,19 +16002,12 @@
       "url": "https://seekingalpha.com/article/4975585-making-scifi-real-buy-tesla-and-spacex-if-youre-ok-with-a-venture-perspective?source=feed_symbol_SPCX",
       "pub": "2026-12-07T22:45:35.000Z",
       "sum": "The bull case for Tesla, Inc. and SpaceX: Optimus could eventually make up 80% of Tesla; Starlink powers profits, with space data centers a growth opportunity."
-     },
-     {
-      "hd": "Tesla And SpaceX: Breakup Kills The Bull Thesis",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975570-tesla-and-spacex-breakup-kills-the-bull-thesis?source=feed_symbol_SPCX",
-      "pub": "2026-12-07T21:54:59.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 174,
      "Yahoo": 12,
-     "Google News": 37,
+     "Google News": 39,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
@@ -16189,31 +16193,38 @@
     "fetched": {
      "Finnhub": 115,
      "Yahoo": 14,
-     "Google News": 41,
+     "Google News": 40,
      "Nasdaq": 14,
      "Seeking Alpha": 18
     }
    }
   },
-  "asOf": "2026-12-09T02:30:10.867Z",
-  "lastAttempt": "2026-12-09T02:30:10.867Z",
+  "asOf": "2026-12-09T03:30:10.617Z",
+  "lastAttempt": "2026-12-09T03:30:10.617Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHY2aW0yNkFMRldJcmtGSGJ2SVRnSkVNVnNSdWg1aHJqTlRXSU16ZTZwQjY3TXBGZTNlYnozb2U1RmVTekpKcENfZFJ5bDVsTHYxYzd6TnJDOEMwRnoxVllFMkd3SUE5M3JBRm9lc1Myek9VdUFHWUlMelFWSjg2WS1UUmllY2hoYk1kMzdpdlpEb0p4Z1J0ZG1IdWlIZ3p3STh0Y0FDdVVTd1JFWnpEY3pQSTcxVFJ2MmYw?oc=5",
+    "pub": "2026-12-09T03:00:46.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+    "pub": "2026-12-09T02:59:00.000Z",
+    "sum": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
+   },
    {
     "hd": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
     "pub": "2026-12-09T02:48:13.000Z",
     "sum": "The legislation does not require the administration to stop using its preferred name for the Defense Department, but it does prevent the change from becoming permanent."
-   },
-   {
-    "hd": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-    "pub": "2026-12-09T02:32:45.000Z",
-    "sum": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia."
    },
    {
     "hd": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump, Xi meeting, US officials and wife say",
@@ -16241,6 +16252,13 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
     "pub": "2026-12-09T00:41:01.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Navy says aircraft carrier strike groups reported 14 suicides this year",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkppbDh4MjhTU1NYV1hYYXZxMlpvTmJBTmV0ckYtZkxsYWFpeTdwc1RZZmpMV0U0N0NidmFWdWRXbFBVbk9CempyNndHWl9wZFEzMHNoNk5vU25lRGlkbzhHSmRHbUZxd3U4bmVVa1pVT2R0eTNnYjVmZ0ttQ1B6c3c1Z1pYSldLZzQtRS02WkU5RUNSVFBvbHQyMFVHd2tzTTFhaEQ3UVV3OVI5OVE?oc=5",
+    "pub": "2026-12-09T00:40:00.000Z",
     "sum": ""
    },
    {
@@ -16297,13 +16315,6 @@
     "src": "The Guardian",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5",
     "pub": "2026-12-08T23:55:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Navy says aircraft carrier strike groups reported 14 suicides this year",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkppbDh4MjhTU1NYV1hYYXZxMlpvTmJBTmV0ckYtZkxsYWFpeTdwc1RZZmpMV0U0N0NidmFWdWRXbFBVbk9CempyNndHWl9wZFEzMHNoNk5vU25lRGlkbzhHSmRHbUZxd3U4bmVVa1pVT2R0eTNnYjVmZ0ttQ1B6c3c1Z1pYSldLZzQtRS02WkU5RUNSVFBvbHQyMFVHd2tzTTFhaEQ3UVV3OVI5OVE?oc=5",
-    "pub": "2026-12-08T23:54:00.000Z",
     "sum": ""
    },
    {
@@ -16403,13 +16414,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0?oc=5",
     "pub": "2026-12-08T20:12:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Israel Election, Politics Live Updates: Eisenkot to form gov't, oust Netanyahu",
-    "src": "The Jerusalem Post",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HU0k5MmZ3akQ2TWFXaXdXd2tXMDlZNV9hZzdHNWQtLVNGeDItMVRXSFFxZm1NeTcyMGtxbU5OaDFHbm05U2dXdEtYX2MtQmg1UWp0RGU1VXVNME04dUdfcU9Ba1FWaml0d0k0dV9kOG82RFJlSDRYQmFHUU40Zw?oc=5",
-    "pub": "2026-12-08T20:00:05.000Z",
-    "sum": "The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament."
    }
   ],
   "feeds": [
@@ -16428,8 +16432,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-09T03:00:10.338Z",
-  "lastAttempt": "2026-12-09T03:00:10.338Z",
+  "asOf": "2026-12-09T03:30:10.617Z",
+  "lastAttempt": "2026-12-09T03:30:10.617Z",
   "lastError": null
  }
 }
