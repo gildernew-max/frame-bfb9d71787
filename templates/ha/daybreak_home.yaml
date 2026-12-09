@@ -123,7 +123,7 @@ script:
                 }] -%}
               {%- endif -%}
             {%- endfor -%}
-            {%- set light_ids = ['light.elgato_cw30k1a04430', 'light.elgato_key_light_mini_f884', 'light.elgato_key_light_7897'] -%}
+            {%- set light_ids = ['light.elgato_cw30k1a04430', 'light.elgato_key_light_7897'] -%}
             {%- set lights = namespace(items=[]) -%}
             {%- for eid in light_ids -%}
               {%- set st = states(eid) -%}
@@ -253,7 +253,6 @@ automation:
       - trigger: state
         entity_id:
           - light.elgato_cw30k1a04430
-          - light.elgato_key_light_mini_f884
           - light.elgato_key_light_7897
           - event.front_door_ding
           - event.front_door_motion
@@ -296,7 +295,6 @@ automation:
           action: "{{ trigger.json.get('action', '') }}"
           allowed:
             - light.elgato_cw30k1a04430
-            - light.elgato_key_light_mini_f884
             - light.elgato_key_light_7897
       - choose:
           - conditions:
@@ -399,6 +397,11 @@ automation:
                   entity_id: "{{ nest_id }}"
                 data:
                   temperature: "{{ target_temp | int }}"
+          - conditions:
+              - condition: template
+                value_template: "{{ action == 'snapshot_all' }}"
+            sequence:
+              - action: script.daybreak_snapshot_all
           - conditions:
               - condition: template
                 value_template: >-
