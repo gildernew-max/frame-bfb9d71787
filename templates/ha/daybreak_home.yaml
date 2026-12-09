@@ -14,10 +14,9 @@
 # Cameras are the `cameras` attribute on the same sensor: slug, display name,
 # snapshot entity, event entities. It is a template string because template
 # attributes cannot be a raw list. Home Assistant parses the JSON back into
-# a list. Front Door snapshots camera.garage_live_view, the doorbell's
-# live-view entity. camera.garage is the doorbell's other entity, not the
-# garage camera. Do not use camera.garage or the disabled last-recording
-# entities. Garage and Basement have no event entity;
+# a list. Snapshots come from the ring-mqtt add-on,
+# camera.<slug>_snapshot. The official Ring integration stays installed
+# for events. Garage and Basement have no event entity;
 # the board shows when the still's picture bytes last changed.
 #
 # Snapshots are written under /config/www/daybreak-cams. /config/www is already
@@ -43,7 +42,7 @@ template:
               {
                 "slug": "front_door",
                 "name": "Front Door",
-                "entity_id": "camera.garage_live_view",
+                "entity_id": "camera.front_door_snapshot",
                 "events": [
                   {"entity_id": "event.front_door_ding", "label": "Doorbell"},
                   {"entity_id": "event.front_door_motion", "label": "Motion"}
@@ -52,13 +51,13 @@ template:
               {
                 "slug": "garage",
                 "name": "Garage",
-                "entity_id": "camera.garage_live_view_2",
+                "entity_id": "camera.garage_snapshot",
                 "events": []
               },
               {
                 "slug": "side",
                 "name": "Side",
-                "entity_id": "camera.side",
+                "entity_id": "camera.side_snapshot",
                 "events": [
                   {"entity_id": "event.side_motion", "label": "Motion"}
                 ]
@@ -66,13 +65,13 @@ template:
               {
                 "slug": "basement",
                 "name": "Basement",
-                "entity_id": "camera.basement_live_view",
+                "entity_id": "camera.basement_snapshot",
                 "events": []
               },
               {
                 "slug": "backyard",
                 "name": "Backyard",
-                "entity_id": "camera.backyard_live_view",
+                "entity_id": "camera.backyard_snapshot",
                 "events": [
                   {"entity_id": "event.backyard_motion", "label": "Motion"}
                 ]
