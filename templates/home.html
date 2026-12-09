@@ -138,6 +138,7 @@
   var RELOAD_POLL_MS=5*60*1000;
   var RELOAD_IDLE_MS=2*60*1000;
   var SLIDER_DEBOUNCE_MS=600;
+  var LIGHT_HOLD_MS=20000;
   var lastKeyMs=Date.now();
   var htmlHashBaseline=null;
   var htmlReloadPending=false;
@@ -590,11 +591,15 @@
       }).catch(function(){});
     }catch(err){}
   }
+  function holdLight(p){
+    p.until=Date.now()+LIGHT_HOLD_MS;
+  }
   function queueLight(eid, patch){
     var p=lightPend[eid];
     if(!p)p=lightPend[eid]={};
     if(patch.brightness_pct!=null){p.brightness_pct=patch.brightness_pct;p.dirtyB=true;}
     if(patch.color_temp_kelvin!=null){p.color_temp_kelvin=patch.color_temp_kelvin;p.dirtyK=true;}
+    holdLight(p);
     if(p.timer)clearTimeout(p.timer);
     p.timer=setTimeout(function(){sendLight(eid);}, SLIDER_DEBOUNCE_MS);
     render();
@@ -603,6 +608,7 @@
     var p=lightPend[eid], body;
     if(!p)return;
     p.timer=null;
+    holdLight(p);
     if(!allowedLight(eid))return;
     body={action:'set_light', entity_id:eid};
     if(p.dirtyB)body.brightness_pct=p.brightness_pct;
@@ -638,6 +644,7 @@
     if(!p)p=lightPend[eid]={};
     cur=p.on!=null?p.on:!!L.on;
     p.on=!cur;
+    holdLight(p);
     render();
     post({action:'toggle_light', entity_id:eid});
     setTimeout(loadHome, 2000);
@@ -685,6 +692,7 @@
     for(i=0;i<(d.lights||[]).length;i++){
       L=d.lights[i]; eid=L.entity_id; p=lightPend[eid];
       if(!p||p.timer)continue;
+      if(p.until && Date.now()>=p.until){delete lightPend[eid];continue;}
       if(p.on!=null && !!L.on===!!p.on)p.on=null;
       if(p.brightness_pct!=null && L.brightness_pct!=null && Math.round(L.brightness_pct)===Math.round(p.brightness_pct))p.brightness_pct=null;
       if(p.color_temp_kelvin!=null && L.color_temp_kelvin!=null && Math.round(L.color_temp_kelvin)===Math.round(p.color_temp_kelvin))p.color_temp_kelvin=null;

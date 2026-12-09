@@ -12,10 +12,12 @@
 # Leave them empty until then. The board shows "Not linked yet".
 #
 # Cameras are the `cameras` attribute on the same sensor: slug, display name,
-# snapshot entity, event entities. camera.garage is the Front Door doorbell's
-# other entity, not the garage camera. Do not use camera.garage,
-# camera.garage_live_view, or the disabled *_last_recording entities.
-# Garage and Basement have no event entity; the board shows the last snapshot time.
+# snapshot entity, event entities. It is a template string because template
+# attributes cannot be a raw list. Home Assistant parses the JSON back into
+# a list. camera.garage is the Front Door doorbell's other entity, not the
+# garage camera. Do not use camera.garage, camera.garage_live_view, or the
+# disabled last-recording entities. Garage and Basement have no event entity;
+# the board shows the last snapshot time.
 #
 # Snapshots are written under /config/www/daybreak-cams. /config/www is already
 # on Home Assistant's default allowlist, so this package does not set
@@ -29,35 +31,46 @@ template:
         attributes:
           nest_upstairs: ""
           nest_downstairs: ""
-          cameras: &daybreak_cameras
-            - slug: front_door
-              name: Front Door
-              entity_id: camera.front_door
-              events:
-                - entity_id: event.front_door_ding
-                  label: Doorbell
-                - entity_id: event.front_door_motion
-                  label: Motion
-            - slug: garage
-              name: Garage
-              entity_id: camera.garage_live_view_2
-              events: []
-            - slug: side
-              name: Side
-              entity_id: camera.side
-              events:
-                - entity_id: event.side_motion
-                  label: Motion
-            - slug: basement
-              name: Basement
-              entity_id: camera.basement_live_view
-              events: []
-            - slug: backyard
-              name: Backyard
-              entity_id: camera.backyard_live_view
-              events:
-                - entity_id: event.backyard_motion
-                  label: Motion
+          cameras: |
+            {{ [
+              {
+                "slug": "front_door",
+                "name": "Front Door",
+                "entity_id": "camera.front_door",
+                "events": [
+                  {"entity_id": "event.front_door_ding", "label": "Doorbell"},
+                  {"entity_id": "event.front_door_motion", "label": "Motion"}
+                ]
+              },
+              {
+                "slug": "garage",
+                "name": "Garage",
+                "entity_id": "camera.garage_live_view_2",
+                "events": []
+              },
+              {
+                "slug": "side",
+                "name": "Side",
+                "entity_id": "camera.side",
+                "events": [
+                  {"entity_id": "event.side_motion", "label": "Motion"}
+                ]
+              },
+              {
+                "slug": "basement",
+                "name": "Basement",
+                "entity_id": "camera.basement_live_view",
+                "events": []
+              },
+              {
+                "slug": "backyard",
+                "name": "Backyard",
+                "entity_id": "camera.backyard_live_view",
+                "events": [
+                  {"entity_id": "event.backyard_motion", "label": "Motion"}
+                ]
+              }
+            ] | to_json }}
 
 shell_command:
   daybreak_cams_mkdir: "mkdir -p /config/www/daybreak-cams"
@@ -108,7 +121,8 @@ shell_command:
         }] -%}
       {%- endif -%}
     {%- endfor -%}
-    {%- set cam_defs = state_attr('sensor.daybreak_link', 'cameras') or [] -%}
+    {%- set cam_raw = state_attr('sensor.daybreak_link', 'cameras') -%}
+    {%- set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) -%}
     {%- set cams = namespace(items=[]) -%}
     {%- for cdef in cam_defs -%}
       {%- set best = namespace(t=none, label=none) -%}
@@ -161,7 +175,9 @@ script:
       - variables:
           cam_entity: >-
             {% set ns = namespace(eid='') %}
-            {% for item in state_attr('sensor.daybreak_link', 'cameras') or [] %}
+            {% set cam_raw = state_attr('sensor.daybreak_link', 'cameras') %}
+            {% set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) %}
+            {% for item in cam_defs %}
               {% if item.slug == slug %}
                 {% set ns.eid = item.entity_id %}
               {% endif %}
@@ -192,7 +208,10 @@ script:
     max: 2
     sequence:
       - repeat:
-          for_each: "{{ state_attr('sensor.daybreak_link', 'cameras') | map(attribute='slug') | list }}"
+          for_each: >-
+            {% set cam_raw = state_attr('sensor.daybreak_link', 'cameras') %}
+            {% set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) %}
+            {{ cam_defs | map(attribute='slug') | list }}
           sequence:
             - action: script.daybreak_snapshot_one
               data:
@@ -338,13 +357,18 @@ automation:
                   target_temp: >-
                     {% set nid = state_attr('sensor.daybreak_link', 'nest_upstairs') if body.key == 'upstairs' else state_attr('sensor.daybreak_link', 'nest_downstairs') %}
                     {% set cur = state_attr(nid, 'temperature') if nid else none %}
+                    {% set unit_raw = state_attr(nid, 'temperature_unit') | string if nid else '' %}
+                    {% set lo = 15 if 'C' in unit_raw else 60 %}
+                    {% set hi = 27 if 'C' in unit_raw else 80 %}
                     {% set d = -1 if (body.delta | int(0)) == -1 else 1 %}
                     {% if cur is number %}
-                    {{ [60, [80, (cur + d) | round(0) | int] | min] | max }}
+                    {{ [lo, [hi, (cur + d) | round(0) | int] | min] | max }}
                     {% endif %}
               - condition: template
                 value_template: >-
-                  {{ nest_id and states(nest_id) not in ['unknown', 'unavailable', 'none', 'None', ''] and (target_temp | int(-1)) >= 60 }}
+                  {% set unit_raw = state_attr(nest_id, 'temperature_unit') | string %}
+                  {% set floor = 15 if 'C' in unit_raw else 60 %}
+                  {{ nest_id and states(nest_id) not in ['unknown', 'unavailable', 'none', 'None', ''] and (target_temp | int(-1)) >= floor }}
               - action: climate.set_temperature
                 target:
                   entity_id: "{{ nest_id }}"
@@ -353,7 +377,9 @@ automation:
           - conditions:
               - condition: template
                 value_template: >-
-                  {{ action == 'snapshot' and body.slug in (state_attr('sensor.daybreak_link', 'cameras') | map(attribute='slug') | list) }}
+                  {% set cam_raw = state_attr('sensor.daybreak_link', 'cameras') %}
+                  {% set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) %}
+                  {{ action == 'snapshot' and body.slug in (cam_defs | map(attribute='slug') | list) }}
             sequence:
               - action: script.daybreak_snapshot_one
                 data:
