@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T10:45:13.241Z",
+ "generatedAt": "2026-12-09T11:00:17.375Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,16 +10,16 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 49,
+     "temp": 48,
      "i": "cloud",
      "cond": "Overcast",
      "windMph": 4,
      "windDir": "ESE",
-     "observed": "2026-12-09T05:00"
+     "observed": "2026-12-09T06:00"
     },
     "today": {
-     "h": 53,
-     "l": 47,
+     "h": 52,
+     "l": 48,
      "sunrise": "07:30",
      "sunset": "17:29"
     },
@@ -58,8 +58,8 @@
       "d": "Wed",
       "i": "rain",
       "text": "Drizzle",
-      "h": 53,
-      "l": 47,
+      "h": 52,
+      "l": 48,
       "pop": 35
      },
      {
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T05:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 49,
-      "pop": 22
-     },
-     {
       "t": "2026-12-09T06:00",
       "i": "cloud",
       "text": "Overcast",
@@ -143,28 +136,28 @@
       "t": "2026-12-09T08:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 47,
+      "temp": 49,
       "pop": 9
      },
      {
       "t": "2026-12-09T09:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 48,
+      "temp": 49,
       "pop": 15
      },
      {
       "t": "2026-12-09T10:00",
-      "i": "rain",
-      "text": "Drizzle",
-      "temp": 50,
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 49,
       "pop": 18
      },
      {
       "t": "2026-12-09T11:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 51,
+      "temp": 50,
       "pop": 31
      },
      {
@@ -185,7 +178,7 @@
       "t": "2026-12-09T14:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 51,
+      "temp": 52,
       "pop": 27
      },
      {
@@ -199,8 +192,15 @@
       "t": "2026-12-09T16:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 53,
+      "temp": 52,
       "pop": 22
+     },
+     {
+      "t": "2026-12-09T17:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 52,
+      "pop": 21
      }
     ]
    },
@@ -213,7 +213,7 @@
      "cond": "Clear",
      "windMph": 5,
      "windDir": "SE",
-     "observed": "2026-12-09T04:00"
+     "observed": "2026-12-09T05:00"
     },
     "today": {
      "h": 46,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T04:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 31,
-      "pop": 0
-     },
-     {
       "t": "2026-12-09T05:00",
       "i": "sun",
       "text": "Clear",
@@ -354,7 +347,7 @@
      {
       "t": "2026-12-09T09:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 34,
       "pop": 0
      },
@@ -383,7 +376,7 @@
       "t": "2026-12-09T13:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 46,
+      "temp": 45,
       "pop": 4
      },
      {
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 46,
       "pop": 6
+     },
+     {
+      "t": "2026-12-09T16:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 44,
+      "pop": 6
      }
     ]
    }
   },
-  "asOf": "2026-12-09T10:00:15.239Z",
-  "lastAttempt": "2026-12-09T10:00:15.239Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": null
  },
  "nfl": {
@@ -465,8 +465,8 @@
     "season": "2026"
    }
   ],
-  "asOf": "2026-12-08T11:00:11.323Z",
-  "lastAttempt": "2026-12-08T11:00:11.323Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": null
  },
  "news": {
@@ -7547,11 +7547,15 @@
   "closeFetchedFor": "2026-12-08"
  },
  "lastRun": {
-  "at": "2026-12-09T10:45:13.241Z",
+  "at": "2026-12-09T11:00:17.375Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "world",
+   "nfl",
+   "nflScoreboard",
+   "stockNews",
+   "worldNews",
+   "rates",
    "extended",
    "futures",
    "usTempGrid"
@@ -7565,16 +7569,16 @@
     "id": "DGS10",
     "name": "10-Year Treasury",
     "latest": {
-     "date": "2026-12-04",
+     "date": "2026-12-07",
      "v": 5.01
     },
     "prior": {
-     "date": "2026-12-03",
-     "v": 5.08
+     "date": "2026-12-04",
+     "v": 5.01
     },
     "yearAgo": {
-     "date": "2025-12-04",
-     "v": 4.11
+     "date": "2025-12-05",
+     "v": 4.14
     },
     "history5y": [
      [
@@ -8619,6 +8623,10 @@
      ],
      [
       "2026-12-04",
+      5.01
+     ],
+     [
+      "2026-12-07",
       5.01
      ]
     ],
@@ -10710,6 +10718,10 @@
      [
       "2026-12-04",
       5.01
+     ],
+     [
+      "2026-12-07",
+      5.01
      ]
     ]
    },
@@ -10717,16 +10729,16 @@
     "id": "DGS7",
     "name": "7-Year Treasury",
     "latest": {
-     "date": "2026-12-04",
+     "date": "2026-12-07",
      "v": 4.91
     },
     "prior": {
-     "date": "2026-12-03",
-     "v": 4.99
+     "date": "2026-12-04",
+     "v": 4.91
     },
     "yearAgo": {
-     "date": "2025-12-04",
-     "v": 3.87
+     "date": "2025-12-05",
+     "v": 3.9
     },
     "history5y": [
      [
@@ -11771,6 +11783,10 @@
      ],
      [
       "2026-12-04",
+      4.91
+     ],
+     [
+      "2026-12-07",
       4.91
      ]
     ],
@@ -13862,6 +13878,10 @@
      [
       "2026-12-04",
       4.91
+     ],
+     [
+      "2026-12-07",
+      4.91
      ]
     ]
    },
@@ -13869,15 +13889,15 @@
     "id": "DFF",
     "name": "Fed funds (effective)",
     "latest": {
-     "date": "2026-12-04",
+     "date": "2026-12-07",
      "v": 3.89
     },
     "prior": {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "v": 3.89
     },
     "yearAgo": {
-     "date": "2025-12-04",
+     "date": "2025-12-07",
      "v": 3.89
     }
    },
@@ -13898,68 +13918,68 @@
     }
    }
   },
-  "asOf": "2026-12-08T11:00:11.323Z",
-  "lastAttempt": "2026-12-08T11:00:11.323Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": null
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T10:45:13.241Z",
-  "lastAttempt": "2026-12-09T10:45:13.241Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7218,
-    "lastTime": 1796812513,
+    "last": 7221.25,
+    "lastTime": 1796813432,
     "settle": 7262.5,
     "settleDate": "2026-12-08",
     "indexClose": 7257.08,
-    "change": -44.5,
-    "changePct": -0.612736660929432,
-    "expectedOpen": 7212.613210327022,
+    "change": -41.25,
+    "changePct": -0.5679862306368331,
+    "expectedOpen": 7215.8607848537,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26431,
-    "lastTime": 1796812513,
-    "settle": 26716.5,
+    "last": 26458.25,
+    "lastTime": 1796813433,
+    "settle": 26715.75,
     "settleDate": "2026-12-08",
     "indexClose": 24026.105,
-    "change": -285.5,
-    "changePct": -1.0686280014223422,
-    "expectedOpen": 23769.355314318866,
+    "change": -257.5,
+    "changePct": -0.963850911915256,
+    "expectedOpen": 23794.529167859782,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50550,
-    "lastTime": 1796812503,
-    "settle": 50781,
+    "last": 50574,
+    "lastTime": 1796813431,
+    "settle": 50783,
     "settleDate": "2026-12-08",
     "indexClose": 50738.8,
-    "change": -231,
-    "changePct": -0.45489454717315536,
-    "expectedOpen": 50507.991965498906,
+    "change": -209,
+    "changePct": -0.4115550479491168,
+    "expectedOpen": 50529.981907331196,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2708.3,
-    "lastTime": 1796812500,
+    "last": 2709.6,
+    "lastTime": 1796813431,
     "settle": 2719.199951171875,
     "settleDate": "2026-12-08",
     "indexClose": null,
-    "change": -10.899951171874818,
-    "changePct": -0.40085140363353355,
+    "change": -9.599951171875091,
+    "changePct": -0.3530432238989216,
     "expectedOpen": null,
     "valid": true
    }
@@ -13968,363 +13988,31 @@
  },
  "nflScoreboard": {
   "provider": "ESPN",
-  "week": 13,
+  "week": 14,
   "season": 2026,
   "byes": [
-   "IND",
-   "LV",
-   "NYJ",
-   "BAL"
+   "DAL",
+   "ARI"
   ],
   "games": [
    {
-    "id": "401873096",
-    "start": "2026-12-04T01:15Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873109",
+    "start": "2026-12-11T01:15Z",
+    "state": "pre",
+    "status": "Thu 8:15 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
-     "name": "Kansas City Chiefs",
-     "short": "Chiefs",
-     "id": "12",
-     "abbrev": "KC",
-     "score": "17",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+     "name": "Minnesota Vikings",
+     "short": "Vikings",
+     "id": "16",
+     "abbrev": "MIN",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
      "record": "9-3",
-     "winner": true,
-     "color": "#e31837",
-     "rank": null
-    },
-    "home": {
-     "name": "Los Angeles Rams",
-     "short": "Rams",
-     "id": "14",
-     "abbrev": "LAR",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-     "record": "7-5",
      "winner": false,
-     "color": "#003594",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873095",
-    "start": "2026-12-06T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "San Francisco 49ers",
-     "short": "49ers",
-     "id": "25",
-     "abbrev": "SF",
-     "score": "33",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-     "record": "11-1",
-     "winner": true,
-     "color": "#aa0000",
-     "rank": null
-    },
-    "home": {
-     "name": "New York Giants",
-     "short": "Giants",
-     "id": "19",
-     "abbrev": "NYG",
-     "score": "23",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-     "record": "7-4-1",
-     "winner": false,
-     "color": "#003c7f",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873097",
-    "start": "2026-12-06T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Cincinnati Bengals",
-     "short": "Bengals",
-     "id": "4",
-     "abbrev": "CIN",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-     "record": "8-4",
-     "winner": false,
-     "color": "#fb4f14",
-     "rank": null
-    },
-    "home": {
-     "name": "Cleveland Browns",
-     "short": "Browns",
-     "id": "5",
-     "abbrev": "CLE",
-     "score": "27",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-     "record": "7-5",
-     "winner": true,
-     "color": "#472a08",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873098",
-    "start": "2026-12-06T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Detroit Lions",
-     "short": "Lions",
-     "id": "8",
-     "abbrev": "DET",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-     "record": "9-3",
-     "winner": true,
-     "color": "#0076b6",
-     "rank": null
-    },
-    "home": {
-     "name": "Atlanta Falcons",
-     "short": "Falcons",
-     "id": "1",
-     "abbrev": "ATL",
-     "score": "12",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-     "record": "3-9",
-     "winner": false,
-     "color": "#a71930",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873099",
-    "start": "2026-12-06T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Green Bay Packers",
-     "short": "Packers",
-     "id": "9",
-     "abbrev": "GB",
-     "score": "33",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-     "record": "7-5",
-     "winner": true,
-     "color": "#204e32",
-     "rank": null
-    },
-    "home": {
-     "name": "New Orleans Saints",
-     "short": "Saints",
-     "id": "18",
-     "abbrev": "NO",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-     "record": "3-9",
-     "winner": false,
-     "color": "#d3bc8d",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873100",
-    "start": "2026-12-06T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Jacksonville Jaguars",
-     "short": "Jaguars",
-     "id": "30",
-     "abbrev": "JAX",
-     "score": "9",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-     "record": "8-4",
-     "winner": false,
-     "color": "#007487",
-     "rank": null
-    },
-    "home": {
-     "name": "Chicago Bears",
-     "short": "Bears",
-     "id": "3",
-     "abbrev": "CHI",
-     "score": "27",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-     "record": "10-2",
-     "winner": true,
-     "color": "#0b1c3a",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873101",
-    "start": "2026-12-06T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Los Angeles Chargers",
-     "short": "Chargers",
-     "id": "24",
-     "abbrev": "LAC",
-     "score": "12",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-     "record": "1-11",
-     "winner": false,
-     "color": "#0080c6",
-     "rank": null
-    },
-    "home": {
-     "name": "Tampa Bay Buccaneers",
-     "short": "Buccaneers",
-     "id": "27",
-     "abbrev": "TB",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-     "record": "4-8",
-     "winner": true,
-     "color": "#bd1c36",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873102",
-    "start": "2026-12-06T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Washington Commanders",
-     "short": "Commanders",
-     "id": "28",
-     "abbrev": "WSH",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-     "record": "5-6-1",
-     "winner": false,
-     "color": "#5a1414",
-     "rank": null
-    },
-    "home": {
-     "name": "Tennessee Titans",
-     "short": "Titans",
-     "id": "10",
-     "abbrev": "TEN",
-     "score": "27",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-     "record": "2-10",
-     "winner": true,
-     "color": "#4495d2",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873103",
-    "start": "2026-12-06T21:05Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Miami Dolphins",
-     "short": "Dolphins",
-     "id": "15",
-     "abbrev": "MIA",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-     "record": "1-11",
-     "winner": false,
-     "color": "#008e97",
-     "rank": null
-    },
-    "home": {
-     "name": "Denver Broncos",
-     "short": "Broncos",
-     "id": "7",
-     "abbrev": "DEN",
-     "score": "41",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-     "record": "9-3",
-     "winner": true,
-     "color": "#0a2343",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873104",
-    "start": "2026-12-06T21:05Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Philadelphia Eagles",
-     "short": "Eagles",
-     "id": "21",
-     "abbrev": "PHI",
-     "score": "38",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-     "record": "4-8",
-     "winner": false,
-     "color": "#06424d",
-     "rank": null
-    },
-    "home": {
-     "name": "Arizona Cardinals",
-     "short": "Cardinals",
-     "id": "22",
-     "abbrev": "ARI",
-     "score": "39",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-     "record": "4-9",
-     "winner": true,
-     "color": "#a40227",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873105",
-    "start": "2026-12-06T21:25Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Buffalo Bills",
-     "short": "Bills",
-     "id": "2",
-     "abbrev": "BUF",
-     "score": "24",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-     "record": "10-2",
-     "winner": false,
-     "color": "#00338d",
+     "color": "#4f2683",
      "rank": null
     },
     "home": {
@@ -14332,61 +14020,127 @@
      "short": "Patriots",
      "id": "17",
      "abbrev": "NE",
-     "score": "26",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
      "record": "7-5",
-     "winner": true,
+     "winner": false,
      "color": "#002a5c",
      "rank": null
     }
    },
    {
-    "id": "401873106",
-    "start": "2026-12-06T21:25Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873110",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
-     "name": "Carolina Panthers",
-     "short": "Panthers",
-     "id": "29",
-     "abbrev": "CAR",
-     "score": "17",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-     "record": "6-6",
+     "name": "Atlanta Falcons",
+     "short": "Falcons",
+     "id": "1",
+     "abbrev": "ATL",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+     "record": "3-9",
      "winner": false,
-     "color": "#0085ca",
+     "color": "#a71930",
      "rank": null
     },
     "home": {
-     "name": "Minnesota Vikings",
-     "short": "Vikings",
-     "id": "16",
-     "abbrev": "MIN",
-     "score": "30",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-     "record": "9-3",
-     "winner": true,
-     "color": "#4f2683",
+     "name": "Cleveland Browns",
+     "short": "Browns",
+     "id": "5",
+     "abbrev": "CLE",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+     "record": "7-5",
+     "winner": false,
+     "color": "#472a08",
      "rank": null
     }
    },
    {
-    "id": "401873107",
-    "start": "2026-12-07T01:20Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873111",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
+    "away": {
+     "name": "Chicago Bears",
+     "short": "Bears",
+     "id": "3",
+     "abbrev": "CHI",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+     "record": "10-2",
+     "winner": false,
+     "color": "#0b1c3a",
+     "rank": null
+    },
+    "home": {
+     "name": "Miami Dolphins",
+     "short": "Dolphins",
+     "id": "15",
+     "abbrev": "MIA",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+     "record": "1-11",
+     "winner": false,
+     "color": "#008e97",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873112",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Denver Broncos",
+     "short": "Broncos",
+     "id": "7",
+     "abbrev": "DEN",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+     "record": "9-3",
+     "winner": false,
+     "color": "#0a2343",
+     "rank": null
+    },
+    "home": {
+     "name": "New York Jets",
+     "short": "Jets",
+     "id": "20",
+     "abbrev": "NYJ",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+     "record": "4-8",
+     "winner": false,
+     "color": "#115740",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873113",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
     "away": {
      "name": "Houston Texans",
      "short": "Texans",
      "id": "34",
      "abbrev": "HOU",
-     "score": "10",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
      "record": "5-7",
      "winner": false,
@@ -14394,36 +14148,267 @@
      "rank": null
     },
     "home": {
-     "name": "Pittsburgh Steelers",
-     "short": "Steelers",
-     "id": "23",
-     "abbrev": "PIT",
-     "score": "13",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+     "name": "Washington Commanders",
+     "short": "Commanders",
+     "id": "28",
+     "abbrev": "WSH",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+     "record": "5-6-1",
+     "winner": false,
+     "color": "#5a1414",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873114",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Indianapolis Colts",
+     "short": "Colts",
+     "id": "11",
+     "abbrev": "IND",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+     "record": "3-9",
+     "winner": false,
+     "color": "#003b75",
+     "rank": null
+    },
+    "home": {
+     "name": "Philadelphia Eagles",
+     "short": "Eagles",
+     "id": "21",
+     "abbrev": "PHI",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+     "record": "4-8",
+     "winner": false,
+     "color": "#06424d",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873115",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "New Orleans Saints",
+     "short": "Saints",
+     "id": "18",
+     "abbrev": "NO",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+     "record": "3-9",
+     "winner": false,
+     "color": "#d3bc8d",
+     "rank": null
+    },
+    "home": {
+     "name": "Carolina Panthers",
+     "short": "Panthers",
+     "id": "29",
+     "abbrev": "CAR",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+     "record": "6-6",
+     "winner": false,
+     "color": "#0085ca",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873116",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Tampa Bay Buccaneers",
+     "short": "Buccaneers",
+     "id": "27",
+     "abbrev": "TB",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+     "record": "4-8",
+     "winner": false,
+     "color": "#bd1c36",
+     "rank": null
+    },
+    "home": {
+     "name": "Baltimore Ravens",
+     "short": "Ravens",
+     "id": "33",
+     "abbrev": "BAL",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+     "record": "4-8",
+     "winner": false,
+     "color": "#29126f",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873117",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Tennessee Titans",
+     "short": "Titans",
+     "id": "10",
+     "abbrev": "TEN",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+     "record": "2-10",
+     "winner": false,
+     "color": "#4495d2",
+     "rank": null
+    },
+    "home": {
+     "name": "Detroit Lions",
+     "short": "Lions",
+     "id": "8",
+     "abbrev": "DET",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+     "record": "9-3",
+     "winner": false,
+     "color": "#0076b6",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873119",
+    "start": "2026-12-13T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Kansas City Chiefs",
+     "short": "Chiefs",
+     "id": "12",
+     "abbrev": "KC",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+     "record": "9-3",
+     "winner": false,
+     "color": "#e31837",
+     "rank": null
+    },
+    "home": {
+     "name": "Cincinnati Bengals",
+     "short": "Bengals",
+     "id": "4",
+     "abbrev": "CIN",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
      "record": "8-4",
-     "winner": true,
+     "winner": false,
+     "color": "#fb4f14",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873118",
+    "start": "2026-12-13T21:05Z",
+    "state": "pre",
+    "status": "Sun 4:05 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Los Angeles Chargers",
+     "short": "Chargers",
+     "id": "24",
+     "abbrev": "LAC",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+     "record": "1-11",
+     "winner": false,
+     "color": "#0080c6",
+     "rank": null
+    },
+    "home": {
+     "name": "Las Vegas Raiders",
+     "short": "Raiders",
+     "id": "13",
+     "abbrev": "LV",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+     "record": "5-7",
+     "winner": false,
      "color": "#000000",
      "rank": null
     }
    },
    {
-    "id": "401873108",
-    "start": "2026-12-08T01:15Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873120",
+    "start": "2026-12-13T21:25Z",
+    "state": "pre",
+    "status": "Sun 4:25 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
-     "name": "Dallas Cowboys",
-     "short": "Cowboys",
-     "id": "6",
-     "abbrev": "DAL",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-     "record": "5-8",
+     "name": "Los Angeles Rams",
+     "short": "Rams",
+     "id": "14",
+     "abbrev": "LAR",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+     "record": "7-5",
      "winner": false,
-     "color": "#002a5c",
+     "color": "#003594",
+     "rank": null
+    },
+    "home": {
+     "name": "San Francisco 49ers",
+     "short": "49ers",
+     "id": "25",
+     "abbrev": "SF",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+     "record": "11-1",
+     "winner": false,
+     "color": "#aa0000",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873121",
+    "start": "2026-12-13T21:25Z",
+    "state": "pre",
+    "status": "Sun 4:25 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "New York Giants",
+     "short": "Giants",
+     "id": "19",
+     "abbrev": "NYG",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+     "record": "7-4-1",
+     "winner": false,
+     "color": "#003c7f",
      "rank": null
     },
     "home": {
@@ -14431,17 +14416,83 @@
      "short": "Seahawks",
      "id": "26",
      "abbrev": "SEA",
-     "score": "36",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
      "record": "7-5",
-     "winner": true,
+     "winner": false,
      "color": "#002a5c",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873122",
+    "start": "2026-12-14T01:20Z",
+    "state": "pre",
+    "status": "Sun 8:20 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Buffalo Bills",
+     "short": "Bills",
+     "id": "2",
+     "abbrev": "BUF",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+     "record": "10-2",
+     "winner": false,
+     "color": "#00338d",
+     "rank": null
+    },
+    "home": {
+     "name": "Green Bay Packers",
+     "short": "Packers",
+     "id": "9",
+     "abbrev": "GB",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+     "record": "7-5",
+     "winner": false,
+     "color": "#204e32",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873123",
+    "start": "2026-12-15T01:15Z",
+    "state": "pre",
+    "status": "Mon 8:15 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Pittsburgh Steelers",
+     "short": "Steelers",
+     "id": "23",
+     "abbrev": "PIT",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+     "record": "8-4",
+     "winner": false,
+     "color": "#000000",
+     "rank": null
+    },
+    "home": {
+     "name": "Jacksonville Jaguars",
+     "short": "Jaguars",
+     "id": "30",
+     "abbrev": "JAX",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+     "record": "8-4",
+     "winner": false,
+     "color": "#007487",
      "rank": null
     }
    }
   ],
-  "asOf": "2026-12-09T05:00:12.258Z",
-  "lastAttempt": "2026-12-09T05:00:12.258Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": null
  },
  "alerts": {
@@ -14452,8 +14503,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T10:45:13.241Z",
-  "lastAttempt": "2026-12-09T10:45:13.241Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15199,7 +15250,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T10:45:13.241Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15410,44 +15461,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T10:45:13.241Z",
-  "lastAttempt": "2026-12-09T10:45:13.241Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 128.02,
-    "time": 1796813109,
+    "price": 128.56,
+    "time": 1796814033,
     "ref": 129.86,
     "refTime": 1796763600,
-    "change": -1.8400000000000034,
-    "changePct": -1.416910519020486
+    "change": -1.3000000000000114,
+    "changePct": -1.0010780840905678
    },
    "TSLA": {
     "session": "pre",
-    "price": 357.32,
-    "time": 1796813099,
+    "price": 357.588,
+    "time": 1796814025,
     "ref": 364.7,
     "refTime": 1796763600,
-    "change": -7.3799999999999955,
-    "changePct": -2.0235810255004103
+    "change": -7.111999999999966,
+    "changePct": -1.950095969289818
    },
    "SPCX": {
     "session": "pre",
-    "price": 132,
-    "time": 1796813101,
+    "price": 132.26,
+    "time": 1796814010,
     "ref": 135.125,
     "refTime": 1796763600,
-    "change": -3.125,
-    "changePct": -2.3126734505087883
+    "change": -2.865000000000009,
+    "changePct": -2.1202590194264634
    },
    "ANT": {
     "session": "pre",
-    "price": 115.14,
-    "time": 1796812998,
+    "price": 115.73,
+    "time": 1796814019,
     "ref": 116.8,
     "refTime": 1796763601,
-    "change": -1.6599999999999966,
-    "changePct": -1.421232876712326
+    "change": -1.0699999999999932,
+    "changePct": -0.9160958904109531
    }
   }
  },
@@ -15458,11 +15509,32 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia Outlook Damps Asian Stock Markets",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-outlook-damps-asian-stock-103524654.html?.tsrc=rss",
+      "pub": "2026-12-09T10:35:24.000Z",
+      "sum": "Asian stock markets largely tracked lower Wednesday after the US Department of Justice charged three"
+     },
+     {
+      "hd": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
+      "src": "Yahoo Finance",
+      "url": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "pub": "2026-12-09T10:17:54.000Z",
+      "sum": "US stock futures moved lower on Wednesday as investors awaited Nvidia’s (NASDAQ:NVDA) delayed quarterly financial filing, earnings from Broadcom (NASDAQ:AVGO) and the Federal Reserve’s interest rate decision. Concerns surrounding artificial intelligence investment, regulatory developments and the outlook for monetary policy continued to influence market sentiment."
+     },
+     {
       "hd": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-enron-problem-why-jpmorgan-says-the-comparison-goes-too-far-101624681.html?.tsrc=rss",
       "pub": "2026-12-09T10:16:24.000Z",
       "sum": "Nvidia continues to be compared to Enron."
+     },
+     {
+      "hd": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+      "src": "Yahoo Finance",
+      "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "pub": "2026-12-09T10:15:05.000Z",
+      "sum": "Sixteen days after President Trump brokered Jensen Huang's return to Nvidia, a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company."
      },
      {
       "hd": "Ranking the \"Magnificent Seven\" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)",
@@ -15479,25 +15551,25 @@
       "sum": "Wild swings in Asian tech shares, pressure on Nvidia and fresh questions around Tesla have pulled big U.S. technology leaders like Microsoft and Apple into sharper focus. Some investors see risk, while others see a reset that could reshape where the next leg of returns comes from. This article unpacks three large cap tech stocks exposed to that news flow and explains why each one may deserve a closer look right now. The three stocks covered below are only a small sample, and the full screen..."
      },
      {
-      "hd": "Nvidia 10-Q filing deadline; Fed decision ahead - what’s moving markets",
+      "hd": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions’ but Here’s Why the Stock Will Still Double",
       "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=498adf50e913629a304761638b9e68acd42bf245b4bc1e423241e3b907472f4c",
-      "pub": "2026-12-09T09:31:55.000Z",
-      "sum": "Investing.com - U.S. stock futures point lower on Wednesday following a short-lived revival in sentiment around the artificial intelligence trade, as investors keep an eye out for a delayed 10-Q filing from embattled chip giant Nvidia and prepare for a key Federal Reserve interest rate decision. Meanwhile, Nvidia peer Broadcom is slated to unveil its latest results that could offer more insight into the trajectory of the AI boom."
+      "url": "https://finance.yahoo.com/m/8d1fafe9-0868-36a5-bc6c-1076a9e56b5c/nvidia%E2%80%99s-10-q-and-huang.html?.tsrc=rss",
+      "pub": "2026-12-09T09:48:00.000Z",
+      "sum": "Demand for Nvidia's chips still outruns supply, its competitive moat holds, and stock buybacks should double."
      },
      {
-      "hd": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/nscale-axes-1-65-billion-092442824.html?.tsrc=rss",
-      "pub": "2026-12-09T09:24:42.000Z",
-      "sum": "Nscale Plc is dropping a $1.65 billion deal for software startup Anyscale to help alleviate a cash crunch after the British data center startup hit delays in a crucial credit backstop with Nvidia Corp. and put off its initial public offering."
+      "hd": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZVMxUlRpNlMwOU1HdC1FY3ZrQjBjMm1WMndhVWZqd21jYTl6TTI1YlZLSkVaQW54ZmE1UEhiTGhtZDhnN3dPR0FXazNkaTloQVdMYndLekhMUkhyRUZZQnI1VjhvMFBqSVFtV2hDUkNrUG91endrR3RkSlhkSmVpRFIteEtWenI1cUZGZkw2UktCM3dsSEJCYzcwWTh4c0t0cmtwR3pkWW0zUFZUblZFV2pRVnltUnRBd1ZrUHFlczUxNmc1T2dORktfMDM?oc=5",
+      "pub": "2026-12-09T09:42:03.000Z",
+      "sum": ""
      },
      {
-      "hd": "Market Chatter: Gorilla Technology Seeks $1.7 Billion Loan to Finance Nvidia AI Infrastructure in India",
+      "hd": "Nvidia Stock: Hold Your Nose and Wait.",
       "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=42070bcf32b856e651e36c57e9763e626053aa5714fe6de05ba18e200279f5a8",
-      "pub": "2026-12-09T09:22:58.000Z",
-      "sum": "Gorilla Technology (GRRR) is seeking a $1.7 billion credit facility to finance artificial intelligen"
+      "url": "https://finance.yahoo.com/m/a9d0b908-7b39-3aac-9be7-03ab4424215c/nvidia-stock%3A-hold-your-nose.html?.tsrc=rss",
+      "pub": "2026-12-09T09:36:00.000Z",
+      "sum": "The stock is down, but there are reasons to maintain hope. For now."
      },
      {
       "hd": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
@@ -15505,20 +15577,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
       "pub": "2026-12-09T09:20:17.000Z",
       "sum": ""
-     },
-     {
-      "hd": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=3f1b9dc1c6bf2b379ffd23e19888bc85d8c217595ee3c3353ac8b53d7baa2090",
-      "pub": "2026-12-09T09:19:40.000Z",
-      "sum": "Nokia is teaming up with SK Telecom and Nvidia to test AI-RAN capabilities."
-     },
-     {
-      "hd": "European shares tread water ahead of Fed dot-plot and ECB’s comments",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=dd801e6f42a1d49e3b9beb62bc30a943d0c7563d28da4e2bfa16ecdb29ea85b6",
-      "pub": "2026-12-09T08:35:24.000Z",
-      "sum": "Investing.com - European equities treaded water on Wednesday, struggling to latch onto a modest global rebound as deepening regulatory turmoil around Nvidia and nagging doubts over the artificial intelligence spending boom kept trading desks glued to the sidelines ahead of a high-stakes U.S. Federal Reserve interest rate decision."
      },
      {
       "hd": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
@@ -15538,7 +15596,7 @@
       "hd": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
       "src": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
-      "pub": "2026-12-09T01:00:00.000Z",
+      "pub": "2026-12-09T01:02:46.000Z",
       "sum": ""
      },
      {
@@ -15624,24 +15682,15 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFFkMDdpMlprcTJ3YmlSa21wazlSYnhUekh1NVFOSk9yUVQ5eF9oU1FzcDZIRGVKRFdiZU5VdDhDRkpPdFNwZVpobEw5TDdkMXRqNEYtd2wxc1BXUXA3TjZRNXpfc19MMTV3dnNrNUV3V3NYdTNSWjduZUNpOXpEMmpBVTYwcENtTzJRcVNIWUVVc2sxT3BjdHZXUXVoeXlRazdUXzgzS0VZYTA0bWQxVzlSX0FNQkVqTXhWU1RPZ3M?oc=5",
       "pub": "2026-12-08T19:22:56.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Most Active S&P 500 Stocks on Dec. 8: NVDA, T and SNDK Top Volume",
-      "src": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=df71a6bb4b6359e8f3b27af9990dde49f84fb53a5bed96fe26c9a59d25ee3b47",
-      "pub": "2026-12-08T19:05:46.000Z",
-      "sum": "Dec. 8 most active S&P 500 stocks by volume included NVIDIA, AT&T, Sandisk, Ford, Intel, Tesla, Super Micro, Bank of America, Oracle and Cisco."
      }
     ],
     "fetched": {
      "Finnhub": 131,
-     "Yahoo": 12,
+     "Yahoo": 13,
+     "Google News": 78,
      "Nasdaq": 12,
      "Seeking Alpha": 27
-    },
-    "errors": [
-     "Google News: HTTP 429 from news.google.com"
-    ]
+    }
    },
    "TSLA": {
     "items": [
@@ -15822,7 +15871,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 190,
+     "Finnhub": 189,
      "Yahoo": 14,
      "Google News": 43,
      "Nasdaq": 11,
@@ -15831,6 +15880,20 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Pentagon to Buy $13 Billion Worth of Satellite Services -- And SpaceX Could Take 96% of It",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/09/pentagon-buy-usd13-billion-worth-satellite-services-spacex-take-96-percent/?.tsrc=rss",
+      "pub": "2026-12-09T10:50:02.000Z",
+      "sum": "With billions of dollars up for grabs, SpaceX remains Space Force's favorite contractor."
+     },
+     {
+      "hd": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html?.tsrc=rss",
+      "pub": "2026-12-09T10:43:21.000Z",
+      "sum": "SpaceX fires back at the wireless carries."
+     },
      {
       "hd": "TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month",
       "src": "Yahoo Finance",
@@ -15874,25 +15937,11 @@
       "sum": "The satellite race is heating up, but the bigger opportunity may lie elsewhere."
      },
      {
-      "hd": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=321179425e488cc06c139c6a9fdb723f7a02a3ace3f0c72183aaf0f7072a54cd",
-      "pub": "2026-12-09T03:41:02.000Z",
-      "sum": "A SpaceX and Tesla merger would have upended the SpaceX investment thesis."
-     },
-     {
       "hd": "Space Exploration Technologies Corp. (SPCX) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4976078-space-exploration-technologies-corp-spcx-presents-at-10th-annual-wells-fargo-tmt-summit?source=feed_symbol_SPCX",
       "pub": "2026-12-09T03:35:08.000Z",
       "sum": "Space Exploration Technologies Corp. (SPCX) 10th Annual Wells Fargo TMT Summit December 8, 2026 7:30 PM ESTCompany ParticipantsBret Johnsen - CFO &..."
-     },
-     {
-      "hd": "Elon Musk Said ‘I’m Not Selling Any Shares’ Before SpaceX’s Record-Breaking IPO — But Anthropic’s Cofounders Cashed Out $1.96 Billion in Theirs",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6cce58a7bfa1510f01a52a38e52e3c9262e12242bbd295ec30f5c1520a891ac0",
-      "pub": "2026-12-09T02:30:06.000Z",
-      "sum": "Quick Read Elon Musk pledged not to sell any shares ahead of SpaceX’s record-breaking IPO, which raised $85.7 billion entirely through newly issued stock. That meant Musk and other existing shareholders received none of the IPO proceeds. Anthropic’s seven co-founders..."
      },
      {
       "hd": "American Tower CEO expects faster growth in 2027, eyes opportunities from SpaceX and AI",
@@ -16008,9 +16057,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 174,
-     "Yahoo": 14,
-     "Google News": 36,
+     "Finnhub": 173,
+     "Yahoo": 15,
+     "Google News": 37,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
@@ -16195,31 +16244,52 @@
     ],
     "fetched": {
      "Finnhub": 115,
-     "Yahoo": 13,
-     "Google News": 37,
+     "Yahoo": 12,
+     "Google News": 36,
      "Nasdaq": 14,
      "Seeking Alpha": 18
     }
    }
   },
-  "asOf": "2026-12-09T10:30:11.746Z",
-  "lastAttempt": "2026-12-09T10:30:11.746Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
-    "hd": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
-    "pub": "2026-12-09T10:17:22.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
-    "pub": "2026-12-09T10:15:05.000Z",
+    "pub": "2026-12-09T10:41:21.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
+    "pub": "2026-12-09T10:41:20.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+    "pub": "2026-12-09T10:40:15.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+    "pub": "2026-12-09T10:34:34.000Z",
+    "sum": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works."
+   },
+   {
+    "hd": "EU to propose diversification, trade strike-back tools to protect critical supplies",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
+    "pub": "2026-12-09T10:22:48.000Z",
     "sum": ""
    },
    {
@@ -16230,6 +16300,13 @@
     "sum": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen."
    },
    {
+    "hd": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+    "pub": "2026-12-09T09:47:41.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
@@ -16237,17 +16314,17 @@
     "sum": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting."
    },
    {
+    "hd": "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+    "pub": "2026-12-09T09:45:11.000Z",
+    "sum": ""
+   },
+   {
     "hd": "UK summons Iranian ambassador after man charged with spying on foreign office staff",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5",
     "pub": "2026-12-09T09:31:05.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "North Korea fires multiple short-range ballistic missiles",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo?oc=5",
-    "pub": "2026-12-09T09:24:28.000Z",
     "sum": ""
    },
    {
@@ -16258,10 +16335,10 @@
     "sum": "Britain’s Parliament is a symbol of democracy recognized around the world. And it’s falling apart."
    },
    {
-    "hd": "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
-    "pub": "2026-12-09T09:03:09.000Z",
+    "hd": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZ5OVduN3BLLWNpd2lnZ3VqbExYRGhQVzJNRFliSWNqUTVVRHlOU2lwTkdVeWRZVjNfTmVpeTloMTI0QkplaGNyOGVVdGRBUU9IbGcyYXctUWh6UTk1ckJBZWVRb2hxbm1jdDlYak9pTmhXbHFFbjJEMkdDS2NldjdTcjFOaFRvWGdQNVpjYTRvaFJCVF9RbGdHcGpFOTZaOVY1OVd6Q2pib3QtNHp3?oc=5",
+    "pub": "2026-12-09T09:09:58.000Z",
     "sum": ""
    },
    {
@@ -16277,27 +16354,6 @@
     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
     "pub": "2026-12-09T08:40:12.000Z",
     "sum": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner."
-   },
-   {
-    "hd": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkVaTkRhWXJweE9pRVpyVi14M1hqYWRCT2x4R2V0b2RrQ1J3ZTdYT2tQRXpWR3VidFNfbndmclNsWm93VjlaOFJOZDEtUHpRSFdIUjQwUVlKWGlWWW9DSWZfY1FfYzk3T1FQcXBqWnhtenBzOGNtcnhLNzg5WmVxRlpOZUtYNEpORDRnNGpRZk03Q0MzeER3RnJ1YjhTM3hnZi1pNl9IWUt2c0FKVGd3MFcyX3FLbWZuUmxvY2hDSQ?oc=5",
-    "pub": "2026-12-09T08:36:03.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-    "pub": "2026-12-09T08:14:49.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
-    "pub": "2026-12-09T07:32:46.000Z",
-    "sum": ""
    },
    {
     "hd": "For NATO's new data sharing system the biggest hurdle is politics, not tech",
@@ -16405,13 +16461,6 @@
     "sum": ""
    },
    {
-    "hd": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVBkQjNzSVBKTjNXcDJLN0NsbzNOaFk5TDZwNHlNV3Y0TGFLLTBNQkNMM3BWUy1fS3lqRDBIUlhjTzh3UmszMVNfXzlnQnhzbW9lLVE1MzdFLUE0RTVtNUZ6cHItTFRITDd6Yks2SXNJTktQSGUwQllBMkZtc2VNdlZDUXJNVVNtRkkxbzB2Y3FFcWlwd1ZMNXJEcm82Zw?oc=5",
-    "pub": "2026-12-09T00:01:10.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
     "src": "The Guardian",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5",
@@ -16435,8 +16484,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-09T10:30:11.746Z",
-  "lastAttempt": "2026-12-09T10:30:11.746Z",
+  "asOf": "2026-12-09T11:00:17.375Z",
+  "lastAttempt": "2026-12-09T11:00:17.375Z",
   "lastError": null
  }
 }
