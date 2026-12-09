@@ -14,9 +14,10 @@
 # Cameras are the `cameras` attribute on the same sensor: slug, display name,
 # snapshot entity, event entities. It is a template string because template
 # attributes cannot be a raw list. Home Assistant parses the JSON back into
-# a list. camera.garage is the Front Door doorbell's other entity, not the
-# garage camera. Do not use camera.garage, camera.garage_live_view, or the
-# disabled last-recording entities. Garage and Basement have no event entity;
+# a list. Front Door snapshots camera.garage_live_view, the doorbell's
+# live-view entity. camera.garage is the doorbell's other entity, not the
+# garage camera. Do not use camera.garage or the disabled last-recording
+# entities. Garage and Basement have no event entity;
 # the board shows the last snapshot time.
 #
 # Snapshots are written under /config/www/daybreak-cams. /config/www is already
@@ -42,7 +43,7 @@ template:
               {
                 "slug": "front_door",
                 "name": "Front Door",
-                "entity_id": "camera.front_door",
+                "entity_id": "camera.garage_live_view",
                 "events": [
                   {"entity_id": "event.front_door_ding", "label": "Doorbell"},
                   {"entity_id": "event.front_door_motion", "label": "Motion"}
