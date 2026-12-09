@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T04:15:11.927Z",
+ "generatedAt": "2026-12-09T04:30:10.367Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7547,9 +7547,11 @@
   "closeFetchedFor": "2026-12-08"
  },
  "lastRun": {
-  "at": "2026-12-09T04:15:11.927Z",
+  "at": "2026-12-09T04:30:10.367Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13901,62 +13903,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T04:15:11.927Z",
-  "lastAttempt": "2026-12-09T04:15:11.927Z",
+  "asOf": "2026-12-09T04:30:10.367Z",
+  "lastAttempt": "2026-12-09T04:30:10.367Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7218.75,
-    "lastTime": 1796789110,
+    "last": 7215.25,
+    "lastTime": 1796790021,
     "settle": 7262.5,
     "settleDate": "2026-12-08",
     "indexClose": 7257.08,
-    "change": -43.75,
-    "changePct": -0.6024096385542169,
-    "expectedOpen": 7213.36265060241,
+    "change": -47.25,
+    "changePct": -0.6506024096385542,
+    "expectedOpen": 7209.865262650602,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26438.5,
-    "lastTime": 1796789107,
-    "settle": 26716.5,
+    "last": 26412.75,
+    "lastTime": 1796790022,
+    "settle": 26715.75,
     "settleDate": "2026-12-08",
     "indexClose": 24026.105,
-    "change": -278,
-    "changePct": -1.040555461980424,
-    "expectedOpen": 23776.10005212135,
+    "change": -303,
+    "changePct": -1.1341624322730974,
+    "expectedOpen": 23753.60994315151,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50551,
-    "lastTime": 1796789063,
-    "settle": 50781,
+    "last": 50533,
+    "lastTime": 1796790011,
+    "settle": 50783,
     "settleDate": "2026-12-08",
     "indexClose": 50738.8,
-    "change": -230,
-    "changePct": -0.4529253067092022,
-    "expectedOpen": 50508.99113447943,
+    "change": -250,
+    "changePct": -0.49229072721186223,
+    "expectedOpen": 50489.01759250143,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2708.2,
-    "lastTime": 1796789106,
+    "last": 2707.6,
+    "lastTime": 1796790011,
     "settle": 2719.199951171875,
     "settleDate": "2026-12-08",
     "indexClose": null,
-    "change": -10.999951171875182,
-    "changePct": -0.4045289559208255,
+    "change": -11.599951171875091,
+    "changePct": -0.4265942696444937,
     "expectedOpen": null,
     "valid": true
    }
@@ -14449,8 +14451,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T04:15:11.927Z",
-  "lastAttempt": "2026-12-09T04:15:11.927Z",
+  "asOf": "2026-12-09T04:30:10.367Z",
+  "lastAttempt": "2026-12-09T04:30:10.367Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15196,7 +15198,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T04:15:11.927Z",
+  "lastAttempt": "2026-12-09T04:30:10.367Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15458,7 +15460,7 @@
       "hd": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "pub": "2026-12-09T03:20:26.000Z",
+      "pub": "2026-12-09T04:05:55.000Z",
       "sum": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap."
      },
      {
@@ -15631,9 +15633,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 140,
-     "Yahoo": 6,
-     "Google News": 82,
+     "Finnhub": 137,
+     "Yahoo": 4,
+     "Google News": 81,
      "Nasdaq": 13,
      "Seeking Alpha": 27
     }
@@ -15641,9 +15643,16 @@
    "TSLA": {
     "items": [
      {
+      "hd": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=321179425e488cc06c139c6a9fdb723f7a02a3ace3f0c72183aaf0f7072a54cd",
+      "pub": "2026-12-09T03:41:02.000Z",
+      "sum": "A SpaceX and Tesla merger would have upended the SpaceX investment thesis."
+     },
+     {
       "hd": "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=154b31f767554bf769d8fa314ea754501f91d0b9467b4fd948b312e59ee311a1",
       "pub": "2026-12-09T02:13:33.000Z",
       "sum": "SpaceX shareholder Doug Clinton puts the odds of a 2027 merger at 90%. He favors a 10% to 20% premium for Tesla but thinks 30% is still possible."
      },
@@ -15688,13 +15697,6 @@
       "url": "https://finnhub.io/api/news?id=97bb6930b3f3674a1f12338da4e4465c7c23934b1c0ccf7c226061e1cedf5d68",
       "pub": "2026-12-08T22:11:01.000Z",
       "sum": "Sequoia Capital’s Shaun Maguire said an impasse over share-conversion math, far more than China governance concerns, derailed merger talks between SpaceX and Tesla."
-     },
-     {
-      "hd": "Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=0f2d9a72f502510149a94b04fc07483dd3d0f3cae7a72b25da24efec57716c2c",
-      "pub": "2026-12-08T21:50:01.000Z",
-      "sum": "Tesla could generate billions from vehicles it's already sold."
      },
      {
       "hd": "Stocks Gain as Tesla Continues Slide",
@@ -15817,9 +15819,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 188,
+     "Finnhub": 189,
      "Yahoo": 12,
-     "Google News": 41,
+     "Google News": 40,
      "Nasdaq": 11,
      "Seeking Alpha": 24
     }
@@ -15827,9 +15829,37 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Verizon CEO sends strong signal to SpaceX stock investors",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/stocks/verizon-ceo-sends-strong-signal-to-spacex-stock-investors?.tsrc=rss",
+      "pub": "2026-12-09T04:07:00.000Z",
+      "sum": "The satellite race is heating up, but the bigger opportunity may lie elsewhere."
+     },
+     {
+      "hd": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=321179425e488cc06c139c6a9fdb723f7a02a3ace3f0c72183aaf0f7072a54cd",
+      "pub": "2026-12-09T03:41:02.000Z",
+      "sum": "A SpaceX and Tesla merger would have upended the SpaceX investment thesis."
+     },
+     {
+      "hd": "Space Exploration Technologies Corp. (SPCX) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4976078-space-exploration-technologies-corp-spcx-presents-at-10th-annual-wells-fargo-tmt-summit?source=feed_symbol_SPCX",
+      "pub": "2026-12-09T03:35:08.000Z",
+      "sum": "Space Exploration Technologies Corp. (SPCX) 10th Annual Wells Fargo TMT Summit December 8, 2026 7:30 PM ESTCompany ParticipantsBret Johnsen - CFO &..."
+     },
+     {
+      "hd": "Elon Musk Said ‘I’m Not Selling Any Shares’ Before SpaceX’s Record-Breaking IPO — But Anthropic’s Cofounders Cashed Out $1.96 Billion in Theirs",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=6cce58a7bfa1510f01a52a38e52e3c9262e12242bbd295ec30f5c1520a891ac0",
+      "pub": "2026-12-09T02:30:06.000Z",
+      "sum": "Quick Read Elon Musk pledged not to sell any shares ahead of SpaceX’s record-breaking IPO, which raised $85.7 billion entirely through newly issued stock. That meant Musk and other existing shareholders received none of the IPO proceeds. Anthropic’s seven co-founders..."
+     },
+     {
       "hd": "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=154b31f767554bf769d8fa314ea754501f91d0b9467b4fd948b312e59ee311a1",
       "pub": "2026-12-09T02:13:33.000Z",
       "sum": "SpaceX shareholder Doug Clinton puts the odds of a 2027 merger at 90%. He favors a 10% to 20% premium for Tesla but thinks 30% is still possible."
      },
@@ -15876,25 +15906,11 @@
       "sum": "SpaceX stock looks like a coin flip with asymmetric outcomes."
      },
      {
-      "hd": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=97bb6930b3f3674a1f12338da4e4465c7c23934b1c0ccf7c226061e1cedf5d68",
-      "pub": "2026-12-08T22:11:01.000Z",
-      "sum": "Sequoia Capital’s Shaun Maguire said an impasse over share-conversion math, far more than China governance concerns, derailed merger talks between SpaceX and Tesla."
-     },
-     {
-      "hd": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=65c07dcde0067796e9ec955b284e4e090cbdc8f127e41470ba3d22a8555d48b4",
-      "pub": "2026-12-08T21:35:35.000Z",
-      "sum": "Key TakeawaysThe last of SpaceX’s standard 180-day IPO lockup ends after the close on Dec. 8, freeing up to 797."
-     },
-     {
-      "hd": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
-      "pub": "2026-12-08T21:31:00.000Z",
-      "sum": "Nvidia falls after the U.S. charges a Chinese executive in an alleged scheme to divert its technology to China."
+      "hd": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZTlpZldidUpBeDZmZmVYTHppUzY2UjN6TmV3eXlJaWJuRkFRRTVMOEItUEZZWDlfaGFxRjZHSFFtdVVOcXJzcFU1ZjhveHR3RGNKVE9pUVA4bkYtbDU4Zmx5RVRlQS1tR2hCNHhieTA3R0NCaTdMcjNwUQ?oc=5",
+      "pub": "2026-12-08T21:10:00.000Z",
+      "sum": "Tesla shares face a difficult couple of weeks now that a potential merger with SpaceX won’t happen anytime soon."
      },
      {
       "hd": "Sequoia’s Maguire Says Stock Math Helped Sour Tesla-SpaceX Deal",
@@ -15986,32 +16002,25 @@
       "url": "https://seekingalpha.com/article/4975590-no-deal-tesla-safety-net-is-gone-spacex-is-next?source=feed_symbol_SPCX",
       "pub": "2026-12-07T22:56:01.000Z",
       "sum": "Tesla, Inc.'s shelved SpaceX merger removes a near-term catalyst; Q3 cash generation and stronger auto margins offset rising R&D that clouds 2027 estimates."
-     },
-     {
-      "hd": "Tesla-SpaceX Deal Unravels in Matter of Days Over Price Disputes",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWM5RjhfYUhUZG9lWUJhLURuNS1vVENGU0Rnbmp2aU82cEMyUlpRdUlBTW1mbm5uME95U3o3Rm5oTWxXOE9mVGRiVnlDRTdGMW1pZl9zMU5fZHlsakpma19TZkhWUHR0MHlwckVxVDRiR0l6VmUwSkRSM213c1FBY0N2b0ZRTGxCTTBBSUtmMTI1SDBqU2RRdEYteGxxU2tnYXJsWE5OOFFYRDR5X1FldUtLZkZSZw?oc=5",
-      "pub": "2026-12-07T22:55:02.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Making SciFi Real -- Buy Tesla And SpaceX If You're OK With A Venture Perspective",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975585-making-scifi-real-buy-tesla-and-spacex-if-youre-ok-with-a-venture-perspective?source=feed_symbol_SPCX",
-      "pub": "2026-12-07T22:45:35.000Z",
-      "sum": "The bull case for Tesla, Inc. and SpaceX: Optimus could eventually make up 80% of Tesla; Starlink powers profits, with space data centers a growth opportunity."
      }
     ],
     "fetched": {
      "Finnhub": 174,
-     "Yahoo": 12,
-     "Google News": 39,
+     "Yahoo": 13,
+     "Google News": 38,
      "Nasdaq": 0,
-     "Seeking Alpha": 19
+     "Seeking Alpha": 20
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Elon Musk Said ‘I’m Not Selling Any Shares’ Before SpaceX’s Record-Breaking IPO — But Anthropic’s Cofounders Cashed Out $1.96 Billion in Theirs",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-said-m-not-023006124.html?.tsrc=rss",
+      "pub": "2026-12-09T02:30:06.000Z",
+      "sum": "Quick Read Elon Musk pledged not to sell any shares ahead of SpaceX’s record-breaking IPO, which raised $85.7 billion entirely through newly issued stock. That meant Musk and other existing shareholders received none of the IPO proceeds. Anthropic’s seven co-founders..."
+     },
      {
       "hd": "Anthropic to stop users from developing new or improved code-breaking methods",
       "src": "Reuters",
@@ -16074,13 +16083,6 @@
       "url": "https://finnhub.io/api/news?id=23aa65d083d23c6807033acc6edeb6761ad5ef27404788d4b26acb374167a494",
       "pub": "2026-12-08T22:02:31.000Z",
       "sum": "Rubrik (RBRK) CEO Bipul Sinha joins Yahoo Finance's Deirdre Bosa to discuss tactics to defend against AI-driven attacks and says that Anthropic's (ANT) approach of giving cyber defenders first access is the right model."
-     },
-     {
-      "hd": "AI Shakes the Technology Protecting the World's Secrets",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=863f3bfbcc7e7dce964244adfcfc646c7986e237b8bb8b722966f7849c4f7fc7",
-      "pub": "2026-12-08T21:57:46.000Z",
-      "sum": "The US-China Economic Security Review Commission warned that Chinese hacking groups are amassing Western files containing secrets protected with encryption technology, which they can't yet access but plan to decrypt in the \"near future\". Anthropic PBC and OpenAI discovered weaknesses in some current cryptography standards, prompting the NSA to issue an urgent warning for organizations to transition to more secure encryption protocols. Bloomberg's Rachel Metz and Elena Eisenstadt join for a closer look."
      },
      {
       "hd": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -16190,19 +16192,40 @@
     ],
     "fetched": {
      "Finnhub": 115,
-     "Yahoo": 14,
-     "Google News": 40,
+     "Yahoo": 13,
+     "Google News": 39,
      "Nasdaq": 14,
      "Seeking Alpha": 18
     }
    }
   },
-  "asOf": "2026-12-09T03:30:10.617Z",
-  "lastAttempt": "2026-12-09T03:30:10.617Z",
+  "asOf": "2026-12-09T04:30:10.367Z",
+  "lastAttempt": "2026-12-09T04:30:10.367Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkVaTkRhWXJweE9pRVpyVi14M1hqYWRCT2x4R2V0b2RrQ1J3ZTdYT2tQRXpWR3VidFNfbndmclNsWm93VjlaOFJOZDEtUHpRSFdIUjQwUVlKWGlWWW9DSWZfY1FfYzk3T1FQcXBqWnhtenBzOGNtcnhLNzg5WmVxRlpOZUtYNEpORDRnNGpRZk03Q0MzeER3RnJ1YjhTM3hnZi1pNl9IWUt2c0FKVGd3MFcyX3FLbWZuUmxvY2hDSQ?oc=5",
+    "pub": "2026-12-09T03:58:49.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+    "pub": "2026-12-09T03:38:55.000Z",
+    "sum": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade."
+   },
+   {
+    "hd": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+    "pub": "2026-12-09T03:18:53.000Z",
+    "sum": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
+   },
    {
     "hd": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
     "src": "WSJ",
@@ -16211,25 +16234,11 @@
     "sum": ""
    },
    {
-    "hd": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
-    "pub": "2026-12-09T02:59:00.000Z",
-    "sum": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post."
-   },
-   {
     "hd": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
     "pub": "2026-12-09T02:48:13.000Z",
     "sum": "The legislation does not require the administration to stop using its preferred name for the Defense Department, but it does prevent the change from becoming permanent."
-   },
-   {
-    "hd": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump, Xi meeting, US officials and wife say",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkVaTkRhWXJweE9pRVpyVi14M1hqYWRCT2x4R2V0b2RrQ1J3ZTdYT2tQRXpWR3VidFNfbndmclNsWm93VjlaOFJOZDEtUHpRSFdIUjQwUVlKWGlWWW9DSWZfY1FfYzk3T1FQcXBqWnhtenBzOGNtcnhLNzg5WmVxRlpOZUtYNEpORDRnNGpRZk03Q0MzeER3RnJ1YjhTM3hnZi1pNl9IWUt2c0FKVGd3MFcyX3FLbWZuUmxvY2hDSQ?oc=5",
-    "pub": "2026-12-09T01:06:21.000Z",
-    "sum": ""
    },
    {
     "hd": "Robot Soldiers, Satellites Help China Push Boundaries of Military Tech",
@@ -16330,13 +16339,6 @@
     "sum": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night."
    },
    {
-    "hd": "AfD to lead Germany's first far-right state government since World War Two",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-    "pub": "2026-12-08T23:05:24.000Z",
-    "sum": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics."
-   },
-   {
     "hd": "Australian Arrested on Suspicion of Collecting Information for China",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
@@ -16362,6 +16364,13 @@
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDdpR0VFT2JXTEhKY1dMd2FUWHFFSVB2aTJ2NHljRUZTTWZBeXA0V1AxNDlLRFhsVDZMamktcm9mbWM1N3F6NzlKcjJoaGJkbF8wbzVkQl90QkRndUdvc1FfRXVscUhzVDN2Zk4wRDdVMEpZdUgxTDdhTE1DTjBLWU5WMEMyallEWVdKVy04bXUxVTc5dDJ4WTFyQkNVNWRfZ0ZZelQ3WkVOZ1UzN28tZ9IBtgFBVV95cUxOZ0MyaHJRZVNOeUVMQ3lzNU56MlBITTd0YUtpV2g4Q0ZLUGkzY0hpdFdMaHZSaTFmdWFmQ0ZheUFmRnlCcmhzNTg4TmdwUDRSaEdaRmFiNWNYamFhcGhTNHFXaDRxVTF2NXR4Y0stNzZkS0FVYl9KT2hQTnNvWlczMnNtU1BWdTFCbTV5b2RXMElaOHphZVVjQkF1ejFNcElncmJ3LWNPLTd2TlJaSzc1MG1nM1JsUQ?oc=5",
     "pub": "2026-12-08T21:46:35.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump calls himself a ‘hater’ but doesn’t get why Zelensky hates Ukraine-invader Putin",
+    "src": "The Independent",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG4xTm03alUybllScFBxczdOY2JXOTlBNmc5Nk0xbU5OY21KWkJXZGxHbExCbVhPejQyYkhfRWpBMEJCaWl2M3B5WFhYRjc5U1pXVTdhU3BIb3F2OXR0QW5GRkdtZU13ODlTTjhWVlBLUmtHTjRHVHd2dTVSdXU3MUZWRHVkQ2w0VVJFdjcwMTdhN3RyOGt1YndGR0VvRGlkak02bjZOSEJsNkZo?oc=5",
+    "pub": "2026-12-08T21:28:00.000Z",
     "sum": ""
    },
    {
@@ -16405,13 +16414,6 @@
     "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
     "pub": "2026-12-08T20:34:56.000Z",
     "sum": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza."
-   },
-   {
-    "hd": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0?oc=5",
-    "pub": "2026-12-08T20:12:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -16430,8 +16432,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-09T03:30:10.617Z",
-  "lastAttempt": "2026-12-09T03:30:10.617Z",
+  "asOf": "2026-12-09T04:30:10.367Z",
+  "lastAttempt": "2026-12-09T04:30:10.367Z",
   "lastError": null
  }
 }
