@@ -22,6 +22,12 @@
 # Snapshots are written under /config/www/daybreak-cams. /config/www is already
 # on Home Assistant's default allowlist, so this package does not set
 # homeassistant: allowlist_external_dirs.
+#
+# shell_command values are one literal line. Home Assistant execs the first
+# whitespace token and does not run a shell, so a command must not start with
+# {% %}. script.daybreak_home_publish builds the base64 payload and passes it
+# as {{ payload }}. The minute refresh skips the write until sensor.daybreak_link
+# exists, so a template miss cannot log an error every minute.
 
 template:
   - sensor:
@@ -75,94 +81,112 @@ template:
 shell_command:
   daybreak_cams_mkdir: "mkdir -p /config/www/daybreak-cams"
   daybreak_cam_mark: "python3 /config/scripts/daybreak_home_write.py --mark '{{ slug }}'"
-  # payload is base64 JSON. cams_updated is optional service data; blank keeps
-  # the previous stamp so a state refresh cannot wipe a newer snapshot time.
-  daybreak_home_write: |
-    {%- set up = state_attr('sensor.daybreak_link', 'nest_upstairs') | string -%}
-    {%- set dn = state_attr('sensor.daybreak_link', 'nest_downstairs') | string -%}
-    {%- set thermos = namespace(items=[]) -%}
-    {%- for pair in [('upstairs', 'Upstairs', up), ('downstairs', 'Downstairs', dn)] -%}
-      {%- set eid = pair[2] -%}
-      {%- set st = states(eid) if eid else '' -%}
-      {%- if eid and st not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
-        {%- set unit_raw = state_attr(eid, 'temperature_unit') | string -%}
-        {%- set unit = 'C' if 'C' in unit_raw else 'F' -%}
-        {%- set action_raw = state_attr(eid, 'hvac_action') -%}
-        {%- set thermos.items = thermos.items + [{
-          'key': pair[0],
-          'name': pair[1],
-          'current_temp': state_attr(eid, 'current_temperature'),
-          'set_temp': state_attr(eid, 'temperature'),
-          'hvac_action': action_raw if action_raw else 'idle',
-          'hvac_mode': st,
-          'unit': unit
-        }] -%}
-      {%- endif -%}
-    {%- endfor -%}
-    {%- set light_ids = ['light.elgato_cw30k1a04430', 'light.elgato_key_light_mini_f884', 'light.elgato_key_light_7897'] -%}
-    {%- set lights = namespace(items=[]) -%}
-    {%- for eid in light_ids -%}
-      {%- set st = states(eid) -%}
-      {%- if st not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
-        {%- set bri = state_attr(eid, 'brightness') -%}
-        {%- set pct = ((bri / 255) * 100) | round(0) | int if bri is number else none -%}
-        {%- set kelvin = state_attr(eid, 'color_temp_kelvin') -%}
-        {%- set kmin = state_attr(eid, 'min_color_temp_kelvin') -%}
-        {%- set kmax = state_attr(eid, 'max_color_temp_kelvin') -%}
-        {%- set fname = state_attr(eid, 'friendly_name') -%}
-        {%- set lights.items = lights.items + [{
-          'entity_id': eid,
-          'name': fname if fname else eid,
-          'on': st == 'on',
-          'brightness_pct': pct,
-          'color_temp_kelvin': (kelvin | round(0) | int) if kelvin is number else none,
-          'min_kelvin': (kmin | round(0) | int) if kmin is number else 2900,
-          'max_kelvin': (kmax | round(0) | int) if kmax is number else 7000
-        }] -%}
-      {%- endif -%}
-    {%- endfor -%}
-    {%- set cam_raw = state_attr('sensor.daybreak_link', 'cameras') -%}
-    {%- set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) -%}
-    {%- set cams = namespace(items=[]) -%}
-    {%- for cdef in cam_defs -%}
-      {%- set best = namespace(t=none, label=none) -%}
-      {%- for ev in (cdef.events or []) -%}
-        {%- set evs = states(ev.entity_id) -%}
-        {%- if evs not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
-          {%- set dt = as_datetime(evs) -%}
-          {%- if dt and (best.t is none or dt > best.t) -%}
-            {%- set best.t = dt -%}
-            {%- set best.label = ev.label -%}
-          {%- endif -%}
-        {%- endif -%}
-      {%- endfor -%}
-      {%- set cams.items = cams.items + [{
-        'slug': cdef.slug,
-        'name': cdef.name,
-        'last_event': best.label,
-        'last_event_time': best.t.isoformat() if best.t else none
-      }] -%}
-    {%- endfor -%}
-    {%- set stamp = namespace(v='') -%}
-    {%- if cams_updated is defined and cams_updated -%}
-      {%- set stamp.v = cams_updated | string -%}
-    {%- endif -%}
-    {%- set snap = namespace(v='') -%}
-    {%- if snapshot_slug is defined and snapshot_slug -%}
-      {%- set snap.v = snapshot_slug | string -%}
-    {%- endif -%}
-    {%- set payload = {
-      'schema_version': 1,
-      'updated': now().isoformat(),
-      'cams_updated': stamp.v,
-      'snapshot_slug': snap.v,
-      'thermostats': thermos.items,
-      'lights': lights.items,
-      'cams': cams.items
-    } | to_json | base64_encode | replace('\n', '') -%}
-    python3 /config/scripts/daybreak_home_write.py '{{ payload }}'
+  daybreak_home_write: "python3 /config/scripts/daybreak_home_write.py '{{ payload }}'"
 
 script:
+  daybreak_home_publish:
+    alias: Daybreak home publish JSON
+    mode: queued
+    max: 3
+    fields:
+      cams_updated:
+        description: Optional ISO timestamp. Blank keeps the previous stamp.
+        example: "2026-12-08T18:41:00-05:00"
+      snapshot_slug:
+        description: Optional slug whose snapshot just finished.
+        example: garage
+    sequence:
+      - condition: template
+        value_template: >-
+          {{ states('sensor.daybreak_link') not in ['unknown', 'unavailable', 'none', 'None', ''] }}
+      - variables:
+          payload: |
+            {%- set up = state_attr('sensor.daybreak_link', 'nest_upstairs') | string -%}
+            {%- set dn = state_attr('sensor.daybreak_link', 'nest_downstairs') | string -%}
+            {%- set thermos = namespace(items=[]) -%}
+            {%- for pair in [('upstairs', 'Upstairs', up), ('downstairs', 'Downstairs', dn)] -%}
+              {%- set eid = pair[2] -%}
+              {%- set st = states(eid) if eid else '' -%}
+              {%- if eid and st not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
+                {%- set unit_raw = state_attr(eid, 'temperature_unit') | string -%}
+                {%- set unit = 'C' if 'C' in unit_raw else 'F' -%}
+                {%- set action_raw = state_attr(eid, 'hvac_action') -%}
+                {%- set thermos.items = thermos.items + [{
+                  'key': pair[0],
+                  'name': pair[1],
+                  'current_temp': state_attr(eid, 'current_temperature'),
+                  'set_temp': state_attr(eid, 'temperature'),
+                  'hvac_action': action_raw if action_raw else 'idle',
+                  'hvac_mode': st,
+                  'unit': unit
+                }] -%}
+              {%- endif -%}
+            {%- endfor -%}
+            {%- set light_ids = ['light.elgato_cw30k1a04430', 'light.elgato_key_light_mini_f884', 'light.elgato_key_light_7897'] -%}
+            {%- set lights = namespace(items=[]) -%}
+            {%- for eid in light_ids -%}
+              {%- set st = states(eid) -%}
+              {%- if st not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
+                {%- set bri = state_attr(eid, 'brightness') -%}
+                {%- set pct = ((bri / 255) * 100) | round(0) | int if bri is number else none -%}
+                {%- set kelvin = state_attr(eid, 'color_temp_kelvin') -%}
+                {%- set kmin = state_attr(eid, 'min_color_temp_kelvin') -%}
+                {%- set kmax = state_attr(eid, 'max_color_temp_kelvin') -%}
+                {%- set fname = state_attr(eid, 'friendly_name') -%}
+                {%- set lights.items = lights.items + [{
+                  'entity_id': eid,
+                  'name': fname if fname else eid,
+                  'on': st == 'on',
+                  'brightness_pct': pct,
+                  'color_temp_kelvin': (kelvin | round(0) | int) if kelvin is number else none,
+                  'min_kelvin': (kmin | round(0) | int) if kmin is number else 2900,
+                  'max_kelvin': (kmax | round(0) | int) if kmax is number else 7000
+                }] -%}
+              {%- endif -%}
+            {%- endfor -%}
+            {%- set cam_raw = state_attr('sensor.daybreak_link', 'cameras') -%}
+            {%- set cam_defs = (cam_raw | from_json) if (cam_raw is string and cam_raw.lstrip()[:1] == '[') else ([] if cam_raw is string else (cam_raw or [])) -%}
+            {%- set cams = namespace(items=[]) -%}
+            {%- for cdef in cam_defs -%}
+              {%- set best = namespace(t=none, label=none) -%}
+              {%- for ev in (cdef.events or []) -%}
+                {%- set evs = states(ev.entity_id) -%}
+                {%- if evs not in ['unknown', 'unavailable', 'none', 'None', ''] -%}
+                  {%- set dt = as_datetime(evs) -%}
+                  {%- if dt and (best.t is none or dt > best.t) -%}
+                    {%- set best.t = dt -%}
+                    {%- set best.label = ev.label -%}
+                  {%- endif -%}
+                {%- endif -%}
+              {%- endfor -%}
+              {%- set cams.items = cams.items + [{
+                'slug': cdef.slug,
+                'name': cdef.name,
+                'last_event': best.label,
+                'last_event_time': best.t.isoformat() if best.t else none
+              }] -%}
+            {%- endfor -%}
+            {%- set stamp = namespace(v='') -%}
+            {%- if cams_updated is defined and cams_updated -%}
+              {%- set stamp.v = cams_updated | string -%}
+            {%- endif -%}
+            {%- set snap = namespace(v='') -%}
+            {%- if snapshot_slug is defined and snapshot_slug -%}
+              {%- set snap.v = snapshot_slug | string -%}
+            {%- endif -%}
+            {{- {
+              'schema_version': 1,
+              'updated': now().isoformat(),
+              'cams_updated': stamp.v,
+              'snapshot_slug': snap.v,
+              'thermostats': thermos.items,
+              'lights': lights.items,
+              'cams': cams.items
+            } | to_json | base64_encode | replace('\n', '') -}}
+      - action: shell_command.daybreak_home_write
+        data:
+          payload: "{{ payload }}"
+
   daybreak_snapshot_one:
     alias: Daybreak snapshot one camera
     mode: queued
@@ -176,7 +200,7 @@ script:
           cam_entity: >-
             {% set ns = namespace(eid='') %}
             {% set cam_raw = state_attr('sensor.daybreak_link', 'cameras') %}
-            {% set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) %}
+            {% set cam_defs = (cam_raw | from_json) if (cam_raw is string and cam_raw.lstrip()[:1] == '[') else ([] if cam_raw is string else (cam_raw or [])) %}
             {% for item in cam_defs %}
               {% if item.slug == slug %}
                 {% set ns.eid = item.entity_id %}
@@ -197,7 +221,7 @@ script:
           entity_id: "{{ cam_entity }}"
         data:
           filename: "/config/www/daybreak-cams/{{ slug }}.jpg"
-      - action: shell_command.daybreak_home_write
+      - action: script.daybreak_home_publish
         data:
           snapshot_slug: "{{ slug }}"
           cams_updated: "{{ now().isoformat() }}"
@@ -210,7 +234,7 @@ script:
       - repeat:
           for_each: >-
             {% set cam_raw = state_attr('sensor.daybreak_link', 'cameras') %}
-            {% set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) %}
+            {% set cam_defs = (cam_raw | from_json) if (cam_raw is string and cam_raw.lstrip()[:1] == '[') else ([] if cam_raw is string else (cam_raw or [])) %}
             {{ cam_defs | map(attribute='slug') | list }}
           sequence:
             - action: script.daybreak_snapshot_one
@@ -235,7 +259,7 @@ automation:
           - event.side_motion
           - event.backyard_motion
     actions:
-      - action: shell_command.daybreak_home_write
+      - action: script.daybreak_home_publish
 
   - id: daybreak_home_snapshots
     alias: Daybreak home camera snapshots
@@ -378,7 +402,7 @@ automation:
               - condition: template
                 value_template: >-
                   {% set cam_raw = state_attr('sensor.daybreak_link', 'cameras') %}
-                  {% set cam_defs = (cam_raw | from_json) if cam_raw is string else (cam_raw or []) %}
+                  {% set cam_defs = (cam_raw | from_json) if (cam_raw is string and cam_raw.lstrip()[:1] == '[') else ([] if cam_raw is string else (cam_raw or [])) %}
                   {{ action == 'snapshot' and body.slug in (cam_defs | map(attribute='slug') | list) }}
             sequence:
               - action: script.daybreak_snapshot_one
