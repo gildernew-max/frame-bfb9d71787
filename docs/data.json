@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T22:45:13.528Z",
+ "generatedAt": "2026-12-09T23:00:13.360Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 53,
+     "temp": 52,
      "i": "cloud",
      "cond": "Overcast",
      "windMph": 2,
-     "windDir": "WNW",
-     "observed": "2026-12-09T17:00"
+     "windDir": "SSE",
+     "observed": "2026-12-09T18:00"
     },
     "today": {
      "h": 54,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T17:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 53,
-      "pop": 16
-     },
-     {
       "t": "2026-12-09T18:00",
       "i": "cloud",
       "text": "Overcast",
@@ -155,8 +148,8 @@
      },
      {
       "t": "2026-12-09T22:00",
-      "i": "rain",
-      "text": "Drizzle",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 52,
       "pop": 27
      },
@@ -183,8 +176,8 @@
      },
      {
       "t": "2026-12-10T02:00",
-      "i": "rain",
-      "text": "Drizzle",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 51,
       "pop": 9
      },
@@ -201,6 +194,13 @@
       "text": "Overcast",
       "temp": 51,
       "pop": 9
+     },
+     {
+      "t": "2026-12-10T05:00",
+      "i": "rain",
+      "text": "Drizzle",
+      "temp": 50,
+      "pop": 3
      }
     ]
    },
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 42,
+     "temp": 38,
      "i": "cloud",
      "cond": "Overcast",
      "windMph": 4,
-     "windDir": "SSW",
-     "observed": "2026-12-09T16:00"
+     "windDir": "WNW",
+     "observed": "2026-12-09T17:00"
     },
     "today": {
      "h": 45,
@@ -317,52 +317,45 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T16:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 42,
-      "pop": 3
-     },
-     {
       "t": "2026-12-09T17:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 39,
+      "temp": 38,
       "pop": 2
      },
      {
       "t": "2026-12-09T18:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 37,
+      "temp": 35,
       "pop": 2
      },
      {
       "t": "2026-12-09T19:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 35,
+      "temp": 33,
       "pop": 3
      },
      {
       "t": "2026-12-09T20:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 34,
+      "temp": 33,
       "pop": 4
      },
      {
       "t": "2026-12-09T21:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 34,
+      "temp": 32,
       "pop": 4
      },
      {
       "t": "2026-12-09T22:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 34,
+      "temp": 33,
       "pop": 1
      },
      {
@@ -376,14 +369,14 @@
       "t": "2026-12-10T00:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 34,
+      "temp": 33,
       "pop": 1
      },
      {
       "t": "2026-12-10T01:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 33,
+      "temp": 32,
       "pop": 0
      },
      {
@@ -397,14 +390,21 @@
       "t": "2026-12-10T03:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 33,
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-10T04:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 32,
       "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-09T22:00:16.658Z",
-  "lastAttempt": "2026-12-09T22:00:16.658Z",
+  "asOf": "2026-12-09T23:00:13.360Z",
+  "lastAttempt": "2026-12-09T23:00:13.360Z",
   "lastError": null
  },
  "nfl": {
@@ -7557,12 +7557,14 @@
   "closeFetchedFor": "2026-12-09"
  },
  "lastRun": {
-  "at": "2026-12-09T22:45:13.528Z",
+  "at": "2026-12-09T23:00:13.360Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "extended",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13929,62 +13931,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T21:45:13.719Z",
-  "lastAttempt": "2026-12-09T21:45:13.719Z",
+  "asOf": "2026-12-09T23:00:13.360Z",
+  "lastAttempt": "2026-12-09T23:00:13.360Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7264.5,
-    "lastTime": 1796852115,
+    "last": 7275,
+    "lastTime": 1796853599,
     "settle": 7264.5,
     "settleDate": "2026-12-09",
     "indexClose": 7258.07,
-    "change": 0,
-    "changePct": 0,
-    "expectedOpen": 7258.07,
+    "change": 10.5,
+    "changePct": 0.14453850918851952,
+    "expectedOpen": 7268.560706173859,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26875.5,
-    "lastTime": 1796852114,
+    "last": 26928,
+    "lastTime": 1796853598,
     "settle": 26885.5,
     "settleDate": "2026-12-09",
     "indexClose": 24063.383,
-    "change": -10,
-    "changePct": -0.03719477041527961,
-    "expectedOpen": 24054.432679939,
+    "change": 42.5,
+    "changePct": 0.15807777426493835,
+    "expectedOpen": 24101.42186025925,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50763,
-    "lastTime": 1796852114,
+    "last": 50849,
+    "lastTime": 1796853595,
     "settle": 50790,
     "settleDate": "2026-12-09",
     "indexClose": 50735.17,
-    "change": -27,
-    "changePct": -0.0531600708800945,
-    "expectedOpen": 50708.19914766686,
+    "change": 59,
+    "changePct": 0.11616459933057688,
+    "expectedOpen": 50794.10630695018,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2737,
-    "lastTime": 1796852113,
+    "last": 2739.9,
+    "lastTime": 1796853599,
     "settle": 2738.699951171875,
     "settleDate": "2026-12-09",
     "indexClose": null,
-    "change": -1.699951171875,
-    "changePct": -0.062071464643200513,
+    "change": 1.200048828125091,
+    "changePct": 0.04381819292075412,
     "expectedOpen": null,
     "valid": true
    }
@@ -14508,8 +14510,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T22:45:13.528Z",
-  "lastAttempt": "2026-12-09T22:45:13.528Z",
+  "asOf": "2026-12-09T23:00:13.360Z",
+  "lastAttempt": "2026-12-09T23:00:13.360Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15255,8 +15257,8 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T22:45:13.528Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-09T23:00:13.360Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -15466,44 +15468,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T22:45:13.528Z",
-  "lastAttempt": "2026-12-09T22:45:13.528Z",
+  "asOf": "2026-12-09T23:00:13.360Z",
+  "lastAttempt": "2026-12-09T23:00:13.360Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 136.53,
-    "time": 1796856313,
+    "price": 136.21,
+    "time": 1796857230,
     "ref": 132.82,
     "refTime": 1796850001,
-    "change": 3.710000000000008,
-    "changePct": 2.793254028007836
+    "change": 3.390000000000015,
+    "changePct": 2.552326456858918
    },
    "TSLA": {
     "session": "post",
-    "price": 353.4562,
-    "time": 1796856305,
+    "price": 353.35,
+    "time": 1796857219,
     "ref": 349.02,
     "refTime": 1796850000,
-    "change": 4.436200000000042,
-    "changePct": 1.2710446392756984
+    "change": 4.330000000000041,
+    "changePct": 1.240616583576884
    },
    "SPCX": {
     "session": "post",
-    "price": 139.24,
-    "time": 1796856299,
+    "price": 139.0263,
+    "time": 1796857230,
     "ref": 137.98,
     "refTime": 1796850001,
-    "change": 1.2600000000000193,
-    "changePct": 0.9131758225829971
+    "change": 1.0463000000000022,
+    "changePct": 0.7582983041020455
    },
    "ANT": {
     "session": "post",
-    "price": 120.5967,
-    "time": 1796856303,
+    "price": 120.47,
+    "time": 1796857228,
     "ref": 118.47,
     "refTime": 1796850001,
-    "change": 2.1266999999999996,
-    "changePct": 1.795138009622689
+    "change": 2,
+    "changePct": 1.688191103232886
    }
   }
  },
@@ -15514,18 +15516,46 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Update: Nvidia Files Delayed 10-Q Quarterly Report",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-224956561.html?.tsrc=rss",
+      "pub": "2026-12-09T22:49:56.000Z",
+      "sum": "(Updates with further information in the fourth, fifth and sixth paragraphs.) Nvidia (NVDA) filed"
+     },
+     {
+      "hd": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html?.tsrc=rss",
+      "pub": "2026-12-09T22:48:19.000Z",
+      "sum": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q."
+     },
+     {
+      "hd": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-investors-scour.html?.tsrc=rss",
+      "pub": "2026-12-09T22:36:59.000Z",
+      "sum": "Drama surrounding Nvidia continues as the AI chipmaker released its delayed 10-Q report late Wednesday."
+     },
+     {
+      "hd": "Nvidia Files Delayed 10-Q Ahead of Final Deadline, Warns of 'Material' Fines",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/nvidia-files-delayed-10-q-223217485.html?.tsrc=rss",
+      "pub": "2026-12-09T22:32:17.000Z",
+      "sum": "Nvidia Corp. filed its mandatory quarterly financial statement with the US Securities and Exchange Commission, submitting the so-called 10-Q report ahead of a final deadline on Wednesday. The company warned that it is facing potentially \"material\" fines tied to Taiwan deliveries of chips to one unidentified customer, saying it's \"reasonably possible\" that the US government finds export-restriction violations. We get reaction from Bloomberg's Mike Shepard in Washington."
+     },
+     {
+      "hd": "Nvidia files delayed 10-Q; CEO Jensen Huang’s base salary reduced to $1",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-222043028.html?.tsrc=rss",
+      "pub": "2026-12-09T22:20:43.000Z",
+      "sum": "Investing.com -- Nvidia (NASDAQ: NVDA) filed its delayed quarterly report on Form 10-Q Wednesday, disclosing potential material fines related to certain Taiwan deliveries, financing delays among AI computing neocloud customers and ongoing government investigations involving Singapore-based Megaspeed International."
+     },
+     {
       "hd": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html?.tsrc=rss",
       "pub": "2026-12-09T22:14:08.000Z",
       "sum": "Replit (REPI.PVT) founder and CEO Amjad Masad joins Yahoo Finance's Deirdre Bosa to discuss Nvidia's (NVDA) board reportedly cutting CEO Jensen Huang's salary to $1 as he faces scrutiny from US lawmakers on Capitol Hill."
-     },
-     {
-      "hd": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-      "pub": "2026-12-09T22:13:54.000Z",
-      "sum": ""
      },
      {
       "hd": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
@@ -15542,31 +15572,17 @@
       "sum": "Nvidia's delayed 10-Q discloses US investigations and possible export fines, as a filing confirms Huang's conduct violations."
      },
      {
-      "hd": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-investors-scour.html?.tsrc=rss",
-      "pub": "2026-12-09T22:00:25.000Z",
-      "sum": "Drama surrounding Nvidia continues as the AI chipmaker released its delayed 10-Q report late Wednesday."
-     },
-     {
-      "hd": "Nvidia just filed its delayed quarterly financial report",
-      "src": "Yahoo Finance",
-      "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "pub": "2026-12-09T21:59:35.000Z",
-      "sum": "AI chip behemoth Nvidia filed its eagerly awaited quarterly financials report Wednesday less than an hour before it was due."
-     },
-     {
-      "hd": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4b6261a961e61d6777186e61eedddbf317e69cc89dfe00687df9c17a19c6107b",
-      "pub": "2026-12-09T21:57:06.000Z",
-      "sum": "Nvidia files delayed 10-Q report."
-     },
-     {
       "hd": "Nvidia files quarterly financials after missing first deadline",
       "src": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2VrM3FRQ29LNHRSWENVMDVBNk84QXNWd0czaTRBeEN3QUkxU1ByRFBCOGNwVnpPblZJcGNDVnZ6dnVkNVhOYzBtWGpJSnV3WVp6dlpTS3ZVR0lQa25vYWlMV25PQjZkZjk2ZUlZblRfLUJaY1RxcnY1Z2VvSUFfcEt5dGE?oc=5",
       "pub": "2026-12-09T21:47:32.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
+      "pub": "2026-12-09T21:42:59.000Z",
       "sum": ""
      },
      {
@@ -15589,20 +15605,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVBobDBrcnpBUTJnMExLaE01R29udUpIMTh6a2kxd19sU2QyOTBRTldpcHRHcENPUGVuSEl2RUR5V29mNUVJeWlDaFdSSzFMb29uMHlCd1dndUhiNm94VU5CQXgyZWNDbHVDb1Vybng1bklITW5PdExZYnFKN0lNdzVsekNNcWxWa3hCeg?oc=5",
       "pub": "2026-12-09T21:00:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=a49af2d0a8b71b5a6becdf3a0bb6455870177c7f4c2e28d66756362671a7f78b",
-      "pub": "2026-12-09T20:56:10.000Z",
-      "sum": "(Updates with index/price moves, economic news from the first paragraph.) US equity indexes fell"
-     },
-     {
-      "hd": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7626345780be9d4580e8a0ccee2eb1ece1510849148c2b19d311a5c97e07078a",
-      "pub": "2026-12-09T20:50:01.000Z",
-      "sum": "The AI infrastructure build-out will keep heating up in 2027."
      },
      {
       "hd": "Nvidia faces a new filing deadline after requesting time to address scandal’s fallout",
@@ -15691,8 +15693,8 @@
     ],
     "fetched": {
      "Finnhub": 113,
-     "Yahoo": 9,
-     "Google News": 78,
+     "Yahoo": 11,
+     "Google News": 77,
      "Nasdaq": 10,
      "Seeking Alpha": 27
     }
@@ -15712,6 +15714,13 @@
       "url": "https://www.tikr.com/blog/musk-calls-chinese-carmakers-super-good-byd-is-the-proof-in-teslas-own-market?ref=yahoofinance&tlnk=yf-261209-3hhx79qq&.tsrc=rss",
       "pub": "2026-12-09T21:35:23.000Z",
       "sum": "Key TakeawaysElon Musk called Chinese carmakers “super good” on Nov. 6, days before Tesla’s October China retail sales came in down 66%."
+     },
+     {
+      "hd": "Tesla Stock’s SpaceX Premium Is Fading Fast",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/1c5bd7c3-1239-398e-ba96-40a9d283f8e3/tesla-stock%E2%80%99s-spacex-premium.html?.tsrc=rss",
+      "pub": "2026-12-09T21:15:00.000Z",
+      "sum": "Tesla stock has lost more than $60 in the blink of an eye."
      },
      {
       "hd": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
@@ -15747,13 +15756,6 @@
       "url": "https://finnhub.io/api/news?id=6ffcf3299e137087e3cd2ae803aecc9fe56fccbde7ce7be857eaa60dd0c812af",
       "pub": "2026-12-09T20:12:15.000Z",
       "sum": "Tesla (TSLA) is back under the microscope after it scrapped high profile merger talks with SpaceX over valuation, erasing a chunk of market value and forcing investors to reassess the story. Investors have been reminded how tightly Tesla’s story is tied to sentiment, as the share price dropped sharply on the merger news. This contributed to a 7 day share price return of down 14.08% and a year to date share price return of down 16.75%, even though the 3 year total shareholder return of 53.88%..."
-     },
-     {
-      "hd": "Opinion: Musk Sees “Universal Epic Income in 5 to 10 Years.” Grok and Optimus Have to Deliver It First",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=64dd1cff390294c6caeb6e801f6f4caa51cdf09591b59955e117a7f041198e1e",
-      "pub": "2026-12-09T20:09:14.000Z",
-      "sum": "Key TakeawaysElon Musk said on The Tim Pool Show that “universal epic income” is 5 to 10 years away, and named Optimus among the products meant to deliver it. Analysts expect Tesla’s revenue to grow steadily through 2028, while its R&D spending has nearly tripled since 2021."
      },
      {
       "hd": "Tesla: The Lower It Goes, The More A SpaceX Merger Makes Sense (Rating Upgrade)",
@@ -15878,7 +15880,7 @@
     "fetched": {
      "Finnhub": 183,
      "Yahoo": 19,
-     "Google News": 44,
+     "Google News": 43,
      "Nasdaq": 11,
      "Seeking Alpha": 23
     }
@@ -15891,6 +15893,20 @@
       "url": "https://finnhub.io/api/news?id=12e00aa1f40b1cdc33ebd7e03f0fdf48a7cf01cf9fd3adc2e224faee9fb2a5be",
       "pub": "2026-12-09T21:41:00.000Z",
       "sum": "Tesla (TSLA) may have become too expensive even for Elon Musk himself. The collapse of merger talks with SpaceX (SPCX), announced on December 7, is a major blow to investors. Many saw the deal as a way to justify the electric vehicle (EV) company’s valuation. Ironically, the stock’s high valuation appears to have been one of the main obstacles to closing the deal. TSLA’s recent sell-off has done little to make its valuation more reasonable. Wall Street’s earnings expectations have also been movi"
+     },
+     {
+      "hd": "Tesla Stock’s SpaceX Premium Is Fading Fast",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/1c5bd7c3-1239-398e-ba96-40a9d283f8e3/tesla-stock%E2%80%99s-spacex-premium.html?.tsrc=rss",
+      "pub": "2026-12-09T21:15:00.000Z",
+      "sum": "Tesla stock has lost more than $60 in the blink of an eye."
+     },
+     {
+      "hd": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/d1506fa0-dc9e-312f-ab53-de1c55ace46c/sell-spacex-stock%2C-says.html?.tsrc=rss",
+      "pub": "2026-12-09T21:10:00.000Z",
+      "sum": "SpaceX might not have an easy time growing as fast as it wants to in 2027. BNP Paribas sees shares heading lower."
      },
      {
       "hd": "As $105 Billion in SpaceX Shares Near Unlock, Elon Musk Defends His $856 Billion Fortune: 'I Don't Have a Trillion Actual Dollars'",
@@ -15926,20 +15942,6 @@
       "url": "https://finnhub.io/api/news?id=56a74355a23bb6f342e96beb58b6508f01a8a5a0ffd1b95a399c31e0f7aba6b8",
       "pub": "2026-12-09T19:26:33.000Z",
       "sum": "Bloomberg's Ryan Gould joins Guy Johnson on \"Bloomberg Deals.\" Samsung has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of about $14.5 billion. They also discuss the unravelling of the Tesla and SpaceX merger."
-     },
-     {
-      "hd": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e7123f19ec9fc4fade974106b38a3ef843a0dceab2b774f8b1c14551a2586c11",
-      "pub": "2026-12-09T19:03:59.000Z",
-      "sum": "Merger talks with SpaceX collapsed over valuation, and Tesla shares promptly sank. Bulls and bears now see wildly different futures, and one rival trades at a multiple that may change how you judge the whole debate."
-     },
-     {
-      "hd": "SpaceX Stocks Move Lower 0.24% After BNP Paribas Starts Coverage at Underperform With $100 Target",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4855674b4e30a8ca7ee135cbad835ae8eaaf46e04aebdb949474e2e5e591b582",
-      "pub": "2026-12-09T19:00:39.000Z",
-      "sum": "The bearish start lands as up to 797.6 million SpaceX shares became eligible for sale, while Wells Fargo reiterated Overweight."
      },
      {
       "hd": "SpaceX, AI and the battle for scarcity: Key takeaways from UBS media & communications conference",
@@ -16064,7 +16066,7 @@
     "fetched": {
      "Finnhub": 164,
      "Yahoo": 15,
-     "Google News": 35,
+     "Google News": 34,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
@@ -16249,15 +16251,15 @@
     ],
     "fetched": {
      "Finnhub": 117,
-     "Yahoo": 7,
-     "Google News": 39,
+     "Yahoo": 6,
+     "Google News": 38,
      "Nasdaq": 13,
-     "Seeking Alpha": 22
+     "Seeking Alpha": 15
     }
    }
   },
-  "asOf": "2026-12-09T22:30:16.503Z",
-  "lastAttempt": "2026-12-09T22:30:16.503Z",
+  "asOf": "2026-12-09T23:00:13.360Z",
+  "lastAttempt": "2026-12-09T23:00:13.360Z",
   "lastError": null
  },
  "worldNews": {
@@ -16266,8 +16268,29 @@
     "hd": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
     "src": "The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
-    "pub": "2026-12-09T21:46:51.000Z",
+    "pub": "2026-12-09T22:50:34.000Z",
     "sum": "The Kingdom Tower is one of the most famous landmarks in the Saudi capital. The attack damaged its facade and injured 13 people, Saudi authorities said."
+   },
+   {
+    "hd": "Rubio calls Zelenskyy \"ungrateful\" for comments about White House",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
+    "pub": "2026-12-09T22:48:00.000Z",
+    "sum": "One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of State Marco Rubio chided Zelenskyy for his \"ungrateful statement.\""
+   },
+   {
+    "hd": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
+    "pub": "2026-12-09T22:43:39.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "US Congress backs more money for military, drops plan for closer Israel ties",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
+    "pub": "2026-12-09T22:24:55.000Z",
+    "sum": ""
    },
    {
     "hd": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
@@ -16282,13 +16305,6 @@
     "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
     "pub": "2026-12-09T21:38:48.000Z",
     "sum": "President Abelardo De La Espriella said an explosive drone had targeted his helicopter, killing a person several blocks from the landing pad."
-   },
-   {
-    "hd": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
-    "pub": "2026-12-09T21:27:58.000Z",
-    "sum": ""
    },
    {
     "hd": "Alleged Spy for China Is Arrested in Australia",
@@ -16389,13 +16405,6 @@
     "sum": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
    },
    {
-    "hd": "US Congress drops plan for closer Israel military ties",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
-    "pub": "2026-12-09T19:22:49.000Z",
-    "sum": ""
-   },
-   {
     "hd": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
@@ -16464,13 +16473,6 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
     "pub": "2026-12-09T16:19:00.000Z",
     "sum": "Vietnam says trade negotiations with the United States have concluded, days after Hanoi unveiled plans to fast-track a $920 million Trump Tower"
-   },
-   {
-    "hd": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5",
-    "pub": "2026-12-09T16:06:00.000Z",
-    "sum": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner."
    }
   ],
   "feeds": [
@@ -16489,8 +16491,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-09T22:30:16.503Z",
-  "lastAttempt": "2026-12-09T22:30:16.503Z",
+  "asOf": "2026-12-09T23:00:13.360Z",
+  "lastAttempt": "2026-12-09T23:00:13.360Z",
   "lastError": null
  }
 }
