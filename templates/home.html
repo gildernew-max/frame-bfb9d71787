@@ -45,7 +45,7 @@
   .banner p{margin:16px 0 0;font-size:32px;color:var(--muted)}
   .grid{flex:1;min-height:0;margin-top:14px}
   .split{height:100%;min-height:0;display:flex;gap:28px}
-  .controls{flex:1;min-width:0;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto minmax(0,1.05fr);gap:16px}
+  .controls{flex:1;min-width:0;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1.05fr);gap:16px}
   .cam-pane{flex:none;width:50%;max-width:1920px;min-width:0;min-height:0;display:flex;flex-direction:column;gap:16px}
   .cam-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
   .cam-head h2{margin:0;font:600 36px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
@@ -101,14 +101,6 @@
     font:400 78px/1 Georgia,"Times New Roman",serif;color:var(--ink);
     border:1px solid rgba(255,244,230,.28);background:rgba(28,24,20,.92);cursor:pointer;
     box-shadow:0 10px 24px rgba(0,0,0,.4)}
-  .light-bar{grid-column:1 / -1;display:flex;align-items:center;gap:18px;min-height:104px}
-  .light-bar h2{margin:0;flex:none;font:600 28px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
-  .allpair{flex:1;display:flex;gap:16px;min-width:0}
-  .allbtn{flex:1;height:104px;border-radius:22px;display:flex;align-items:center;justify-content:center;cursor:pointer;
-    border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:var(--muted);
-    font:700 36px/1 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
-  .allbtn.hot.onbtn{color:#14281c;background:var(--sage);border-color:var(--sage)}
-  .allbtn.hot.offbtn{color:#1a1612;background:#E7D7C4;border-color:#E7D7C4}
   .light{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;gap:16px}
   .lname{flex:none;min-width:0;font:600 48px/1.05 Inter,system-ui,sans-serif;letter-spacing:-.02em;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -674,7 +666,7 @@
     pane.innerHTML=html;
   }
   function render(){
-    var d=state.data, note, lights, shell;
+    var d=state.data, note, shell;
     note=$('note');
     if(note){
       if(d&&d.note){note.hidden=false;note.textContent=d.note;}
@@ -690,11 +682,9 @@
     }
     $('banner').hidden=true;
     $('grid').hidden=false;
-    lights=d.lights||[];
     if(!$('controls')||!$('radar-atl')||!$('radar-us')||!$('cam-pane')){
       shell='<div class="split"><div class="controls" id="controls">';
       shell+=thermoHtml('upstairs','Upstairs')+thermoHtml('downstairs','Downstairs');
-      shell+=lightsBar(lights);
       shell+=radarSection('atl','Atlanta radar')+radarSection('us','US radar');
       shell+='</div><div class="cam-pane" id="cam-pane"></div></div>';
       $('grid').innerHTML=shell;
@@ -702,7 +692,6 @@
     }else{
       if($('nest-upstairs'))$('nest-upstairs').outerHTML=thermoHtml('upstairs','Upstairs');
       if($('nest-downstairs'))$('nest-downstairs').outerHTML=thermoHtml('downstairs','Downstairs');
-      if($('light-bar'))$('light-bar').outerHTML=lightsBar(lights);
     }
     paintCams(d.cams||[]);
     wireImages();
@@ -788,8 +777,8 @@
     var el=focused(), act=el?el.getAttribute('data-act'):'', h;
     h='<span><b>Up Down</b>Move</span>';
     if(act==='slider')h+='<span><b>Left Right</b>Adjust</span><span><b>OK</b>Toggle</span>';
-    else if(act==='toggle'||act==='light-on'||act==='lights-all-on')h+='<span><b>OK</b>On</span>';
-    else if(act==='light-off'||act==='lights-all-off')h+='<span><b>OK</b>Off</span>';
+    else if(act==='toggle'||act==='light-on')h+='<span><b>OK</b>On</span>';
+    else if(act==='light-off')h+='<span><b>OK</b>Off</span>';
     else if(act==='temp')h+='<span><b>OK</b>Set</span>';
     else if(act==='snap'||act==='snapall')h+='<span><b>OK</b>Update</span>';
     else if(act==='back')h+='<span><b>OK</b>Daybreak</span>';
@@ -887,19 +876,6 @@
       queueLight(eid, {color_temp_kelvin:nk});
     }
   }
-  function lightsBar(lights){
-    var i, on=0, off=0, allOn, allOff;
-    for(i=0;i<lights.length;i++){
-      if(lightShownOn(lights[i]))on++;
-      else off++;
-    }
-    allOn=lights.length&&on===lights.length;
-    allOff=lights.length&&off===lights.length;
-    return '<div class="light-bar" id="light-bar"><h2>Lights</h2><div class="allpair">'+
-      '<div class="fx allbtn onbtn'+(allOn?' hot':'')+'" data-key="lights-all-on" data-act="lights-all-on" tabindex="-1" role="button">All On</div>'+
-      '<div class="fx allbtn offbtn'+(allOff?' hot':'')+'" data-key="lights-all-off" data-act="lights-all-off" tabindex="-1" role="button">All Off</div>'+
-      '</div></div>';
-  }
   function setLightPower(eid, on){
     var p;
     if(!allowedLight(eid))return;
@@ -909,21 +885,6 @@
     holdLight(p);
     render();
     post({action:on?'light_on':'light_off', entity_id:eid});
-    setTimeout(loadHome, 2000);
-  }
-  function setAllLights(on){
-    var lights, i, L, p;
-    lights=(state.data&&state.data.lights)||[];
-    for(i=0;i<lights.length;i++){
-      L=lights[i];
-      if(!allowedLight(L.entity_id))continue;
-      p=lightPend[L.entity_id];
-      if(!p)p=lightPend[L.entity_id]={};
-      p.on=!!on;
-      holdLight(p);
-    }
-    render();
-    post({action:on?'lights_all_on':'lights_all_off'});
     setTimeout(loadHome, 2000);
   }
   function toggleLight(eid){
@@ -1001,8 +962,6 @@
     if(act==='toggle'){toggleLight(el.getAttribute('data-entity'));return;}
     if(act==='light-on'){setLightPower(el.getAttribute('data-entity'), true);return;}
     if(act==='light-off'){setLightPower(el.getAttribute('data-entity'), false);return;}
-    if(act==='lights-all-on'){setAllLights(true);return;}
-    if(act==='lights-all-off'){setAllLights(false);return;}
     if(act==='snapall'){snapAll();return;}
     if(act==='snap'){snap(el.getAttribute('data-slug'));return;}
     if(act==='slider'){toggleLight(el.getAttribute('data-entity'));return;}
