@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T06:45:12.040Z",
+ "generatedAt": "2026-12-09T07:00:14.931Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -15,7 +15,7 @@
      "cond": "Overcast",
      "windMph": 6,
      "windDir": "ESE",
-     "observed": "2026-12-09T01:00"
+     "observed": "2026-12-09T02:00"
     },
     "today": {
      "h": 53,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T01:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 48,
-      "pop": 2
-     },
-     {
       "t": "2026-12-09T02:00",
       "i": "cloud",
       "text": "Overcast",
@@ -136,7 +129,7 @@
       "t": "2026-12-09T03:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 48,
+      "temp": 47,
       "pop": 5
      },
      {
@@ -178,29 +171,36 @@
       "t": "2026-12-09T09:00",
       "i": "rain",
       "text": "Drizzle",
-      "temp": 48,
+      "temp": 49,
       "pop": 17
      },
      {
       "t": "2026-12-09T10:00",
       "i": "rain",
       "text": "Drizzle",
-      "temp": 48,
+      "temp": 49,
       "pop": 18
      },
      {
       "t": "2026-12-09T11:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 48,
+      "temp": 50,
       "pop": 28
      },
      {
       "t": "2026-12-09T12:00",
       "i": "rain",
       "text": "Drizzle",
-      "temp": 49,
+      "temp": 50,
       "pop": 51
+     },
+     {
+      "t": "2026-12-09T13:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 51,
+      "pop": 50
      }
     ]
    },
@@ -213,7 +213,7 @@
      "cond": "Clear",
      "windMph": 5,
      "windDir": "SE",
-     "observed": "2026-12-09T00:00"
+     "observed": "2026-12-09T01:00"
     },
     "today": {
      "h": 46,
@@ -317,23 +317,16 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T00:00",
+      "t": "2026-12-09T01:00",
       "i": "sun",
       "text": "Clear",
       "temp": 31,
       "pop": 0
      },
      {
-      "t": "2026-12-09T01:00",
-      "i": "partly",
-      "text": "Partly cloudy",
-      "temp": 31,
-      "pop": 0
-     },
-     {
       "t": "2026-12-09T02:00",
-      "i": "partly",
-      "text": "Partly cloudy",
+      "i": "sun",
+      "text": "Clear",
       "temp": 31,
       "pop": 0
      },
@@ -368,7 +361,7 @@
      {
       "t": "2026-12-09T07:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 31,
       "pop": 0
      },
@@ -397,14 +390,21 @@
       "t": "2026-12-09T11:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 42,
+      "temp": 41,
       "pop": 1
+     },
+     {
+      "t": "2026-12-09T12:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 44,
+      "pop": 2
      }
     ]
    }
   },
-  "asOf": "2026-12-09T06:00:13.577Z",
-  "lastAttempt": "2026-12-09T06:00:13.577Z",
+  "asOf": "2026-12-09T07:00:14.931Z",
+  "lastAttempt": "2026-12-09T07:00:14.931Z",
   "lastError": null
  },
  "nfl": {
@@ -7547,11 +7547,10 @@
   "closeFetchedFor": "2026-12-08"
  },
  "lastRun": {
-  "at": "2026-12-09T06:45:12.040Z",
+  "at": "2026-12-09T07:00:14.931Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "world",
    "futures",
    "usTempGrid"
   ]
@@ -13903,62 +13902,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-09T06:45:12.040Z",
-  "lastAttempt": "2026-12-09T06:45:12.040Z",
+  "asOf": "2026-12-09T07:00:14.931Z",
+  "lastAttempt": "2026-12-09T07:00:14.931Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7217,
-    "lastTime": 1796798110,
+    "last": 7214.75,
+    "lastTime": 1796799014,
     "settle": 7262.5,
     "settleDate": "2026-12-08",
     "indexClose": 7257.08,
-    "change": -45.5,
-    "changePct": -0.6265060240963854,
-    "expectedOpen": 7211.613956626506,
+    "change": -47.75,
+    "changePct": -0.657487091222031,
+    "expectedOpen": 7209.3656358003445,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26427,
-    "lastTime": 1796798110,
-    "settle": 26716.5,
+    "last": 26411.75,
+    "lastTime": 1796799015,
+    "settle": 26715.75,
     "settleDate": "2026-12-08",
     "indexClose": 24026.105,
-    "change": -289.5,
-    "changePct": -1.0836000224580316,
-    "expectedOpen": 23765.758120824208,
+    "change": -304,
+    "changePct": -1.1379055426106324,
+    "expectedOpen": 23752.71061953155,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50528,
-    "lastTime": 1796798106,
-    "settle": 50781,
+    "last": 50534,
+    "lastTime": 1796799014,
+    "settle": 50783,
     "settleDate": "2026-12-08",
     "indexClose": 50738.8,
-    "change": -253,
-    "changePct": -0.4982178373801225,
-    "expectedOpen": 50486.01024792738,
+    "change": -249,
+    "changePct": -0.4903215643030148,
+    "expectedOpen": 50490.01672213142,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2707.9,
-    "lastTime": 1796798111,
+    "last": 2707.2,
+    "lastTime": 1796799008,
     "settle": 2719.199951171875,
     "settleDate": "2026-12-08",
     "indexClose": null,
-    "change": -11.299951171874909,
-    "changePct": -0.41556161278265125,
+    "change": -11.999951171875182,
+    "changePct": -0.4413044787936115,
     "expectedOpen": null,
     "valid": true
    }
@@ -14451,8 +14450,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-09T06:45:12.040Z",
-  "lastAttempt": "2026-12-09T06:45:12.040Z",
+  "asOf": "2026-12-09T07:00:14.931Z",
+  "lastAttempt": "2026-12-09T07:00:14.931Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15198,7 +15197,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-09T06:45:12.040Z",
+  "lastAttempt": "2026-12-09T07:00:14.931Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
