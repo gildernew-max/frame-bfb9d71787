@@ -18,92 +18,106 @@
   html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#100e0c}
   body{font-family:Inter,"SF Pro Text",system-ui,sans-serif;color:var(--ink);
     -webkit-font-smoothing:antialiased}
-  #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center;
-    display:flex;flex-direction:column;padding:32px 44px 22px;overflow:hidden;
+  #stage{position:absolute;left:50%;top:50%;width:3840px;height:2160px;transform-origin:center center;
+    display:flex;flex-direction:column;padding:14px 72px 8px;overflow:hidden;
     background:
-      radial-gradient(980px 460px at 50% -12%, rgba(236,176,96,.46), transparent 68%),
-      radial-gradient(560px 280px at 50% 0%, rgba(255,220,170,.16), transparent 72%),
+      radial-gradient(1600px 520px at 50% -8%, rgba(236,176,96,.42), transparent 70%),
+      radial-gradient(900px 360px at 50% 0%, rgba(255,220,170,.14), transparent 72%),
       linear-gradient(180deg,#1c1814 0%, #141210 42%, #100e0c 100%)}
   [hidden]{display:none!important}
   .top{flex:none;display:flex;align-items:flex-end;justify-content:space-between;gap:32px;
-    padding-bottom:16px;border-bottom:1px solid rgba(255,244,230,.12)}
+    padding-bottom:8px;border-bottom:1px solid rgba(255,244,230,.12)}
   .brand{min-width:0}
-  .note{margin:0 0 6px;font-size:18px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+  .note{margin:0 0 4px;font-size:22px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
   .brand-row{display:flex;align-items:flex-end;gap:22px}
-  h1{margin:0;font:500 84px/0.86 "Cormorant Garamond",Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:var(--ink)}
-  .back{margin:0 0 6px;padding:16px 22px;border-radius:999px;border:1px solid rgba(232,177,90,.5);
+  h1{margin:0;font:500 56px/0.9 "Cormorant Garamond",Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:var(--ink)}
+  .back{margin:0 0 4px;padding:14px 22px;border-radius:999px;border:1px solid rgba(232,177,90,.5);
     background:rgba(232,177,90,.1);color:var(--ink);cursor:pointer;
-    font:600 22px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-  .clock{text-align:right;min-width:280px}
-  .clock-time{font:300 72px/0.9 Inter,system-ui,sans-serif;letter-spacing:-.03em}
-  .clock-sub{margin-top:6px;font-size:22px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+    font:600 24px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+  .clock{text-align:right;min-width:420px}
+  .clock-time{font:300 56px/0.9 Inter,system-ui,sans-serif;letter-spacing:-.03em}
+  .clock-sub{margin-top:4px;font-size:22px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .stamp{margin-top:6px;font-size:26px;font-weight:600;color:var(--muted);letter-spacing:.02em}
   .banner{flex:1;min-height:0;margin-top:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;
     text-align:center;border-radius:28px;border:1px solid var(--line);
     background:rgba(255,248,240,.05);box-shadow:0 18px 48px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.06)}
   .banner h2{margin:0;font:500 72px/1 "Cormorant Garamond",Georgia,serif;font-weight:500}
   .banner p{margin:16px 0 0;font-size:32px;color:var(--muted)}
-  .grid{flex:1;min-height:0;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px}
-  .card{min-width:0;min-height:0;display:flex;flex-direction:column;padding:22px 26px 18px;border-radius:28px;
+  .grid{flex:1;min-height:0;margin-top:8px;display:flex;flex-direction:column;gap:10px}
+  .strip{flex:none;height:220px;min-width:0;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,.72fr) minmax(0,2fr);gap:16px}
+  .card{min-width:0;min-height:0;display:flex;flex-direction:column;padding:10px 16px 8px;border-radius:22px;
     border:1px solid var(--line);background:rgba(255,248,240,.055);
     box-shadow:0 18px 46px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.08);
     overflow:hidden}
-  .card h2{margin:0;flex:none;font:600 26px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
-  .card-h{flex:none;display:flex;align-items:baseline;justify-content:space-between;gap:16px}
-  .stamp{font-size:22px;font-weight:500;color:var(--muted);letter-spacing:.02em}
+  .card h2{margin:0;flex:none;font:600 22px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
   .unlinked{flex:1;display:flex;align-items:center;justify-content:center;
-    font:500 48px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--muted)}
-  .thermo-mid{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center}
-  .now{font:500 132px/0.86 "Cormorant Garamond",Georgia,serif;letter-spacing:-.03em}
-  .status{display:flex;align-items:baseline;gap:16px;margin-top:6px}
+    font:500 40px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--muted)}
+  .thermo-mid{flex:1;min-height:0;display:flex;align-items:center;gap:22px}
+  .now{font:500 68px/0.86 "Cormorant Garamond",Georgia,serif;letter-spacing:-.03em}
+  .status{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
   .status b{font-size:32px;font-weight:600;letter-spacing:.04em}
   .status b.heat{color:var(--amber)}
   .status b.cool{color:var(--cool)}
   .status b.idle{color:var(--muted)}
-  .status span{font-size:26px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-  .setrow{flex:none;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:8px}
+  .status span{font-size:22px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+  .setrow{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:2px}
   .setpt{text-align:center;min-width:0}
-  .setpt span{display:block;font-size:20px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
-  .setpt b{display:block;margin-top:2px;font:500 54px/1 "Cormorant Garamond",Georgia,serif;font-weight:500}
-  .tbtn{width:108px;height:96px;border-radius:24px;display:flex;align-items:center;justify-content:center;
-    font:400 64px/1 Georgia,"Times New Roman",serif;color:var(--ink);
+  .setpt span{display:block;font-size:18px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .setpt b{display:block;margin-top:2px;font:500 48px/1 "Cormorant Garamond",Georgia,serif;font-weight:500}
+  .tbtn{width:76px;height:60px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+    font:400 44px/1 Georgia,"Times New Roman",serif;color:var(--ink);
     border:1px solid rgba(255,244,230,.22);background:rgba(255,248,240,.06);cursor:pointer}
-  .lights{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;margin-top:12px}
-  .cams{flex:1;min-height:0;margin-top:10px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:8px 14px}
-  .light{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:3px}
-  .light-top{display:flex;align-items:center;gap:14px;min-width:0}
-  .lname{flex:1;min-width:0;font:500 32px/1.1 Inter,system-ui,sans-serif;letter-spacing:-.02em;
+  .lights{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:8px}
+  .cams{flex:none;min-width:0;display:flex;flex-direction:column;gap:16px}
+  .cam-row{min-width:0;display:grid;gap:16px}
+  .cam-row.top{grid-template-columns:1fr 1fr}
+  .cam-row.bot{grid-template-columns:1fr 1fr 1fr}
+  .light{min-width:0;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:8px}
+  .light-top{display:flex;align-items:center;gap:12px;min-width:0}
+  .lname{flex:1;min-width:0;font:600 28px/1.1 Inter,system-ui,sans-serif;letter-spacing:-.02em;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .tog{flex:none;min-width:92px;height:48px;padding:0 16px;border-radius:24px;display:flex;align-items:center;justify-content:center;
+  .tog{flex:none;min-width:84px;height:48px;padding:0 14px;border-radius:24px;display:flex;align-items:center;justify-content:center;
     font:700 20px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;
     border:1px solid rgba(255,255,255,.16);color:var(--muted);background:rgba(255,255,255,.04)}
   .tog.on{color:#14281c;background:var(--sage);border-color:var(--sage)}
-  .ctrl{display:grid;grid-template-columns:168px minmax(0,1fr) 118px;gap:12px;align-items:center}
-  .ctrl-lab{font-size:18px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-  .ctrl-val{text-align:right;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
-  .slider{position:relative;height:18px;border-radius:99px;background:rgba(255,255,255,.1);cursor:pointer}
+  .ctrl{display:grid;grid-template-columns:132px minmax(0,1fr) 108px;gap:8px;align-items:center}
+  .ctrl-lab{font-size:18px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+  .ctrl-val{text-align:right;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .slider{position:relative;height:22px;border-radius:99px;background:rgba(255,255,255,.1);cursor:pointer}
   .slider i{position:absolute;left:0;top:0;bottom:0;border-radius:inherit;
     background:linear-gradient(90deg,#F3D7A6,#E8B15A)}
-  .slider em{position:absolute;top:50%;width:30px;height:30px;margin-left:-15px;border-radius:50%;
+  .slider em{position:absolute;top:50%;width:34px;height:34px;margin-left:-17px;border-radius:50%;
     background:#F6F1E8;box-shadow:0 2px 8px rgba(0,0,0,.45);transform:translateY(-50%)}
-  .cam{min-width:0;min-height:0;display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:8px;align-items:center}
-  .shot{width:84px;height:56px;border-radius:10px;overflow:hidden;background:#2a2723;border:1px solid rgba(255,255,255,.08)}
-  .shot img{width:100%;height:100%;object-fit:cover;display:block;background:#2a2723}
+  .cam{position:relative;width:100%;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#221e1a}
+  .shot{position:absolute;left:0;top:0;right:0;bottom:0;overflow:hidden;background:#221e1a}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;background:#221e1a}
   .shot img.is-broken{visibility:hidden}
-  .cmeta{min-width:0}
-  .cname{font:600 20px/1.1 Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .cevent{margin-top:2px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
-  .cevent.none{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:500}
-  .cevent.bad{color:#E7A090;letter-spacing:0;text-transform:none;font-weight:600}
-  .ctime{margin-top:1px;font-size:16px;font-weight:500;color:var(--ink)}
-  .upd{min-width:0;height:40px;padding:0 10px;border-radius:12px;cursor:pointer;
-    border:1px solid rgba(232,177,90,.45);background:rgba(232,177,90,.1);color:var(--ink);
-    font:700 14px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+  .cmeta{position:absolute;left:0;right:0;bottom:0;padding:72px 200px 22px 28px;pointer-events:none;
+    background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.55) 38%, rgba(0,0,0,.82) 100%)}
+  .cname{font:700 48px/1.05 Inter,system-ui,sans-serif;letter-spacing:-.02em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 2px 14px rgba(0,0,0,.85)}
+  .cam-row.top .cname{font-size:64px}
+  .cam.cam-hero .cname{font-size:72px}
+  .cevent{margin-top:6px;font-size:48px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--amber);
+    text-shadow:0 2px 12px rgba(0,0,0,.85)}
+  .cam-row.top .cevent{font-size:52px}
+  .cam.cam-hero .cevent{font-size:56px}
+  .cevent.none{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:600}
+  .cevent.bad{color:#E7A090;letter-spacing:0;text-transform:none;font-weight:700}
+  .ctime{margin-top:2px;font-size:48px;font-weight:600;color:var(--ink);text-shadow:0 2px 12px rgba(0,0,0,.85)}
+  .cam-row.top .ctime{font-size:52px}
+  .cam.cam-hero .ctime{font-size:56px}
+  .upd{position:absolute;right:22px;bottom:24px;z-index:3;height:72px;padding:0 22px;border-radius:16px;cursor:pointer;
+    border:1px solid rgba(232,177,90,.7);background:rgba(20,16,12,.72);color:var(--ink);
+    font:700 28px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
   .empty{flex:1;display:flex;align-items:center;justify-content:center;font-size:32px;color:var(--muted)}
-  .fx{outline:none}
-  .fx.focus{position:relative;z-index:2;
+  .lights .empty,.cams .empty{grid-column:1 / -1}
+  .fx{outline:none;position:relative}
+  .fx.upd{position:absolute;right:22px;bottom:24px;z-index:3}
+  .fx.focus{z-index:4;
     box-shadow:0 0 0 4px var(--amber), 0 0 22px 4px rgba(232,177,90,.48)}
   .slider.fx.focus{box-shadow:0 0 0 4px var(--amber), 0 0 18px 2px rgba(232,177,90,.45)}
-  .hints{flex:none;display:flex;align-items:center;gap:0;margin-top:12px;
+  .hints{flex:none;display:flex;align-items:center;gap:0;margin-top:8px;
     font-size:20px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
   .hints b{font-weight:700;color:var(--amber);margin-right:8px}
   .hints span+span::before{content:"\00b7";margin:0 14px;color:rgba(255,244,230,.28)}
@@ -119,7 +133,10 @@
         <div class="fx back" id="back-btn" data-key="back" data-act="back" tabindex="-1" role="button">Back to Daybreak</div>
       </div>
     </div>
-    <div class="clock" id="clock" aria-hidden="true"></div>
+    <div class="clock">
+      <div id="clock" aria-hidden="true"></div>
+      <div class="stamp" id="cam-stamp"></div>
+    </div>
   </header>
   <div class="banner" id="banner" hidden>
     <h2>No data yet</h2>
@@ -336,7 +353,7 @@
   function fit(){
     var w=window.innerWidth||document.documentElement.clientWidth;
     var h=window.innerHeight||document.documentElement.clientHeight;
-    var s=Math.min(w/1920, h/1080);
+    var s=Math.min(w/3840, h/2160);
     if(!(s>0)){setTimeout(fit,500);return;}
     $('stage').style.transform='translate(-50%,-50%) scale('+s+')';
   }
@@ -402,7 +419,7 @@
     }
     return camTok[c.slug]||camBase||0;
   }
-  function camHtml(c){
+  function camHtml(c, hero){
     var waiting=snapUntil[c.slug]&&Date.now()<snapUntil[c.slug];
     var failed=c.snapshot_ok===false&&!waiting;
     var whenSrc=c.last_event_time||c.snapshot_time;
@@ -414,7 +431,7 @@
     var src='/local/daybreak-cams/'+encodeURIComponent(c.slug)+'.jpg?t='+camToken(c);
     var shown=camShown[c.slug]||'';
     var initial=(failed&&shown)?shown:src;
-    return '<div class="cam">'+
+    return '<div class="cam'+(hero?' cam-hero':'')+'">'+
       '<div class="shot"><img alt="" data-slug="'+esc(c.slug)+'" data-src="'+esc(src)+'" data-failed="'+(failed?'1':'0')+'" src="'+esc(initial)+'"></div>'+
       '<div class="cmeta"><div class="cname">'+esc(c.name)+'</div>'+
         (label?'<div class="'+cls+'">'+esc(label)+'</div>':'')+
@@ -422,18 +439,21 @@
       '<div class="fx upd" data-key="snap:'+esc(c.slug)+'" data-act="snap" data-slug="'+esc(c.slug)+'" tabindex="-1" role="button">'+(waiting?'Updating':'Update')+'</div>'+
     '</div>';
   }
-  function ringStamp(){
-    var s=state.data&&state.data.camsUpdated;
-    var t=s?fmtWhen(s):'';
-    return t?'<div class="stamp">Updated '+esc(t)+'</div>':'';
+  function paintStamp(){
+    var el=$('cam-stamp'), s, t;
+    if(!el)return;
+    s=state.data&&state.data.camsUpdated;
+    t=s?fmtWhen(s):'';
+    el.textContent=t?('Updated '+t):'';
   }
   function render(){
-    var d=state.data, note, lights, cams, i, html;
+    var d=state.data, note, lights, cams, i, html, hero, rest;
     note=$('note');
     if(note){
       if(d&&d.note){note.hidden=false;note.textContent=d.note;}
       else note.hidden=true;
     }
+    paintStamp();
     if(!d){
       $('banner').hidden=false;
       $('grid').hidden=true;
@@ -445,15 +465,29 @@
     $('grid').hidden=false;
     lights=d.lights||[];
     cams=d.cams||[];
-    html=thermoHtml('upstairs','Upstairs')+thermoHtml('downstairs','Downstairs');
+    html='<div class="strip">';
+    html+=thermoHtml('upstairs','Upstairs')+thermoHtml('downstairs','Downstairs');
     html+='<section class="card"><h2>Lights</h2><div class="lights">';
     if(!lights.length)html+='<div class="empty">No lights</div>';
     for(i=0;i<lights.length;i++)html+=lightHtml(lights[i]);
-    html+='</div></section>';
-    html+='<section class="card"><div class="card-h"><h2>Ring Cameras</h2>'+ringStamp()+'</div><div class="cams">';
-    if(!cams.length)html+='<div class="empty">No cameras</div>';
-    for(i=0;i<cams.length;i++)html+=camHtml(cams[i]);
-    html+='</div></section>';
+    html+='</div></section></div>';
+    html+='<div class="cams">';
+    if(!cams.length){
+      html+='<div class="empty">No cameras</div>';
+    }else{
+      hero=null;
+      rest=[];
+      for(i=0;i<cams.length;i++)if(!hero && cams[i].slug==='front_door')hero=cams[i];
+      if(!hero)hero=cams[0];
+      for(i=0;i<cams.length;i++)if(cams[i]!==hero)rest.push(cams[i]);
+      html+='<div class="cam-row top">';
+      html+=camHtml(hero, true);
+      if(rest.length)html+=camHtml(rest.shift(), false);
+      html+='</div><div class="cam-row bot">';
+      for(i=0;i<rest.length;i++)html+=camHtml(rest[i], false);
+      html+='</div>';
+    }
+    html+='</div>';
     $('grid').innerHTML=html;
     wireImages();
     ensureFocus();
