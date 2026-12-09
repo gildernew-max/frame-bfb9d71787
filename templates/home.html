@@ -127,6 +127,7 @@
   .cevent.none{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:600}
   .cevent.bad{color:#E7A090;letter-spacing:0;text-transform:none;font-weight:700}
   .ctime{margin-top:2px;font-size:40px;font-weight:600;color:var(--ink);text-shadow:0 2px 12px rgba(0,0,0,.85)}
+  .ctime.stale{color:var(--amber)}
   .cam.cam-hero .ctime{font-size:44px}
   .empty{flex:1;display:flex;align-items:center;justify-content:center;font-size:32px;color:var(--muted)}
   .controls .empty,.cam-fit .empty{grid-column:1 / -1}
@@ -364,6 +365,17 @@
     if(nowp && when.date===nowp.date)return when.time;
     return when.day+'  '+when.time;
   }
+  function pictureFrom(iso){
+    var when, nowp, n, age, text;
+    when=partsOf(iso, true);
+    if(!when)return {text:'', stale:false};
+    nowp=partsOf(null, true);
+    if(nowp && when.date===nowp.date)text='Picture from '+when.time;
+    else text='Picture from '+when.day+', '+when.time;
+    n=Date.parse(iso);
+    age=n?Date.now()-n:0;
+    return {text:text, stale:!!(n && age>2*60*60*1000)};
+  }
   function eventIsRecent(iso){
     var n, age;
     if(!iso)return false;
@@ -511,7 +523,7 @@
   }
   function camHtml(c, hero){
     var failed=c.snapshot_ok===false;
-    var updated=c.snapshot_time?fmtWhen(c.snapshot_time):'';
+    var pic=c.snapshot_time?pictureFrom(c.snapshot_time):{text:'',stale:false};
     var eventWhen=c.last_event_time?fmtWhen(c.last_event_time):'';
     var label='', cls='';
     if(failed){label="Couldn't update";cls='cevent bad';}
@@ -526,7 +538,7 @@
       '<div class="shot"><img alt="" data-slug="'+esc(c.slug)+'" data-src="'+esc(src)+'" data-failed="'+(failed?'1':'0')+'" src="'+esc(initial)+'"></div>'+
       '<div class="cmeta"><div class="cname">'+esc(c.name)+'</div>'+
         (label?'<div class="'+cls+'">'+esc(label)+'</div>':'')+
-        (updated?'<div class="ctime">Updated '+esc(updated)+'</div>':'')+'</div>'+
+        (pic.text?'<div class="ctime'+(pic.stale?' stale':'')+'">'+esc(pic.text)+'</div>':'')+'</div>'+
     '</div>';
   }
   function paintStamp(){

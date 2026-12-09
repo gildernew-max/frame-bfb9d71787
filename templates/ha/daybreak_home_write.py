@@ -15,14 +15,17 @@ serial that contains a digit.
 cams_updated is kept from the previous file when this payload leaves it blank.
 The cams directory is created if needed. The JSON write is atomic.
 
-`--mark <slug>` records the current still's mtime and size. A later write with
-snapshot_slug compares the jpeg. If the file did not change, snapshot_ok is
-false and the previous snapshot_time is kept, so the board can say
-"Couldn't update" without dropping the last still.
+`--mark <slug>` records a sha1 of the current still. A later write with
+snapshot_slug hashes the jpeg again. snapshot_time moves only when that
+hash differs from the snapshot_hash already stored for the camera. The
+first time there is no stored hash, the previous snapshot_time is kept
+and the hash is recorded. A missing jpeg sets snapshot_ok false and
+keeps the last still time.
 """
 
 import base64
 import fcntl
+import hashlib
 import json
 import os
 import sys
@@ -148,12 +151,24 @@ def marker_path(slug):
     return os.path.join(CAMS_DIR, "." + slug + ".before")
 
 
-def file_sig(path):
+def file_hash(path):
     try:
-        st = os.stat(path)
+        with open(path, "rb") as fh:
+            data = fh.read()
     except OSError:
         return None
-    return (int(st.st_mtime), int(st.st_size))
+    if not data:
+        return None
+    return hashlib.sha1(data).hexdigest()
+
+
+def hash_ok(value):
+    if not isinstance(value, str) or len(value) != 40:
+        return False
+    for ch in value:
+        if ch not in "0123456789abcdef":
+            return False
+    return True
 
 
 def mark_slug(slug):
@@ -161,40 +176,23 @@ def mark_slug(slug):
         sys.stderr.write("invalid snapshot slug\n")
         return 2
     os.makedirs(CAMS_DIR, exist_ok=True)
-    sig = file_sig(jpg_path(slug))
-    text = "0 0\n" if sig is None else "%d %d\n" % (sig[0], sig[1])
-    atomic_write(marker_path(slug), text)
+    digest = file_hash(jpg_path(slug)) or ""
+    atomic_write(marker_path(slug), digest + "\n")
     return 0
 
 
-def evaluate_marker(slug):
-    """Return (ok, iso_time). Missing or unchanged jpeg is a failed snapshot."""
+def consume_marker(slug):
     path = marker_path(slug)
     try:
         with open(path, "r", encoding="utf-8") as fh:
             raw = fh.read().strip()
     except OSError:
-        return False, None
+        return None
     try:
         os.unlink(path)
     except OSError:
         pass
-    parts = raw.split()
-    try:
-        before_m = int(parts[0]) if parts else 0
-        before_s = int(parts[1]) if len(parts) > 1 else 0
-    except ValueError:
-        before_m, before_s = 0, 0
-    sig = file_sig(jpg_path(slug))
-    if sig is None:
-        return False, None
-    after_m, after_s = sig
-    changed = after_m > before_m or (after_m == before_m and after_s != before_s and after_m > 0)
-    created = before_m == 0 and before_s == 0 and after_m > 0
-    if not changed and not created:
-        return False, None
-    stamp = datetime.fromtimestamp(after_m).astimezone().isoformat(timespec="seconds")
-    return True, stamp
+    return raw if hash_ok(raw) else ""
 
 
 def prev_cams(prev):
@@ -218,17 +216,22 @@ def clean_cams(items, prev, attempt_slug):
             continue
         prior = old.get(slug, {})
         snap_time = prior.get("snapshot_time") if isinstance(prior.get("snapshot_time"), str) else None
+        snap_hash = prior.get("snapshot_hash") if hash_ok(prior.get("snapshot_hash")) else None
         snap_ok = prior.get("snapshot_ok")
         if snap_ok is not False:
             snap_ok = True
         if attempt_slug == slug:
-            ok, new_time = evaluate_marker(slug)
-            if ok:
-                snap_ok = True
-                if new_time:
-                    snap_time = new_time
-            else:
+            consume_marker(slug)
+            after = file_hash(jpg_path(slug))
+            if after is None:
                 snap_ok = False
+            else:
+                snap_ok = True
+                if snap_hash is None:
+                    snap_hash = after
+                elif after != snap_hash:
+                    snap_time = datetime.now().astimezone().isoformat(timespec="seconds")
+                    snap_hash = after
         event = item.get("last_event")
         if event not in ("Doorbell", "Motion"):
             event = None
@@ -242,6 +245,7 @@ def clean_cams(items, prev, attempt_slug):
             "last_event": event,
             "last_event_time": event_time,
             "snapshot_time": snap_time,
+            "snapshot_hash": snap_hash,
             "snapshot_ok": snap_ok,
         })
     return out
