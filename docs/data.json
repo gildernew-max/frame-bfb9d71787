@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T03:45:10.846Z",
+ "generatedAt": "2026-12-10T04:00:11.858Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 51,
+     "temp": 50,
      "i": "cloud",
      "cond": "Overcast",
-     "windMph": 4,
-     "windDir": "SSE",
-     "observed": "2026-12-09T22:00"
+     "windMph": 3,
+     "windDir": "SE",
+     "observed": "2026-12-09T23:00"
     },
     "today": {
      "h": 54,
@@ -119,30 +119,23 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T22:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 51,
-      "pop": 25
-     },
-     {
       "t": "2026-12-09T23:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 51,
+      "temp": 50,
       "pop": 7
      },
      {
       "t": "2026-12-10T00:00",
       "i": "cloud",
-      "text": "Fog",
+      "text": "Overcast",
       "temp": 51,
       "pop": 6
      },
      {
       "t": "2026-12-10T01:00",
       "i": "cloud",
-      "text": "Overcast",
+      "text": "Fog",
       "temp": 51,
       "pop": 6
      },
@@ -171,35 +164,42 @@
       "t": "2026-12-10T05:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 51,
+      "temp": 50,
       "pop": 1
      },
      {
       "t": "2026-12-10T06:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 50,
+      "temp": 48,
       "pop": 1
      },
      {
       "t": "2026-12-10T07:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 48,
+      "temp": 47,
       "pop": 2
      },
      {
       "t": "2026-12-10T08:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 48,
+      "i": "sun",
+      "text": "Clear",
+      "temp": 47,
       "pop": 1
      },
      {
       "t": "2026-12-10T09:00",
+      "i": "partly",
+      "text": "Partly cloudy",
+      "temp": 48,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-10T10:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 48,
+      "temp": 49,
       "pop": 0
      }
     ]
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 35,
+     "temp": 33,
      "i": "partly",
      "cond": "Partly cloudy",
-     "windMph": 5,
-     "windDir": "WNW",
-     "observed": "2026-12-09T21:00"
+     "windMph": 4,
+     "windDir": "NW",
+     "observed": "2026-12-09T22:00"
     },
     "today": {
      "h": 45,
@@ -227,7 +227,7 @@
       "d": "Thu",
       "i": "cloud",
       "text": "Overcast",
-      "h": 39,
+      "h": 41,
       "l": 31,
       "pop": 0
      },
@@ -265,7 +265,7 @@
       "d": "Thu",
       "i": "cloud",
       "text": "Overcast",
-      "h": 39,
+      "h": 41,
       "l": 31,
       "pop": 0
      },
@@ -317,16 +317,9 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-09T21:00",
+      "t": "2026-12-09T22:00",
       "i": "partly",
       "text": "Partly cloudy",
-      "temp": 35,
-      "pop": 3
-     },
-     {
-      "t": "2026-12-09T22:00",
-      "i": "cloud",
-      "text": "Overcast",
       "temp": 33,
       "pop": 1
      },
@@ -367,8 +360,8 @@
      },
      {
       "t": "2026-12-10T04:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "partly",
+      "text": "Partly cloudy",
       "temp": 32,
       "pop": 0
      },
@@ -383,28 +376,35 @@
       "t": "2026-12-10T06:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 32,
+      "temp": 31,
       "pop": 0
      },
      {
       "t": "2026-12-10T07:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 31,
+      "temp": 32,
       "pop": 0
      },
      {
       "t": "2026-12-10T08:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 31,
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-10T09:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 33,
       "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-10T03:00:12.761Z",
-  "lastAttempt": "2026-12-10T03:00:12.761Z",
+  "asOf": "2026-12-10T04:00:11.858Z",
+  "lastAttempt": "2026-12-10T04:00:11.858Z",
   "lastError": null
  },
  "nfl": {
@@ -7557,11 +7557,10 @@
   "closeFetchedFor": "2026-12-09"
  },
  "lastRun": {
-  "at": "2026-12-10T03:45:10.846Z",
+  "at": "2026-12-10T04:00:11.858Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "world",
    "futures",
    "usTempGrid"
   ]
@@ -13929,15 +13928,15 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-10T03:45:10.846Z",
-  "lastAttempt": "2026-12-10T03:45:10.846Z",
+  "asOf": "2026-12-10T04:00:11.858Z",
+  "lastAttempt": "2026-12-10T04:00:11.858Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
     "last": 7218.5,
-    "lastTime": 1796873710,
+    "lastTime": 1796874611,
     "settle": 7264.5,
     "settleDate": "2026-12-09",
     "indexClose": 7258.07,
@@ -13950,41 +13949,41 @@
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26598.75,
-    "lastTime": 1796873711,
+    "last": 26603.5,
+    "lastTime": 1796874612,
     "settle": 26885.5,
     "settleDate": "2026-12-09",
     "indexClose": 24063.383,
-    "change": -286.75,
-    "changePct": -1.0665600416581429,
-    "expectedOpen": 23806.732572250843,
+    "change": -282,
+    "changePct": -1.0488925257108852,
+    "expectedOpen": 23810.983974279818,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50493,
-    "lastTime": 1796873703,
+    "last": 50507,
+    "lastTime": 1796874604,
     "settle": 50790,
     "settleDate": "2026-12-09",
     "indexClose": 50735.17,
-    "change": -297,
-    "changePct": -0.5847607796810396,
-    "expectedOpen": 50438.4906243355,
+    "change": -283,
+    "changePct": -0.5571962984839535,
+    "expectedOpen": 50452.47551073046,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2721.4,
-    "lastTime": 1796873697,
+    "last": 2722.5,
+    "lastTime": 1796874612,
     "settle": 2738.699951171875,
     "settleDate": "2026-12-09",
     "indexClose": null,
-    "change": -17.29995117187491,
-    "changePct": -0.6316847949872111,
+    "change": -16.199951171875,
+    "changePct": -0.5915197524629571,
     "expectedOpen": null,
     "valid": true
    }
@@ -14508,8 +14507,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-10T03:45:10.846Z",
-  "lastAttempt": "2026-12-10T03:45:10.846Z",
+  "asOf": "2026-12-10T04:00:11.858Z",
+  "lastAttempt": "2026-12-10T04:00:11.858Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15255,7 +15254,7 @@
    28.7
   ],
   "asOf": "2026-12-07T07:45:09.372Z",
-  "lastAttempt": "2026-12-10T03:45:10.846Z",
+  "lastAttempt": "2026-12-10T04:00:11.858Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
