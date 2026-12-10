@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T22:45:13.267Z",
+ "generatedAt": "2026-12-10T23:00:19.246Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 55,
+     "temp": 52,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 12,
+     "windMph": 11,
      "windDir": "W",
-     "observed": "2026-12-10T17:00"
+     "observed": "2026-12-10T18:00"
     },
     "today": {
      "h": 58,
@@ -27,10 +27,10 @@
      {
       "date": "2026-12-11",
       "d": "Fri",
-      "i": "sun",
-      "text": "Mostly clear",
+      "i": "cloud",
+      "text": "Overcast",
       "h": 50,
-      "l": 36,
+      "l": 35,
       "pop": 1
      },
      {
@@ -65,10 +65,10 @@
      {
       "date": "2026-12-11",
       "d": "Fri",
-      "i": "sun",
-      "text": "Mostly clear",
+      "i": "cloud",
+      "text": "Overcast",
       "h": 50,
-      "l": 36,
+      "l": 35,
       "pop": 1
      },
      {
@@ -119,16 +119,9 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-10T17:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 55,
-      "pop": 0
-     },
-     {
       "t": "2026-12-10T18:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 52,
       "pop": 0
      },
@@ -141,30 +134,30 @@
      },
      {
       "t": "2026-12-10T20:00",
-      "i": "sun",
-      "text": "Mostly clear",
-      "temp": 49,
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 48,
       "pop": 10
      },
      {
       "t": "2026-12-10T21:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Clear",
       "temp": 46,
       "pop": 5
      },
      {
       "t": "2026-12-10T22:00",
-      "i": "sun",
-      "text": "Clear",
+      "i": "partly",
+      "text": "Partly cloudy",
       "temp": 45,
       "pop": 10
      },
      {
       "t": "2026-12-10T23:00",
-      "i": "partly",
-      "text": "Partly cloudy",
-      "temp": 43,
+      "i": "sun",
+      "text": "Clear",
+      "temp": 44,
       "pop": 11
      },
      {
@@ -191,15 +184,22 @@
      {
       "t": "2026-12-11T03:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 39,
       "pop": 0
      },
      {
       "t": "2026-12-11T04:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 40,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-11T05:00",
       "i": "sun",
       "text": "Mostly clear",
-      "temp": 39,
+      "temp": 38,
       "pop": 0
      }
     ]
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 37,
+     "temp": 33,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 4,
+     "windMph": 5,
      "windDir": "WNW",
-     "observed": "2026-12-10T16:00"
+     "observed": "2026-12-10T17:00"
     },
     "today": {
      "h": 40,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-10T16:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 37,
-      "pop": 0
-     },
-     {
       "t": "2026-12-10T17:00",
       "i": "sun",
       "text": "Clear",
@@ -341,13 +334,13 @@
       "t": "2026-12-10T19:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 32,
+      "temp": 31,
       "pop": 0
      },
      {
       "t": "2026-12-10T20:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 31,
       "pop": 0
      },
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 32,
       "pop": 3
+     },
+     {
+      "t": "2026-12-11T04:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 32,
+      "pop": 3
      }
     ]
    }
   },
-  "asOf": "2026-12-10T22:00:11.572Z",
-  "lastAttempt": "2026-12-10T22:00:11.572Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "lastError": null
  },
  "nfl": {
@@ -7567,10 +7567,16 @@
   "closeFetchedFor": "2026-12-10"
  },
  "lastRun": {
-  "at": "2026-12-10T22:45:13.267Z",
+  "at": "2026-12-10T23:00:19.246Z",
   "ran": [
+   "weather",
    "alerts",
+   "nflScoreboard",
+   "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "extended",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13937,62 +13943,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-10T21:45:12.822Z",
-  "lastAttempt": "2026-12-10T21:45:12.822Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7042.5,
-    "lastTime": 1796938509,
+    "last": 7040.25,
+    "lastTime": 1796939999,
     "settle": 7051,
     "settleDate": "2026-12-10",
     "indexClose": 7046.57,
-    "change": -8.5,
-    "changePct": -0.12055027655651682,
-    "expectedOpen": 7038.075340377251,
+    "change": -10.75,
+    "changePct": -0.15246064388030067,
+    "expectedOpen": 7035.8267540065235,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 25947.75,
-    "lastTime": 1796938509,
+    "last": 25933.75,
+    "lastTime": 1796939999,
     "settle": 26003,
     "settleDate": "2026-12-10",
     "indexClose": 23334.34,
-    "change": -55.25,
-    "changePct": -0.21247548359804636,
-    "expectedOpen": 23284.760248240585,
+    "change": -69.25,
+    "changePct": -0.26631542514325274,
+    "expectedOpen": 23272.19705322463,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49136,
-    "lastTime": 1796938502,
+    "last": 49113,
+    "lastTime": 1796939998,
     "settle": 49172,
     "settleDate": "2026-12-10",
     "indexClose": 49148.59,
-    "change": -36,
-    "changePct": -0.07321239729927602,
-    "expectedOpen": 49112.607139022206,
+    "change": -59,
+    "changePct": -0.11998698446270235,
+    "expectedOpen": 49089.61808895306,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2651.2,
-    "lastTime": 1796938513,
+    "last": 2648.9,
+    "lastTime": 1796939999,
     "settle": 2655.10009765625,
     "settleDate": "2026-12-10",
     "indexClose": null,
-    "change": -3.900097656250182,
-    "changePct": -0.14689079555580353,
+    "change": -6.200097656249909,
+    "changePct": -0.2335165315131792,
     "expectedOpen": null,
     "valid": true
    }
@@ -14504,8 +14510,8 @@
     }
    }
   ],
-  "asOf": "2026-12-10T17:30:18.408Z",
-  "lastAttempt": "2026-12-10T17:30:18.408Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "lastError": null
  },
  "alerts": {
@@ -14516,8 +14522,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-10T22:45:13.267Z",
-  "lastAttempt": "2026-12-10T22:45:13.267Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14527,8 +14533,8 @@
   "byes": [],
   "games": [],
   "poll": "AP",
-  "asOf": "2026-12-10T22:00:11.572Z",
-  "lastAttempt": "2026-12-10T22:00:11.572Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15263,7 +15269,7 @@
    30.5
   ],
   "asOf": "2026-12-10T19:00:11.442Z",
-  "lastAttempt": "2026-12-10T22:45:13.267Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15474,44 +15480,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-10T22:45:13.267Z",
-  "lastAttempt": "2026-12-10T22:45:13.267Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 125.5099,
-    "time": 1796942712,
+    "price": 124.8186,
+    "time": 1796943623,
     "ref": 125.57,
     "refTime": 1796936400,
-    "change": -0.06009999999999138,
-    "changePct": -0.047861750418086636
+    "change": -0.7513999999999896,
+    "changePct": -0.5983913355100658
    },
    "TSLA": {
     "session": "post",
-    "price": 346.06,
-    "time": 1796942706,
+    "price": 345.75,
+    "time": 1796943622,
     "ref": 347.87,
     "refTime": 1796936400,
-    "change": -1.8100000000000023,
-    "changePct": -0.5203093109494933
+    "change": -2.1200000000000045,
+    "changePct": -0.6094230603386336
    },
    "SPCX": {
     "session": "post",
-    "price": 137.59,
-    "time": 1796942630,
+    "price": 136.93,
+    "time": 1796943630,
     "ref": 139.22,
     "refTime": 1796936400,
-    "change": -1.6299999999999955,
-    "changePct": -1.1708087918402494
+    "change": -2.289999999999992,
+    "changePct": -1.6448786093951961
    },
    "ANT": {
     "session": "post",
-    "price": 115.08,
-    "time": 1796942687,
+    "price": 114.7,
+    "time": 1796943628,
     "ref": 116.2,
     "refTime": 1796936401,
-    "change": -1.1200000000000045,
-    "changePct": -0.9638554216867509
+    "change": -1.5,
+    "changePct": -1.2908777969018932
    }
   }
  },
@@ -15521,6 +15527,20 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Nvidia sends warning on CoreWeave stock after Bank of America nod",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
+      "pub": "2026-12-10T22:33:00.000Z",
+      "sum": "Raising billions only solved half the problem."
+     },
+     {
+      "hd": "Republicans Not Happy With Huang's Answers in Hearing",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/republicans-not-happy-huangs-answers-221832258.html?.tsrc=rss",
+      "pub": "2026-12-10T22:18:32.000Z",
+      "sum": "Nvidia Corp. Chief Executive Officer Jensen Huang met with members of the House Intelligence Committee on Thursday behind closed doors. After the meeting, many Republican lawmakers said they were not happy with Huang's answers. Bloomberg's Kailey Leinz reports."
+     },
      {
       "hd": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
       "src": "Yahoo Finance",
@@ -15569,20 +15589,6 @@
       "url": "https://finnhub.io/api/news?id=1c7e24fea5ed32e5e3d723f16f0f2cebcdcf0329fec66675106cd0a47bcc6b99",
       "pub": "2026-12-10T21:45:53.000Z",
       "sum": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus"
-     },
-     {
-      "hd": "Jabil poised to beat first-quarter estimates and raise 2027 outlook, UBS says",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f767585c0c93c0eaa68d7da07d4f073535690c2f7c4e1698c31bea42d075263e",
-      "pub": "2026-12-10T21:45:00.000Z",
-      "sum": "Jabil Inc (NYSE:JBL) looks set to beat revenue and earnings expectations for its November quarter, driven by strength in its Intelligent Infrastructure segment, according to UBS. Customers such as Amazon, Arista and Nvidia are signaling strong demand. AWS revenue grew 39% in the latest..."
-     },
-     {
-      "hd": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ef66d853ef20e50afb8607d7517a4df290af4fab25dd6dff8e6e8f377a969fca",
-      "pub": "2026-12-10T21:43:42.000Z",
-      "sum": "Key TakeawaysTeraWulf and Applied Digital fell after Nvidia’s filing flagged funding risks for its AI cloud partners. Alphabet’s Google backs the rent Anthropic will pay on TeraWulf’s Kentucky campus, but only once it’s delivered."
      },
      {
       "hd": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
@@ -15698,9 +15704,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 137,
-     "Yahoo": 12,
-     "Google News": 75,
+     "Finnhub": 136,
+     "Yahoo": 9,
+     "Google News": 73,
      "Nasdaq": 6,
      "Seeking Alpha": 25
     }
@@ -15886,7 +15892,7 @@
     "fetched": {
      "Finnhub": 177,
      "Yahoo": 13,
-     "Google News": 43,
+     "Google News": 42,
      "Nasdaq": 11,
      "Seeking Alpha": 21
     }
@@ -15913,6 +15919,13 @@
       "url": "https://finnhub.io/api/news?id=0b144153994d53011370dd53dfe43c90ab41bc315a6dfc1090eafd2a60daf9ef",
       "pub": "2026-12-10T21:38:16.000Z",
       "sum": "Key TakeawaysOn Dec. 6, Elon Musk said he hoped to distribute the first SpaceX shares to children with claimed Trump Accounts within about a week, which ends Sunday, Dec."
+     },
+     {
+      "hd": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTNXeXlmV2hVRUxOaEhqY18yZXRVTjZLYnpaN2t2dDNOd2hCOTB0QjZaMjFuMHc4MVJMa1o2NHdjSHlKdUtNSFZaVUxpME8wYVZpZ3VPX3dBalMxQ1doQW04eFl0N2xWOWlGR1lJZkx0eGZGamwxem1aQjBDdjVOZ3N4a18?oc=5",
+      "pub": "2026-12-10T21:23:00.000Z",
+      "sum": "TSMC CEO C.C. Wei calls out his supply base in a recent speech."
      },
      {
       "hd": "3 ETFs For Owning SpaceX In Very Different Proportions",
@@ -15955,13 +15968,6 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFJ0OW05S2ZiSlZFejhfODBzOHNKT3JzS3QtTVppbFpDbjNkdnl1dmx2WjFwM2laWEJESllLMUxBaFdaYUZMVGpHY3RkZmI1cEV1cTRidFVNMGIxdFBPWUhJMmRyeEpJajFCUndzMVoyak8wbXh3T0RPcHV3SG9RYl90VktDYjQ0bWtMdG9qTE1IOGxvZ2hEdVZTcE9iWXhqZjZsTFFxMUpXWFNTQ1JHOHZESlZfWDdIWXVJRFhBeUJKTGJHSXhKWg?oc=5",
       "pub": "2026-12-10T17:04:46.000Z",
       "sum": ""
-     },
-     {
-      "hd": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTNXeXlmV2hVRUxOaEhqY18yZXRVTjZLYnpaN2t2dDNOd2hCOTB0QjZaMjFuMHc4MVJMa1o2NHdjSHlKdUtNSFZaVUxpME8wYVZpZ3VPX3dBalMxQ1doQW04eFl0N2xWOWlGR1lJZkx0eGZGamwxem1aQjBDdjVOZ3N4a18?oc=5",
-      "pub": "2026-12-10T14:49:00.000Z",
-      "sum": "TSMC CEO C.C. Wei calls out his supply base in a recent speech."
      },
      {
       "hd": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
@@ -16164,10 +16170,10 @@
       "sum": ""
      },
      {
-      "hd": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-      "pub": "2026-12-10T13:36:07.000Z",
+      "hd": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+      "pub": "2026-12-10T14:24:25.000Z",
       "sum": ""
      },
      {
@@ -16256,18 +16262,16 @@
      }
     ],
     "fetched": {
-     "Finnhub": 109,
+     "Finnhub": 108,
      "Yahoo": 6,
+     "Google News": 41,
      "Nasdaq": 12,
      "Seeking Alpha": 21
-    },
-    "errors": [
-     "Google News: HTTP 429 from news.google.com"
-    ]
+    }
    }
   },
-  "asOf": "2026-12-10T22:30:11.709Z",
-  "lastAttempt": "2026-12-10T22:30:11.709Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "lastError": null
  },
  "worldNews": {
@@ -16276,8 +16280,22 @@
     "hd": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-    "pub": "2026-12-10T22:26:44.000Z",
+    "pub": "2026-12-10T22:54:07.000Z",
     "sum": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister."
+   },
+   {
+    "hd": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+    "pub": "2026-12-10T22:49:00.000Z",
+    "sum": "Former Israeli military chief Gadi Eisenkot became the new leader of the Jewish state on Thursday after lawmakers voted to approve his minority coalition government and install him as the country’s new prime minister."
+   },
+   {
+    "hd": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+    "pub": "2026-12-10T22:36:29.000Z",
+    "sum": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
    },
    {
     "hd": "Netanyahu ousted as Israeli prime minister as lawmakers back Gadi Eisenkot",
@@ -16285,13 +16303,6 @@
     "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
     "pub": "2026-12-10T22:22:41.000Z",
     "sum": "The coalition led by Eisenkot, a battle-tested former military chief, received support from Arab parties condemned by Benjamin Netanyahu."
-   },
-   {
-    "hd": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
-    "src": "NBC News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ?oc=5",
-    "pub": "2026-12-10T22:19:36.000Z",
-    "sum": "Former Israeli military chief Gadi Eisenkot became the new leader of the Jewish state on Thursday after lawmakers voted to approve his minority coalition government and install him as the country’s new prime minister."
    },
    {
     "hd": "Myanmar opium poppy cultivation hits a 21-year high during civil war turmoil, according to UN",
@@ -16322,13 +16333,6 @@
     "sum": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies."
    },
    {
-    "hd": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-10T21:51:00.000Z",
-    "sum": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister."
-   },
-   {
     "hd": "Eisenkot Forms New Coalition Government in Israel",
     "src": "Foreign Policy",
     "url": "https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/",
@@ -16357,24 +16361,10 @@
     "sum": "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government is being replaced by a new coalition helmed by centrist Gadi Eisenkot."
    },
    {
-    "hd": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
-    "pub": "2026-12-10T21:19:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "The Man Who Unseated Israel’s Longest-Serving Leader",
+    "hd": "Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel’s Longest-Serving Leader",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1NNbVFVdGs2Z1otWDlfYXd2czk4UXJqaERiX1d5RmlRM252UEtTVW1hVl8xMUNYbVFTZFNXblZTV1RPV0VxVUZ3RzRycjZ3RkRaTDdLM241X20yMHVCQVA1OVFWX3hqMHFBVUhwYjRjSV9pb1gyZmhCMndkVHFUaTFRQ3RhZnN0WjA0X0pBV3VEUGpMOURKQlFrWGxfWkU?oc=5",
     "pub": "2026-12-10T21:18:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5",
-    "pub": "2026-12-10T21:06:00.000Z",
     "sum": ""
    },
    {
@@ -16389,6 +16379,13 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjNGMkpQYzlEckpnd3ZTT01zTUpsbEF0X29DZl9JVUE0YUxyMW8xNGkxVGNjcXVPNmxNLUExQWxCcEpLeFhUZXRRaWhUcHFuLTM2MDcyMWNMczNRb3NKUGhkTUFPcGRLNENSaWVhYnVyMVJfLXJrZ3BkZXY1Mm5WSXBkV2VSZ0oyY1RGeXg4MEEwRHFiU1NoMDBCQUx2SUhIc3c?oc=5",
     "pub": "2026-12-10T20:49:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Israel’s new prime minister promises change after toppling Netanyahu",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
+    "pub": "2026-12-10T20:48:00.000Z",
     "sum": ""
    },
    {
@@ -16469,18 +16466,25 @@
     "sum": ""
    },
    {
-    "hd": "Trump says he spoke to Xi about killing of Chinese immigrant chef",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnB0RVpjUXpxbnJPQzQtYkxXaC1fWmhMb3M3bVpVQUdVVGEycl9DRTkyWVlDZjZFaDVkdG9DZDNUVkVlcjJaMFpVSnh2WHktVDNTOWladVFEX2gtM0FySkp0bW01M25ORlg0ckhIdE1aTjg2cmc3VHhwWm92c0txQlV1dVluVEJiSHlhN25hZmxZT2ZrOERMWGVLSUhNV3RsQ3lEYTVsYw?oc=5",
-    "pub": "2026-12-10T18:14:30.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Israeli parliament expected to oust Netanyahu and install new government today",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
     "pub": "2026-12-10T18:09:37.000Z",
     "sum": "A coalition led by Gadi Eisenkot, which includes parties from across the political spectrum, is expected to be approved with support from Arab lawmakers, ousting Prime Minister Benjamin Netanyahu."
+   },
+   {
+    "hd": "Putin touts nuclear arsenal during marathon year-end press conference",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/",
+    "pub": "2026-12-10T17:25:25.000Z",
+    "sum": "Critics say the event is highly choreographed, questions are vetted and interactions with callers are staged to portray Putin as in touch with the Russian people."
+   },
+   {
+    "hd": "Kim Jong Un’s Invisible Army: How North Korea Hacks the World",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTBKczd5VWQ4ck96RmpLQ2FaaUZ3Y25zbHBNZnJVbWl1TDRxeTZGZkdMMlZxampvOHRnekx4eEJ5bEZUaFJyQXFzbXhRWU84TnVGdFluQVlqTmFuQU1zSzI4em9LTmFXQV9sVUJScHgzRVdsRDUzWmpFVFltU2k1b1ZySXl4aC1aMmU4ZE8zbWhFd0ttTHJMZjg1b3hzVU9H?oc=5",
+    "pub": "2026-12-10T17:19:00.000Z",
+    "sum": ""
    }
   ],
   "feeds": [
@@ -16499,8 +16503,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-10T22:30:11.709Z",
-  "lastAttempt": "2026-12-10T22:30:11.709Z",
+  "asOf": "2026-12-10T23:00:19.246Z",
+  "lastAttempt": "2026-12-10T23:00:19.246Z",
   "lastError": null
  }
 }
