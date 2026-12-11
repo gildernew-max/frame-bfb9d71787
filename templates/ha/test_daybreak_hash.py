@@ -127,6 +127,43 @@ def main():
         fail("missing jpeg changed the time: %r" % row["snapshot_time"])
     if row["snapshot_hash"] != hashlib.sha1(newer).hexdigest():
         fail("missing jpeg dropped the hash")
+
+    # A camera with no previous time gets one on its first successful still.
+    side_jpg = os.path.join(cams, "side.jpg")
+    write_jpg(side_jpg, b"first-side", 2_100_000_000)
+    first = dict(payload)
+    first["snapshot_slug"] = "side"
+    first["cams"] = list(payload["cams"]) + [{
+        "slug": "side",
+        "name": "Side",
+        "last_event": None,
+        "last_event_time": None,
+    }]
+    if mod.mark_slug("side") != 0:
+        fail("mark first camera")
+    if mod.write_payload(first) != 0:
+        fail("first camera write")
+    with open(mod.OUT_PATH, encoding="utf-8") as fh:
+        out = json.load(fh)
+    row = cam(out, "side")
+    if not row["snapshot_time"]:
+        fail("first snapshot left the time empty")
+    if row["snapshot_hash"] != hashlib.sha1(b"first-side").hexdigest():
+        fail("first snapshot hash %r" % row.get("snapshot_hash"))
+    if row["snapshot_ok"] is not True:
+        fail("first snapshot should be ok")
+    started = row["snapshot_time"]
+
+    if mod.mark_slug("side") != 0:
+        fail("mark first camera again")
+    write_jpg(side_jpg, b"first-side", 2_200_000_000)
+    if mod.write_payload(first) != 0:
+        fail("repeat first camera")
+    with open(mod.OUT_PATH, encoding="utf-8") as fh:
+        out = json.load(fh)
+    row = cam(out, "side")
+    if row["snapshot_time"] != started:
+        fail("unchanged first picture moved the time: %r" % row["snapshot_time"])
     print("hash times ok")
 
 
