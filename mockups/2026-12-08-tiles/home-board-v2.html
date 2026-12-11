@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Daybreak · Home · Mockup v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#F3EEE6; --muted:#B7AFA4; --dim:rgba(243,238,230,.55);
+    --hair:rgba(255,244,230,.2); --gold:#E7C48A; --heat:#F09A45;
+  }
+  *{box-sizing:border-box}
+  html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#14110e}
+  body{font-family:Inter,"SF Pro Text",system-ui,sans-serif;color:var(--ink);
+    font-feature-settings:"tnum" 1,"lnum" 1;-webkit-font-smoothing:antialiased}
+  #stage{position:absolute;left:50%;top:50%;width:3840px;height:2160px;transform-origin:center center;
+    display:flex;flex-direction:column;gap:32px;padding:100px 72px 48px;overflow:hidden;
+    background:
+      radial-gradient(1500px 820px at 50% -6%, rgba(255,214,176,.42), rgba(232,168,120,.14) 34%, transparent 68%),
+      radial-gradient(900px 480px at 50% 0%, rgba(255,236,214,.18), transparent 62%),
+      linear-gradient(180deg,#2c261f 0%, #1c1814 32%, #12100e 100%)}
+  .mock-flag{position:absolute;z-index:80;top:0;left:0;padding:14px 30px 14px 26px;
+    background:#E7C48A;color:#1A140C;font:700 34px/1 Inter,"SF Pro Display",system-ui,sans-serif;
+    letter-spacing:.02em;border-radius:0 0 16px 0;box-shadow:0 10px 28px rgba(0,0,0,.35);pointer-events:none}
+  .head{flex:none;display:flex;align-items:flex-end;justify-content:space-between;min-height:168px}
+  h1{margin:0;font:500 112px/0.9 "Cormorant Garamond",Georgia,serif;letter-spacing:-.03em}
+  .back{margin-top:14px;display:flex;align-items:center;gap:12px;
+    font:500 34px/1 Inter,"SF Pro Display",system-ui,sans-serif;color:#E7D7B4;letter-spacing:.02em}
+  .back svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .clock{display:flex;align-items:flex-start;gap:16px;padding-bottom:6px}
+  .clock .time{font:500 128px/.8 "Cormorant Garamond",Georgia,serif;letter-spacing:-.03em}
+  .clock .ampm{margin-top:18px;font:600 32px/1 Inter,"SF Pro Display",system-ui,sans-serif;
+    letter-spacing:.16em;color:var(--gold)}
+  .board{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:28px}
+  .card{min-width:0;min-height:0;display:flex;flex-direction:column;gap:8px;
+    padding:40px 48px 36px;border-radius:32px;border:1px solid var(--hair);
+    background:rgba(255,248,240,.055);
+    box-shadow:0 22px 54px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.1);
+    backdrop-filter:blur(18px)}
+  .card-h{flex:none;display:flex;align-items:baseline;justify-content:space-between;gap:24px}
+  h2{margin:0;font:500 72px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em}
+  .kicker{font-size:26px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .status{font:600 36px/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+  .status.heat{color:var(--heat)}
+  .status.idle{color:var(--dim)}
+  .thermo{flex:1;min-height:0;display:flex;align-items:center;justify-content:space-between;gap:40px}
+  .reading{display:flex;align-items:flex-start;line-height:0}
+  .reading .n{font:500 280px/.72 "Cormorant Garamond",Georgia,serif;letter-spacing:-.045em}
+  .reading .deg{font:400 96px/1 "Cormorant Garamond",Georgia,serif;margin-left:2px;margin-top:57px;color:var(--ink)}
+  .set{margin-top:112px;font:500 56px/1 "Cormorant Garamond",Georgia,serif;color:#E7D7B4;letter-spacing:-.01em}
+  .set span{font-family:Inter,"SF Pro Display",system-ui,sans-serif;font-weight:600;font-size:28px;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-right:16px;position:relative;top:-6px}
+  .steps{display:flex;align-items:center;gap:36px;flex:none}
+  .round{width:148px;height:148px;border-radius:50%;border:1px solid rgba(255,244,230,.28);
+    background:rgba(255,248,240,.06);color:var(--ink);cursor:pointer;
+    font:500 84px/1 "Cormorant Garamond",Georgia,serif;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+  .round.focus{color:#F8F1E4;border-color:rgba(232,184,92,.98);background:rgba(232,184,92,.14);
+    box-shadow:0 0 0 5px rgba(232,184,92,.95), 0 0 42px 10px rgba(232,168,70,.42), inset 0 0 24px rgba(232,184,92,.12)}
+  .lights{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:8px;margin-top:12px}
+  .light{min-width:0;padding-top:16px;border-top:1px solid rgba(255,244,230,.12);display:flex;flex-direction:column;gap:12px}
+  .light:first-child{border-top:0;padding-top:4px}
+  .light-top{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .light-name{font:500 48px/1 "Cormorant Garamond",Georgia,serif}
+  .switch{width:104px;height:58px;border-radius:29px;border:1px solid rgba(255,244,230,.28);
+    background:rgba(255,255,255,.08);position:relative;padding:0;cursor:pointer;flex:none}
+  .switch i{position:absolute;top:5px;left:5px;width:46px;height:46px;border-radius:50%;background:#D9D3C8;
+    box-shadow:0 2px 6px rgba(0,0,0,.35)}
+  .switch.on{background:#E7C48A;border-color:#E7C48A}
+  .switch.on i{left:51px;background:#1A140C}
+  .slider{display:grid;grid-template-columns:210px minmax(0,1fr) 150px;align-items:center;gap:22px}
+  .sl-name{font-size:26px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+  .sl-val{text-align:right;font:500 36px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
+  .track{height:14px;border-radius:7px;background:rgba(255,255,255,.1);position:relative;overflow:hidden}
+  .track i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,#F0D7A2,#C9A86A)}
+  .warm{height:14px;border-radius:7px;position:relative;
+    background:linear-gradient(90deg,#E8923A 0%, #F3D7A4 28%, #F4F1EA 58%, #9EC0DC 100%)}
+  .warm .knob{position:absolute;top:50%;width:30px;height:30px;border-radius:50%;background:#F7F3EC;
+    border:2px solid rgba(26,20,12,.35);transform:translate(-50%,-50%);
+    box-shadow:0 2px 8px rgba(0,0,0,.4)}
+  .light.off .slider{opacity:.32}
+  .cams{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:18px;margin-top:16px}
+  .cam{min-height:0;flex:1;display:grid;grid-template-columns:360px minmax(0,1fr) auto;gap:28px;align-items:center}
+  .thumb{height:100%;min-height:180px;max-height:230px;border-radius:18px;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:10px;
+    background:#8B9096;background-image:repeating-linear-gradient(-45deg,#8B9096 0 14px,#7A8086 14px 28px);color:#1C1E22}
+  .thumb svg{width:52px;height:52px;stroke:#1C1E22;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .thumb span{font:700 18px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+  .cam-name{font:500 52px/1 "Cormorant Garamond",Georgia,serif}
+  .event{margin-top:10px;font-size:30px;color:var(--muted)}
+  .event b{font-weight:600;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-right:12px}
+  .update{appearance:none;display:inline-flex;align-items:center;gap:12px;margin:0;padding:18px 26px;
+    border-radius:16px;border:1px solid rgba(255,244,230,.28);background:rgba(255,248,240,.06);color:var(--ink);cursor:pointer;
+    font:600 26px/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+  .update svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="mock-flag">Mockup, example data</div>
+  <header class="head">
+    <div>
+      <h1>Home</h1>
+      <div class="back">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+        Back to Daybreak
+      </div>
+    </div>
+    <div class="clock" aria-label="Example clock, 8:41 PM">
+      <div class="time">8:41</div>
+      <div class="ampm">PM</div>
+    </div>
+  </header>
+  <div class="board">
+    <section class="card" aria-label="Upstairs thermostat, example data">
+      <div class="card-h">
+        <h2>Upstairs</h2>
+        <div class="status heat">Heating</div>
+      </div>
+      <div class="thermo">
+        <div>
+          <div class="reading"><span class="n">71</span><span class="deg">°</span></div>
+          <div class="set"><span>Set</span>69°</div>
+        </div>
+        <div class="steps">
+          <button type="button" class="round" aria-label="Decrease upstairs set point">−</button>
+          <button type="button" class="round focus" aria-label="Increase upstairs set point, focused">+</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Downstairs thermostat, example data">
+      <div class="card-h">
+        <h2>Downstairs</h2>
+        <div class="status idle">Idle</div>
+      </div>
+      <div class="thermo">
+        <div>
+          <div class="reading"><span class="n">68</span><span class="deg">°</span></div>
+          <div class="set"><span>Set</span>68°</div>
+        </div>
+        <div class="steps">
+          <button type="button" class="round" aria-label="Decrease downstairs set point">−</button>
+          <button type="button" class="round" aria-label="Increase downstairs set point">+</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Elgato lights, example data">
+      <div class="card-h"><h2>Lights</h2><div class="kicker">Elgato</div></div>
+      <div class="lights">
+        <div class="light">
+          <div class="light-top">
+            <div class="light-name">El Gato Key Light</div>
+            <button type="button" class="switch on" aria-pressed="true" aria-label="El Gato Key Light on"><i></i></button>
+          </div>
+          <div class="slider">
+            <div class="sl-name">Brightness</div>
+            <div class="track" aria-hidden="true"><i style="width:72%"></i></div>
+            <div class="sl-val">72%</div>
+          </div>
+          <div class="slider">
+            <div class="sl-name">Warmth</div>
+            <div class="warm" aria-hidden="true"><i class="knob" style="left:18%"></i></div>
+            <div class="sl-val">3200 K</div>
+          </div>
+        </div>
+        <div class="light off">
+          <div class="light-top">
+            <div class="light-name">Key Light Mini</div>
+            <button type="button" class="switch" aria-pressed="false" aria-label="Key Light Mini off"><i></i></button>
+          </div>
+          <div class="slider">
+            <div class="sl-name">Brightness</div>
+            <div class="track" aria-hidden="true"><i style="width:35%"></i></div>
+            <div class="sl-val">35%</div>
+          </div>
+          <div class="slider">
+            <div class="sl-name">Warmth</div>
+            <div class="warm" aria-hidden="true"><i class="knob" style="left:47%"></i></div>
+            <div class="sl-val">4500 K</div>
+          </div>
+        </div>
+        <div class="light">
+          <div class="light-top">
+            <div class="light-name">Key Light</div>
+            <button type="button" class="switch on" aria-pressed="true" aria-label="Key Light on"><i></i></button>
+          </div>
+          <div class="slider">
+            <div class="sl-name">Brightness</div>
+            <div class="track" aria-hidden="true"><i style="width:58%"></i></div>
+            <div class="sl-val">58%</div>
+          </div>
+          <div class="slider">
+            <div class="sl-name">Warmth</div>
+            <div class="warm" aria-hidden="true"><i class="knob" style="left:66%"></i></div>
+            <div class="sl-val">5200 K</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Ring cameras, gray placeholders, example times">
+      <div class="card-h"><h2>Ring Cameras</h2></div>
+      <div class="cams">
+        <article class="cam">
+          <div class="thumb" role="img" aria-label="Gray placeholder for Front Door, not a photo">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="14" width="26" height="20" rx="3"/><circle cx="17" cy="24" r="5"/><path d="M30 20 43 15v18L30 28"/></svg>
+            <span>Placeholder</span>
+          </div>
+          <div>
+            <div class="cam-name">Front Door</div>
+            <div class="event"><b>Doorbell</b>4:12 PM</div>
+          </div>
+          <button type="button" class="update" aria-label="Update Front Door">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.2-5.5"/><path d="M20 4v5h-5"/></svg>
+            Update
+          </button>
+        </article>
+        <article class="cam">
+          <div class="thumb" role="img" aria-label="Gray placeholder for Garage, not a photo">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="14" width="26" height="20" rx="3"/><circle cx="17" cy="24" r="5"/><path d="M30 20 43 15v18L30 28"/></svg>
+            <span>Placeholder</span>
+          </div>
+          <div>
+            <div class="cam-name">Garage</div>
+            <div class="event"><b>Motion</b>3:41 PM</div>
+          </div>
+          <button type="button" class="update" aria-label="Update Garage">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.2-5.5"/><path d="M20 4v5h-5"/></svg>
+            Update
+          </button>
+        </article>
+        <article class="cam">
+          <div class="thumb" role="img" aria-label="Gray placeholder for Side, not a photo">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="14" width="26" height="20" rx="3"/><circle cx="17" cy="24" r="5"/><path d="M30 20 43 15v18L30 28"/></svg>
+            <span>Placeholder</span>
+          </div>
+          <div>
+            <div class="cam-name">Side</div>
+            <div class="event"><b>Motion</b>1:18 PM</div>
+          </div>
+          <button type="button" class="update" aria-label="Update Side">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.2-5.5"/><path d="M20 4v5h-5"/></svg>
+            Update
+          </button>
+        </article>
+      </div>
+    </section>
+  </div>
+</div>
+<script>
+(function(){
+  function fit(){
+    var s=Math.min(window.innerWidth/3840, window.innerHeight/2160);
+    if(!(s>0))return;
+    document.getElementById('stage').style.transform='translate(-50%,-50%) scale('+s+')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){window.__mockReady=true;});
+  else window.__mockReady=true;
+})();
+</script>
+</body>
+</html>

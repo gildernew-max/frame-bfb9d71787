@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Daybreak · Home · Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#F3EEE6; --muted:#B7AFA4; --dim:rgba(243,238,230,.58);
+    --hair:rgba(255,244,230,.2); --gold:#E7C48A;
+  }
+  *{box-sizing:border-box}
+  html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#14110e}
+  body{font-family:Inter,"SF Pro Text",system-ui,sans-serif;color:var(--ink);
+    font-feature-settings:"tnum" 1,"lnum" 1;-webkit-font-smoothing:antialiased}
+  #stage{position:absolute;left:50%;top:50%;width:3840px;height:2160px;transform-origin:center center;
+    display:flex;flex-direction:column;gap:28px;padding:96px 64px 40px;overflow:hidden;
+    background:
+      radial-gradient(1500px 820px at 50% -6%, rgba(255,214,176,.42), rgba(232,168,120,.14) 34%, transparent 68%),
+      radial-gradient(900px 480px at 50% 0%, rgba(255,236,214,.18), transparent 62%),
+      linear-gradient(180deg,#2c261f 0%, #1c1814 32%, #12100e 100%)}
+  .mock-flag{position:absolute;z-index:80;top:0;left:0;padding:14px 30px 14px 26px;
+    background:#E7C48A;color:#1A140C;font:700 34px/1 Inter,"SF Pro Display",system-ui,sans-serif;
+    letter-spacing:.02em;border-radius:0 0 16px 0;box-shadow:0 10px 28px rgba(0,0,0,.35);pointer-events:none}
+  .head{flex:none;display:flex;align-items:flex-end;justify-content:space-between;gap:32px;padding-bottom:8px}
+  .eyebrow{font-size:26px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  h1{margin:6px 0 0;font:500 96px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em}
+  .deck{margin-top:6px;font-size:30px;color:var(--muted)}
+  .ok-tag{display:inline-flex;align-items:center;gap:12px;margin-bottom:8px;
+    padding:10px 18px;border-radius:100px;border:1px solid rgba(231,196,138,.4);
+    background:rgba(231,196,138,.1);color:#E7D7B4;
+    font:500 24px/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+  .ok-tag b{color:var(--gold)}
+  .board{flex:1;min-height:0;display:grid;grid-template-columns:1.12fr .98fr;grid-template-rows:1fr 1fr;gap:28px}
+  .card{min-width:0;min-height:0;display:flex;flex-direction:column;gap:18px;
+    padding:32px 36px 28px;border-radius:32px;border:1px solid var(--hair);
+    background:rgba(255,248,240,.055);
+    box-shadow:0 22px 54px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.1);
+    backdrop-filter:blur(18px)}
+  .card-h{flex:none;display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+  .k{font:500 64px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em}
+  .kicker{font-size:24px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .tesla-row{flex:1;min-height:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:center}
+  .gauge{position:relative;width:340px;height:340px;flex:none}
+  .gauge svg{width:100%;height:100%;display:block;filter:drop-shadow(0 0 16px rgba(231,196,138,.35))}
+  .gauge-mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .gauge-mid b{font:500 128px/.85 "Cormorant Garamond",Georgia,serif}
+  .gauge-mid sup{font-size:48px;color:var(--muted);font-weight:400;position:relative;top:-.45em}
+  .gauge-mid span{margin-top:4px;font-size:22px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .stats{display:flex;flex-direction:column;justify-content:center;gap:28px;min-width:0}
+  .stat .lab{font-size:24px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  .stat .n{margin-top:4px;font:500 92px/.9 "Cormorant Garamond",Georgia,serif;letter-spacing:-.03em;white-space:nowrap}
+  .stat .n i{font-style:normal;font-size:40px;color:var(--muted);margin-left:10px;font-family:Inter,system-ui,sans-serif;font-weight:400}
+  .state{margin:0;font:500 42px/1.25 "Cormorant Garamond",Georgia,serif}
+  .bar{flex:none;height:18px;border-radius:9px;background:rgba(255,255,255,.08);position:relative}
+  .bar i{position:absolute;left:0;top:0;bottom:0;width:78%;border-radius:9px;background:linear-gradient(90deg,#F0D7A2,#C9A86A)}
+  .bar b{position:absolute;top:-8px;bottom:-8px;left:80%;width:4px;margin-left:-2px;border-radius:2px;background:#F6F1E8}
+  .bar-cap{flex:none;font-size:26px;color:var(--muted)}
+  .bar-cap strong{color:var(--gold);font-weight:600}
+  .nest-main{flex:1;min-height:0;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+  .now-temp{display:flex;flex-direction:column}
+  .now-temp .big{font:500 200px/.82 "Cormorant Garamond",Georgia,serif;letter-spacing:-.04em}
+  .now-temp .big sup{font-size:72px;color:var(--muted);font-weight:400;position:relative;top:-.55em}
+  .now-temp .lab{font-size:26px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:8px}
+  .set{display:flex;flex-direction:column;align-items:center;gap:14px}
+  .stepper{display:flex;align-items:center;gap:22px}
+  .step{width:128px;height:128px;border-radius:28px;border:1px solid rgba(255,244,230,.22);
+    background:rgba(255,248,240,.06);color:var(--ink);cursor:pointer;
+    font:500 84px/1 "Cormorant Garamond",Georgia,serif;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+  .step.focus{color:#F8F1E4;border-color:rgba(232,184,92,.98);background:rgba(232,184,92,.12);
+    box-shadow:0 0 0 4px rgba(232,184,92,.92), 0 0 36px 8px rgba(232,168,70,.4), inset 0 0 24px rgba(232,184,92,.1)}
+  .set-num{min-width:180px;text-align:center;font:500 84px/1 "Cormorant Garamond",Georgia,serif}
+  .modes{flex:none;display:flex;gap:16px}
+  .mode{flex:1;text-align:center;padding:18px 12px;border-radius:16px;border:1px solid rgba(255,244,230,.16);
+    background:rgba(255,248,240,.03);font-size:28px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .mode.on{color:#1A140C;background:#E7C48A;border-color:#E7C48A}
+  .lights{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+  .light{min-width:0;padding:16px 8px 8px;border-top:1px solid rgba(255,244,230,.12)}
+  .light:first-child{border-top:0;padding-top:0}
+  .light-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .light-name{font:500 48px/1.1 "Cormorant Garamond",Georgia,serif}
+  .pill{flex:none;min-width:110px;text-align:center;padding:10px 18px;border-radius:999px;
+    border:1px solid rgba(255,244,230,.2);font-size:24px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .pill.on{color:#1A140C;background:#E7C48A;border-color:#E7C48A}
+  .bright{display:flex;justify-content:space-between;margin-top:10px;font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);font-weight:600}
+  .bright b{color:var(--ink);font-weight:500;letter-spacing:0;text-transform:none;font-size:28px}
+  .track{margin-top:8px;height:12px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}
+  .track i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#F0D7A2,#C9A86A)}
+  .ring-tools{display:flex;align-items:center;gap:18px}
+  .when{font-size:28px;color:var(--muted)}
+  .when b{font-weight:600;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-right:10px}
+  .update{appearance:none;margin:0;padding:16px 28px;border-radius:14px;border:1px solid rgba(255,244,230,.28);
+    background:rgba(255,248,240,.06);color:var(--ink);cursor:pointer;
+    font:600 26px/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+  .shots{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .shot-card{min-width:0;min-height:0;display:flex;flex-direction:column;gap:10px}
+  .shot{flex:1;min-height:0;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+    background:#8B9096;background-image:repeating-linear-gradient(-45deg,#8B9096 0 14px,#7A8086 14px 28px);color:#1C1E22}
+  .shot svg{width:56px;height:56px;stroke:#1C1E22;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .shot span{font:700 20px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+  .shot-name{font:500 36px/1.1 "Cormorant Garamond",Georgia,serif}
+  .shot-when{font-size:24px;color:var(--muted)}
+  .shot-when b{font-weight:600;font-size:18px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-right:8px}
+  .foot{flex:none;display:flex;align-items:center;justify-content:space-between;
+    font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);font-weight:500}
+  .foot b{color:var(--muted);font-weight:600;margin-right:10px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="mock-flag">Mockup, example data</div>
+  <header class="head">
+    <div>
+      <div class="ok-tag"><b>OK</b> opens Home</div>
+      <div class="eyebrow">Daybreak</div>
+      <h1>Home</h1>
+      <div class="deck">Example devices · not a live home</div>
+    </div>
+  </header>
+  <div class="board">
+    <section class="card" aria-label="Tesla, example data">
+      <div class="card-h"><div class="k">Tesla</div><div class="kicker">Example vehicle</div></div>
+      <div class="tesla-row">
+        <div class="gauge" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="78" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="12"/>
+            <circle cx="100" cy="100" r="78" fill="none" stroke="#E7C48A" stroke-width="12" stroke-linecap="round"
+              stroke-dasharray="382.3 490.1" transform="rotate(-90 100 100)"/>
+          </svg>
+          <div class="gauge-mid"><div><b>78</b><sup>%</sup></div><span>Battery</span></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="lab">Range</div><div class="n">241<i>mi</i></div></div>
+          <div class="stat"><div class="lab">Charge limit</div><div class="n">80<i>%</i></div></div>
+        </div>
+      </div>
+      <p class="state">Charging, 11 kW, full by 6:40 AM</p>
+      <div class="bar" aria-hidden="true"><i></i><b></b></div>
+      <div class="bar-cap"><strong>78%</strong> now · limit 80%</div>
+    </section>
+
+    <section class="card" aria-label="Nest thermostat, example data">
+      <div class="card-h"><div class="k">Nest</div><div class="kicker">Thermostat</div></div>
+      <div class="nest-main">
+        <div class="now-temp"><div class="big">70<sup>°</sup></div><div class="lab">Now</div></div>
+        <div class="set">
+          <div class="lab" style="font-size:24px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)">Set point</div>
+          <div class="stepper">
+            <button type="button" class="step" aria-label="Decrease set point">−</button>
+            <div class="set-num">72°</div>
+            <button type="button" class="step focus" aria-label="Increase set point, focused">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="modes" aria-label="Thermostat mode">
+        <span class="mode on">Heating</span>
+        <span class="mode">Cooling</span>
+        <span class="mode">Idle</span>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Elgato lights, example data">
+      <div class="card-h"><div class="k">Lights</div><div class="kicker">Elgato</div></div>
+      <div class="lights">
+        <div class="light">
+          <div class="light-top"><div class="light-name">Key Light</div><span class="pill on">On</span></div>
+          <div class="bright"><span>Brightness</span><b>75%</b></div>
+          <div class="track"><i style="width:75%"></i></div>
+        </div>
+        <div class="light">
+          <div class="light-top"><div class="light-name">Light Strip</div><span class="pill">Off</span></div>
+          <div class="bright"><span>Brightness</span><b>0%</b></div>
+          <div class="track"><i style="width:0%"></i></div>
+        </div>
+        <div class="light">
+          <div class="light-top"><div class="light-name">Ring Light</div><span class="pill on">On</span></div>
+          <div class="bright"><span>Brightness</span><b>40%</b></div>
+          <div class="track"><i style="width:40%"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Ring cameras, gray placeholders, example times">
+      <div class="card-h">
+        <div class="k">Ring</div>
+        <div class="ring-tools">
+          <div class="when"><b>Updated</b>8:41 PM</div>
+          <button type="button" class="update">Update</button>
+        </div>
+      </div>
+      <div class="shots">
+        <article class="shot-card">
+          <div class="shot" role="img" aria-label="Gray placeholder for Front Door, not a photo"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="14" width="26" height="20" rx="3"/><circle cx="17" cy="24" r="5"/><path d="M30 20 43 15v18L30 28"/></svg><span>Placeholder</span></div>
+          <div class="shot-name">Front Door</div>
+          <div class="shot-when"><b>Doorbell</b>4:12 PM</div>
+        </article>
+        <article class="shot-card">
+          <div class="shot" role="img" aria-label="Gray placeholder for Garage, not a photo"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="14" width="26" height="20" rx="3"/><circle cx="17" cy="24" r="5"/><path d="M30 20 43 15v18L30 28"/></svg><span>Placeholder</span></div>
+          <div class="shot-name">Garage</div>
+          <div class="shot-when"><b>Motion</b>3:41 PM</div>
+        </article>
+        <article class="shot-card">
+          <div class="shot" role="img" aria-label="Gray placeholder for Side, not a photo"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="14" width="26" height="20" rx="3"/><circle cx="17" cy="24" r="5"/><path d="M30 20 43 15v18L30 28"/></svg><span>Placeholder</span></div>
+          <div class="shot-name">Side</div>
+          <div class="shot-when"><b>Motion</b>1:18 PM</div>
+        </article>
+      </div>
+    </section>
+  </div>
+  <footer class="foot"><div><b>Back</b>Daybreak</div><div>Example data</div></footer>
+</div>
+<script>
+(function(){
+  function fit(){
+    var s=Math.min(window.innerWidth/3840, window.innerHeight/2160);
+    if(!(s>0))return;
+    document.getElementById('stage').style.transform='translate(-50%,-50%) scale('+s+')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){window.__mockReady=true;});
+  else window.__mockReady=true;
+})();
+</script>
+</body>
+</html>
