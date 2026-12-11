@@ -927,10 +927,10 @@
           <rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5V3M16 5V3M3 10h18"/><circle cx="12" cy="14" r="2.2"/>
         </svg><span>Korean Watch</span><span class="adm-ok"><b>OK</b>Open</span>
       </button>
-      <button type="button" class="adm-tile" id="nature-tile" aria-label="Open Nature Cams" title="Nature Cams">
+      <button type="button" class="adm-tile" id="lights-tile" aria-label="Turn all lights on or off" title="Lights">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 20V9"/><path d="M12 13c-4.2 0-6.5-2.6-6.5-6.2 4.4.2 6.5 2.4 6.5 6.2z"/><path d="M12 11.5c3.6-.6 6.2-3.4 6.8-6.5-3.8.6-6 2.8-6.8 6.5z"/>
-        </svg><span>Nature Cams</span><span class="adm-ok"><b>OK</b>Open</span>
+          <path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>
+        </svg><span>Lights</span><span class="adm-ok"><b>OK</b>All on / off</span>
       </button>
       <button type="button" class="adm-tile" id="home-tile" aria-label="Open Utility Room" title="Utility Room">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -4938,7 +4938,7 @@ renderSlotChrome();
 });
 // Remote (D-pad) navigation over the cards that open an overlay. Quote tiles are tracked by
 // grid slot, not symbol, because rotateSpotlight rebuilds the grid every 15 s.
-var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','adm-tile','kw-tile','nature-tile','home-tile'];
+var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','adm-tile','kw-tile','lights-tile','home-tile'];
 // Family boards, served by Home Assistant on the home LAN (templates/scoreboard.html).
 // HA serves /local with Cache-Control max-age=31d — bust the cache at click time so the TV always loads the latest board.
 var SCOREBOARD_BACK=encodeURIComponent(location.href);
@@ -4960,10 +4960,12 @@ $('home-tile').addEventListener('click',function(e){
   e.stopPropagation();
   location.href='http://192.168.68.84:8123/local/daybreak-home.html?v='+String(new Date().getTime());
 });
-$('nature-tile').addEventListener('click',function(e){
+// All lights on / off. The board is HTTPS and cannot post to Home Assistant over HTTP, so this
+// opens a small Home Assistant page that flips the lights and comes straight back here.
+$('lights-tile').addEventListener('click',function(e){
   e.preventDefault();
   e.stopPropagation();
-  openNatureOverlay();
+  location.href='http://192.168.68.84:8123/local/daybreak-lights.html?v='+String(new Date().getTime());
 });
 $('nature-prev').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();natureStep(-1);});
 $('nature-next').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();natureStep(1);});
