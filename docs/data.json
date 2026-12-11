@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T22:45:10.706Z",
+ "generatedAt": "2026-12-11T23:00:10.769Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 51,
+     "temp": 48,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 8,
+     "windMph": 5,
      "windDir": "WNW",
-     "observed": "2026-12-11T17:00"
+     "observed": "2026-12-11T18:00"
     },
     "today": {
      "h": 54,
@@ -119,24 +119,17 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-11T17:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 51,
-      "pop": 0
-     },
-     {
       "t": "2026-12-11T18:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 47,
+      "temp": 48,
       "pop": 0
      },
      {
       "t": "2026-12-11T19:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 45,
+      "temp": 46,
       "pop": 0
      },
      {
@@ -157,21 +150,21 @@
       "t": "2026-12-11T22:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 42,
+      "temp": 43,
       "pop": 0
      },
      {
       "t": "2026-12-11T23:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 41,
+      "temp": 42,
       "pop": 0
      },
      {
       "t": "2026-12-12T00:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 40,
+      "temp": 41,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 38,
       "pop": 0
+     },
+     {
+      "t": "2026-12-12T05:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 38,
+      "pop": 0
      }
     ]
    },
@@ -208,15 +208,15 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 45,
+     "temp": 43,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 12,
+     "windMph": 11,
      "windDir": "SSE",
-     "observed": "2026-12-11T16:00"
+     "observed": "2026-12-11T17:00"
     },
     "today": {
-     "h": 48,
+     "h": 49,
      "l": 24,
      "sunrise": "07:40",
      "sunset": "16:30"
@@ -256,7 +256,7 @@
       "d": "Fri",
       "i": "cloud",
       "text": "Overcast",
-      "h": 48,
+      "h": 49,
       "l": 24,
       "pop": 3
      },
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-11T16:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 45,
-      "pop": 0
-     },
-     {
       "t": "2026-12-11T17:00",
       "i": "sun",
       "text": "Clear",
@@ -334,7 +327,7 @@
       "t": "2026-12-11T18:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 41,
+      "temp": 42,
       "pop": 0
      },
      {
@@ -354,14 +347,14 @@
      {
       "t": "2026-12-11T21:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 39,
       "pop": 0
      },
      {
       "t": "2026-12-11T22:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Mostly clear",
       "temp": 38,
       "pop": 0
      },
@@ -374,15 +367,15 @@
      },
      {
       "t": "2026-12-12T00:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Clear",
       "temp": 38,
       "pop": 0
      },
      {
       "t": "2026-12-12T01:00",
-      "i": "partly",
-      "text": "Partly cloudy",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 38,
       "pop": 0
      },
@@ -390,7 +383,7 @@
       "t": "2026-12-12T02:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 37,
+      "temp": 38,
       "pop": 0
      },
      {
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 37,
       "pop": 0
+     },
+     {
+      "t": "2026-12-12T04:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 36,
+      "pop": 1
      }
     ]
    }
   },
-  "asOf": "2026-12-11T22:00:10.899Z",
-  "lastAttempt": "2026-12-11T22:00:10.899Z",
+  "asOf": "2026-12-11T23:00:10.769Z",
+  "lastAttempt": "2026-12-11T23:00:10.769Z",
   "lastError": null
  },
  "nfl": {
@@ -7577,9 +7577,13 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-11T22:45:10.706Z",
+  "at": "2026-12-11T23:00:10.769Z",
   "ran": [
+   "weather",
    "alerts",
+   "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "extended",
    "usTempGrid"
   ]
@@ -14526,8 +14530,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-11T22:45:10.706Z",
-  "lastAttempt": "2026-12-11T22:45:10.706Z",
+  "asOf": "2026-12-11T23:00:10.769Z",
+  "lastAttempt": "2026-12-11T23:00:10.769Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14537,8 +14541,8 @@
   "byes": [],
   "games": [],
   "poll": "AP",
-  "asOf": "2026-12-11T17:00:11.877Z",
-  "lastAttempt": "2026-12-11T17:00:11.877Z",
+  "asOf": "2026-12-11T23:00:10.769Z",
+  "lastAttempt": "2026-12-11T23:00:10.769Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15273,8 +15277,8 @@
    24.9
   ],
   "asOf": "2026-12-11T07:00:12.465Z",
-  "lastAttempt": "2026-12-11T22:45:10.706Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-11T23:00:10.769Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -15484,44 +15488,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-11T22:45:10.706Z",
-  "lastAttempt": "2026-12-11T22:45:10.706Z",
+  "asOf": "2026-12-11T23:00:10.769Z",
+  "lastAttempt": "2026-12-11T23:00:10.769Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 127.9426,
-    "time": 1797029090,
+    "price": 128.11,
+    "time": 1797030016,
     "ref": 127.53,
     "refTime": 1797022800,
-    "change": 0.41259999999999764,
-    "changePct": 0.32353171802712904
+    "change": 0.5800000000000125,
+    "changePct": 0.454794950207804
    },
    "TSLA": {
     "session": "post",
-    "price": 349.7216,
-    "time": 1797029091,
+    "price": 350,
+    "time": 1797029966,
     "ref": 349.17,
     "refTime": 1797022801,
-    "change": 0.5516000000000076,
-    "changePct": 0.1579746255405698
+    "change": 0.8299999999999841,
+    "changePct": 0.2377065612738735
    },
    "SPCX": {
     "session": "post",
-    "price": 142.75,
-    "time": 1797029099,
+    "price": 143.7,
+    "time": 1797030022,
     "ref": 144.76,
     "refTime": 1797022801,
-    "change": -2.009999999999991,
-    "changePct": -1.388505111909361
+    "change": -1.0600000000000023,
+    "changePct": -0.7322464769273296
    },
    "ANT": {
     "session": "post",
-    "price": 121.1227,
-    "time": 1797029109,
+    "price": 121.3329,
+    "time": 1797029979,
     "ref": 121.64,
     "refTime": 1797022801,
-    "change": -0.5173000000000059,
-    "changePct": -0.4252712923380515
+    "change": -0.3071000000000055,
+    "changePct": -0.2524662939822472
    }
   }
  },
@@ -15531,6 +15535,20 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
+      "pub": "2026-12-11T22:28:16.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/11/could-nvidia-stock-fall-below-usd100-before-the-end-of-2026/?.tsrc=rss",
+      "pub": "2026-12-11T22:20:02.000Z",
+      "sum": "With Nvidia stock down 47% from its all-time high, mounting regulatory concerns and year-end selling pressure could push shares below $100."
+     },
      {
       "hd": "Nvidia's Absurd Valuation Is The Real Crime",
       "src": "Seeking Alpha",
@@ -15586,13 +15604,6 @@
       "url": "https://finnhub.io/api/news?id=ba42a12051e732be9f56c2d2b65a4b5327239188390bb1529448a60e32210d06",
       "pub": "2026-12-11T20:09:04.000Z",
       "sum": "NVIDIA's political and legal troubles are dragging AI chip stocks down, and AMD is caught in the downdraft. Bulls see a supply-constrained winner in waiting, but bears have their own list of warnings, and one insider sale raises questions."
-     },
-     {
-      "hd": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/11/if-you-d-put-usd10-000-into-nvidia-in-january-here-s-how-much-you-d-have-now/?.tsrc=rss",
-      "pub": "2026-12-11T20:02:01.000Z",
-      "sum": "Nvidia's 2026 was a round trip, and the ending point may be a better place to start."
      },
      {
       "hd": "SA Asks: Is Nvidia's stock a buy right now?",
@@ -15698,20 +15709,13 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanB3MERlSFo0V0ktRDh5SDd1OFdzUm4zcFpCVVpzUldlaFdpWFVsN3BaQkdscFVUZC1aMlpFSGVpTWtfT0hZX3BBVnJwMG40YW5mOUluMG1CbVczOVRERjVmTnF4Yk9pX1ZHM0VnNURldzJycEw1UW5OejJhTTZoVFQ5ZzFPQllhTzY1OS1LQnJscHVmeVE?oc=5",
       "pub": "2026-12-11T11:51:30.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Nvidia's Jensen Huang appears before House intelligence committee: Here's what to know",
-      "src": "CNBC",
-      "url": "https://finnhub.io/api/news?id=4d8ac6a0fdd1180487d8aba647a1c1cbe3fbd7716cb8d495230da6bb6c968233",
-      "pub": "2026-12-11T11:25:14.000Z",
-      "sum": "CNBC's Seema Mody joins 'Squawk on the Street' with the latest news around Jensen Huang's latest congressional testimony."
      }
     ],
     "fetched": {
      "Finnhub": 128,
-     "Yahoo": 5,
+     "Yahoo": 4,
      "Google News": 72,
-     "Nasdaq": 12,
+     "Nasdaq": 13,
      "Seeking Alpha": 24
     }
    },
@@ -16082,7 +16086,7 @@
     "fetched": {
      "Finnhub": 167,
      "Yahoo": 13,
-     "Google News": 40,
+     "Google News": 39,
      "Nasdaq": 0,
      "Seeking Alpha": 18
     }
@@ -16274,12 +16278,19 @@
     }
    }
   },
-  "asOf": "2026-12-11T22:30:11.200Z",
-  "lastAttempt": "2026-12-11T22:30:11.200Z",
+  "asOf": "2026-12-11T23:00:10.769Z",
+  "lastAttempt": "2026-12-11T23:00:10.769Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+    "pub": "2026-12-11T22:30:06.000Z",
+    "sum": "Ukrainian President Volodymyr Zelensky confirmed a temporary ceasefire and a prisoner exchange after his own call with President Donald Trump on Friday."
+   },
    {
     "hd": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
     "src": "The New York Times",
@@ -16293,6 +16304,13 @@
     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-11T22:21:56.000Z",
     "sum": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
+   },
+   {
+    "hd": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc=5",
+    "pub": "2026-12-11T22:14:27.000Z",
+    "sum": ""
    },
    {
     "hd": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -16309,6 +16327,13 @@
     "sum": ""
    },
    {
+    "hd": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
+    "pub": "2026-12-11T22:00:48.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
@@ -16321,13 +16346,6 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVExQaFRMVTRlUWdjbUVJa0RWTDhOTTZURGxGdC1rRXVBa2VySmNkY0RHdXA4UnlrOFlaa3VndHhnal9fbTlIZ0VVenU0dlV6ZEtZU0ZLMTNiNzBBWi1tQjNLQnpNNlhmcTBKbTd0ZzNxVmtBMkhiOHN3UlVsMFc3SE1vbTlMNVdCOThiTw?oc=5",
     "pub": "2026-12-11T21:31:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
-    "pub": "2026-12-11T21:29:48.000Z",
-    "sum": "Ukrainian President Volodymyr Zelensky confirmed a temporary ceasefire and a prisoner exchange after his own call with President Donald Trump on Friday."
    },
    {
     "hd": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
@@ -16355,6 +16373,13 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
     "pub": "2026-12-11T20:32:50.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E?oc=5",
+    "pub": "2026-12-11T20:29:00.000Z",
     "sum": ""
    },
    {
@@ -16414,13 +16439,6 @@
     "sum": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank."
    },
    {
-    "hd": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc=5",
-    "pub": "2026-12-11T19:05:37.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/pakistan-warns-us-threat-25-militant-groups-operating-138854582",
@@ -16435,13 +16453,6 @@
     "sum": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
    },
    {
-    "hd": "Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E?oc=5",
-    "pub": "2026-12-11T18:54:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
@@ -16454,13 +16465,6 @@
     "url": "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/",
     "pub": "2026-12-11T18:11:20.000Z",
     "sum": "The unusual directive, coinciding with ongoing hostilities between the U.S. and Iran, applied to troops domestically and was driven by unspecified intelligence. It’s unclear why the military reversed course."
-   },
-   {
-    "hd": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
-    "pub": "2026-12-11T18:06:21.000Z",
-    "sum": ""
    },
    {
     "hd": "Ukrainian general among 4 people killed in Kyiv car explosion",
@@ -16507,8 +16511,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-11T22:30:11.200Z",
-  "lastAttempt": "2026-12-11T22:30:11.200Z",
+  "asOf": "2026-12-11T23:00:10.769Z",
+  "lastAttempt": "2026-12-11T23:00:10.769Z",
   "lastError": null
  }
 }
