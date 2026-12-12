@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T00:45:11.756Z",
+ "generatedAt": "2026-12-12T01:00:24.984Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 47,
+     "temp": 44,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 5,
-     "windDir": "W",
-     "observed": "2026-12-11T19:00"
+     "windMph": 4,
+     "windDir": "WSW",
+     "observed": "2026-12-11T20:00"
     },
     "today": {
      "h": 54,
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-11T19:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 47,
-      "pop": 0
-     },
-     {
       "t": "2026-12-11T20:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 45,
+      "temp": 44,
       "pop": 0
      },
      {
@@ -178,7 +171,7 @@
       "t": "2026-12-12T03:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 40,
+      "temp": 39,
       "pop": 0
      },
      {
@@ -192,11 +185,18 @@
       "t": "2026-12-12T05:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 38,
+      "temp": 39,
       "pop": 0
      },
      {
       "t": "2026-12-12T06:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 38,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-12T07:00",
       "i": "sun",
       "text": "Clear",
       "temp": 38,
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 42,
+     "temp": 41,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 11,
-     "windDir": "SSE",
-     "observed": "2026-12-11T18:00"
+     "windMph": 12,
+     "windDir": "SE",
+     "observed": "2026-12-11T19:00"
     },
     "today": {
      "h": 49,
@@ -227,9 +227,9 @@
       "d": "Sat",
       "i": "snow",
       "text": "Snow",
-      "h": 41,
+      "h": 40,
       "l": 26,
-      "pop": 65
+      "pop": 69
      },
      {
       "date": "2026-12-13",
@@ -265,9 +265,9 @@
       "d": "Sat",
       "i": "snow",
       "text": "Snow",
-      "h": 41,
+      "h": 40,
       "l": 26,
-      "pop": 65
+      "pop": 69
      },
      {
       "date": "2026-12-13",
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-11T18:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 42,
-      "pop": 0
-     },
-     {
       "t": "2026-12-11T19:00",
       "i": "sun",
       "text": "Clear",
@@ -341,7 +334,7 @@
       "t": "2026-12-11T21:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 39,
+      "temp": 40,
       "pop": 0
      },
      {
@@ -354,7 +347,7 @@
      {
       "t": "2026-12-11T23:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 39,
       "pop": 0
      },
@@ -362,20 +355,20 @@
       "t": "2026-12-12T00:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 38,
+      "temp": 39,
       "pop": 0
      },
      {
       "t": "2026-12-12T01:00",
-      "i": "partly",
-      "text": "Partly cloudy",
+      "i": "sun",
+      "text": "Clear",
       "temp": 38,
       "pop": 0
      },
      {
       "t": "2026-12-12T02:00",
-      "i": "partly",
-      "text": "Partly cloudy",
+      "i": "sun",
+      "text": "Mostly clear",
       "temp": 38,
       "pop": 0
      },
@@ -397,14 +390,21 @@
       "t": "2026-12-12T05:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 36,
+      "temp": 35,
+      "pop": 1
+     },
+     {
+      "t": "2026-12-12T06:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 34,
       "pop": 1
      }
     ]
    }
   },
-  "asOf": "2026-12-12T00:00:11.299Z",
-  "lastAttempt": "2026-12-12T00:00:11.299Z",
+  "asOf": "2026-12-12T01:00:24.984Z",
+  "lastAttempt": "2026-12-12T01:00:24.984Z",
   "lastError": null
  },
  "nfl": {
@@ -7577,10 +7577,12 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-12T00:45:11.756Z",
+  "at": "2026-12-12T01:00:24.984Z",
   "ran": [
+   "weather",
    "alerts",
    "cfbScoreboard",
+   "worldNews",
    "extended",
    "usTempGrid"
   ]
@@ -14527,8 +14529,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-12T00:45:11.756Z",
-  "lastAttempt": "2026-12-12T00:45:11.756Z",
+  "asOf": "2026-12-12T01:00:24.984Z",
+  "lastAttempt": "2026-12-12T01:00:24.984Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14538,8 +14540,8 @@
   "byes": [],
   "games": [],
   "poll": "AP",
-  "asOf": "2026-12-12T00:45:11.756Z",
-  "lastAttempt": "2026-12-12T00:45:11.756Z",
+  "asOf": "2026-12-12T01:00:24.984Z",
+  "lastAttempt": "2026-12-12T01:00:24.984Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15274,7 +15276,7 @@
    24.9
   ],
   "asOf": "2026-12-11T07:00:12.465Z",
-  "lastAttempt": "2026-12-12T00:45:11.756Z",
+  "lastAttempt": "2026-12-12T01:00:24.984Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15485,44 +15487,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-12T00:45:11.756Z",
-  "lastAttempt": "2026-12-12T00:45:11.756Z",
+  "asOf": "2026-12-12T01:00:24.984Z",
+  "lastAttempt": "2026-12-12T01:00:24.984Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 128.05,
-    "time": 1797036298,
+    "price": 128.2887,
+    "time": 1797037199,
     "ref": 127.53,
     "refTime": 1797022800,
-    "change": 0.5200000000000102,
-    "changePct": 0.40774719673803045
+    "change": 0.7587000000000046,
+    "changePct": 0.5949188426252683
    },
    "TSLA": {
     "session": "post",
-    "price": 350.7885,
-    "time": 1797036289,
+    "price": 351.541,
+    "time": 1797037195,
     "ref": 349.17,
     "refTime": 1797022801,
-    "change": 1.6184999999999832,
-    "changePct": 0.4635277944840574
+    "change": 2.370999999999981,
+    "changePct": 0.6790388635907956
    },
    "SPCX": {
     "session": "post",
-    "price": 144.0086,
-    "time": 1797036306,
+    "price": 144.56,
+    "time": 1797037199,
     "ref": 144.76,
     "refTime": 1797022801,
-    "change": -0.7513999999999896,
-    "changePct": -0.5190660403426289
+    "change": -0.19999999999998863,
+    "changePct": -0.1381597126277899
    },
    "ANT": {
     "session": "post",
-    "price": 121.26,
-    "time": 1797036308,
+    "price": 121.3099,
+    "time": 1797037193,
     "ref": 121.64,
     "refTime": 1797022801,
-    "change": -0.37999999999999545,
-    "changePct": -0.31239723775073613
+    "change": -0.3301000000000016,
+    "changePct": -0.2713745478461046
    }
   }
  },
@@ -16282,6 +16284,13 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1JPelFROUl5NEE2LXdPREJZcVRmVExBMXduTVVELWRiVDZDd25IN0hyazJzR2xWWmk3SXJXOGF2NVdzTXJjWTE4NzdScmdPNUZsRVVTQmdZd3NWNDI5OTc3OUhRa0hQSjhFRGJBVDZwM3AyRmZBeUZyY2ZiUHZpNU5KVV9ZeUV5YmY0cVd5RmU5UXFFMUJwY290Tl9kUkgwOEdYMTJYR1lNRzl1djRtblBnRERKbi1xRXlpenFSTFQ?oc=5",
+    "pub": "2026-12-12T00:52:44.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
@@ -16483,13 +16492,6 @@
     "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
     "pub": "2026-12-11T18:03:00.000Z",
     "sum": "Mayor Vitali Klitschko confirmed that a car exploded in Ukraine's capital, killing four people, and prosecutors call it a terror attack."
-   },
-   {
-    "hd": "Ukrainian Commander Among Four Killed by Car Bomb in Kyiv",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnVKY25MOEhYeGZ6Vnd5ZDZURDFhdDRkN21jNEZEODVHWlZqZ3BCT2Y5ZlJOU1g3NWdRd3FFX0VEWU5vVVFZTHRjWjF3UkREN3NOLTRWd1JBdnp2YVdFczJxVFMyYTBHeWFxNTBqcnI2T0NsVUpfRm5TLVlrelpBaXNQemZUT0dVQjRZUEdHVDE5bThLU2ZjaWdqbzRGNHN6?oc=5",
-    "pub": "2026-12-11T17:50:43.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -16508,8 +16510,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-12T00:30:11.400Z",
-  "lastAttempt": "2026-12-12T00:30:11.400Z",
+  "asOf": "2026-12-12T01:00:24.984Z",
+  "lastAttempt": "2026-12-12T01:00:24.984Z",
   "lastError": null
  }
 }
