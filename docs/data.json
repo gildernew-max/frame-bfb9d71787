@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T23:30:19.605Z",
+ "generatedAt": "2026-12-12T23:45:19.624Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,12 +7577,12 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-12T23:30:19.605Z",
+  "at": "2026-12-12T23:45:19.624Z",
   "ran": [
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14508,8 +14508,8 @@
     }
    }
   ],
-  "asOf": "2026-12-12T23:30:19.605Z",
-  "lastAttempt": "2026-12-12T23:30:19.605Z",
+  "asOf": "2026-12-12T23:45:19.624Z",
+  "lastAttempt": "2026-12-12T23:45:19.624Z",
   "lastError": null
  },
  "alerts": {
@@ -14520,8 +14520,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-12T23:30:19.605Z",
-  "lastAttempt": "2026-12-12T23:30:19.605Z",
+  "asOf": "2026-12-12T23:45:19.624Z",
+  "lastAttempt": "2026-12-12T23:45:19.624Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14531,8 +14531,8 @@
   "byes": [],
   "games": [],
   "poll": "AP",
-  "asOf": "2026-12-12T23:30:19.605Z",
-  "lastAttempt": "2026-12-12T23:30:19.605Z",
+  "asOf": "2026-12-12T23:45:19.624Z",
+  "lastAttempt": "2026-12-12T23:45:19.624Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15267,7 +15267,7 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-12T23:30:19.605Z",
+  "lastAttempt": "2026-12-12T23:45:19.624Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16275,6 +16275,13 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
+    "pub": "2026-12-12T23:15:00.000Z",
+    "sum": "Ukraine's president disputed a claim that he was “ungrateful” for U.S. aid in the war and urged President Donald Trump to visit his country."
+   },
+   {
     "hd": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
@@ -16476,20 +16483,9 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bXBZYzlDQUUya1ZKMW5jVXBSeEF2aDJTNlhSOTkwekRCQXZmNWNWM3d1U0NuQUo3Z1BVOGh3YjE1ekZRTGNLcHlPVy1qajd6cW4xQTdyUE40VzJxcG14cktrRnJxYzNwMGpobGhB?oc=5",
     "pub": "2026-12-12T14:10:08.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Outgoing GOP senators jeopardize key Trump diplomatic picks as Dem majority looms",
-    "src": "Fox News",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTNHbGpoaC15VVNRUXZVRUJicmFubXZweGxqdHNtb2VqZjU3UkVIN19SNW5NSk9Ud3ZmVXA5TlVERFNvOGY2Ry14bU1kSU54bXk3MDBhcGQ4bC1jLVRlcWJJMVJvaTNtaWRrbjMxbjcyVTdqS3Zha3ZhdVdUemNTWmgybllnS1ZnZ1RsczRuZ1RGV1c0V3F0VklJS2tidkNwLUgzRTNrTXhjMm4yVHRrSdIBtgFBVV95cUxOZUpXYWVRV0dlVVRxVVpjT01wSlBXRnlQdnN5d2ctS2UyYnhCX3V4ZGI1enZZYUZqdW9mYkVxelBQRlhfWlNZUjlaM0ljUEpCYXpIWTBIMGZGWTlqVFpXZEFoT09rRlNRLThBTGQ4MEVEVnpPSkRQTl9pYW1udFJjSlpaU1BDaWZVRkI0SWRIMU15R1FYRmZmaDhnZU1KbThsNXNtV0pzUlRKV25pQW9sTVZIbDhUdw?oc=5",
-    "pub": "2026-12-12T14:00:55.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
-   "Google News",
-   "AP",
-   "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -16500,9 +16496,14 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-12T23:15:18.763Z",
-  "lastAttempt": "2026-12-12T23:15:18.763Z",
+  "feedErrors": [
+   "Google News: HTTP 503 from news.google.com",
+   "AP (Google News): HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "WSJ (Google News): HTTP 503 from news.google.com"
+  ],
+  "asOf": "2026-12-12T23:45:19.624Z",
+  "lastAttempt": "2026-12-12T23:45:19.624Z",
   "lastError": null
  }
 }
