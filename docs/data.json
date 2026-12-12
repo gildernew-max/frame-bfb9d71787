@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T10:45:11.548Z",
+ "generatedAt": "2026-12-12T11:00:17.642Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -13,9 +13,9 @@
      "temp": 34,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 4,
+     "windMph": 3,
      "windDir": "NNW",
-     "observed": "2026-12-12T05:00"
+     "observed": "2026-12-12T06:00"
     },
     "today": {
      "h": 53,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-12T05:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 34,
-      "pop": 0
-     },
-     {
       "t": "2026-12-12T06:00",
       "i": "sun",
       "text": "Clear",
@@ -171,28 +164,28 @@
       "t": "2026-12-12T12:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 49,
+      "temp": 50,
       "pop": 2
      },
      {
       "t": "2026-12-12T13:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 50,
+      "temp": 52,
       "pop": 2
      },
      {
       "t": "2026-12-12T14:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 53,
+      "temp": 52,
       "pop": 2
      },
      {
       "t": "2026-12-12T15:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 53,
+      "temp": 52,
       "pop": 1
      },
      {
@@ -201,6 +194,13 @@
       "text": "Overcast",
       "temp": 52,
       "pop": 1
+     },
+     {
+      "t": "2026-12-12T17:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 51,
+      "pop": 1
      }
     ]
    },
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 36,
+     "temp": 35,
      "i": "cloud",
      "cond": "Overcast",
-     "windMph": 5,
+     "windMph": 3,
      "windDir": "SSE",
-     "observed": "2026-12-12T04:00"
+     "observed": "2026-12-12T05:00"
     },
     "today": {
      "h": 41,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-12T04:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 36,
-      "pop": 0
-     },
-     {
       "t": "2026-12-12T05:00",
       "i": "cloud",
       "text": "Overcast",
@@ -348,7 +341,7 @@
       "t": "2026-12-12T08:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
+      "temp": 33,
       "pop": 3
      },
      {
@@ -397,14 +390,21 @@
       "t": "2026-12-12T15:00",
       "i": "snow",
       "text": "Heavy snow",
-      "temp": 32,
+      "temp": 33,
       "pop": 89
+     },
+     {
+      "t": "2026-12-12T16:00",
+      "i": "snow",
+      "text": "Snow",
+      "temp": 33,
+      "pop": 63
      }
     ]
    }
   },
-  "asOf": "2026-12-12T10:00:11.031Z",
-  "lastAttempt": "2026-12-12T10:00:11.031Z",
+  "asOf": "2026-12-12T11:00:17.642Z",
+  "lastAttempt": "2026-12-12T11:00:17.642Z",
   "lastError": null
  },
  "nfl": {
@@ -465,8 +465,8 @@
     "season": "2026"
    }
   ],
-  "asOf": "2026-12-11T11:00:10.840Z",
-  "lastAttempt": "2026-12-11T11:00:10.840Z",
+  "asOf": "2026-12-12T11:00:17.642Z",
+  "lastAttempt": "2026-12-12T11:00:17.642Z",
   "lastError": null
  },
  "news": {
@@ -7577,9 +7577,14 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-12T10:45:11.548Z",
+  "at": "2026-12-12T11:00:17.642Z",
   "ran": [
+   "weather",
    "alerts",
+   "nfl",
+   "cfbScoreboard",
+   "worldNews",
+   "rates",
    "usTempGrid"
   ]
  },
@@ -7591,16 +7596,16 @@
     "id": "DGS10",
     "name": "10-Year Treasury",
     "latest": {
+     "date": "2026-12-10",
+     "v": 4.93
+    },
+    "prior": {
      "date": "2026-12-09",
      "v": 4.92
     },
-    "prior": {
-     "date": "2026-12-08",
-     "v": 5.01
-    },
     "yearAgo": {
-     "date": "2025-12-09",
-     "v": 4.18
+     "date": "2025-12-10",
+     "v": 4.13
     },
     "history5y": [
      [
@@ -8648,15 +8653,11 @@
       5.01
      ],
      [
-      "2026-12-09",
-      4.92
+      "2026-12-10",
+      4.93
      ]
     ],
     "history10y": [
-     [
-      "2016-12-09",
-      2.47
-     ],
      [
       "2016-12-16",
       2.6
@@ -10742,8 +10743,8 @@
       5.01
      ],
      [
-      "2026-12-09",
-      4.92
+      "2026-12-10",
+      4.93
      ]
     ]
    },
@@ -10751,16 +10752,16 @@
     "id": "DGS7",
     "name": "7-Year Treasury",
     "latest": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "v": 4.84
     },
     "prior": {
-     "date": "2026-12-08",
-     "v": 4.92
+     "date": "2026-12-09",
+     "v": 4.84
     },
     "yearAgo": {
-     "date": "2025-12-09",
-     "v": 3.96
+     "date": "2025-12-10",
+     "v": 3.92
     },
     "history5y": [
      [
@@ -11808,15 +11809,11 @@
       4.91
      ],
      [
-      "2026-12-09",
+      "2026-12-10",
       4.84
      ]
     ],
     "history10y": [
-     [
-      "2016-12-09",
-      2.26
-     ],
      [
       "2016-12-16",
       2.41
@@ -13902,7 +13899,7 @@
       4.91
      ],
      [
-      "2026-12-09",
+      "2026-12-10",
       4.84
      ]
     ]
@@ -13911,15 +13908,15 @@
     "id": "DFF",
     "name": "Fed funds (effective)",
     "latest": {
+     "date": "2026-12-10",
+     "v": 4.14
+    },
+    "prior": {
      "date": "2026-12-09",
      "v": 3.89
     },
-    "prior": {
-     "date": "2026-12-08",
-     "v": 3.89
-    },
     "yearAgo": {
-     "date": "2025-12-09",
+     "date": "2025-12-10",
      "v": 3.89
     }
    },
@@ -13940,8 +13937,8 @@
     }
    }
   },
-  "asOf": "2026-12-11T11:00:10.840Z",
-  "lastAttempt": "2026-12-11T11:00:10.840Z",
+  "asOf": "2026-12-12T11:00:17.642Z",
+  "lastAttempt": "2026-12-12T11:00:17.642Z",
   "lastError": null
  },
  "futures": {
@@ -14526,8 +14523,8 @@
   },
   "items": [],
   "asOf": "2026-12-12T10:45:11.548Z",
-  "lastAttempt": "2026-12-12T10:45:11.548Z",
-  "lastError": null
+  "lastAttempt": "2026-12-12T11:00:17.642Z",
+  "lastError": "NWS: This operation was aborted"
  },
  "cfbScoreboard": {
   "provider": "ESPN",
@@ -14536,8 +14533,8 @@
   "byes": [],
   "games": [],
   "poll": "AP",
-  "asOf": "2026-12-12T04:45:14.135Z",
-  "lastAttempt": "2026-12-12T04:45:14.135Z",
+  "asOf": "2026-12-12T11:00:17.642Z",
+  "lastAttempt": "2026-12-12T11:00:17.642Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15272,7 +15269,7 @@
    24.9
   ],
   "asOf": "2026-12-11T07:00:12.465Z",
-  "lastAttempt": "2026-12-12T10:45:11.548Z",
+  "lastAttempt": "2026-12-12T11:00:17.642Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16280,6 +16277,13 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666",
+    "pub": "2026-12-12T10:46:00.000Z",
+    "sum": "Ukrainian President Volodymyr Zelenskyy said Saturday that he had again invited U.S. President Donald Trump to visit Ukraine"
+   },
+   {
     "hd": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
@@ -16481,13 +16485,6 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamxXQnIwNWZXRGlWR1ptNzNrcmpob1RPQUpnMjlyY09BcmV0N25QTzFsZUpLd24za0xFdXJHdnZKaW04QlV5Tk9ZNDhfTkUtY2xXNlNwWlJ2Y1d6Z2dOcW5mVjFjRGVLMnZ4RXg1cEF5MExBN29uelJyV0E4V0NfMW1iNDBpc0taY3o5Zmg1WjAyZl92UERhVldLOV81aWt3Qm9FLVpLWU83NTlxMTFDdzRlTWRtZw?oc=5",
     "pub": "2026-12-11T19:54:38.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/pakistan-warns-us-threat-25-militant-groups-operating-138854582",
-    "pub": "2026-12-11T19:01:59.000Z",
-    "sum": "Pakistan’s interior minister has told a visiting senior U.S. official Friday that 25 militant groups are operating in neighboring Afghanistan, warning that cooperation among them could threaten security beyond the region"
    }
   ],
   "feeds": [
@@ -16506,8 +16503,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-12T10:30:11.966Z",
-  "lastAttempt": "2026-12-12T10:30:11.966Z",
+  "asOf": "2026-12-12T11:00:17.642Z",
+  "lastAttempt": "2026-12-12T11:00:17.642Z",
   "lastError": null
  }
 }
