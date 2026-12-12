@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T09:45:11.092Z",
+ "generatedAt": "2026-12-12T10:00:11.031Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,15 +10,15 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 35,
+     "temp": 34,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 3,
+     "windMph": 4,
      "windDir": "NNW",
-     "observed": "2026-12-12T04:00"
+     "observed": "2026-12-12T05:00"
     },
     "today": {
-     "h": 52,
+     "h": 53,
      "l": 34,
      "sunrise": "07:32",
      "sunset": "17:29"
@@ -58,7 +58,7 @@
       "d": "Sat",
       "i": "cloud",
       "text": "Overcast",
-      "h": 52,
+      "h": 53,
       "l": 34,
       "pop": 3
      },
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-12T04:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 35,
-      "pop": 0
-     },
-     {
       "t": "2026-12-12T05:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 35,
+      "temp": 34,
       "pop": 0
      },
      {
@@ -150,7 +143,7 @@
       "t": "2026-12-12T08:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 35,
+      "temp": 34,
       "pop": 0
      },
      {
@@ -165,7 +158,7 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 44,
-      "pop": 1
+      "pop": 2
      },
      {
       "t": "2026-12-12T11:00",
@@ -185,18 +178,25 @@
       "t": "2026-12-12T13:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 52,
-      "pop": 3
+      "temp": 50,
+      "pop": 2
      },
      {
       "t": "2026-12-12T14:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 51,
+      "temp": 53,
       "pop": 2
      },
      {
       "t": "2026-12-12T15:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 53,
+      "pop": 1
+     },
+     {
+      "t": "2026-12-12T16:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 52,
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 37,
+     "temp": 36,
      "i": "cloud",
      "cond": "Overcast",
-     "windMph": 7,
+     "windMph": 5,
      "windDir": "SSE",
-     "observed": "2026-12-12T03:00"
+     "observed": "2026-12-12T04:00"
     },
     "today": {
      "h": 41,
@@ -258,7 +258,7 @@
       "text": "Heavy snow",
       "h": 41,
       "l": 26,
-      "pop": 87
+      "pop": 89
      },
      {
       "date": "2026-12-13",
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-12T03:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 37,
-      "pop": 0
-     },
-     {
       "t": "2026-12-12T04:00",
       "i": "cloud",
       "text": "Overcast",
@@ -362,7 +355,7 @@
       "t": "2026-12-12T09:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 35,
+      "temp": 34,
       "pop": 3
      },
      {
@@ -376,35 +369,42 @@
       "t": "2026-12-12T11:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 40,
+      "temp": 41,
       "pop": 7
      },
      {
       "t": "2026-12-12T12:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 39,
+      "temp": 40,
       "pop": 15
      },
      {
       "t": "2026-12-12T13:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 36,
-      "pop": 36
+      "temp": 37,
+      "pop": 34
      },
      {
       "t": "2026-12-12T14:00",
       "i": "snow",
       "text": "Snow",
       "temp": 34,
-      "pop": 87
+      "pop": 76
+     },
+     {
+      "t": "2026-12-12T15:00",
+      "i": "snow",
+      "text": "Heavy snow",
+      "temp": 32,
+      "pop": 89
      }
     ]
    }
   },
-  "asOf": "2026-12-12T09:00:13.110Z",
-  "lastAttempt": "2026-12-12T09:00:13.110Z",
+  "asOf": "2026-12-12T10:00:11.031Z",
+  "lastAttempt": "2026-12-12T10:00:11.031Z",
   "lastError": null
  },
  "nfl": {
@@ -7577,8 +7577,9 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-12T09:45:11.092Z",
+  "at": "2026-12-12T10:00:11.031Z",
   "ran": [
+   "weather",
    "alerts",
    "usTempGrid"
   ]
@@ -14525,8 +14526,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-12T09:45:11.092Z",
-  "lastAttempt": "2026-12-12T09:45:11.092Z",
+  "asOf": "2026-12-12T10:00:11.031Z",
+  "lastAttempt": "2026-12-12T10:00:11.031Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15272,7 +15273,7 @@
    24.9
   ],
   "asOf": "2026-12-11T07:00:12.465Z",
-  "lastAttempt": "2026-12-12T09:45:11.092Z",
+  "lastAttempt": "2026-12-12T10:00:11.031Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
