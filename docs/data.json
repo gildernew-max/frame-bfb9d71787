@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T18:15:15.299Z",
+ "generatedAt": "2026-12-12T18:30:12.146Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,15 +7577,12 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-12T18:15:15.299Z",
+  "at": "2026-12-12T18:30:12.146Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "usTempGrid"
   ]
  },
@@ -14511,8 +14508,8 @@
     }
    }
   ],
-  "asOf": "2026-12-12T18:15:15.299Z",
-  "lastAttempt": "2026-12-12T18:15:15.299Z",
+  "asOf": "2026-12-12T18:30:12.146Z",
+  "lastAttempt": "2026-12-12T18:30:12.146Z",
   "lastError": null
  },
  "alerts": {
@@ -14523,8 +14520,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-12T18:15:15.299Z",
-  "lastAttempt": "2026-12-12T18:15:15.299Z",
+  "asOf": "2026-12-12T18:30:12.146Z",
+  "lastAttempt": "2026-12-12T18:30:12.146Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14534,8 +14531,8 @@
   "byes": [],
   "games": [],
   "poll": "AP",
-  "asOf": "2026-12-12T18:15:15.299Z",
-  "lastAttempt": "2026-12-12T18:15:15.299Z",
+  "asOf": "2026-12-12T18:30:12.146Z",
+  "lastAttempt": "2026-12-12T18:30:12.146Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15270,8 +15267,8 @@
    24.9
   ],
   "asOf": "2026-12-11T07:00:12.465Z",
-  "lastAttempt": "2026-12-12T18:15:15.299Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-12T18:30:12.146Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -15529,23 +15526,30 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=0fd749fa9f948ff523861149d279a99e85abd8a0677807d44dd2778f54051a92",
+      "pub": "2026-12-12T17:36:22.000Z",
+      "sum": "Key TakeawaysNvidia (NVDA:NASDAQ)‘s late quarterly report, filed Dec. 9, warned it could face material fines over possible US export-control violations."
+     },
+     {
       "hd": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/12/goldman-executive-says-the-ai-selloff-is-an-opportunity-not-a-reason-to-sell/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=58dd59021176033c33df9209a90f9ad324b5e7d8b846f2055c9331a827c808c3",
       "pub": "2026-12-12T16:48:45.000Z",
       "sum": "Nvidia has shed more than a third of its value and the S&P 500 is flirting with a correction, yet one Goldman Sachs leader sees a bargain. His reasoning hinges on a multitrillion-dollar financing wave that lands squarely on his own desk."
      },
      {
       "hd": "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/jason-calacanis-vera-rubin-tokens-per-dollar-nvidia?ref=yahoofinance&tlnk=yf-261212-h74q5hmv&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=0618cd38725dc5e6d15de66071987a9685cf256ed7eb99e5f6b7bb96d9c7f257",
       "pub": "2026-12-12T16:21:54.000Z",
       "sum": "Key TakeawaysJason Calacanis said Nvidia (NVDA:NASDAQ)‘s Vera Rubin chips will “do five times the tokens per dollar” on open models. Cheaper tokens are Nvidia’s best answer to custom chips, and Rubin’s fast ramp suggests customers agree."
      },
      {
       "hd": "“Basically Completely Booked Out”: Coherent Is Up 32% in 2026 but Still Far Below Its June High. Time to Buy?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/basically-completely-booked-out-coherent-is-up-32-in-2026-but-still-far-below-its-june-high-time-to-buy?ref=yahoofinance&tlnk=yf-261212-mj655gpr&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=1ab00c0dbeac319bb53f2f775a41455bcb89576599cbb0862edf48ba92f2912f",
       "pub": "2026-12-12T16:06:36.000Z",
       "sum": "Key TakeawaysCoherent stock is up 32% in 2026, though fears about AI spending cut its value by nearly two-thirds between its June high and its November low. Nvidia’s $2 billion stake helped drive the first-half run, while Lumentum and Marvell rode the same AI optics trade."
      },
@@ -15585,13 +15589,6 @@
       "sum": "Key TakeawaysEllen Hazen of FL Putnam expects hyperscaler capital spending to grow about 45% next year, to about $1. 1 trillion, after 110% growth this year."
      },
      {
-      "hd": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=bcc452e01c83e21abe36d391058bac382400e72eb628a4a4a9306a00b3199eca",
-      "pub": "2026-12-12T15:11:48.000Z",
-      "sum": "AI finance just took a sharp turn, with Nvidia pouring $10b into Anthropic and deepening nearly $50b of exposure that ties chip power, model labs, and capital together in a tight loop. Circular financing, key person risk around Jensen Huang, and U.S. export rules now filter straight through to global capital markets. This piece explains what that could mean for three large listed financial stocks, each with potential upside exposure to this story. The stocks covered below are just a small..."
-     },
-     {
       "hd": "Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
@@ -15624,7 +15621,7 @@
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
       "pub": "2026-12-11T22:28:16.000Z",
-      "sum": ""
+      "sum": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO."
      },
      {
       "hd": "Nvidia's Absurd Valuation Is The Real Crime",
@@ -15705,9 +15702,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 114,
+     "Finnhub": 112,
      "Yahoo": 9,
-     "Google News": 70,
+     "Google News": 69,
      "Nasdaq": 11,
      "Seeking Alpha": 24
     }
@@ -15715,11 +15712,18 @@
    "TSLA": {
     "items": [
      {
-      "hd": "“Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal",
+      "hd": "The Tesla-SpaceX Merger Is Put on Ice",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVVvSl9EN2Rzemk5QWp0YWhxRV9GUndySTBEaWNWRTFlY3JwMUVUMlAwZlo1LUxNRmVFWVgyenhEdVUteU9BdDZCa1RwQkhlWUktNFpKcDRNVlZLQ2hLN2szSEhLc1ZWN0VnRU1TVXp0VldXN0VJMGgtbV92c3dOOQ?oc=5",
+      "pub": "2026-12-12T17:51:12.000Z",
+      "sum": "Key TakeawaysTesla stock is down 11% in the past month, mostly after it said on Dec. 7 that merger talks with SpaceX had ended."
+     },
+     {
+      "hd": "Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/fake-news-musk-attacks-merger-report-and-now-teslas-slide-has-shrunk-the-gap-that-killed-the-spacex-deal?ref=yahoofinance&tlnk=yf-261212-m9xpmw58&.tsrc=rss",
-      "pub": "2026-12-12T16:51:56.000Z",
-      "sum": "Key TakeawaysElon Musk called a New York Post report that he wanted a large premium for Tesla and a discount for SpaceX “fake news,” days after the two companies ended merger talks on Dec. 7."
+      "url": "https://finnhub.io/api/news?id=143e0ee7223f8332eb62d5be7738fd9739f88903a92b6b9cc8dc030b3b9d5393",
+      "pub": "2026-12-12T17:17:02.000Z",
+      "sum": "Tesla (NasdaqGS:TSLA) has acquired 1,345 acres in Fort Bend County, Texas, for a planned US$10b solar manufacturing facility. The group is preparing a large solar installation in the Houston area under the banner of Project Crystal Sun. In parallel, Tesla is expanding its Austin footprint with new land purchases and a planned AI lab build out. Tesla's US$10b Fort Bend solar factory plan and Project Crystal Sun progress emerge alongside other shifts our research has surfaced. Ask Charlie..."
      },
      {
       "hd": "Insider trades: Tesla, Target, Kinder Morgan among notable names",
@@ -15741,13 +15745,6 @@
       "url": "https://finnhub.io/api/news?id=ecced27e8d8e59001a5b62d895f3074f7bc8e4190f01044bde561096f190b6f7",
       "pub": "2026-12-12T15:05:02.000Z",
       "sum": "Tesla's next stock split may depend on more than a rising share price."
-     },
-     {
-      "hd": "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=efa701f682385f6accefe1be4816363d4fea782f0bac24662cc93ba411b8d4e1",
-      "pub": "2026-12-12T13:57:46.000Z",
-      "sum": "Key TakeawaysBNP Paribas Exane cut Tesla to Underperform on Dec. 8, a day after Tesla and SpaceX ended merger talks, with a $268 target that’s 23% below the Dec."
      },
      {
       "hd": "Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire",
@@ -15778,11 +15775,11 @@
       "sum": "Key TakeawaysTesla targets a first test chip from its Giga Texas fab around June 2027, with volume production still aimed at late 2028. It’s the first Terafab milestone investors can check, but a research-fab chip is a long way from good yields at volume."
      },
      {
-      "hd": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
-      "pub": "2026-12-12T10:30:00.000Z",
-      "sum": "The talks broke down over price, not purpose. Here's why investors in either company should expect a sequel, but own the stocks as if one never comes."
+      "hd": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=0314e78d389063f5f6022a0d20e16eaafd3ef5edfa07117ed83fc4f8efec54c6",
+      "pub": "2026-12-12T09:51:00.000Z",
+      "sum": "Key TakeawaysTesla ended its merger talks with SpaceX on Dec. 7, so the stock now stands on Tesla’s own numbers."
      },
      {
       "hd": "GameStop, Micron, Tesla and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
@@ -15806,25 +15803,11 @@
       "sum": "The bull case for SpaceX: ending Tesla merger talks removes a dilution overhang; an all-stock deal could have cut holders' forward earnings by 37%."
      },
      {
-      "hd": "Tesla: Why Losing SpaceX Might Be The Better Deal",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977149-tesla-why-losing-spacex-might-be-the-better-deal?source=feed_symbol_TSLA",
-      "pub": "2026-12-11T16:44:32.000Z",
-      "sum": "The talks broke down over price, not purpose. Here's why investors in either company should expect a sequel, but own the stocks as if one never comes."
-     },
-     {
       "hd": "Wells Fargo flags Tesla robotaxi threat, downgrades Uber and Lyft",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
       "pub": "2026-12-11T13:47:40.000Z",
       "sum": "Investing.com -- Wells Fargo downgraded Uber to Equal Weight from Overweight and Lyft to Underweight from Equal Weight, saying robotaxi expansion by Waymo and Tesla is set to end the U.S. rideshare duopoly."
-     },
-     {
-      "hd": "Here are Friday's biggest analyst calls: SpaceX, Tesla, Nvidia, Airbnb, IBM, Costco, Netflix, Uber & more",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aNHFCR2tNVHdhT3VsSHowcXhPYmdFa1JkcUFyM3lHVGxtd2o5SmVVVFFiTXBvWVZHMlZ4OGFoTlVmX2JYM2JJUDdnVTc5WFRHb1czazdSbWJLeTJQTUpnelJJOHdmOEhBdmc1U1c5bDNNOXph?oc=5",
-      "pub": "2026-12-11T13:35:44.000Z",
-      "sum": ""
      },
      {
       "hd": "Wells Fargo Initiates Coverage On Tesla with Equal-Weight Rating, Announces Price Target of $345",
@@ -15841,32 +15824,11 @@
       "sum": "Rivian is making a big bet on autonomy, unveiling new self-driving technology and plans for an Uber robotaxi. But with shares under pressure, questions remain about the EV maker's path to profitability and its ability to compete with Tesla. Rivian founder and CEO RJ Scaringe joins Ed Ludlow on \"Bloomberg Tech.\""
      },
      {
-      "hd": "‘Game of High-Stakes Poker’: Dan Ives Says SpaceX Could Get Tesla at a Lower Price",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=f1afb82ee9910aefdad478c82f65504e5b22848cbe21fed555a4fb84a7f991d1",
-      "pub": "2026-12-10T06:32:00.000Z",
-      "sum": "Dan Ives says SpaceX may revive Tesla merger talks at $440-$450 per share after the selloff, with Musk’s AI ambitions keeping the deal alive."
-     },
-     {
       "hd": "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days",
       "src": "Benzinga",
       "url": "https://finnhub.io/api/news?id=58abca65f66314c17d88e61fca6fef4d7fa643c6b8d086fab8c1f5d0236779cb",
       "pub": "2026-12-10T05:37:07.000Z",
       "sum": "Germany's Transport Minister expects the EU to decide soon on Tesla’s FSD approval, with a Dec. 15 vote possible despite concerns."
-     },
-     {
-      "hd": "Elon Musk’s SpaceX-Tesla Merger Runs Into $1 Trillion Wall as Adam Jonas Flags 2028 Election Risk",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=2923619171ad34c534906429d38ec4233be6cab7226fb569907ab7b3d9460dc3",
-      "pub": "2026-12-10T01:27:34.000Z",
-      "sum": "Morgan Stanley's Adam Jonas says the failed SpaceX-Tesla merger faces political hurdles and pressure for both companies to improve."
-     },
-     {
-      "hd": "Tesla Stock Falls Again as Failed SpaceX Merger Weighs on Shares",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYm5BRnFmZjdPOUdBaDlSYmNqSWZURzJBdEVyY2VkNmVwZWpBZnBUdjdRUG84em9tWkpfU3RaLUlfLWViSGZ3UHdvTzRmNE5NOVlreS0zWlhobThoXzZoblZTLTJibDZZVDctd0NjbnZpMDk2cTlWbkJWSnFlYU92YUpR?oc=5",
-      "pub": "2026-12-09T21:15:00.000Z",
-      "sum": "Tesla Shares Keep Falling. Wall Street Is Rethinking the Company Without SpaceX"
      },
      {
       "hd": "S&P 500 Downside Gap Stocks in Dec. 9 Session",
@@ -15876,34 +15838,76 @@
       "sum": "S&P 500 stocks that gapped lower on Dec. 9 include ADBE, FFIV, MSFT, CRM, LULU, HPE, CRWD, WDAY, HPQ and TSLA, each also trading below prior closes."
      },
      {
-      "hd": "Tesla: The Lower It Goes, The More A SpaceX Merger Makes Sense (Rating Upgrade)",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4976267-tesla-the-lower-it-goes-the-more-a-spacex-merger-makes-sense-upgrade?source=feed_symbol_TSLA",
-      "pub": "2026-12-09T14:51:48.000Z",
-      "sum": ""
-     },
-     {
       "hd": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tLURkYkpDaWNZRkNleklmaU1yNTJrdHNwam1pUER6LVdBU3FyUnNoZDBaY2ZkQnB6M0RpZEZBVUhYdGl4VnhiZHVNSGJXdUNnempLRmVFeUEwVm9LSDZzNzctMjNfZDNPNGhj0gFwQVVfeXFMUHNIRUNmZkM4U1FrZFM0Tzd1QWJGT0pHTEwxblRaenpQMlhkSkh3bGY3OG0zWFBlNlhpYWh6TmhVM1pCcGkzTkN1RThsX3NSaXFRcUJfYzZ3cWoyaEt5YlpNTGVDaVVuclZBWldfall1WQ?oc=5",
       "pub": "2026-12-09T14:00:23.000Z",
       "sum": ""
+     },
+     {
+      "hd": "What's Going On With Lyft Stock Wednesday?",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=41ae9adebb2e3d962d4f7f76624bec24da54e6ea30ccd78ec2602f52863d2323",
+      "pub": "2026-12-09T11:30:30.000Z",
+      "sum": "Lyft stock edges up as Morgan Stanley lifts its target to $20, while MoffettNathanson downgrades to Sell on robotaxi risks."
+     },
+     {
+      "hd": "Zohran Mamdani Fires Back at Elon Musk’s Tesla Over $48 Million Federal Tax Bill on $12.5 Billion Income: ‘If Elon Is Worried About…’",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=d43a4f27c8511fbb8d793ef729d52f1bc2d240abbe82232decc0a13bd18d0085",
+      "pub": "2026-12-09T06:15:03.000Z",
+      "sum": "NYC Mayor Zohran Mamdani backs taxing the rich, criticizing Elon Musk and Tesla’s low federal taxes on multi-billion-dollar income."
+     },
+     {
+      "hd": "Stocks Gain as Tesla Continues Slide",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3M2WkcyaVlCdFFWbi1TUDVyU2phbnlzR3FCSFpSaEhWUk9hNnpzaWZuQVk5Y1NrU1J4bzZaWnhTTU42RTNXUWpLZXBsV1NCUVRWYVdwVzhQdnEwYjRzVlpPdW1VZEhDWkpUMG02SVdPZVllVVpGbnFjOElPUEpqdGJJX0haS2J5Y1Y2ag?oc=5",
+      "pub": "2026-12-08T19:43:00.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmpHV3lPeGg0aEU5MkVfcmhpblJCVTRXV21EYWRUTHNsbUFFd3JUbDBJOWtKNC02QjVoYkEzcjFVaW9oR2VLVFVZNnJEY2VGY1VoeW1WYUZ3V1hTQlJQcXhIbUtWWUhwSFEwUEhmamxXUWZ5ZTB0RHZfT0syYU1iWtIBhgFBVV95cUxPSDYyc1NwaHgzdmJOTDlIZ2JPOGdlNWtqVUlCSGNiOTNHX2tDUEhlNDFtR01sSUVUWjJTdDRoM1RVa1B0eEo3dW9tODVxZWJCMVRoTHRVZ3FFYS1iM2c2YTFuaWptZnZyLVNBZXBnWmJUTTEtaFl3YnZOek85M0ttNkNYLXRnUQ?oc=5",
+      "pub": "2026-12-08T13:30:05.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Tesla battery chief leaves EV maker, Bloomberg News reports",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOUw4bEt5MGt0ZmVtQkQtdWhDOExiUDNiUXhPR2VhRnpQTnBNRlEwbDQzVnIyOWM4dk1jeUhJSEYzN2loQmt6LVR3WG8wQjk2UGxad1dMVmMxWG9aOEtDbmFXNi0xaHdOLXExd2l5SkFMQm5lUWRlMmhtdUwyZUYxVVp4N19mTGNZai1tR3NEX2h5azdxcGZxVDBfQnE4Mlp4YllSeGJR?oc=5",
+      "pub": "2026-12-07T21:59:21.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+      "src": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm9VQm5vVkFyMm5KbDVUOFBueUIxUDlRa2w0ZUpzZkRDaG96MEl4clpYTnJyWU16VV8wNW11czJaeVRtb0dzOXpjeTIxOVV2cEZHdWRydVhVZlM5X05pbHAyYk5HTEtmaC1Bak5tb0c4OXpKT0FmQWVOQ1FYbHQyX0RZOGtOaXJFVHhfVllxWmVNZw?oc=5",
+      "pub": "2026-12-07T21:54:00.000Z",
+      "sum": ""
      }
     ],
     "fetched": {
-     "Finnhub": 167,
+     "Finnhub": 165,
      "Yahoo": 13,
-     "Google News": 42,
-     "Nasdaq": 14,
+     "Google News": 41,
+     "Nasdaq": 13,
      "Seeking Alpha": 21
     }
    },
    "SPCX": {
     "items": [
      {
+      "hd": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=1643e6feb62941d4231c0b4d489088fdd241a0055fb2eb650d671f059f1a3338",
+      "pub": "2026-12-12T17:19:13.000Z",
+      "sum": "Key TakeawaysTesla stock is down 11% in the past month, mostly after it said on Dec. 7 that merger talks with SpaceX had ended."
+     },
+     {
       "hd": "“Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/fake-news-musk-attacks-merger-report-and-now-teslas-slide-has-shrunk-the-gap-that-killed-the-spacex-deal?ref=yahoofinance&tlnk=yf-261212-m9xpmw58&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=1efb9d80cf38e16216c5d2684a59028f1b478b1a862dce80c607e01bc3df6d1c",
       "pub": "2026-12-12T16:51:56.000Z",
       "sum": "Key TakeawaysElon Musk called a New York Post report that he wanted a large premium for Tesla and a discount for SpaceX “fake news,” days after the two companies ended merger talks on Dec. 7."
      },
@@ -15955,13 +15959,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
       "pub": "2026-12-12T10:30:00.000Z",
       "sum": "The talks broke down over price, not purpose. Here's why investors in either company should expect a sequel, but own the stocks as if one never comes."
-     },
-     {
-      "hd": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=0314e78d389063f5f6022a0d20e16eaafd3ef5edfa07117ed83fc4f8efec54c6",
-      "pub": "2026-12-12T09:51:00.000Z",
-      "sum": "Key TakeawaysTesla ended its merger talks with SpaceX on Dec. 7, so the stock now stands on Tesla’s own numbers."
      },
      {
       "hd": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade)",
@@ -16079,13 +16076,41 @@
     "fetched": {
      "Finnhub": 163,
      "Yahoo": 15,
-     "Google News": 43,
+     "Google News": 44,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+      "pub": "2026-12-12T18:13:05.000Z",
+      "sum": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
+     },
+     {
+      "hd": "How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
+      "src": "Yahoo Finance",
+      "url": "https://unchainedcrypto.com/how-ai-labs-like-anthropic-and-openai-may-have-moved-up-bitcoins-q-day/?.tsrc=rss",
+      "pub": "2026-12-12T18:00:00.000Z",
+      "sum": "Arca portfolio manager David Nage says AI labs, with Anthropic and OpenAI apparently in front, have weakened elliptic curve cryptography years before quantum hardware was expected to. From Unchained, the no-hype resource for all things crypto."
+     },
+     {
+      "hd": "$200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/200-claude-plans-get-6000-to-12000-of-api-usage-monthly-per-a-podcast-guest-so-how-profitable-is-anthropic?ref=yahoofinance&tlnk=yf-261212-hhjqjrwx&.tsrc=rss",
+      "pub": "2026-12-12T17:51:42.000Z",
+      "sum": "Key TakeawaysDensity CEO Andrew Farah said a $200-a-month Claude or ChatGPT plan gets $6,000 to $12,000 of usage a month at API list prices. Anthropic’s IPO filings point to an 85% gross margin on paid inference, so a heavy user’s real cost is a fraction of that."
+     },
+     {
+      "hd": "Anthropic Is Joining the Nasdaq 100—and CoreWeave Is Getting the Boot",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/7207d154-0ddf-3959-baa3-05c9b36198dc/anthropic-is-joining-the.html?.tsrc=rss",
+      "pub": "2026-12-12T16:18:00.000Z",
+      "sum": "The changes were announced Friday night and take effect on Dec. 21."
+     },
      {
       "hd": "Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry",
       "src": "Yahoo Finance",
@@ -16129,39 +16154,11 @@
       "sum": "Quick Read Broadcom CEO Hock Tan said the company is carefully backing the computing commitments of two early-stage AI customers but expects both startups to become financially independent as they grow. Tan pointed to Anthropic’s IPO as a positive sign..."
      },
      {
-      "hd": "Anthropic’s first major investor calls for pause on training new AI models - FT",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-first-major-investor-calls-122322842.html?.tsrc=rss",
-      "pub": "2026-12-12T12:23:22.000Z",
-      "sum": "Investing.com - Anthropic’s first major investor has accused the $1.5 trillion artificial intelligence giant and rival labs of allowing market pressures to override safety concerns, calling for a halt to training more powerful models, the Financial Times reported on Saturday."
-     },
-     {
-      "hd": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6&.tsrc=rss",
-      "pub": "2026-12-12T11:22:41.000Z",
-      "sum": "Key TakeawaysThe Verge’s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy."
-     },
-     {
-      "hd": "Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’",
-      "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-first-major-investor-warns-ai-labs-profit-over-safety-jaan-tallinn/cN5qXL7R9zW?.tsrc=rss",
-      "pub": "2026-12-12T10:24:26.000Z",
-      "sum": "According to a report by The Financial Times, Jaan Tallinn believes AI companies should pause training increasingly powerful models."
-     },
-     {
       "hd": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
       "pub": "2026-12-12T08:59:46.000Z",
       "sum": ""
-     },
-     {
-      "hd": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-      "pub": "2026-12-12T05:00:56.000Z",
-      "sum": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
      },
      {
       "hd": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
@@ -16264,15 +16261,15 @@
     ],
     "fetched": {
      "Finnhub": 107,
-     "Yahoo": 11,
-     "Google News": 45,
+     "Yahoo": 12,
+     "Google News": 46,
      "Nasdaq": 13,
-     "Seeking Alpha": 24
+     "Seeking Alpha": 23
     }
    }
   },
-  "asOf": "2026-12-12T17:30:10.490Z",
-  "lastAttempt": "2026-12-12T17:30:10.490Z",
+  "asOf": "2026-12-12T18:30:12.146Z",
+  "lastAttempt": "2026-12-12T18:30:12.146Z",
   "lastError": null
  },
  "worldNews": {
