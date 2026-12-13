@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13T00:15:12.065Z",
+ "generatedAt": "2026-12-13T00:30:11.977Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,15 +7577,12 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-13T00:15:12.065Z",
+  "at": "2026-12-13T00:30:11.977Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "usTempGrid"
   ]
  },
@@ -14511,8 +14508,8 @@
     }
    }
   ],
-  "asOf": "2026-12-13T00:15:12.065Z",
-  "lastAttempt": "2026-12-13T00:15:12.065Z",
+  "asOf": "2026-12-13T00:30:11.977Z",
+  "lastAttempt": "2026-12-13T00:30:11.977Z",
   "lastError": null
  },
  "alerts": {
@@ -14523,8 +14520,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-13T00:15:12.065Z",
-  "lastAttempt": "2026-12-13T00:15:12.065Z",
+  "asOf": "2026-12-13T00:30:11.977Z",
+  "lastAttempt": "2026-12-13T00:30:11.977Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14534,8 +14531,8 @@
   "byes": [],
   "games": [],
   "poll": "AP",
-  "asOf": "2026-12-13T00:15:12.065Z",
-  "lastAttempt": "2026-12-13T00:15:12.065Z",
+  "asOf": "2026-12-13T00:30:11.977Z",
+  "lastAttempt": "2026-12-13T00:30:11.977Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15270,8 +15267,8 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-13T00:15:12.065Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-13T00:30:11.977Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -15529,9 +15526,16 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
+      "pub": "2026-12-12T23:31:16.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/nvidia-went-from-9-75-billion-in-profits-four-years-ago-to-about-120-billion-can-its-margins-hold?ref=yahoofinance&tlnk=yf-261212-44pvvvch&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f85ca23ce662e1c9de19ed927b02b6206a4bc444ef82f2d837890412e8f84ca5",
       "pub": "2026-12-12T22:51:20.000Z",
       "sum": "Key TakeawaysNvidia’s GAAP net income rose from $9. 75 billion in fiscal 2022 to $120."
      },
@@ -15583,13 +15587,6 @@
       "url": "https://finnhub.io/api/news?id=e85923b8ff3eb2467128a3a046bb22cd5f814af84929dbe7b4b220061cb95c97",
       "pub": "2026-12-12T19:25:02.000Z",
       "sum": "Nvidia stock is now trading 47% off its high."
-     },
-     {
-      "hd": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
-      "pub": "2026-12-12T16:01:16.000Z",
-      "sum": ""
      },
      {
       "hd": "Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus",
@@ -15705,9 +15702,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 115,
-     "Yahoo": 13,
-     "Google News": 71,
+     "Finnhub": 116,
+     "Yahoo": 12,
+     "Google News": 70,
      "Nasdaq": 13,
      "Seeking Alpha": 24
     }
@@ -15893,7 +15890,7 @@
     "fetched": {
      "Finnhub": 169,
      "Yahoo": 15,
-     "Google News": 41,
+     "Google News": 40,
      "Nasdaq": 13,
      "Seeking Alpha": 22
     }
@@ -16230,7 +16227,7 @@
       "hd": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
-      "pub": "2026-12-11T15:30:31.000Z",
+      "pub": "2026-12-11T16:28:56.000Z",
       "sum": "Investor Anthony Pompliano said he does not trust Anthropic after CEO Dario Amodei argued top tech leaders treat AI like ordinary software."
      },
      {
@@ -16271,8 +16268,8 @@
     }
    }
   },
-  "asOf": "2026-12-12T23:30:19.605Z",
-  "lastAttempt": "2026-12-12T23:30:19.605Z",
+  "asOf": "2026-12-13T00:30:11.977Z",
+  "lastAttempt": "2026-12-13T00:30:11.977Z",
   "lastError": null
  },
  "worldNews": {
