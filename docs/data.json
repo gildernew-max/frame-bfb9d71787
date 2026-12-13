@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13T05:30:10.057Z",
+ "generatedAt": "2026-12-13T05:45:21.513Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,11 +7577,11 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-13T05:30:10.057Z",
+  "at": "2026-12-13T05:45:21.513Z",
   "ran": [
    "alerts",
    "cfbScoreboard",
-   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14519,8 +14519,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-13T05:30:10.057Z",
-  "lastAttempt": "2026-12-13T05:30:10.057Z",
+  "asOf": "2026-12-13T05:45:21.513Z",
+  "lastAttempt": "2026-12-13T05:45:21.513Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15059,8 +15059,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-13T05:30:10.057Z",
-  "lastAttempt": "2026-12-13T05:30:10.057Z",
+  "asOf": "2026-12-13T05:45:21.513Z",
+  "lastAttempt": "2026-12-13T05:45:21.513Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15795,7 +15795,7 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-13T05:30:10.057Z",
+  "lastAttempt": "2026-12-13T05:45:21.513Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -17014,10 +17014,6 @@
    }
   ],
   "feeds": [
-   "Google News",
-   "AP",
-   "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17028,9 +17024,14 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-13T04:45:10.494Z",
-  "lastAttempt": "2026-12-13T04:45:10.494Z",
+  "feedErrors": [
+   "Google News: HTTP 503 from news.google.com",
+   "AP (Google News): HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "WSJ (Google News): HTTP 503 from news.google.com"
+  ],
+  "asOf": "2026-12-13T05:45:21.513Z",
+  "lastAttempt": "2026-12-13T05:45:21.513Z",
   "lastError": null
  }
 }
