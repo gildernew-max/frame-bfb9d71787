@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13T17:15:12.170Z",
+ "generatedAt": "2026-12-13T17:30:10.758Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,14 +7577,11 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-13T17:15:12.170Z",
+  "at": "2026-12-13T17:30:10.758Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "usTempGrid"
   ]
  },
@@ -14510,8 +14507,8 @@
     }
    }
   ],
-  "asOf": "2026-12-13T17:15:12.170Z",
-  "lastAttempt": "2026-12-13T17:15:12.170Z",
+  "asOf": "2026-12-13T17:30:10.758Z",
+  "lastAttempt": "2026-12-13T17:30:10.758Z",
   "lastError": null
  },
  "alerts": {
@@ -14522,8 +14519,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-13T17:15:12.170Z",
-  "lastAttempt": "2026-12-13T17:15:12.170Z",
+  "asOf": "2026-12-13T17:30:10.758Z",
+  "lastAttempt": "2026-12-13T17:30:10.758Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15798,8 +15795,8 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-13T17:15:12.170Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-13T17:30:10.758Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16057,6 +16054,20 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia investors may be walking into a dangerous trap",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html?.tsrc=rss",
+      "pub": "2026-12-13T17:00:00.000Z",
+      "sum": "It's time to debate AI trades: Nvidia vs. Broadcom."
+     },
+     {
+      "hd": "Jensen Huang Got His Nvidia Job Back. A Dec. 17 Senate Grilling Could Blow Up His Comeback",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback/?.tsrc=rss",
+      "pub": "2026-12-13T16:48:58.000Z",
+      "sum": "Nvidia's founder is back in the CEO chair, yet the stock still trades below where it sat during his exit. Commerce Secretary Howard Lutnick's Senate testimony could decide whether Washington turns on the company next."
+     },
+     {
       "hd": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=d98c6d5b15e6cfcf75389bae3919dcb990e0046fc80c1dece3f2affd20192edf",
@@ -16097,20 +16108,6 @@
       "url": "https://finnhub.io/api/news?id=5e118b71ec1b0d1f04e6ac37a54335ac90ba7634f68a434bf27cc6bafe338987",
       "pub": "2026-12-13T13:35:36.000Z",
       "sum": "Key TakeawaysBroadcom says it works with all five top US AI labs, and a Susquehanna analyst guessed that the unnamed one is SpaceX’s xAI. SpaceX just agreed to lease up to $51."
-     },
-     {
-      "hd": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c3ce184f9c9f83a7be4730009b1465a9742760eefdb90bb9fbe6256eaf83d58f",
-      "pub": "2026-12-13T13:06:08.000Z",
-      "sum": "Key TakeawaysAdam Parker of Trivariate Research said he “couldn’t be more confident” chip stocks will beat the S&P 500 over any two- to five-year stretch. Nvidia traded at 8."
-     },
-     {
-      "hd": "Memory Margins Needn’t “Fall Before NVIDIA’s”, per SemiAnalysis. So Who Gives Up Margin First?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6ee13f5494ccbc6aa18e8b9a81edec4929055f9f56c99e4ccd5eb4775aef0b0d",
-      "pub": "2026-12-13T12:52:17.000Z",
-      "sum": "Key TakeawaysOn Dec. 10, SemiAnalysis asked why memory makers like Micron should cut margins before the buyer."
      },
      {
       "hd": "Bill Gates Takes Aim at Trump's Corporate Interventions: 'Very Unusual' for a Republican Government",
@@ -16234,10 +16231,10 @@
     ],
     "fetched": {
      "Finnhub": 115,
-     "Yahoo": 6,
+     "Yahoo": 4,
      "Google News": 68,
      "Nasdaq": 12,
-     "Seeking Alpha": 24
+     "Seeking Alpha": 23
     }
    },
    "TSLA": {
@@ -16421,13 +16418,27 @@
     "fetched": {
      "Finnhub": 173,
      "Yahoo": 17,
-     "Google News": 38,
+     "Google News": 37,
      "Nasdaq": 13,
      "Seeking Alpha": 22
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX-Tesla Merger Fails to Launch",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXZ5RUhVQ0E5b3FSa3VOSDF0OGVpcWs0bzhKUmhueWFlQS1MVWZXSFJPMlJ0NW94cnplQzFsVGo1STktbXJtX1M4WE9qWDdDNEZlbjRJTUhldDJhRldWeFI0bDBqNERmQXowUmZaSXpUbjJDQUp4ejJBZmRobnNFeFY0d3A2Zw?oc=5",
+      "pub": "2026-12-13T17:07:46.000Z",
+      "sum": "Volatility will remain high, but there’s plenty of clarity as to what the foreseeable future holds."
+     },
+     {
+      "hd": "Jefferies Rates SpaceX a Buy With a $210 Target. Is SpaceX’s Selloff Overdone?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/jefferies-rates-spacex-a-buy-with-a-210-target-is-spacexs-selloff-overdone?ref=yahoofinance&tlnk=yf-261213-gw97qwj9&.tsrc=rss",
+      "pub": "2026-12-13T16:05:58.000Z",
+      "sum": "Key TakeawaysJefferies rates SpaceX a Buy with a $210 target, 45% above the stock’s Dec. 11 close."
+     },
      {
       "hd": "Musk’s SpaceX launches threaten global flight chaos",
       "src": "Yahoo Finance",
@@ -16478,25 +16489,11 @@
       "sum": "Elon Musk's 1 million-satellite Starmind project could be bad news for AST SpaceMobile stock -- and great news for Rocket Lab."
      },
      {
-      "hd": "The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ab74fc8248cf05f4ed06d06316329281d8e87c005af8e53a35a202efa0641378",
-      "pub": "2026-12-13T12:34:01.000Z",
-      "sum": "Volatility will remain high, but there’s plenty of clarity as to what the foreseeable future holds."
-     },
-     {
       "hd": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
       "src": "Benzinga",
       "url": "https://finnhub.io/api/news?id=f3a38ae5d6b545569925e9d54eda49a08f9279f649045ad98e678cce16bd6a08",
       "pub": "2026-12-13T09:10:51.000Z",
       "sum": "This Week, Elon Musk and Tesla awaited a key EU vote over FSD approval, SpaceX merger faced hurdles and more."
-     },
-     {
-      "hd": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
-      "pub": "2026-12-12T10:31:28.000Z",
-      "sum": "The talks broke down over price, not purpose. Here's why investors in either company should expect a sequel, but own the stocks as if one never comes."
      },
      {
       "hd": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade)",
@@ -16607,7 +16604,7 @@
     "fetched": {
      "Finnhub": 169,
      "Yahoo": 17,
-     "Google News": 42,
+     "Google News": 43,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
@@ -16799,8 +16796,8 @@
     }
    }
   },
-  "asOf": "2026-12-13T16:30:09.983Z",
-  "lastAttempt": "2026-12-13T16:30:09.983Z",
+  "asOf": "2026-12-13T17:30:10.758Z",
+  "lastAttempt": "2026-12-13T17:30:10.758Z",
   "lastError": null
  },
  "worldNews": {
