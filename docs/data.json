@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13T11:15:12.265Z",
+ "generatedAt": "2026-12-13T11:30:11.482Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,13 +7577,10 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-13T11:15:12.265Z",
+  "at": "2026-12-13T11:30:11.482Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "usTempGrid"
   ]
  },
@@ -14521,8 +14518,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-13T11:15:12.265Z",
-  "lastAttempt": "2026-12-13T11:15:12.265Z",
+  "asOf": "2026-12-13T11:30:11.482Z",
+  "lastAttempt": "2026-12-13T11:30:11.482Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15797,8 +15794,8 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-13T11:15:12.265Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-13T11:30:11.482Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16056,6 +16053,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html?.tsrc=rss",
+      "pub": "2026-12-13T11:00:00.000Z",
+      "sum": "After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge."
+     },
+     {
       "hd": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch?",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/nvidia-has-its-problems-right-now-broadcom-does-not-per-stephanie-link-is-it-time-to-switch?ref=yahoofinance&tlnk=yf-261213-fgv55hrq&.tsrc=rss",
@@ -16103,13 +16107,6 @@
       "url": "https://finnhub.io/api/news?id=29f109b6b17947e21639c0e20fbdab7478f041397f777c82a4afe17d7056b5ff",
       "pub": "2026-12-13T00:37:00.000Z",
       "sum": "CEO Dario Amodei says the bosses of Nvidia and Meta misread the technology. Anthropic’s newest risk disclosure suggests why he’s sounding the alarm now."
-     },
-     {
-      "hd": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=70ccb265f79bedc0bcd11b7550f9b86d388383870e19ef275b049db8c793fade",
-      "pub": "2026-12-13T00:35:24.000Z",
-      "sum": "Key TakeawaysGeorge Noble said Nvidia “might only earn $1. 25 a share,” about an eighth of the $9."
      },
      {
       "hd": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
@@ -16233,9 +16230,9 @@
     ],
     "fetched": {
      "Finnhub": 119,
-     "Yahoo": 10,
+     "Yahoo": 8,
      "Google News": 69,
-     "Nasdaq": 13,
+     "Nasdaq": 12,
      "Seeking Alpha": 24
     }
    },
@@ -16420,13 +16417,20 @@
     "fetched": {
      "Finnhub": 171,
      "Yahoo": 17,
-     "Google News": 41,
+     "Google News": 42,
      "Nasdaq": 13,
      "Seeking Alpha": 22
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Opinion: SpaceX Is “a Neocloud With a Rocket Launcher Attached,” per George Noble. Here’s the Downside Scenario",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/opinion-spacex-is-a-neocloud-with-a-rocket-launcher-attached-per-george-noble-heres-the-downside-scenario?ref=yahoofinance&tlnk=yf-261213-39q3p85h&.tsrc=rss",
+      "pub": "2026-12-13T09:36:19.000Z",
+      "sum": "Key TakeawaysGeorge Noble called SpaceX a neocloud with a rocket launcher attached and put its fair value near $30 a share. Analysts expect SpaceX to burn $155 billion of free cash flow in 2027, a funding problem much like CoreWeave’s and Applied Digital’s."
+     },
      {
       "hd": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It.",
       "src": "Yahoo Finance",
@@ -16475,13 +16479,6 @@
       "url": "https://finnhub.io/api/news?id=4e1bc834fd0e6fb996f51093d4ff525ca006cbca547a36a44f652eea7e6d31a7",
       "pub": "2026-12-12T19:20:53.000Z",
       "sum": "Key TakeawaysElon Musk promoted a post saying AMD cut the time to build a GPU diagnostic tool from a month to about a week with Grok Build, the coding agent from SpaceX’s xAI. The post’s figures come from xAI’s own customer story about one internal AMD tool, which doesn’t say what AMD pays."
-     },
-     {
-      "hd": "Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=5e549c1ebfd1611d5401b6142d0855f6410935097ea66c1c42d273fa5621ba22",
-      "pub": "2026-12-12T19:00:08.000Z",
-      "sum": "Quick Read SpaceX outlined $164 billion in projected investment across four U.S. supercomputer campuses, including planned expansions in Arizona and Texas, with the company estimating the projects will create thousands of additional jobs. The company says the campuses will generate..."
      },
      {
       "hd": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
@@ -16605,8 +16602,8 @@
     ],
     "fetched": {
      "Finnhub": 165,
-     "Yahoo": 15,
-     "Google News": 43,
+     "Yahoo": 16,
+     "Google News": 42,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
@@ -16614,18 +16611,32 @@
    "ANT": {
     "items": [
      {
+      "hd": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+      "pub": "2026-12-13T11:01:01.000Z",
+      "sum": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
+     },
+     {
+      "hd": "Anthropic CEO Dario Amodei Takes Aim at Rivals on CBS’ ‘60 Minutes’",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/6e67e0fa-cfac-3ebd-938b-319d66c01236/anthropic-ceo-dario-amodei.html?.tsrc=rss",
+      "pub": "2026-12-13T10:15:00.000Z",
+      "sum": "The head of the first listed frontier artificial-intelligence lab pulls no punches in previews of the interview."
+     },
+     {
+      "hd": "Opinion: Anthropic Is Going to Launch “a Windows Mac OS Competitor,” per Jason Calacanis. Microsoft and Apple Should Worry",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/opinion-anthropic-is-going-to-launch-a-windows-mac-os-competitor-per-jason-calacanis-microsoft-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261213-7v99vjvp&.tsrc=rss",
+      "pub": "2026-12-13T09:35:56.000Z",
+      "sum": "Key TakeawaysJason Calacanis said on This Week in Startups that Anthropic is going to launch email, a Slack rival and “a Windows Mac OS competitor. ” Anthropic hasn’t announced any such plan."
+     },
+     {
       "hd": "Anthropic Is Near Its High. Rosenblatt Sees Another 19%",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/anthropic-is-near-its-high-rosenblatt-sees-another-19?ref=yahoofinance&tlnk=yf-261213-qcp66cmm&.tsrc=rss",
       "pub": "2026-12-13T02:36:55.000Z",
       "sum": "Key TakeawaysRosenblatt Securities initiated coverage of Anthropic with a Buy rating and a $145 price target, 19% above the Dec. 11 close, with the stock 5% below its Dec."
-     },
-     {
-      "hd": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-      "pub": "2026-12-13T02:00:59.000Z",
-      "sum": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
      },
      {
       "hd": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
@@ -16661,20 +16672,6 @@
       "url": "https://finnhub.io/api/news?id=c05e19f3e1faf7de9beb66c57751575f96e43cf73cd5fb5ca0706b8dcaebae25",
       "pub": "2026-12-12T18:30:02.000Z",
       "sum": "Up to $35 billion of Anthropic stock unlocks on Dec. 15, while index funds still need to buy $8 billion to $12.7 billion before its Nasdaq-100 debut."
-     },
-     {
-      "hd": "How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=581a6504a7194904a7556b60ef0f83b6b86fe81ce27de183b08dd06aeb54b4d6",
-      "pub": "2026-12-12T18:00:00.000Z",
-      "sum": "Arca portfolio manager David Nage says AI labs, with Anthropic and OpenAI apparently in front, have weakened elliptic curve cryptography years before quantum hardware was expected to. From Unchained, the no-hype resource for all things crypto."
-     },
-     {
-      "hd": "$200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6fc314cb6a093a03609bebb9e735ba7f2a1627bf3a18cfb780aed909f9a5d840",
-      "pub": "2026-12-12T17:51:42.000Z",
-      "sum": "Key TakeawaysDensity CEO Andrew Farah said a $200-a-month Claude or ChatGPT plan gets $6,000 to $12,000 of usage a month at API list prices. Anthropic’s IPO filings point to an 85% gross margin on paid inference, so a heavy user’s real cost is a fraction of that."
      },
      {
       "hd": "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit",
@@ -16798,8 +16795,8 @@
     }
    }
   },
-  "asOf": "2026-12-13T10:30:09.403Z",
-  "lastAttempt": "2026-12-13T10:30:09.403Z",
+  "asOf": "2026-12-13T11:30:11.482Z",
+  "lastAttempt": "2026-12-13T11:30:11.482Z",
   "lastError": null
  },
  "worldNews": {
