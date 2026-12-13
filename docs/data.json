@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-13T16:15:11.675Z",
+ "generatedAt": "2026-12-13T16:30:09.983Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,14 +7577,11 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-13T16:15:11.675Z",
+  "at": "2026-12-13T16:30:09.983Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "usTempGrid"
   ]
  },
@@ -14510,8 +14507,8 @@
     }
    }
   ],
-  "asOf": "2026-12-13T16:15:11.675Z",
-  "lastAttempt": "2026-12-13T16:15:11.675Z",
+  "asOf": "2026-12-13T16:30:09.983Z",
+  "lastAttempt": "2026-12-13T16:30:09.983Z",
   "lastError": null
  },
  "alerts": {
@@ -14522,8 +14519,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-13T16:15:11.675Z",
-  "lastAttempt": "2026-12-13T16:15:11.675Z",
+  "asOf": "2026-12-13T16:30:09.983Z",
+  "lastAttempt": "2026-12-13T16:30:09.983Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15798,8 +15795,8 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-13T16:15:11.675Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-13T16:30:09.983Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16057,6 +16054,20 @@
    "NVDA": {
     "items": [
      {
+      "hd": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=d98c6d5b15e6cfcf75389bae3919dcb990e0046fc80c1dece3f2affd20192edf",
+      "pub": "2026-12-13T15:49:23.000Z",
+      "sum": "Key TakeawaysShort seller Jim Chanos said “nobody in this space” should trade at a higher valuation than Nvidia, “the monopoly rent provider,” while talking about the companies that rent out its chips. At the Dec."
+     },
+     {
+      "hd": "AI Demand Comes From “a Handful of Entities Operating on Unshakable Conviction,” per François Chollet. That’s Good News for Nvidia",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=feafbd862845bcbf73e41915c2406b3fb35abbaba72f741e64a790912b460839",
+      "pub": "2026-12-13T15:21:17.000Z",
+      "sum": "Key TakeawaysAI researcher François Chollet says AI chip demand comes from a handful of buyers betting on AGI, and one CEO says five frontier model builders drive more than 80% of AI workloads. That’s good news for Nvidia, since the ROI bear case gets wrong who places the orders."
+     },
+     {
       "hd": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=059885170cd917524c55f1d70093b828369a2a10439589ccf86ab8d17aa898d9",
@@ -16073,14 +16084,14 @@
      {
       "hd": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia",
       "src": "Yahoo Finance",
-      "url": "https://beincrypto.com/spacex-anthropic-nvidia-2027-sales-growth/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=d99912624af9d664d731ca85930869bf2ba5adbc083b042e2fa0d243065c6743",
       "pub": "2026-12-13T13:54:23.000Z",
       "sum": "Wall Street sees SpaceX sales up 270% in 2027, ahead of Anthropic and Nvidia. See what each stock already prices in."
      },
      {
       "hd": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/broadcoms-mystery-ai-chip-customer-perhaps-the-fifth-is-xai-per-susquehanna-thats-a-warning-for-nvidia?ref=yahoofinance&tlnk=yf-261213-jp738c27&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=5e118b71ec1b0d1f04e6ac37a54335ac90ba7634f68a434bf27cc6bafe338987",
       "pub": "2026-12-13T13:35:36.000Z",
       "sum": "Key TakeawaysBroadcom says it works with all five top US AI labs, and a Susquehanna analyst guessed that the unnamed one is SpaceX’s xAI. SpaceX just agreed to lease up to $51."
      },
@@ -16097,20 +16108,6 @@
       "url": "https://finnhub.io/api/news?id=6ee13f5494ccbc6aa18e8b9a81edec4929055f9f56c99e4ccd5eb4775aef0b0d",
       "pub": "2026-12-13T12:52:17.000Z",
       "sum": "Key TakeawaysOn Dec. 10, SemiAnalysis asked why memory makers like Micron should cut margins before the buyer."
-     },
-     {
-      "hd": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=21e7a64c9a125457e09f5b980b53a4d2cf90a9d900bcba208dc510e1f04ff90c",
-      "pub": "2026-12-13T12:30:05.000Z",
-      "sum": "Quick Read Nvidia and Microsoft are reportedly coordinating a lobbying campaign with Meta, Amazon, AMD and other tech companies to oppose potential restrictions on open-weight AI models. The group is concerned that proposed AI safety requirements, including potential kill switches,..."
-     },
-     {
-      "hd": "Open Models Are “an Endangered Species in Washington,” Says David Sacks. That’s a Problem for Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2997c22012184dcdecba9f1bf0d4302fab57635ddffc13752ad81b5da9c96c39",
-      "pub": "2026-12-13T12:18:13.000Z",
-      "sum": "Key TakeawaysDavid Sacks, the former White House AI and crypto czar who now co-chairs the President’s Council of Advisors on Science and Technology, said open models will “eventually be regulated out of existence” in the US. That’s a risk for Nvidia: its CFO says US enterprises are “probably 80%” on open models, which often run on Nvidia systems bought directly or from builders like Super Micro."
      },
      {
       "hd": "Bill Gates Takes Aim at Trump's Corporate Interventions: 'Very Unusual' for a Republican Government",
@@ -16233,21 +16230,19 @@
      }
     ],
     "fetched": {
-     "Finnhub": 121,
-     "Yahoo": 5,
+     "Finnhub": 115,
+     "Yahoo": 6,
+     "Google News": 68,
      "Nasdaq": 12,
      "Seeking Alpha": 24
-    },
-    "errors": [
-     "Google News: HTTP 503 from news.google.com"
-    ]
+    }
    },
    "TSLA": {
     "items": [
      {
       "hd": "Is a Tesla/SpaceX Mega-Merger Imminent?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/13/is-a-teslaspacex-mega-merger-imminent/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=af5495726a00c20d53bd5d2187f943b11a8aad17daacc23e58db6a8d96891441",
       "pub": "2026-12-13T14:45:02.000Z",
       "sum": "Plus, what stocks could win with the rising importance of cybersecurity."
      },
@@ -16413,36 +16408,41 @@
       "sum": "Lyft stock edges up as Morgan Stanley lifts its target to $20, while MoffettNathanson downgrades to Sell on robotaxi risks."
      },
      {
-      "hd": "Where Next For Tesla? We Think A Merger May Yet Happen",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4975598-where-next-for-tesla-we-think-a-merger-may-yet-happen?source=feed_symbol_TSLA",
-      "pub": "2026-12-07T23:35:31.000Z",
+      "hd": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcnlVdFo2NVU0OFdLUFc1ZHlGM0hmQXlhNDBJVzlxTDVMSHl2alNsVkY1X3FaUGNXQ0k5YmVIVUNxRGJVbHJwS0NMaXpJUjdYX2JyTmZoY0hvVGFxaVFSWHJKT054TGpEX3VodWVGYl9TNlplVFBGMXpGX281WnphZ1Rodk9SOWZDXzE5NkFFVEFFUGJ3QzV6SE5OaHlJWFZ2ZUFNVV93b3F0QV9RUjJjTERIZENTbFdf?oc=5",
+      "pub": "2026-12-08T21:31:00.000Z",
       "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 173,
      "Yahoo": 17,
+     "Google News": 38,
      "Nasdaq": 13,
      "Seeking Alpha": 22
-    },
-    "errors": [
-     "Google News: HTTP 503 from news.google.com"
-    ]
+    }
    },
    "SPCX": {
     "items": [
      {
+      "hd": "Musk’s SpaceX launches threaten global flight chaos",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=d0f02fc891ae140c27ca2a1766ef6b399cad02f3b2d5b63e6aff31f89cfa28a8",
+      "pub": "2026-12-13T15:28:00.000Z",
+      "sum": "Elon Musk’s satellite launches threaten to cause chaos at airports around the world, the industry’s trade body has warned."
+     },
+     {
       "hd": "How Much Could $5,000 Invested in SpaceX Today Be Worth in 5 Years?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/13/how-much-could-5-000-invested-in-spacex-today-be-worth-in-5-years/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=eb12b1e185fc44a6fcfeb96daaed1c652056f139c38fd4b481b95b030b6600f3",
       "pub": "2026-12-13T14:45:02.000Z",
       "sum": "Half a trillion dollars in annual revenue might not be enough to make SpaceX a market-beating stock."
      },
      {
       "hd": "Starlink’s Net Adds Slowed to About 280,000 in November From Over 420,000. That’s a Problem for SpaceX",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/starlinks-net-adds-slowed-to-about-280000-in-november-from-over-420000-thats-a-problem-for-spacex?ref=yahoofinance&tlnk=yf-261213-6q9qqq44&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=322258275f6625291524080b3490b2264baa899c25697de66a4337960ac79333",
       "pub": "2026-12-13T14:36:02.000Z",
       "sum": "Key TakeawaysStarlink added about 280,000 consumer subscribers in November, down from more than 420,000 in October, according to Bank of America’s tracker. The slowdown hit during a half-price Black Friday offer, and Starlink earns most of SpaceX’s operating profit."
      },
@@ -16480,13 +16480,6 @@
       "url": "https://finnhub.io/api/news?id=ab74fc8248cf05f4ed06d06316329281d8e87c005af8e53a35a202efa0641378",
       "pub": "2026-12-13T12:34:01.000Z",
       "sum": "Volatility will remain high, but there’s plenty of clarity as to what the foreseeable future holds."
-     },
-     {
-      "hd": "Here's What a $12,000 Investment in Tesla Could Be Worth Now That SpaceX Is No Longer Acquiring the Company",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=8a12de28c94d8b82b29980e97218ea1497acff60194b63975c3da7d66b29e5dc",
-      "pub": "2026-12-13T12:08:01.000Z",
-      "sum": "SpaceX and Tesla recently abandoned merger talks, surprising the market."
      },
      {
       "hd": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
@@ -16609,17 +16602,43 @@
      }
     ],
     "fetched": {
-     "Finnhub": 168,
+     "Finnhub": 169,
      "Yahoo": 17,
+     "Google News": 42,
      "Nasdaq": 0,
      "Seeking Alpha": 19
-    },
-    "errors": [
-     "Google News: HTTP 503 from news.google.com"
-    ]
+    }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/anthropics-dario-amodei-has-achieved-regulatory-capture-of-washington-says-david-sacks-anthropic-can-afford-the-rules-startups-cant?ref=yahoofinance&tlnk=yf-261213-mh8p9hrx&.tsrc=rss",
+      "pub": "2026-12-13T15:50:08.000Z",
+      "sum": "Key TakeawaysDavid Sacks attacked Anthropic’s proposed AI rules on All-In, which would cover frontier developers with more than $500 million of AI revenue or $1 billion a year of AI research spending. Rules built that way work as a moat for Anthropic, which analysts expect to bring in $54."
+     },
+     {
+      "hd": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/the-most-important-number-in-ai-is-now-anthropics-revenue-per-a-top-vc-thats-good-news-for-amazon?ref=yahoofinance&tlnk=yf-261213-78q9x8fc&.tsrc=rss",
+      "pub": "2026-12-13T15:48:01.000Z",
+      "sum": "Key TakeawaysAnthropic (ANT) is expected to more than quadruple its annual revenue between 2026 and 2028 as competition with OpenAI intensifies. Amazon (AMZN) benefits from Anthropic through its substantial investment exposure and more than $100 billion in additional AWS commitments."
+     },
+     {
+      "hd": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+      "pub": "2026-12-13T15:46:31.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Google Is the “#1 Coding Model” for the First Time, per Dan Niles. That’s a Big Problem for Anthropic",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/google-is-the-1-coding-model-for-the-first-time-per-dan-niles-thats-a-big-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261213-pgxj5vg2&.tsrc=rss",
+      "pub": "2026-12-13T15:06:32.000Z",
+      "sum": "Key TakeawaysGoogle’s Gemini 4 Neon became the top model for coding spending on OpenRouter, a spot Anthropic’s Claude held in 44 of 52 weeks. That pressures the premium prices behind Anthropic’s growth estimates and Amazon’s Anthropic stake."
+     },
      {
       "hd": "What Anthropic’s New Cryptanalysis Limits on Claude Mean for Open-Source AI",
       "src": "Yahoo Finance",
@@ -16670,27 +16689,6 @@
       "sum": "Key TakeawaysNscale paused the campus behind its $45 billion Anthropic deal until it lines up financing, and neocloud stocks like CoreWeave fell. Alex Kantrowitz expects much of the neoclouds’ business to move to Amazon, Alphabet and Microsoft, and the numbers back him up."
      },
      {
-      "hd": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1ed3e717882efa0c74304d53d2574201cb92624bf72580fc923d5aad2d051a4b",
-      "pub": "2026-12-13T13:15:00.000Z",
-      "sum": "Rosenblatt and Evercore initiated coverage of Anthropic (NASDAQ: ANT) with bullish ratings, citing enterprise growth potential, though its $1.5 trillion valuation and heavy spending leave little room for error."
-     },
-     {
-      "hd": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e6abd328019e1e4ab5bed0e45bb5158365000d12dcbfcaf7909d781a7c1c79a1",
-      "pub": "2026-12-13T13:07:20.000Z",
-      "sum": "Key TakeawaysIn its IPO filing, Anthropic commits to spend at least $121. 3 billion on Google Cloud through July 2033."
-     },
-     {
-      "hd": "Elon Musk Admits Google’s “Got a Better Hand” Than SpaceX in AI. About Time Google Won Something",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=38001c621a5ee71b1011ebf589336ef7e5e3c9df16f9207e410d16ef0b258342",
-      "pub": "2026-12-13T11:20:35.000Z",
-      "sum": "Key TakeawaysElon Musk said this week that Google has “a better hand” than SpaceX in AI, calling YouTube the best dataset for training models. Musk said AI labs training on Reddit’s content has undermined its long-term value, and Gary Marcus expects Google to take business from Anthropic."
-     },
-     {
       "hd": "Wall Street Week Ahead",
       "src": "Seeking Alpha",
       "url": "https://finnhub.io/api/news?id=3a78ef9c8ceaa10a20910307b5596aa21141bd78c45001e333d24b97dfb4e956",
@@ -16736,7 +16734,7 @@
       "hd": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
       "src": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXowMDlOUHZ4Q1BKS29neEk2Yk1wd3hfOU5EOUhPRlJISFdLbkJJQkpFVmRUaXhkcnMxdUtwa0lhb2JIdlZYVzZ0SDZEZ3lab1ktOXZIREZXSlRQczd1SU5pWnBKZFFsRDZVNHRkcS0xRERpc3M2aWlKZWtwWkpPdTdFYks?oc=5",
-      "pub": "2026-12-12T05:01:34.000Z",
+      "pub": "2026-12-12T05:06:23.000Z",
       "sum": ""
      },
      {
@@ -16787,28 +16785,19 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd3YwTVBaNlFvZzg0eUh3cGtGYnl1TmxsYzZoVG9IQUYxR0pyZFRXVVgyQ2N0WmxaVUVJenBUeC1VU2Fuem5BdzI4MEpscXpwczBuc2NTd1FZUk4tc2NmRUNEQ2s0UU5hcUFmSFVpRlBYWUk2TVNUV3JYaE1RV2xJYWlUbFVscGZQQW1yQ0xDZ3dFc3ZLeG5JdXV3eVBIX0xwYkN5TFBHZWM4MnNHZkF5U3FaZ2Jjd2dvQkNKVl9GcXhUeDNhaFNR?oc=5",
       "pub": "2026-12-11T17:24:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-      "pub": "2026-12-11T17:20:49.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 112,
      "Yahoo": 12,
-     "Nasdaq": 13,
+     "Google News": 38,
+     "Nasdaq": 12,
      "Seeking Alpha": 24
-    },
-    "errors": [
-     "Google News: HTTP 503 from news.google.com"
-    ]
+    }
    }
   },
-  "asOf": "2026-12-13T15:30:18.054Z",
-  "lastAttempt": "2026-12-13T15:30:18.054Z",
+  "asOf": "2026-12-13T16:30:09.983Z",
+  "lastAttempt": "2026-12-13T16:30:09.983Z",
   "lastError": null
  },
  "worldNews": {
