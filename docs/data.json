@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T07:15:21.356Z",
+ "generatedAt": "2026-12-14T07:30:12.273Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,12 +7577,10 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-14T07:15:21.356Z",
+  "at": "2026-12-14T07:30:12.273Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
    "futures",
    "usTempGrid"
   ]
@@ -13942,62 +13940,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-14T07:15:21.356Z",
-  "lastAttempt": "2026-12-14T07:15:21.356Z",
+  "asOf": "2026-12-14T07:30:12.273Z",
+  "lastAttempt": "2026-12-14T07:30:12.273Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7118.5,
-    "lastTime": 1797231914,
+    "last": 7118.75,
+    "lastTime": 1797232809,
     "settle": 7067.25,
     "settleDate": "2026-12-11",
     "indexClose": 7066.17,
-    "change": 51.25,
-    "changePct": 0.7251759878311932,
-    "expectedOpen": 7117.412168099331,
+    "change": 51.5,
+    "changePct": 0.7287134316742722,
+    "expectedOpen": 7117.662129894938,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26482.25,
-    "lastTime": 1797231919,
+    "last": 26487.5,
+    "lastTime": 1797232812,
     "settle": 26316.5,
     "settleDate": "2026-12-11",
     "indexClose": 23587.96,
-    "change": 165.75,
-    "changePct": 0.6298329945091483,
-    "expectedOpen": 23736.524754811617,
+    "change": 171,
+    "changePct": 0.6497824558736914,
+    "expectedOpen": 23741.2304257785,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49356,
-    "lastTime": 1797231903,
+    "last": 49346,
+    "lastTime": 1797232805,
     "settle": 49024,
     "settleDate": "2026-12-11",
     "indexClose": 48993.88,
-    "change": 332,
-    "changePct": 0.6772193211488251,
-    "expectedOpen": 49325.676021540465,
+    "change": 322,
+    "changePct": 0.6568211488250653,
+    "expectedOpen": 49315.68216546997,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2661.3,
-    "lastTime": 1797231871,
+    "last": 2660.8,
+    "lastTime": 1797232803,
     "settle": 2644,
     "settleDate": "2026-12-11",
     "indexClose": null,
-    "change": 17.300000000000182,
-    "changePct": 0.6543116490166484,
+    "change": 16.800000000000182,
+    "changePct": 0.6354009077155893,
     "expectedOpen": null,
     "valid": true
    }
@@ -14521,8 +14519,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-14T07:15:21.356Z",
-  "lastAttempt": "2026-12-14T07:15:21.356Z",
+  "asOf": "2026-12-14T07:30:12.273Z",
+  "lastAttempt": "2026-12-14T07:30:12.273Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15797,7 +15795,7 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-14T07:15:21.356Z",
+  "lastAttempt": "2026-12-14T07:30:12.273Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16056,6 +16054,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-buying-spree-nvda-13-year-valuation-low-nomura-ai-chip-supply-surge-2027/cN5vZXZR9C0?.tsrc=rss",
+      "pub": "2026-12-14T06:26:40.000Z",
+      "sum": "Nomura expects custom chip supply to nearly double to 33.4 GW in 2027, overtaking Nvidia’s VR200 chips at 30.3 GW."
+     },
+     {
       "hd": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html?.tsrc=rss",
@@ -16110,13 +16115,6 @@
       "url": "https://finnhub.io/api/news?id=223d3709d8225284699af1452bc7bb027a457ed5dbd96fed9f70129dbf45fa71",
       "pub": "2026-12-14T04:30:04.000Z",
       "sum": "Quick Read Gene Munster of Deepwater Asset Management argues that keeping Nvidia’s open-weight AI models available could give more entrepreneurs the tools to build businesses, attract investment and create jobs. His comments come as bipartisan lawmakers consider new AI restrictions,..."
-     },
-     {
-      "hd": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=fc16338e809c108ac712ee18bbe93dfcd919b986104154c82b927328f63b77cd",
-      "pub": "2026-12-14T04:15:14.000Z",
-      "sum": "Key TakeawaysNvidia (NVDA) flagged funding and construction delays among neocloud providers, adding pressure to AI infrastructure stocks. CoreWeave (CRWV) reported quarterly net interest expense exceeding operating income by more than 4x."
      },
      {
       "hd": "Asia stocks bounce, eyes on central banks and Nvidia",
@@ -16233,8 +16231,8 @@
     ],
     "fetched": {
      "Finnhub": 110,
-     "Yahoo": 10,
-     "Google News": 62,
+     "Yahoo": 9,
+     "Google News": 61,
      "Nasdaq": 13,
      "Seeking Alpha": 21
     }
@@ -16428,6 +16426,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+      "pub": "2026-12-14T05:27:33.000Z",
+      "sum": "Apple Inc. (NASDAQ:AAPL) CEO John Ternus has defended the company’s AI strategy amid criticism that it is falling behind rivals, including OpenAI’s ChatGPT, Space Exploration Technologies Corp.’s (NASDAQ:SPCX) Grok and Alphabet Inc.’s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google Gemini, as it works to make Siri a more powerful AI assistant. John Ternus Pushes Back on Apple’s AI Criticism In an interview with OMR founder Philipp Westermeyer in Berlin, released over the weekend, Ternus rejected suggestions"
+     },
+     {
       "hd": "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk’s Worst Fear With ‘True Talent Is Treasure’",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=a20a5d03f5249ed64d88f7355cdf37d61aae3ae7908785e84ef410911bd82183",
@@ -16482,13 +16487,6 @@
       "url": "https://finnhub.io/api/news?id=8ed74d1d3973ac641eaddfee926d90f8f0bda478945b7902e2206f472bf29bc7",
       "pub": "2026-12-13T19:35:01.000Z",
       "sum": "SpaceX's stock peaked shortly after its IPO, and it hasn't come close to that level since."
-     },
-     {
-      "hd": "Cathie Wood Keeps Buying SpaceX Stock as Tesla Merger Collapses",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=75eb9222da3134bd1d04ac4868dcea9cf627f38bd324cd86ab097a8180d9a363",
-      "pub": "2026-12-13T18:30:02.000Z",
-      "sum": "Cathie Wood's ARK bought $7.8 million of SpaceX stock the day Tesla merger talks ended. Here's what the trades and SpaceX's numbers tell investors."
      },
      {
       "hd": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
@@ -16614,18 +16612,25 @@
    "ANT": {
     "items": [
      {
-      "hd": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
-      "pub": "2026-12-14T04:43:00.000Z",
-      "sum": ""
+      "hd": "Anthropic's CEO Amodei says no AI models are too risky",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+      "pub": "2026-12-14T07:16:53.000Z",
+      "sum": "Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerberg, don't truly understand the advanced behaviors of AI."
      },
      {
-      "hd": "Anthropic shares fall in extended trade as big lockup expiry looms",
+      "hd": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-publicly-clashes-070657178.html?.tsrc=rss",
+      "pub": "2026-12-14T07:06:57.000Z",
+      "sum": "Anthropic PBC (NasdaqGS:ANT) and key supplier Nvidia publicly disagreed this week over US AI chip export controls to China. Nvidia executives warned that tighter export limits could restrict its GPU shipments, while Anthropic urged regulators to prioritise security over broader access. The clash follows Nvidia's earlier US$10b investment commitment in Anthropic, highlighting strain inside a major AI hardware and model partnership. The Anthropic and Nvidia dispute over China AI chip export..."
+     },
+     {
+      "hd": "Anthropic shares fall as big lockup expiry looms; BMO initiates with \"Outperform\"",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-extended-trade-040819530.html?.tsrc=rss",
       "pub": "2026-12-14T04:08:19.000Z",
-      "sum": "Investing.com-- Anthropic shares fell in extended trading on Sunday as investors positioned for the expiration of a post-initial public offering lockup on millions of shares this week."
+      "sum": "Investing.com-- Anthropic shares fell in extended trading early Monday as investors positioned for the expiration of a post-initial public offering lockup on millions of shares this week."
      },
      {
       "hd": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
@@ -16675,20 +16680,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
       "pub": "2026-12-13T18:24:22.000Z",
       "sum": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
-     },
-     {
-      "hd": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=8ae1cbe0628c34bc0ab712fe1313e48aa2e399324f8d18b88f907cb2770aa334",
-      "pub": "2026-12-13T18:00:00.000Z",
-      "sum": "Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerberg, don't truly understand the advanced behaviors of AI."
-     },
-     {
-      "hd": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-      "pub": "2026-12-13T15:46:31.000Z",
-      "sum": ""
      },
      {
       "hd": "Anthropic’s early investor calls for AI training pause as market pressures mount",
@@ -16787,6 +16778,13 @@
       "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
       "pub": "2026-12-11T17:34:24.000Z",
       "sum": ""
+     },
+     {
+      "hd": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
+      "src": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd3YwTVBaNlFvZzg0eUh3cGtGYnl1TmxsYzZoVG9IQUYxR0pyZFRXVVgyQ2N0WmxaVUVJenBUeC1VU2Fuem5BdzI4MEpscXpwczBuc2NTd1FZUk4tc2NmRUNEQ2s0UU5hcUFmSFVpRlBYWUk2TVNUV3JYaE1RV2xJYWlUbFVscGZQQW1yQ0xDZ3dFc3ZLeG5JdXV3eVBIX0xwYkN5TFBHZWM4MnNHZkF5U3FaZ2Jjd2dvQkNKVl9GcXhUeDNhaFNR?oc=5",
+      "pub": "2026-12-11T17:24:00.000Z",
+      "sum": ""
      }
     ],
     "fetched": {
@@ -16798,8 +16796,8 @@
     }
    }
   },
-  "asOf": "2026-12-14T06:30:12.897Z",
-  "lastAttempt": "2026-12-14T06:30:12.897Z",
+  "asOf": "2026-12-14T07:30:12.273Z",
+  "lastAttempt": "2026-12-14T07:30:12.273Z",
   "lastError": null
  },
  "worldNews": {
