@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T03:15:10.039Z",
+ "generatedAt": "2026-12-14T03:30:10.842Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,14 +7577,11 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-14T03:15:10.039Z",
+  "at": "2026-12-14T03:30:10.842Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "futures",
    "usTempGrid"
   ]
@@ -13944,62 +13941,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-14T03:15:10.039Z",
-  "lastAttempt": "2026-12-14T03:15:10.039Z",
+  "asOf": "2026-12-14T03:30:10.842Z",
+  "lastAttempt": "2026-12-14T03:30:10.842Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7103.75,
-    "lastTime": 1797217521,
+    "last": 7108.75,
+    "lastTime": 1797218412,
     "settle": 7067.5,
     "settleDate": "2026-12-11",
     "indexClose": 7066.17,
-    "change": 36.25,
-    "changePct": 0.5129112133003184,
-    "expectedOpen": 7102.413178280864,
+    "change": 41.25,
+    "changePct": 0.5836575875486382,
+    "expectedOpen": 7107.412237354086,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26400.75,
-    "lastTime": 1797217521,
+    "last": 26431.25,
+    "lastTime": 1797218412,
     "settle": 26317,
     "settleDate": "2026-12-11",
     "indexClose": 23587.96,
-    "change": 83.75,
-    "changePct": 0.318235361173386,
-    "expectedOpen": 23663.025229699433,
+    "change": 114.25,
+    "changePct": 0.4341300300186191,
+    "expectedOpen": 23690.36241782878,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49279,
-    "lastTime": 1797217262,
+    "last": 49307,
+    "lastTime": 1797218165,
     "settle": 49019,
     "settleDate": "2026-12-11",
     "indexClose": 48993.88,
-    "change": 260,
-    "changePct": 0.5304065770415554,
-    "expectedOpen": 49253.74676186784,
+    "change": 288,
+    "changePct": 0.5875272853383382,
+    "expectedOpen": 49281.73241314592,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2656.3,
-    "lastTime": 1797217510,
+    "last": 2657.7,
+    "lastTime": 1797218407,
     "settle": 2644,
     "settleDate": "2026-12-11",
     "indexClose": null,
-    "change": 12.300000000000182,
-    "changePct": 0.4652042360060583,
+    "change": 13.699999999999818,
+    "changePct": 0.5181543116490097,
     "expectedOpen": null,
     "valid": true
    }
@@ -14019,9 +14016,9 @@
     "id": "401873122",
     "start": "2026-12-14T01:20Z",
     "state": "in",
-    "status": "Halftime",
-    "period": 2,
-    "clock": "0:00",
+    "status": "Q3 8:18",
+    "period": 3,
+    "clock": "8:18",
     "completed": false,
     "away": {
      "name": "Buffalo Bills",
@@ -14040,7 +14037,7 @@
      "short": "Packers",
      "id": "9",
      "abbrev": "GB",
-     "score": "23",
+     "score": "30",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
      "record": "7-5",
      "winner": false,
@@ -14511,8 +14508,8 @@
     }
    }
   ],
-  "asOf": "2026-12-14T03:15:10.039Z",
-  "lastAttempt": "2026-12-14T03:15:10.039Z",
+  "asOf": "2026-12-14T03:30:10.842Z",
+  "lastAttempt": "2026-12-14T03:30:10.842Z",
   "lastError": null
  },
  "alerts": {
@@ -14523,8 +14520,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-14T03:15:10.039Z",
-  "lastAttempt": "2026-12-14T03:15:10.039Z",
+  "asOf": "2026-12-14T03:30:10.842Z",
+  "lastAttempt": "2026-12-14T03:30:10.842Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15799,8 +15796,8 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-14T03:15:10.039Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-14T03:30:10.842Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16058,6 +16055,20 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss",
+      "pub": "2026-12-14T03:10:32.000Z",
+      "sum": "AI heavyweights have been on a rollercoaster lately, with Asian markets echoing Wall Street’s sharp swings and Nvidia under intense scrutiny after its steep drop since October. That kind of stress test can create mispriced opportunities, especially as earnings from Oracle, Micron and Nvidia coincide with big central bank decisions and a slump in oil. This piece walks through three stocks exposed to those headlines that deserve a closer look right now. The three stocks highlighted below are..."
+     },
+     {
+      "hd": "Jensen Huang's Nvidia gets a doubling call despite open probes",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/stocks/jensen-huangs-nvidia-gets-a-doubling-call-despite-open-probes?.tsrc=rss",
+      "pub": "2026-12-14T02:47:00.000Z",
+      "sum": "Huang’s company cleared one worry with its delayed filing and opened another. Bank of America still thinks shareholders will be paid for waiting."
+     },
+     {
       "hd": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
       "src": "Yahoo Finance",
       "url": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss",
@@ -16070,6 +16081,13 @@
       "url": "https://www.thestreet.com/investing/stocks/stonex-cuts-nvidia-target-warns-stock-bottom?.tsrc=rss",
       "pub": "2026-12-14T02:03:00.000Z",
       "sum": "Near-term rallies could face a harsh test."
+     },
+     {
+      "hd": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/nvidia-is-more-important-to-the-market-now-than-apple-thats-a-big-problem-as-investigations-ramp-up?ref=yahoofinance&tlnk=yf-261213-j8gjwhxq&.tsrc=rss",
+      "pub": "2026-12-14T01:50:54.000Z",
+      "sum": "Key TakeawaysNvidia earned $183. 3 billion of GAAP net income in the first three quarters of its current fiscal year, more than Apple earned in all of fiscal 2026."
      },
      {
       "hd": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
@@ -16098,27 +16116,6 @@
       "url": "https://finnhub.io/api/news?id=4b7ed566de173dffe7bd483a8f3827be257493c970c8feafb5a12089399e8e03",
       "pub": "2026-12-14T00:21:19.000Z",
       "sum": "Key TakeawaysA House bill introduced on Dec. 9, the TRACE Act, would make platforms like Hugging Face register anyone who downloads powerful AI models built by foreign adversaries, such as Alibaba’s Qwen."
-     },
-     {
-      "hd": "Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=86fb8f16092356c99426325c74da68d19eec90eb8bfdff98a3d52c3bce986795",
-      "pub": "2026-12-13T23:50:57.000Z",
-      "sum": "Key TakeawaysGalaxy Digital CEO Mike Novogratz said the market is in a bubble that will get bigger before a 20% to 25% fast fall in the Nasdaq. Nvidia trades at 9."
-     },
-     {
-      "hd": "Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cecc33d3b28f76ebe1763dec4e41860b1e9faa540db2b5a67a9bc47a002ba384",
-      "pub": "2026-12-13T23:27:45.000Z",
-      "sum": "Key TakeawaysNvidia (NVDA) hit its lowest share price of 2026 on December 11, despite quarterly revenue more than doubling year over year. Microsoft (MSFT) and Amazon (AMZN) have dramatically increased capital spending, while Alphabet (GOOG) and Meta Platforms (META) expect combined capital expenditures of $330 billion to $350 billion in 2026."
-     },
-     {
-      "hd": "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=03504079b97098bb5e3b7037d4dbde0087a79d782344520ecbbea9d6c61815ae",
-      "pub": "2026-12-13T22:51:10.000Z",
-      "sum": "Key TakeawaysDavid Rosenberg of Rosenberg Research said half of this year’s US growth came from data center construction and AI spending, and that the stock market expects that spending to be cut next year. At the Dec."
      },
      {
       "hd": "Getting Positive On The Chips Trade: I Am Long Nvidia And Chip ETFs",
@@ -16236,7 +16233,7 @@
     "fetched": {
      "Finnhub": 104,
      "Yahoo": 10,
-     "Google News": 64,
+     "Google News": 63,
      "Nasdaq": 12,
      "Seeking Alpha": 21
     }
@@ -16606,9 +16603,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 167,
+     "Finnhub": 166,
      "Yahoo": 15,
-     "Google News": 38,
+     "Google News": 37,
      "Nasdaq": 0,
      "Seeking Alpha": 20
     }
@@ -16619,7 +16616,7 @@
       "hd": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
-      "pub": "2026-12-14T02:15:05.000Z",
+      "pub": "2026-12-14T03:05:19.000Z",
       "sum": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom."
      },
      {
@@ -16800,8 +16797,8 @@
     }
    }
   },
-  "asOf": "2026-12-14T02:30:12.569Z",
-  "lastAttempt": "2026-12-14T02:30:12.569Z",
+  "asOf": "2026-12-14T03:30:10.842Z",
+  "lastAttempt": "2026-12-14T03:30:10.842Z",
   "lastError": null
  },
  "worldNews": {
