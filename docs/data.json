@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T00:15:13.106Z",
+ "generatedAt": "2026-12-14T00:30:10.382Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,14 +7577,11 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-14T00:15:13.106Z",
+  "at": "2026-12-14T00:30:10.382Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "futures",
    "usTempGrid"
   ]
@@ -13944,62 +13941,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-14T00:15:13.106Z",
-  "lastAttempt": "2026-12-14T00:15:13.106Z",
+  "asOf": "2026-12-14T00:30:10.382Z",
+  "lastAttempt": "2026-12-14T00:30:10.382Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7099.75,
-    "lastTime": 1797206722,
-    "settle": 7067.25,
+    "last": 7103.75,
+    "lastTime": 1797207613,
+    "settle": 7067.5,
     "settleDate": "2026-12-11",
     "indexClose": 7066.17,
-    "change": 32.5,
-    "changePct": 0.45986769960026885,
-    "expectedOpen": 7098.665033428844,
+    "change": 36.25,
+    "changePct": 0.5129112133003184,
+    "expectedOpen": 7102.413178280864,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26386,
-    "lastTime": 1797206721,
-    "settle": 26316.5,
+    "last": 26395,
+    "lastTime": 1797207612,
+    "settle": 26317,
     "settleDate": "2026-12-11",
     "indexClose": 23587.96,
-    "change": 69.5,
-    "changePct": 0.2640928694925237,
-    "expectedOpen": 23650.254120418747,
+    "change": 78,
+    "changePct": 0.29638636622715353,
+    "expectedOpen": 23657.871497511114,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49247,
-    "lastTime": 1797206718,
-    "settle": 49024,
+    "last": 49288,
+    "lastTime": 1797207600,
+    "settle": 49019,
     "settleDate": "2026-12-11",
     "indexClose": 48993.88,
-    "change": 223,
-    "changePct": 0.4548792428198434,
-    "expectedOpen": 49216.742990372055,
+    "change": 269,
+    "changePct": 0.5487668047083785,
+    "expectedOpen": 49262.74214977866,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2657.7,
-    "lastTime": 1797206718,
+    "last": 2659,
+    "lastTime": 1797207556,
     "settle": 2644,
     "settleDate": "2026-12-11",
     "indexClose": null,
-    "change": 13.699999999999818,
-    "changePct": 0.5181543116490097,
+    "change": 15,
+    "changePct": 0.56732223903177,
     "expectedOpen": null,
     "valid": true
    }
@@ -14015,72 +14012,6 @@
    "ARI"
   ],
   "games": [
-   {
-    "id": "401873120",
-    "start": "2026-12-13T21:25Z",
-    "state": "in",
-    "status": "Q4 0:52",
-    "period": 4,
-    "clock": "0:52",
-    "completed": false,
-    "away": {
-     "name": "Los Angeles Rams",
-     "short": "Rams",
-     "id": "14",
-     "abbrev": "LAR",
-     "score": "12",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-     "record": "7-5",
-     "winner": false,
-     "color": "#003594",
-     "rank": null
-    },
-    "home": {
-     "name": "San Francisco 49ers",
-     "short": "49ers",
-     "id": "25",
-     "abbrev": "SF",
-     "score": "27",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-     "record": "11-1",
-     "winner": false,
-     "color": "#aa0000",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873121",
-    "start": "2026-12-13T21:25Z",
-    "state": "in",
-    "status": "Q4 8:16",
-    "period": 4,
-    "clock": "8:16",
-    "completed": false,
-    "away": {
-     "name": "New York Giants",
-     "short": "Giants",
-     "id": "19",
-     "abbrev": "NYG",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-     "record": "7-4-1",
-     "winner": false,
-     "color": "#003c7f",
-     "rank": null
-    },
-    "home": {
-     "name": "Seattle Seahawks",
-     "short": "Seahawks",
-     "id": "26",
-     "abbrev": "SEA",
-     "score": "38",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-     "record": "7-5",
-     "winner": false,
-     "color": "#002a5c",
-     "rank": null
-    }
-   },
    {
     "id": "401873122",
     "start": "2026-12-14T01:20Z",
@@ -14509,10 +14440,76 @@
      "color": "#000000",
      "rank": null
     }
+   },
+   {
+    "id": "401873120",
+    "start": "2026-12-13T21:25Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Los Angeles Rams",
+     "short": "Rams",
+     "id": "14",
+     "abbrev": "LAR",
+     "score": "12",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+     "record": "7-6",
+     "winner": false,
+     "color": "#003594",
+     "rank": null
+    },
+    "home": {
+     "name": "San Francisco 49ers",
+     "short": "49ers",
+     "id": "25",
+     "abbrev": "SF",
+     "score": "27",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+     "record": "12-1",
+     "winner": true,
+     "color": "#aa0000",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873121",
+    "start": "2026-12-13T21:25Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "New York Giants",
+     "short": "Giants",
+     "id": "19",
+     "abbrev": "NYG",
+     "score": "10",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+     "record": "7-5-1",
+     "winner": false,
+     "color": "#003c7f",
+     "rank": null
+    },
+    "home": {
+     "name": "Seattle Seahawks",
+     "short": "Seahawks",
+     "id": "26",
+     "abbrev": "SEA",
+     "score": "38",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+     "record": "8-5",
+     "winner": true,
+     "color": "#002a5c",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-14T00:15:13.106Z",
-  "lastAttempt": "2026-12-14T00:15:13.106Z",
+  "asOf": "2026-12-14T00:30:10.382Z",
+  "lastAttempt": "2026-12-14T00:30:10.382Z",
   "lastError": null
  },
  "alerts": {
@@ -14523,8 +14520,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-14T00:15:13.106Z",
-  "lastAttempt": "2026-12-14T00:15:13.106Z",
+  "asOf": "2026-12-14T00:30:10.382Z",
+  "lastAttempt": "2026-12-14T00:30:10.382Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15799,7 +15796,7 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-14T00:15:13.106Z",
+  "lastAttempt": "2026-12-14T00:30:10.382Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16058,16 +16055,23 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=cecc33d3b28f76ebe1763dec4e41860b1e9faa540db2b5a67a9bc47a002ba384",
+      "pub": "2026-12-13T23:27:45.000Z",
+      "sum": "Key TakeawaysNvidia (NVDA) hit its lowest share price of 2026 on December 11, despite quarterly revenue more than doubling year over year. Microsoft (MSFT) and Amazon (AMZN) have dramatically increased capital spending, while Alphabet (GOOG) and Meta Platforms (META) expect combined capital expenditures of $330 billion to $350 billion in 2026."
+     },
+     {
       "hd": "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/the-market-says-ai-capex-is-being-downgraded-for-next-year-per-david-rosenberg-that-hits-growth-and-nvidia?ref=yahoofinance&tlnk=yf-261213-xx69vfh8&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=03504079b97098bb5e3b7037d4dbde0087a79d782344520ecbbea9d6c61815ae",
       "pub": "2026-12-13T22:51:10.000Z",
       "sum": "Key TakeawaysDavid Rosenberg of Rosenberg Research said half of this year’s US growth came from data center construction and AI spending, and that the stock market expects that spending to be cut next year. At the Dec."
      },
      {
       "hd": "Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/harsh-jensen-huang-is-the-patient-zero-for-what-ails-nvidia-per-catherine-rampell-nvidias-board-has-a-problem?ref=yahoofinance&tlnk=yf-261213-xj39gx4h&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=bef93cc9021cf60c87d0bab62bdb50691c017a4e3df48bc2e4f50efceff513b3",
       "pub": "2026-12-13T22:35:31.000Z",
       "sum": "Key TakeawaysNvidia shares jumped 31. 5% on Nov."
      },
@@ -16112,13 +16116,6 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-13T18:34:34.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=de49a3d8cfa0e38a22b575cd238afb1368fdf8d845a8a22f9b7273e822b93549",
-      "pub": "2026-12-13T18:19:31.000Z",
-      "sum": "A new XRP Ledger integration lets holders trade into Nvidia and Tesla exposure, yet the token's price barely noticed. Learn what buyers actually receive, who gets locked out, and the empty order books that could decide whether this matters."
      },
      {
       "hd": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
@@ -16234,9 +16231,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 106,
-     "Yahoo": 8,
-     "Google News": 67,
+     "Finnhub": 102,
+     "Yahoo": 9,
+     "Google News": 64,
      "Nasdaq": 12,
      "Seeking Alpha": 21
     }
@@ -16246,21 +16243,21 @@
      {
       "hd": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/13/3-bold-predictions-for-tesla-and-spacex-in-2027-including-whether-they-finally-merge/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=d23849fe6ae1be7017e689520934a62a7f8d78d5c592ccccd8892619514ec804",
       "pub": "2026-12-13T22:20:02.000Z",
       "sum": "They’re not guarantees, but if they do pan out, it could certainly move their respective stocks."
      },
      {
       "hd": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=fef4068aaf54b8b91962ccc6956928da57b42d5639df231b85598c53e8fd6337",
       "pub": "2026-12-13T22:10:59.000Z",
       "sum": "Tesla needs Samsung to build its next-generation AI chips, yet it is quietly courting the very engineers who make that possible. As a canceled processor exposes new cracks, who ends up paying for the contradiction?"
      },
      {
       "hd": "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/opinion-musk-does-not-earn-his-cost-of-capital-per-george-noble-teslas-returns-will-decide-whos-right?ref=yahoofinance&tlnk=yf-261213-79gx9cw8&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f375fdb702c3a590ab17ec366afe366e79c04a6a63b52439acbceacb0f8c2157",
       "pub": "2026-12-13T21:35:31.000Z",
       "sum": "Key TakeawaysGeorge Noble, who is shorting Tesla, said on Prof G Markets that Elon Musk “does not earn his cost of capital. ”Tesla’s operating margin was 2."
      },
@@ -16420,8 +16417,8 @@
      }
     ],
     "fetched": {
-     "Finnhub": 173,
-     "Yahoo": 14,
+     "Finnhub": 174,
+     "Yahoo": 13,
      "Google News": 37,
      "Nasdaq": 14,
      "Seeking Alpha": 22
@@ -16432,7 +16429,7 @@
      {
       "hd": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/13/3-bold-predictions-for-tesla-and-spacex-in-2027-including-whether-they-finally-merge/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=d23849fe6ae1be7017e689520934a62a7f8d78d5c592ccccd8892619514ec804",
       "pub": "2026-12-13T22:20:02.000Z",
       "sum": "They’re not guarantees, but if they do pan out, it could certainly move their respective stocks."
      },
@@ -16619,7 +16616,7 @@
       "hd": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
-      "pub": "2026-12-13T23:25:50.000Z",
+      "pub": "2026-12-14T00:19:47.000Z",
       "sum": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom."
      },
      {
@@ -16793,15 +16790,15 @@
     ],
     "fetched": {
      "Finnhub": 112,
-     "Yahoo": 14,
+     "Yahoo": 13,
      "Google News": 38,
      "Nasdaq": 11,
      "Seeking Alpha": 24
     }
    }
   },
-  "asOf": "2026-12-13T23:30:12.306Z",
-  "lastAttempt": "2026-12-13T23:30:12.306Z",
+  "asOf": "2026-12-14T00:30:10.382Z",
+  "lastAttempt": "2026-12-14T00:30:10.382Z",
   "lastError": null
  },
  "worldNews": {
