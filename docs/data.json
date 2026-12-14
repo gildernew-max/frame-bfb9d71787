@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T06:15:10.522Z",
+ "generatedAt": "2026-12-14T06:30:12.897Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,12 +7577,10 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-14T06:15:10.522Z",
+  "at": "2026-12-14T06:30:12.897Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
    "futures",
    "usTempGrid"
   ]
@@ -13942,62 +13940,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-14T06:15:10.522Z",
-  "lastAttempt": "2026-12-14T06:15:10.522Z",
+  "asOf": "2026-12-14T06:30:12.897Z",
+  "lastAttempt": "2026-12-14T06:30:12.897Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7104.75,
-    "lastTime": 1797228308,
-    "settle": 7067.5,
+    "last": 7105.5,
+    "lastTime": 1797229213,
+    "settle": 7067.25,
     "settleDate": "2026-12-11",
     "indexClose": 7066.17,
-    "change": 37.25,
-    "changePct": 0.5270604881499823,
-    "expectedOpen": 7103.412990095508,
+    "change": 38.25,
+    "changePct": 0.5412289079910857,
+    "expectedOpen": 7104.414154727794,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26396.25,
-    "lastTime": 1797228306,
-    "settle": 26317,
+    "last": 26413.75,
+    "lastTime": 1797229214,
+    "settle": 26316.5,
     "settleDate": "2026-12-11",
     "indexClose": 23587.96,
-    "change": 79.25,
-    "changePct": 0.3011361477372041,
-    "expectedOpen": 23658.991874073792,
+    "change": 97.25,
+    "changePct": 0.36954002241939465,
+    "expectedOpen": 23675.12695267228,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49285,
-    "lastTime": 1797228226,
-    "settle": 49019,
+    "last": 49283,
+    "lastTime": 1797229213,
+    "settle": 49024,
     "settleDate": "2026-12-11",
     "indexClose": 48993.88,
-    "change": 266,
-    "changePct": 0.5426467288194373,
-    "expectedOpen": 49259.743687141716,
+    "change": 259,
+    "changePct": 0.5283126631853786,
+    "expectedOpen": 49252.72087222585,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2657.2,
-    "lastTime": 1797228081,
+    "last": 2657.5,
+    "lastTime": 1797229195,
     "settle": 2644,
     "settleDate": "2026-12-11",
     "indexClose": null,
-    "change": 13.199999999999818,
-    "changePct": 0.49924357034795075,
+    "change": 13.5,
+    "changePct": 0.510590015128593,
     "expectedOpen": null,
     "valid": true
    }
@@ -14521,8 +14519,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-14T06:15:10.522Z",
-  "lastAttempt": "2026-12-14T06:15:10.522Z",
+  "asOf": "2026-12-14T06:30:12.897Z",
+  "lastAttempt": "2026-12-14T06:30:12.897Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15797,7 +15795,7 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-14T06:15:10.522Z",
+  "lastAttempt": "2026-12-14T06:30:12.897Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16056,9 +16054,30 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html?.tsrc=rss",
+      "pub": "2026-12-14T06:06:33.000Z",
+      "sum": "Investing.com-- Evercore cut its price target on Nvidia, citing financing challenges among major artificial intelligence infrastructure providers and growing questions about the sustainability of a key source of demand for the chipmaker."
+     },
+     {
+      "hd": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=d26c97fbfe1f9a3e8bb25b8c419fd9940bf259b3518f3a16a980ceda9cf51adc",
+      "pub": "2026-12-14T05:46:44.000Z",
+      "sum": "Key TakeawaysNvidia (NVDA) stands to benefit from Morgan Stanley’s forecast of $1. 6 trillion in hyperscaler capital spending in 2027."
+     },
+     {
+      "hd": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=196514227b28cada820c4399f4aaf6f2aea04001a08ec33d1158b603a58d1719",
+      "pub": "2026-12-14T05:25:01.000Z",
+      "sum": "Nvidia's chip demand is strong, but the investigations around it make a one-year forecast harder than a five-year one."
+     },
+     {
       "hd": "“A Lot of Things Down 50, 60, 70 Percent Since the Spring,” per Jim Chanos. Is the Selloff Done?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/a-lot-of-things-down-50-60-70-percent-since-the-spring-per-jim-chanos-is-the-selloff-done?ref=yahoofinance&tlnk=yf-261213-6c9m2rq3&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=551a334ec66e53157dabafd899ef22a232675939a2809100f14164ff611955ce",
       "pub": "2026-12-14T04:58:40.000Z",
       "sum": "Key TakeawaysShort seller Jim Chanos warns that the AI selloff could spread in 2027, with some stocks already down 50% to 70% since the spring. Nvidia (NVDA) trades near a five-year valuation low despite expectations for earnings to more than triple by January 2028."
      },
@@ -16072,51 +16091,30 @@
      {
       "hd": "‘Big Short’ Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang — But Says Too Soon To Call Bottom In NVDA Stock",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-doj-jensen-huang-too-soon-bottom-nvda-stock/cN5vSKER9CQ?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=1ee63a9eac8d1ad7e760361af05ff3725a8d2e007058dfd9454d28de34ffc620",
       "pub": "2026-12-14T04:38:28.000Z",
       "sum": "‘Big Short’ Investor Steve Eisman Has A Warning For Nvidia Bulls: ‘The Bottom Can’t Be Predicted Yet’"
      },
      {
       "hd": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/13/amazon-just-reiterated-its-plan-to-deploy-2-million-more-nvidia-gpus-here-s-what-i-think-of-nvidia-stock-now/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=21f3a016595456b45ea79e0d5fcf2c4b0f3a3894a1bba9bf40b65e3ce476260b",
       "pub": "2026-12-14T04:33:01.000Z",
       "sum": "In the same keynote, Amazon pitched its own AI chips as the cheaper choice."
      },
      {
+      "hd": "Gene Munster Warns Against Restricting Open Weight AI Models as Congress Moves to Tighten Rules: ‘AI Is Working Under the Hood To Retool the Economy’",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=223d3709d8225284699af1452bc7bb027a457ed5dbd96fed9f70129dbf45fa71",
+      "pub": "2026-12-14T04:30:04.000Z",
+      "sum": "Quick Read Gene Munster of Deepwater Asset Management argues that keeping Nvidia’s open-weight AI models available could give more entrepreneurs the tools to build businesses, attract investment and create jobs. His comments come as bipartisan lawmakers consider new AI restrictions,..."
+     },
+     {
       "hd": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=fc16338e809c108ac712ee18bbe93dfcd919b986104154c82b927328f63b77cd",
       "pub": "2026-12-14T04:15:14.000Z",
       "sum": "Key TakeawaysNvidia (NVDA) flagged funding and construction delays among neocloud providers, adding pressure to AI infrastructure stocks. CoreWeave (CRWV) reported quarterly net interest expense exceeding operating income by more than 4x."
-     },
-     {
-      "hd": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b1c4e195f34bae9f578dedf9b412635e734ba2b685ab7f0cd8ec683e12596934",
-      "pub": "2026-12-14T03:10:32.000Z",
-      "sum": "AI heavyweights have been on a rollercoaster lately, with Asian markets echoing Wall Street’s sharp swings and Nvidia under intense scrutiny after its steep drop since October. That kind of stress test can create mispriced opportunities, especially as earnings from Oracle, Micron and Nvidia coincide with big central bank decisions and a slump in oil. This piece walks through three stocks exposed to those headlines that deserve a closer look right now. The three stocks highlighted below are..."
-     },
-     {
-      "hd": "Jensen Huang's Nvidia gets a doubling call despite open probes",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c78f132d761e4ab5d036c8e9b8963a53c3095aa318ab76de88d55e31e2650f87",
-      "pub": "2026-12-14T02:47:00.000Z",
-      "sum": "Huang’s company cleared one worry with its delayed filing and opened another. Bank of America still thinks shareholders will be paid for waiting."
-     },
-     {
-      "hd": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7332bbc7cdf345266f4e26a38e85294f03dbe36e6e689e7405b27fc7a41090c3",
-      "pub": "2026-12-14T02:04:48.000Z",
-      "sum": "Tesla lost its merger premium, Nvidia faced Congress, and GameStop reached for fresh cash in a bruising week for market favorites."
-     },
-     {
-      "hd": "5-star analyst revamps Nvidia target, warns stock hasn’t bottomed",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=722653dd86ac41faa0a3227a8b79fc92644be4a31d2b72d8a5dabef82050a8f7",
-      "pub": "2026-12-14T02:03:00.000Z",
-      "sum": "Near-term rallies could face a harsh test."
      },
      {
       "hd": "Asia stocks bounce, eyes on central banks and Nvidia",
@@ -16232,10 +16230,10 @@
      }
     ],
     "fetched": {
-     "Finnhub": 105,
-     "Yahoo": 11,
-     "Google News": 59,
-     "Nasdaq": 12,
+     "Finnhub": 110,
+     "Yahoo": 10,
+     "Google News": 62,
+     "Nasdaq": 13,
      "Seeking Alpha": 21
     }
    },
@@ -16422,7 +16420,7 @@
      "Yahoo": 13,
      "Google News": 34,
      "Nasdaq": 14,
-     "Seeking Alpha": 22
+     "Seeking Alpha": 21
     }
    },
    "SPCX": {
@@ -16451,7 +16449,7 @@
      {
       "hd": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock.",
       "src": "Yahoo Finance",
-      "url": "https://www.barchart.com/story/news/9267318/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f51e433e40e2e5a05ddb88a6fb2274f4bd88925f4088ffd09857f9d460224cec",
       "pub": "2026-12-13T23:02:39.000Z",
       "sum": "American Tower’s CEO said SpaceX and AI traffic could create new demand for towers, with growth expected to accelerate in 2027 after a 2026 low point."
      },
@@ -16605,10 +16603,10 @@
     ],
     "fetched": {
      "Finnhub": 168,
-     "Yahoo": 15,
-     "Google News": 37,
+     "Yahoo": 16,
+     "Google News": 35,
      "Nasdaq": 0,
-     "Seeking Alpha": 20
+     "Seeking Alpha": 19
     }
    },
    "ANT": {
@@ -16791,15 +16789,15 @@
     ],
     "fetched": {
      "Finnhub": 109,
-     "Yahoo": 13,
+     "Yahoo": 11,
      "Google News": 39,
      "Nasdaq": 11,
      "Seeking Alpha": 24
     }
    }
   },
-  "asOf": "2026-12-14T05:30:10.421Z",
-  "lastAttempt": "2026-12-14T05:30:10.421Z",
+  "asOf": "2026-12-14T06:30:12.897Z",
+  "lastAttempt": "2026-12-14T06:30:12.897Z",
   "lastError": null
  },
  "worldNews": {
