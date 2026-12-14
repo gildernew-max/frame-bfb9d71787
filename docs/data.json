@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T04:30:12.386Z",
+ "generatedAt": "2026-12-14T04:45:09.360Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,11 +7577,11 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-14T04:30:12.386Z",
+  "at": "2026-12-14T04:45:09.360Z",
   "ran": [
    "alerts",
    "nflScoreboard",
-   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13941,62 +13941,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-14T04:30:12.386Z",
-  "lastAttempt": "2026-12-14T04:30:12.386Z",
+  "asOf": "2026-12-14T04:45:09.360Z",
+  "lastAttempt": "2026-12-14T04:45:09.360Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7111.75,
-    "lastTime": 1797222013,
-    "settle": 7067.25,
+    "last": 7107.25,
+    "lastTime": 1797222917,
+    "settle": 7067.5,
     "settleDate": "2026-12-11",
     "indexClose": 7066.17,
-    "change": 44.5,
-    "changePct": 0.6296650040680604,
-    "expectedOpen": 7110.663199617957,
+    "change": 39.75,
+    "changePct": 0.5624336752741422,
+    "expectedOpen": 7105.912519632118,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26416,
-    "lastTime": 1797222013,
-    "settle": 26316.5,
+    "last": 26403.25,
+    "lastTime": 1797222916,
+    "settle": 26317,
     "settleDate": "2026-12-11",
     "indexClose": 23587.96,
-    "change": 99.5,
-    "changePct": 0.3780897915756275,
-    "expectedOpen": 23677.14366880094,
+    "change": 86.25,
+    "changePct": 0.3277349241934871,
+    "expectedOpen": 23665.26598282479,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49324,
-    "lastTime": 1797221996,
-    "settle": 49024,
+    "last": 49295,
+    "lastTime": 1797222917,
+    "settle": 49019,
     "settleDate": "2026-12-11",
     "indexClose": 48993.88,
-    "change": 300,
-    "changePct": 0.6119451697127938,
-    "expectedOpen": 49293.69568211488,
+    "change": 276,
+    "changePct": 0.5630469817825741,
+    "expectedOpen": 49269.73856259818,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2658.7,
-    "lastTime": 1797221999,
+    "last": 2657.5,
+    "lastTime": 1797222823,
     "settle": 2644,
     "settleDate": "2026-12-11",
     "indexClose": null,
-    "change": 14.699999999999818,
-    "changePct": 0.5559757942511278,
+    "change": 13.5,
+    "changePct": 0.510590015128593,
     "expectedOpen": null,
     "valid": true
    }
@@ -14012,39 +14012,6 @@
    "ARI"
   ],
   "games": [
-   {
-    "id": "401873122",
-    "start": "2026-12-14T01:20Z",
-    "state": "in",
-    "status": "Q4 2:00",
-    "period": 4,
-    "clock": "2:00",
-    "completed": false,
-    "away": {
-     "name": "Buffalo Bills",
-     "short": "Bills",
-     "id": "2",
-     "abbrev": "BUF",
-     "score": "34",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-     "record": "10-2",
-     "winner": false,
-     "color": "#00338d",
-     "rank": null
-    },
-    "home": {
-     "name": "Green Bay Packers",
-     "short": "Packers",
-     "id": "9",
-     "abbrev": "GB",
-     "score": "37",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-     "record": "7-5",
-     "winner": false,
-     "color": "#204e32",
-     "rank": null
-    }
-   },
    {
     "id": "401873123",
     "start": "2026-12-15T01:15Z",
@@ -14506,10 +14473,43 @@
      "color": "#002a5c",
      "rank": null
     }
+   },
+   {
+    "id": "401873122",
+    "start": "2026-12-14T01:20Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Buffalo Bills",
+     "short": "Bills",
+     "id": "2",
+     "abbrev": "BUF",
+     "score": "40",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+     "record": "11-2",
+     "winner": true,
+     "color": "#00338d",
+     "rank": null
+    },
+    "home": {
+     "name": "Green Bay Packers",
+     "short": "Packers",
+     "id": "9",
+     "abbrev": "GB",
+     "score": "37",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+     "record": "7-6",
+     "winner": false,
+     "color": "#204e32",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-14T04:30:12.386Z",
-  "lastAttempt": "2026-12-14T04:30:12.386Z",
+  "asOf": "2026-12-14T04:45:09.360Z",
+  "lastAttempt": "2026-12-14T04:45:09.360Z",
   "lastError": null
  },
  "alerts": {
@@ -14520,8 +14520,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-14T04:30:12.386Z",
-  "lastAttempt": "2026-12-14T04:30:12.386Z",
+  "asOf": "2026-12-14T04:45:09.360Z",
+  "lastAttempt": "2026-12-14T04:45:09.360Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15796,7 +15796,7 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-14T04:30:12.386Z",
+  "lastAttempt": "2026-12-14T04:45:09.360Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16804,10 +16804,38 @@
  "worldNews": {
   "items": [
    {
+    "hd": "China's Xi says EU's trade diversification push should not mean excluding China",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+    "pub": "2026-12-14T04:25:02.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
+    "pub": "2026-12-14T04:10:17.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
     "pub": "2026-12-14T03:26:36.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump again urges Saudi Arabia to normalize relations with Israel",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFdfcEcyRlg4QWNySVFGUUpVbV9EajFLOW9haG5iTDF5RGpyQkpBVHM4a2tKZHprdmwwclE4dmtyZVlLTjI4dU5JMC11MXh5SXBGaUF4dFNDdmd3cXQyS2M4WXJzb1IyaVFNenRnWkh2eE1FTk53T29sbGJwLVlqd3lCb1E2dmRUME1lLUN2Rk5sODVQSHdzRzMwa1BSV1hEMEpOYl95aGZrZw?oc=5",
+    "pub": "2026-12-14T03:03:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5",
+    "pub": "2026-12-14T02:31:09.000Z",
     "sum": ""
    },
    {
@@ -16846,20 +16874,6 @@
     "sum": ""
    },
    {
-    "hd": "Netanyahu says 'We've only just begun' after protest ends in violence",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
-    "pub": "2026-12-14T01:31:18.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
-    "pub": "2026-12-14T01:18:41.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Burnham will call out Putin if he joins G20 via video",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
@@ -16867,10 +16881,10 @@
     "sum": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
    },
    {
-    "hd": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5",
-    "pub": "2026-12-14T01:01:09.000Z",
+    "hd": "Jewish candidate for UN secretary-general challenges claims of genocide in Gaza",
+    "src": "Ynetnews",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80NDN6MmlZRFIta0t1aE1tVmlDSWYxeFdBanh3ZG1PdnlldGwwRlhfV3ZDck5LXzNwWENkbF9oaE41Y0VhcFVHMFBpWDFLRWVOX2RVeHVB?oc=5",
+    "pub": "2026-12-14T00:51:21.000Z",
     "sum": ""
    },
    {
@@ -16883,7 +16897,7 @@
    {
     "hd": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
     "pub": "2026-12-14T00:01:05.000Z",
     "sum": "A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year."
    },
@@ -16998,20 +17012,6 @@
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUtaUzZYaTEwUzF6V1ZndEJEUGRlU2JpTjZVamE3a3Jyc3RVNFFpaUEwMldONG16YVozRHVBWHJWSm5EZGdLblpSZEtUMHk5a0c5YW1KaFdHRC1iSjFaakpKWHBXbTUxMVk2TXZwaTRQV25oVVRmOFRXRHdIb0NQX3F4SWJRdmIwam9jN2VqajRabDFMTGdRUUFQZUxrZXh5SjdxM1pzSTd3N2FQQkZXNHFfQ0xEdGg2cDFFd0w3V0x6OUFtcW5BVmhIbXE4ZnR0d09ldFMzei0?oc=5",
     "pub": "2026-12-13T17:30:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5",
-    "pub": "2026-12-13T17:28:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Violent Protest in Israel Signals Coming Challenge for New Government",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnl4QzdsZGFPamkxZ1ZfYTlFSTJEa3o4djhJd19Ta0RYSm5Gd1VuNTJiaHBZV2h2aUMyWnpMTm5pZjJIRGw5UWRJZmNUVS1zSFlRU3g1S3JLRTh4eGxEb1lCTGc0Tml5MDNqYVJGT0hTV2daSEJTR1VVdld3c2RnNnZ1bUpWVWxUdnAyaFltTGVvd2F0SmthMGZsam9RVlYzN3FYc1cwNGRZTy03cEVsNE9CWlQ0b3c?oc=5",
-    "pub": "2026-12-13T17:15:15.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17030,8 +17030,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-14T03:45:20.618Z",
-  "lastAttempt": "2026-12-14T03:45:20.618Z",
+  "asOf": "2026-12-14T04:45:09.360Z",
+  "lastAttempt": "2026-12-14T04:45:09.360Z",
   "lastError": null
  }
 }
