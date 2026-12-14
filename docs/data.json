@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T02:15:12.042Z",
+ "generatedAt": "2026-12-14T02:30:12.569Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7577,15 +7577,11 @@
   "closeFetchedFor": "2026-12-11"
  },
  "lastRun": {
-  "at": "2026-12-14T02:15:12.042Z",
+  "at": "2026-12-14T02:30:12.569Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "cfbScoreboard",
-   "news",
-   "worldNews",
-   "world",
+   "stockNews",
    "futures",
    "usTempGrid"
   ]
@@ -13945,62 +13941,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-14T02:15:12.042Z",
-  "lastAttempt": "2026-12-14T02:15:12.042Z",
+  "asOf": "2026-12-14T02:30:12.569Z",
+  "lastAttempt": "2026-12-14T02:30:12.569Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7099,
-    "lastTime": 1797213921,
+    "last": 7110.75,
+    "lastTime": 1797214814,
     "settle": 7067.25,
     "settleDate": "2026-12-11",
     "indexClose": 7066.17,
-    "change": 31.75,
-    "changePct": 0.4492553680710319,
-    "expectedOpen": 7097.915148042025,
+    "change": 43.5,
+    "changePct": 0.6155152286957445,
+    "expectedOpen": 7109.66335243553,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26344,
-    "lastTime": 1797213922,
+    "last": 26417.75,
+    "lastTime": 1797214814,
     "settle": 26316.5,
     "settleDate": "2026-12-11",
     "indexClose": 23587.96,
-    "change": 27.5,
-    "changePct": 0.10449717857617845,
-    "expectedOpen": 23612.608752683675,
+    "change": 101.25,
+    "changePct": 0.3847396120304752,
+    "expectedOpen": 23678.712225789903,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49275,
-    "lastTime": 1797213894,
+    "last": 49334,
+    "lastTime": 1797214800,
     "settle": 49024,
     "settleDate": "2026-12-11",
     "indexClose": 48993.88,
-    "change": 251,
-    "changePct": 0.5119941253263708,
-    "expectedOpen": 49244.72578736945,
+    "change": 310,
+    "changePct": 0.6323433420365535,
+    "expectedOpen": 49303.689538185376,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2654.2,
-    "lastTime": 1797213912,
+    "last": 2657.7,
+    "lastTime": 1797214806,
     "settle": 2644,
     "settleDate": "2026-12-11",
     "indexClose": null,
-    "change": 10.199999999999818,
-    "changePct": 0.38577912254159674,
+    "change": 13.699999999999818,
+    "changePct": 0.5181543116490097,
     "expectedOpen": null,
     "valid": true
    }
@@ -14020,9 +14016,9 @@
     "id": "401873122",
     "start": "2026-12-14T01:20Z",
     "state": "in",
-    "status": "Q2 13:17",
+    "status": "Q2 7:50",
     "period": 2,
-    "clock": "13:17",
+    "clock": "7:50",
     "completed": false,
     "away": {
      "name": "Buffalo Bills",
@@ -14512,8 +14508,8 @@
     }
    }
   ],
-  "asOf": "2026-12-14T02:15:12.042Z",
-  "lastAttempt": "2026-12-14T02:15:12.042Z",
+  "asOf": "2026-12-14T02:30:12.569Z",
+  "lastAttempt": "2026-12-14T02:30:12.569Z",
   "lastError": null
  },
  "alerts": {
@@ -14524,8 +14520,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-14T02:15:12.042Z",
-  "lastAttempt": "2026-12-14T02:15:12.042Z",
+  "asOf": "2026-12-14T02:30:12.569Z",
+  "lastAttempt": "2026-12-14T02:30:12.569Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15800,8 +15796,8 @@
    33.3
   ],
   "asOf": "2026-12-12T19:00:12.291Z",
-  "lastAttempt": "2026-12-14T02:15:12.042Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-14T02:30:12.569Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16059,30 +16055,51 @@
    "NVDA": {
     "items": [
      {
+      "hd": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss",
+      "pub": "2026-12-14T02:04:48.000Z",
+      "sum": "Tesla lost its merger premium, Nvidia faced Congress, and GameStop reached for fresh cash in a bruising week for market favorites."
+     },
+     {
+      "hd": "5-star analyst revamps Nvidia target, warns stock hasn’t bottomed",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/stocks/stonex-cuts-nvidia-target-warns-stock-bottom?.tsrc=rss",
+      "pub": "2026-12-14T02:03:00.000Z",
+      "sum": "Near-term rallies could face a harsh test."
+     },
+     {
       "hd": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
       "src": "Yahoo Finance",
-      "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=ff1a041771df09e5c419f853e1442e9a4bf35c7ba14911987f1c8a4dfcc04bb6",
       "pub": "2026-12-14T01:13:04.000Z",
       "sum": "Stock futures rise as traders await Oracle earnings, inflation data, and Lutnick's Senate testimony on Nvidia chips."
      },
      {
       "hd": "Could Nvidia Really Go to $0? My Honest Answer.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/13/could-nvidia-really-go-to-usd0-my-honest-answer/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3c0ed60841bab1ee39a685cdd418b4db3eb83d013027ab55231e46511507560d",
       "pub": "2026-12-14T01:07:02.000Z",
       "sum": "Nvidia has lost trillions in market value. Could it lose everything?"
      },
      {
+      "hd": "Asia stocks bounce, eyes on central banks and Nvidia",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
+      "pub": "2026-12-14T00:53:22.000Z",
+      "sum": ""
+     },
+     {
       "hd": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=4b7ed566de173dffe7bd483a8f3827be257493c970c8feafb5a12089399e8e03",
       "pub": "2026-12-14T00:21:19.000Z",
       "sum": "Key TakeawaysA House bill introduced on Dec. 9, the TRACE Act, would make platforms like Hugging Face register anyone who downloads powerful AI models built by foreign adversaries, such as Alibaba’s Qwen."
      },
      {
       "hd": "Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/opinion-were-in-a-bubble-and-were-going-to-have-a-bigger-bubble-per-mike-novogratz-then-a-nasdaq-plunge?ref=yahoofinance&tlnk=yf-261213-66pxhpm5&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=86fb8f16092356c99426325c74da68d19eec90eb8bfdff98a3d52c3bce986795",
       "pub": "2026-12-13T23:50:57.000Z",
       "sum": "Key TakeawaysGalaxy Digital CEO Mike Novogratz said the market is in a bubble that will get bigger before a 20% to 25% fast fall in the Nasdaq. Nvidia trades at 9."
      },
@@ -16101,18 +16118,11 @@
       "sum": "Key TakeawaysDavid Rosenberg of Rosenberg Research said half of this year’s US growth came from data center construction and AI spending, and that the stock market expects that spending to be cut next year. At the Dec."
      },
      {
-      "hd": "Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=bef93cc9021cf60c87d0bab62bdb50691c017a4e3df48bc2e4f50efceff513b3",
-      "pub": "2026-12-13T22:35:31.000Z",
-      "sum": "Key TakeawaysNvidia shares jumped 31. 5% on Nov."
-     },
-     {
-      "hd": "Opinion: The “Steroids of This AI Build-Out” Will Wear Off, per Jim Chanos. Can Nvidia’s Profits Hold?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1f060336b73ce302999888af1e16c1cdb789a32d124d7bad52ce62202e72087e",
-      "pub": "2026-12-13T21:36:27.000Z",
-      "sum": "Key TakeawaysShort seller Jim Chanos said it remains to be seen how much “the steroids of this AI build-out wear off” and what that does to profits. Nvidia’s operating margin nearly tripled from the year ended January 2023 to the year ended January 2026, so it has the most to give back if spending slows."
+      "hd": "Getting Positive On The Chips Trade: I Am Long Nvidia And Chip ETFs",
+      "src": "Seeking Alpha",
+      "url": "https://finnhub.io/api/news?id=5f21f1f42c6b669297eeaaf1971fa15751840ccda062663e0c01121bc364f1ab",
+      "pub": "2026-12-13T21:03:23.000Z",
+      "sum": "Nvidia looks attractive for a medium-term trade after holding support near $123â$125, despite persistent controversy and data-center concerns."
      },
      {
       "hd": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal",
@@ -16218,24 +16228,10 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamRJMlhlV1h3cF9ORW9tZDFCejNPTUtRR0JMTFJlZzM2ZVJyM2JlYmxTeDlYU25yREhEeDlZbkxYVTRkNV9VeHZPcm1yX21RT3FlZlpqRGo3Unh5ZE5kOXRubU1INkpQTHhuMklVdkNoa05yTTNyaGtNNzdfM0Q0RUJvcWRhV245N2djNDB6aktQelFMSTJkYUsya2RFVmo3NnU3ZmhYQ2I?oc=5",
       "pub": "2026-12-11T19:27:53.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Chip Stocks Bounce But Week's Damage Is Done",
-      "src": "Seeking Alpha",
-      "url": "https://finnhub.io/api/news?id=7f578463a8c3e3e9436bdb8f1cbff172d20699740e993f0f7ecf677d2e1e49e6",
-      "pub": "2026-12-11T19:15:00.000Z",
-      "sum": "Major indices finish another volatile week in the red. Nvidia briefly wipes out âJensen premiumâ"
-     },
-     {
-      "hd": "S&P 500 Most Active Stocks in the Latest Session: Volume Leaders",
-      "src": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=faffe417267f764ec2bdb77ec32b5351c6a401fe14e3d259769102eebe9a7639",
-      "pub": "2026-12-11T19:05:42.000Z",
-      "sum": "S&P 500 most active stocks ranked by share volume in the latest session, with price moves for NVDA, SNDK, HBAN, INTC, F, NFLX, MU, AVGO, GOOGL and BAC."
      }
     ],
     "fetched": {
-     "Finnhub": 102,
+     "Finnhub": 104,
      "Yahoo": 10,
      "Google News": 64,
      "Nasdaq": 12,
@@ -16244,6 +16240,20 @@
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/?.tsrc=rss",
+      "pub": "2026-12-14T02:20:02.000Z",
+      "sum": "SpaceX and Tesla's decision to abandon merger talks caught investors off guard."
+     },
+     {
+      "hd": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss",
+      "pub": "2026-12-14T02:04:48.000Z",
+      "sum": "Tesla lost its merger premium, Nvidia faced Congress, and GameStop reached for fresh cash in a bruising week for market favorites."
+     },
      {
       "hd": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
       "src": "Yahoo Finance",
@@ -16285,20 +16295,6 @@
       "url": "https://finnhub.io/api/news?id=75eb9222da3134bd1d04ac4868dcea9cf627f38bd324cd86ab097a8180d9a363",
       "pub": "2026-12-13T18:30:02.000Z",
       "sum": "Cathie Wood's ARK bought $7.8 million of SpaceX stock the day Tesla merger talks ended. Here's what the trades and SpaceX's numbers tell investors."
-     },
-     {
-      "hd": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=de49a3d8cfa0e38a22b575cd238afb1368fdf8d845a8a22f9b7273e822b93549",
-      "pub": "2026-12-13T18:19:31.000Z",
-      "sum": "A new XRP Ledger integration lets holders trade into Nvidia and Tesla exposure, yet the token's price barely noticed. Learn what buyers actually receive, who gets locked out, and the empty order books that could decide whether this matters."
-     },
-     {
-      "hd": "Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=5f1c9000e5cc5f5ff4bc2d69bced72cdd8759ec75751a07a8cd6020416b1cf06",
-      "pub": "2026-12-13T17:50:00.000Z",
-      "sum": "Some people are feeling betrayed by the end of the potential megamerger between Tesla and SpaceX."
      },
      {
       "hd": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
@@ -16431,9 +16427,16 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/?.tsrc=rss",
+      "pub": "2026-12-14T02:20:02.000Z",
+      "sum": "SpaceX and Tesla's decision to abandon merger talks caught investors off guard."
+     },
+     {
       "hd": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=49fc51a279a36fea298ffc0cac1b886608731e2173845e3712c69e1be4701b57",
       "pub": "2026-12-14T00:36:43.000Z",
       "sum": "Tesla’s central fair value estimate has shifted slightly to US$408.23 per share, which sets a fresh reference point for how some analysts frame their price targets today. The change reflects a reset in expectations after the collapse of the proposed SpaceX merger and a stronger focus on Tesla’s own execution in areas such as AI, autonomy and energy storage. As you read on, you will see how those moving parts shape the evolving narrative and what to watch to stay on top of it. Stay updated as..."
      },
@@ -16468,7 +16471,7 @@
      {
       "hd": "Cathie Wood Keeps Buying SpaceX Stock as Tesla Merger Collapses",
       "src": "Yahoo Finance",
-      "url": "https://www.barchart.com/story/news/9266490/cathie-wood-keeps-buying-spacex-stock-as-tesla-merger-collapses?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=75eb9222da3134bd1d04ac4868dcea9cf627f38bd324cd86ab097a8180d9a363",
       "pub": "2026-12-13T18:30:02.000Z",
       "sum": "Cathie Wood's ARK bought $7.8 million of SpaceX stock the day Tesla merger talks ended. Here's what the trades and SpaceX's numbers tell investors."
      },
@@ -16485,13 +16488,6 @@
       "url": "https://finnhub.io/api/news?id=2fd4ccf0960125edf91d64bd45dddff6c530f2a6383187666a75908ff1e44556",
       "pub": "2026-12-13T16:05:58.000Z",
       "sum": "Key TakeawaysJefferies rates SpaceX a Buy with a $210 target, 45% above the stock’s Dec. 11 close."
-     },
-     {
-      "hd": "Musk’s SpaceX launches threaten global flight chaos",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d0f02fc891ae140c27ca2a1766ef6b399cad02f3b2d5b63e6aff31f89cfa28a8",
-      "pub": "2026-12-13T15:28:00.000Z",
-      "sum": "Elon Musk’s satellite launches threaten to cause chaos at airports around the world, the industry’s trade body has warned."
      },
      {
       "hd": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
@@ -16607,7 +16603,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 168,
+     "Finnhub": 167,
      "Yahoo": 15,
      "Google News": 38,
      "Nasdaq": 0,
@@ -16620,27 +16616,34 @@
       "hd": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
-      "pub": "2026-12-14T01:25:18.000Z",
+      "pub": "2026-12-14T02:15:05.000Z",
       "sum": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom."
      },
      {
       "hd": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/terawulf-wins-from-nscales-anthropic-pause-its-19-billion-lease-has-a-backstop?ref=yahoofinance&tlnk=yf-261213-q2mq7pwc&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=da1fa4c88356e9e88c17bd66bc20438efe2d8ae19de8b0f7a42acb0920b5665f",
       "pub": "2026-12-13T22:20:31.000Z",
       "sum": "Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45 billion commitment while it looks for financing. TeraWulf’s $19 billion Anthropic lease has a credit backstop from Alphabet’s Google, which Nscale’s campus lacks."
      },
      {
       "hd": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/13/chasing-anthropic-at-usd116-what-usd1-000-could-be-worth-in-2031/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=65d9c49bc0838785967e1590304a97a74e6d8c31947d30ac894ee68a29833bd0",
       "pub": "2026-12-13T21:24:01.000Z",
       "sum": "Anthropic's shares have rallied since the IPO. Here is the entry price at which the math starts to work."
      },
      {
+      "hd": "CEO Dario Amodei Is TIME’s Person of the Year for 2026. Here’s How to Play His Anthropic in 2027 and Beyond.",
+      "src": "Yahoo Finance",
+      "url": "https://www.barchart.com/story/news/9266737/ceo-dario-amodei-is-times-person-of-the-year-for-2026-heres-how-to-play-his-anthropic-in-2027-and-beyond?.tsrc=rss",
+      "pub": "2026-12-13T19:30:03.000Z",
+      "sum": "Amodei has had his TIME moment. Now, let us see whether Anthropic can make 2027 just as memorable on Wall Street."
+     },
+     {
       "hd": "Nscale’s Pause Shows “the Era of Cheap Money Is Over,” Says Steve Eisman. Microsoft’s Nscale Deals Look Shakier",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/nscales-pause-shows-the-era-of-cheap-money-is-over-says-steve-eisman-microsofts-nscale-deals-look-shakier?ref=yahoofinance&tlnk=yf-261213-f39v9294&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=4afa9780e9f65cc96b06c996bda2fa3f9032d57e4b98cb8343cff975fee2c4f0",
       "pub": "2026-12-13T18:36:29.000Z",
       "sum": "Key TakeawaysNscale paused construction of the West Virginia campus where Anthropic agreed to spend $45 billion, and Steve Eisman said it shows “the era of cheap money is over. ”Microsoft’s Nscale contracts pay only once capacity is delivered, so Microsoft can walk away from a project that slips, as it already has."
      },
@@ -16654,21 +16657,21 @@
      {
       "hd": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=8ae1cbe0628c34bc0ab712fe1313e48aa2e399324f8d18b88f907cb2770aa334",
       "pub": "2026-12-13T18:00:00.000Z",
       "sum": "Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerberg, don't truly understand the advanced behaviors of AI."
      },
      {
       "hd": "Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/anthropics-dario-amodei-has-achieved-regulatory-capture-of-washington-says-david-sacks-anthropic-can-afford-the-rules-startups-cant?ref=yahoofinance&tlnk=yf-261213-mh8p9hrx&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=26f7f012104c63f39bf73e09a8050f1034d075fd9f9ef653efaf6d141e0a0a30",
       "pub": "2026-12-13T15:50:08.000Z",
       "sum": "Key TakeawaysDavid Sacks attacked Anthropic’s proposed AI rules on All-In, which would cover frontier developers with more than $500 million of AI revenue or $1 billion a year of AI research spending. Rules built that way work as a moat for Anthropic, which analysts expect to bring in $54."
      },
      {
       "hd": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/the-most-important-number-in-ai-is-now-anthropics-revenue-per-a-top-vc-thats-good-news-for-amazon?ref=yahoofinance&tlnk=yf-261213-78q9x8fc&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a341024de38022e267bda4f19890c68f60c21adb2237296549bd53afef7a41bb",
       "pub": "2026-12-13T15:48:01.000Z",
       "sum": "Key TakeawaysAnthropic (ANT) is expected to more than quadruple its annual revenue between 2026 and 2028 as competition with OpenAI intensifies. Amazon (AMZN) benefits from Anthropic through its substantial investment exposure and more than $100 billion in additional AWS commitments."
      },
@@ -16678,13 +16681,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
       "pub": "2026-12-13T15:46:31.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Google Is the “#1 Coding Model” for the First Time, per Dan Niles. That’s a Big Problem for Anthropic",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/google-is-the-1-coding-model-for-the-first-time-per-dan-niles-thats-a-big-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261213-pgxj5vg2&.tsrc=rss",
-      "pub": "2026-12-13T15:06:32.000Z",
-      "sum": "Key TakeawaysGoogle’s Gemini 4 Neon became the top model for coding spending on OpenRouter, a spot Anthropic’s Claude held in 44 of 52 weeks. That pressures the premium prices behind Anthropic’s growth estimates and Amazon’s Anthropic stake."
      },
      {
       "hd": "Anthropic’s early investor calls for AI training pause as market pressures mount",
@@ -16793,7 +16789,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 112,
+     "Finnhub": 109,
      "Yahoo": 13,
      "Google News": 38,
      "Nasdaq": 11,
@@ -16801,8 +16797,8 @@
     }
    }
   },
-  "asOf": "2026-12-14T01:30:10.824Z",
-  "lastAttempt": "2026-12-14T01:30:10.824Z",
+  "asOf": "2026-12-14T02:30:12.569Z",
+  "lastAttempt": "2026-12-14T02:30:12.569Z",
   "lastError": null
  },
  "worldNews": {
