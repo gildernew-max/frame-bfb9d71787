@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T12:45:10.926Z",
+ "generatedAt": "2026-12-15T13:00:13.824Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7582,9 +7582,11 @@
   "closeFetchedFor": "2026-12-14"
  },
  "lastRun": {
-  "at": "2026-12-15T12:45:10.926Z",
+  "at": "2026-12-15T13:00:13.824Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13937,62 +13939,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-15T12:45:10.926Z",
-  "lastAttempt": "2026-12-15T12:45:10.926Z",
+  "asOf": "2026-12-15T13:00:13.824Z",
+  "lastAttempt": "2026-12-15T13:00:13.824Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7107.5,
-    "lastTime": 1797338107,
+    "last": 7111,
+    "lastTime": 1797339041,
     "settle": 7049.75,
     "settleDate": "2026-12-14",
     "indexClose": 6984.58,
-    "change": 57.75,
-    "changePct": 0.8191779850349303,
-    "expectedOpen": 7041.796141707152,
+    "change": 61.25,
+    "changePct": 0.8688251356431078,
+    "expectedOpen": 7045.263786659101,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26507.75,
-    "lastTime": 1797338109,
+    "last": 26531.75,
+    "lastTime": 1797339040,
     "settle": 26238.5,
     "settleDate": "2026-12-14",
     "indexClose": 23308.75,
-    "change": 269.25,
-    "changePct": 1.0261638432075004,
-    "expectedOpen": 23547.93596480363,
+    "change": 293.25,
+    "changePct": 1.1176324866131828,
+    "expectedOpen": 23569.25616222345,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49259,
-    "lastTime": 1797338107,
+    "last": 49230,
+    "lastTime": 1797339040,
     "settle": 48920,
     "settleDate": "2026-12-14",
     "indexClose": 48499.55,
-    "change": 339,
-    "changePct": 0.6929681112019623,
-    "expectedOpen": 48835.63641557645,
+    "change": 310,
+    "changePct": 0.6336876533115291,
+    "expectedOpen": 48806.88566026166,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2659.4,
-    "lastTime": 1797338108,
+    "last": 2657.7,
+    "lastTime": 1797339038,
     "settle": 2641,
     "settleDate": "2026-12-14",
     "indexClose": null,
-    "change": 18.40000000000009,
-    "changePct": 0.6967057932601323,
+    "change": 16.699999999999818,
+    "changePct": 0.6323362362741317,
     "expectedOpen": null,
     "valid": true
    }
@@ -14516,8 +14518,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-15T12:45:10.926Z",
-  "lastAttempt": "2026-12-15T12:45:10.926Z",
+  "asOf": "2026-12-15T13:00:13.824Z",
+  "lastAttempt": "2026-12-15T13:00:13.824Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15792,8 +15794,8 @@
    35.6
   ],
   "asOf": "2026-12-14T20:45:13.001Z",
-  "lastAttempt": "2026-12-15T12:45:10.926Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-15T13:00:13.824Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16003,44 +16005,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-15T12:45:10.926Z",
-  "lastAttempt": "2026-12-15T12:45:10.926Z",
+  "asOf": "2026-12-15T13:00:13.824Z",
+  "lastAttempt": "2026-12-15T13:00:13.824Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 124.41,
-    "time": 1797338704,
+    "price": 124.3899,
+    "time": 1797339635,
     "ref": 123.62,
     "refTime": 1797282000,
-    "change": 0.789999999999992,
-    "changePct": 0.6390551690664876
+    "change": 0.7698999999999927,
+    "changePct": 0.6227956641320116
    },
    "TSLA": {
     "session": "pre",
-    "price": 371.64,
-    "time": 1797338707,
+    "price": 370.99,
+    "time": 1797339629,
     "ref": 362.57,
     "refTime": 1797282000,
-    "change": 9.069999999999993,
-    "changePct": 2.501585900653665
+    "change": 8.420000000000016,
+    "changePct": 2.3223101745869807
    },
    "SPCX": {
     "session": "pre",
-    "price": 147.35,
-    "time": 1797338709,
+    "price": 146.94,
+    "time": 1797339640,
     "ref": 146.95,
     "refTime": 1797282000,
-    "change": 0.4000000000000057,
-    "changePct": 0.27220142905750644
+    "change": -0.009999999999990905,
+    "changePct": -0.006805035726431375
    },
    "ANT": {
     "session": "pre",
-    "price": 124.65,
-    "time": 1797338710,
+    "price": 123.75,
+    "time": 1797339639,
     "ref": 123.21,
     "refTime": 1797282001,
-    "change": 1.440000000000012,
-    "changePct": 1.1687363038714487
+    "change": 0.5400000000000063,
+    "changePct": 0.4382761139517947
    }
   }
  },
@@ -16051,11 +16053,53 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Wall Street Is Comparing Nvidia to Cisco, but What Does Its Own History Tells Us?",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/15/wall-street-is-comparing-nvidia-to-cisco-but-what-does-its-own-history-tells-us/?.tsrc=rss",
+      "pub": "2026-12-15T12:48:39.000Z",
+      "sum": "Wall Street keeps calling Nvidia the next Cisco as the stock craters. But the chipmaker has already survived three brutal collapses, and each one hinged on a single question that decides how this one ends."
+     },
+     {
+      "hd": "Nvidia Could Get Micronized at This Rate. Here’s Why",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/15/nvidia-could-get-micronized-at-this-rate-heres-why/?.tsrc=rss",
+      "pub": "2026-12-15T12:43:34.000Z",
+      "sum": "Nvidia's revenue more than doubled, yet its stock now trades like a memory maker. Material weaknesses, federal probes, and a Thursday testimony could decide whether the AI giant earns back its premium or slips further."
+     },
+     {
+      "hd": "Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-suspends-shipments-of-china-approved-ai-chips-in-major-strategy-shift/cN5yR1eRabI?.tsrc=rss",
+      "pub": "2026-12-15T12:40:57.000Z",
+      "sum": "Nvidia has suspended shipments of several AI chips that remain eligible for sale in China under current U.S. export controls, Reuters reported."
+     },
+     {
+      "hd": "Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/below-130-a-share-nvidia-trades-at-less-than-10-times-next-years-earnings-whats-priced-in?ref=yahoofinance&tlnk=yf-261215-2h5qvrmg&.tsrc=rss",
+      "pub": "2026-12-15T12:22:28.000Z",
+      "sum": "Key TakeawaysAt about $124 a share, Nvidia trades under 9x the earnings analysts expect over the next 12 months, against a five-year average of 35x. Analysts still expect Nvidia’s earnings per share to rise 72% in the fiscal year ending January 2028, even as Evercore ISI and BofA Securities cut their price targets on Dec."
+     },
+     {
+      "hd": "Jim Cramer: “Estimate Cuts Are Why the Multiple Keeps Shrinking.” Nvidia’s Cheap Stock Just Got Less Cheap",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/jim-cramer-estimate-cuts-are-why-the-multiple-keeps-shrinking-nvidias-cheap-stock-just-got-less-cheap?ref=yahoofinance&tlnk=yf-261215-w9w43644&.tsrc=rss",
+      "pub": "2026-12-15T12:21:03.000Z",
+      "sum": "Key TakeawaysBank of America and Evercore ISI cut their Nvidia price targets and earnings estimates on Monday. Nvidia’s single-digit forward P/E only protects investors if the earnings estimates hold, and those estimates are now falling."
+     },
+     {
       "hd": "NVIDIA Is Down This Week as Broadcom Gains. Is the AI Leadership Changing Hands?",
       "src": "Yahoo Finance",
       "url": "https://247wallst.com/investing/2026/12/15/nvidia-is-down-this-week-as-broadcom-gains-is-the-ai-leadership-changing-hands/?.tsrc=rss",
       "pub": "2026-12-15T12:17:52.000Z",
       "sum": "A CEO exit, federal probes, and a Broadcom rally have rattled NVIDIA investors, yet the company's numbers keep accelerating. Which story is the market pricing in, and which one is it ignoring?"
+     },
+     {
+      "hd": "Morgan Stanley’s $260 Target Says NVIDIA’s 47% Selloff Went Too Far",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/morgan-stanleys-260-target-says-nvidias-47-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261215-xfpv756f&.tsrc=rss",
+      "pub": "2026-12-15T12:17:38.000Z",
+      "sum": "Key TakeawaysOn Dec. 14, Morgan Stanley kept its $260 target on NVIDIA."
      },
      {
       "hd": "Buy Nvidia Under $128: Michael Burry Bet Against It, Yet 26 of 63 Top Funds Made NVDA #1",
@@ -16065,46 +16109,11 @@
       "sum": "Nvidia is doubling revenue while a CEO scandal, smuggling admissions, and federal probes drag the stock into bargain territory. Michael Burry is betting the damage runs deeper, but Washington may decide who wins."
      },
      {
-      "hd": "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Following",
-      "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/15/billionaire-philippe-laffont-made-taiwan-semiconductor-his-1-holding-and-im-following/?.tsrc=rss",
-      "pub": "2026-12-15T12:15:24.000Z",
-      "sum": "While everyone argues over which AI chip designer will win, one investor skips the debate and owns the company they all depend on. The case rests on three numbers, one nagging risk, and a surprising reason to pass on NVIDIA and Intel."
-     },
-     {
-      "hd": "Uniserve Brings Four NVIDIA B300 Servers into Customer Service at Vancouver Data Centre",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/uniserve-brings-four-nvidia-b300-121500193.html?.tsrc=rss",
-      "pub": "2026-12-15T12:15:00.000Z",
-      "sum": "Vancouver, British Columbia--(Newsfile Corp. - December 15, 2026) - Uniserve Communications Corporation (TSXV: COMP) (the \"Company\" or \"Uniserve\"), a sovereign Canadian digital infrastructure platform providing managed IT, connectivity, cloud, cybersecurity and data centre services, is pleased to announce that all four NVIDIA B300 GPU-based servers have been delivered, paid for in full and installed at its Vancouver data centre. All four systems are online and running customer workloads.The..."
-     },
-     {
-      "hd": "This Is the Price at Which Nvidia Becomes a No-Brainer Buy",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/15/the-price-at-which-nvidia-becomes-no-brainer-stock-buy/?.tsrc=rss",
-      "pub": "2026-12-15T12:05:02.000Z",
-      "sum": "Nvidia is growing like a rocket but trading like a car with a glowing check engine light, and I think there's one price where the repair bill stops mattering."
-     },
-     {
-      "hd": "HBM4E Could Bring “53% More Revenue per Stack,” per Shay Boloor. Micron’s Guidance Should Show the Same Lift",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/hbm4e-53-percent-more-revenue-per-stack-micron?ref=yahoofinance&tlnk=yf-261215-j77m5g48&.tsrc=rss",
-      "pub": "2026-12-15T11:58:12.000Z",
-      "sum": "Key TakeawaysSamsung is reportedly moving HBM4E mass production for NVIDIA (NVDA:NASDAQ)‘s Vera Rubin Ultra up to March, with each stack holding 33% more memory at roughly 15% more per bit. That works out to about 53% more revenue per stack, good news for memory makers like Micron Technology (MU:NASDAQ) and SK hynix (SKHY:NASDAQ)."
-     },
-     {
-      "hd": "Nvidia Halts AI Chip Shipments to China as US Scrutiny Mounts",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-ai-chip-shipments-114807800.html?.tsrc=rss",
-      "pub": "2026-12-15T11:48:07.000Z",
-      "sum": "The suspension threatens Nvidia's efforts to maintain its presence in the Chinese artificial intelligence market."
-     },
-     {
-      "hd": "Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=969568a4d5091bdb36975a30b1396f035ffa59d62918bd1c75922d070daa9e2b",
-      "pub": "2026-12-15T11:34:43.000Z",
-      "sum": "Amazon and Meta Get Longer Payment Windows From Nvidia"
+      "hd": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "pub": "2026-12-15T11:56:25.000Z",
+      "sum": "Investing.com-- Nvidia told Chinese customers it has halted shipments of artificial intelligence chips that comply with U.S. export restrictions, Reuters reported on Tuesday, citing two people familiar with the matter."
      },
      {
       "hd": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
@@ -16121,6 +16130,13 @@
       "sum": ""
      },
      {
+      "hd": "Alleged Nvidia Chip Smuggler Resigns Following US Charges",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkl2ZGgtUjFWX1JEdXpoQW5uN1JQLWNNNlkxSTc2X09SLUNwS3VuaVBCek9ZU3VHV0FUb2tHeDE0RjVJVURSeGxJbS1ZcVd0ZVdRODRjZFdPbmZWMXMtc3hvYXp0bDlBclpsNGJ6WW9hVmtIYkczTElDUnYwTWM5YXBpOF9UR21LNFhCWWVBV0hyYnRhT1pPMlFXSlR5U2tNZkdDNXpabFdwTGJfOHN0Y29yVng4dw?oc=5",
+      "pub": "2026-12-15T10:00:14.000Z",
+      "sum": ""
+     },
+     {
       "hd": "The US Must Give Nvidia a Hand in Tracking Chips",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmtBMGVPT3BGNzhabllxcDRGS241aWNsaUFLUFJuaDVtQ1pXb0RPRHRTNFNJY0JQamR2N2RtZUJxME5uNHFsWXNCVko4WEFtYXhOOFFkdUlJSXhZakRxMzhxcndPdmtyNldHZjNmcHc5WHM0dVRnQm5abTVqenNLTGw1cG5VMFRyQktWUFNVVVJmbzdyWDRtOVprOTZmT3VOQ3NLYg?oc=5",
@@ -16133,13 +16149,6 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-15T09:51:30.000Z",
       "sum": "A Chinese executive accused by the US of smuggling Nvidia Corp. chips into China has stepped down from his role as chairman of Jiangsu Lettall Electronic Co."
-     },
-     {
-      "hd": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-      "pub": "2026-12-15T07:55:59.000Z",
-      "sum": "Investing.com-- Nvidia told Chinese customers it has halted shipments of artificial intelligence chips that comply with U.S. export restrictions, Reuters reported on Tuesday, citing two people familiar with the matter."
      },
      {
       "hd": "Nvidia tells Amazon it can delay chip payments for up to a year",
@@ -16217,13 +16226,6 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-14T18:13:56.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Nvidia: Indicator? Bargain? Falling Knife?",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977702-nvidia-indicator-bargain-falling-knife?source=feed_symbol_NVDA",
-      "pub": "2026-12-14T18:10:00.000Z",
-      "sum": "NVDA stock price reached an area that gives us several reasons to think it could be forming a major low. However, there are at least as many arguments that itâs a falling knife."
      }
     ],
     "fetched": {
@@ -16237,6 +16239,27 @@
    "TSLA": {
     "items": [
      {
+      "hd": "Tesla stock jumps after EU votes to approve Assisted Driving",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html?.tsrc=rss",
+      "pub": "2026-12-15T12:59:02.000Z",
+      "sum": "Tesla (TSLA) shares rose more than 2% in premarket trading Tuesday after it announced that European Union member states backed a plan to let the automaker roll out its assisted-driving software."
+     },
+     {
+      "hd": "Tesla Says ‘Software Is Ready To Go’ After Securing Much-Awaited EU Backing For Assisted Driving Rollout",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=e4ef2d3af828d1386ace9cc4da78ea7783b2861a130b222a54e2ce475419474c",
+      "pub": "2026-12-15T12:30:32.000Z",
+      "sum": "The EU’s Technical Committee on Motor Vehicles voted to approve Tesla Assisted Driving, previously known as Full Self-Driving (Supervised) in the EU."
+     },
+     {
+      "hd": "Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=00ed6b3320ee96366741b3a4b200cc86b50dd46b5c03daec00f2d1029a078c6f",
+      "pub": "2026-12-15T12:21:18.000Z",
+      "sum": "Key TakeawaysTesla raised the price of its six-seat Model Y L by $2,000 to $63,990, while Ford is offering $4,500 off its 2026 Mustang Mach-E this month. The higher price shows real demand for that one trim, but not yet pricing power across Tesla’s lineup."
+     },
+     {
       "hd": "Tesla's assisted driving system wins EU-wide approval",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
@@ -16246,9 +16269,16 @@
      {
       "hd": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/15/tesla-vs-spacex-one-15-drop-unmasks-the-real-bet/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f37f48253517869cb5e911542f8f28a0206572182510bbbf28333e0268a9fd0b",
       "pub": "2026-12-15T12:15:43.000Z",
       "sum": "When merger talks collapsed, Tesla shed 15% in a week while SpaceX barely flinched. The October earnings reports reveal which company is funding its future with real cash, and which one is asking investors to pay up front."
+     },
+     {
+      "hd": "Tesla gets EU approval for ‘hands-off’ driving technology",
+      "src": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlUyeExxbTNXZEh2LXNfSDhEZTRkWE1sTGpNYThPS3BkOXE3dGNIeVk3NDQ2ak94LUlGLUhPNXFfUEQxLWMzajRiN1F5eWFmMGhLS3JUS3pUZjg0TV9nRmpWRF9nSFZPcFlLUU9lN1lPNFk4cWI0WVI2aGp3VWVjZm9vTGY?oc=5",
+      "pub": "2026-12-15T12:06:37.000Z",
+      "sum": ""
      },
      {
       "hd": "EU countries vote to approve Tesla assisted driving across the continent",
@@ -16284,27 +16314,6 @@
       "url": "https://finnhub.io/api/news?id=38ad47eced23cff71ae88c6773420b4de657bcb3f429e92c79492addc72a524e",
       "pub": "2026-12-15T04:07:00.000Z",
       "sum": "Musk’s latest post praises Tesla’s new driving screen. Owners still can’t steer with it."
-     },
-     {
-      "hd": "‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f348e229d924d705ba9ca693e1d8dc9d6d3d5993c7201093d5d480f190ee6ddb",
-      "pub": "2026-12-15T04:05:04.000Z",
-      "sum": "Elon Musk’s companies Tesla Inc. (NASDAQ:TSLA) and Space Exploration Technologies Corp. (NASDAQ:SPCX) could face tougher scrutiny in Texas. Texas Democrats Target Musk’s Corporate Benefits According to a Reuters review of state records, Musk’s companies have received nearly $1.9 billion in tax breaks and grants from Texas over the past decade. However, the incoming Democratic administration plans to examine financial incentives for Tesla and the regulatory privileges SpaceX enjoys. Democrats hav"
-     },
-     {
-      "hd": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=df457b4d45f6c2e9c4248078bd9e19792e59baab7e3498177c7e5c99ad5e74b5",
-      "pub": "2026-12-15T00:12:37.000Z",
-      "sum": "Tesla has added China to the list of markets eligible for its monthly Full Self-Driving subscription and is preparing to roll out FSD Supervised to four Latin American countries, extending its shift toward software and recurring revenue beyond its core vehicle sales. The move gives Tesla another way to monetize its installed base at a time when China vehicle demand has been under pressure, which may increase the relative importance of software margins and usage based income in the overall..."
-     },
-     {
-      "hd": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cecaf73c57a8eb044ae63a7cdf50ee3eac6e8fbc1bfcc9915c8afae6c8d415d3",
-      "pub": "2026-12-14T21:04:42.000Z",
-      "sum": "Musk highlighted that robotaxis would be both more convenient and lower cost than vehicle ownership."
      },
      {
       "hd": "Most-Active S&P 500 Stocks in Today's US Session",
@@ -16403,19 +16412,12 @@
       "url": "https://seekingalpha.com/article/4977149-tesla-why-losing-spacex-might-be-the-better-deal?source=feed_symbol_TSLA",
       "pub": "2026-12-11T16:44:32.000Z",
       "sum": "Tesla is rated a Buy, as Houston Megapack could yield an estimated $1.3 billion in gross profit at half capacity, while Terafab costs may top $100 billion."
-     },
-     {
-      "hd": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
-      "src": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeVlQZ012ZDFHRGw3SjVya2R2TDdRTmRPbWZ0MUJHYWJIb0JScG1zMjlBcWN2TU1ZTFdpTUlQaFJnZkVCTzRKWEtsYnJtWURZMTBDV0hSU1ZtcDR0dmNjN1dRek00Ym5feWI1dVh0SnJfNl84eUFZQmVpN3dSbTdpZnVmYWhxci00WHNkaXBYaVlQM0JNN1MwUXZCdDRLTll5TllQbWZINGxFNnJvVVpmalBCaHQ?oc=5",
-      "pub": "2026-12-11T16:42:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
-     "Finnhub": 170,
+     "Finnhub": 173,
      "Yahoo": 14,
-     "Google News": 12,
+     "Google News": 14,
      "Nasdaq": 9,
      "Seeking Alpha": 8
     }
@@ -16601,7 +16603,7 @@
     "fetched": {
      "Finnhub": 167,
      "Yahoo": 13,
-     "Google News": 14,
+     "Google News": 12,
      "Nasdaq": 0,
      "Seeking Alpha": 10
     }
@@ -16786,32 +16788,67 @@
     ],
     "fetched": {
      "Finnhub": 126,
-     "Yahoo": 16,
+     "Yahoo": 15,
      "Google News": 40,
      "Nasdaq": 11,
-     "Seeking Alpha": 24
+     "Seeking Alpha": 23
     }
    }
   },
-  "asOf": "2026-12-15T12:30:13.235Z",
-  "lastAttempt": "2026-12-15T12:30:13.235Z",
+  "asOf": "2026-12-15T13:00:13.824Z",
+  "lastAttempt": "2026-12-15T13:00:13.824Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
-    "hd": "What to know as G20 summit kicks off at Trump's Doral resort",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-    "pub": "2026-12-15T12:29:25.000Z",
-    "sum": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\""
-   },
-   {
     "hd": "Biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
-    "pub": "2026-12-15T11:58:54.000Z",
+    "pub": "2026-12-15T12:50:27.000Z",
     "sum": "Ukrainian prisoners have been flown to Belarus and are heading to the border"
+   },
+   {
+    "hd": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+    "pub": "2026-12-15T12:39:36.000Z",
+    "sum": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale."
+   },
+   {
+    "hd": "What to know about the G20 summit at Trump's Doral resort",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+    "pub": "2026-12-15T12:37:55.000Z",
+    "sum": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\""
+   },
+   {
+    "hd": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+    "pub": "2026-12-15T12:31:01.000Z",
+    "sum": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai."
+   },
+   {
+    "hd": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
+    "pub": "2026-12-15T12:18:26.000Z",
+    "sum": "Saudi Arabia says it intercepted and destroyed a missile and three drones fired by Yemen's Iran-backed Houthi rebels toward Riyadh"
+   },
+   {
+    "hd": "Kremlin says European G20 criticism of Putin reflects refusal to narrow positions on Ukraine",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1BucHhqV0RXVGhiZERPN0tiWkJxWFFTVXk2NGx2N0lQVXY3aTMxNUZzZ2hpZEdkbHVKazJQaV9scTNfNXBYZ3dEMjZzcmZHcm1veWVPV2o3RURuOEt6SmpIOGJYVS1XOUVyd1Rjenp4V1VXNk9RNl96d09MZzRnb09jSi0yUzR2NGt6dnZUZ3AzSm1CREhrYktGWGlwVFNwRHRISElqTkFCeE1qT1kxV1ZuczFFLXprRE1POGxFZzhjdw?oc=5",
+    "pub": "2026-12-15T12:16:54.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire",
+    "src": "Foreign Policy",
+    "url": "https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/",
+    "pub": "2026-12-15T12:00:43.000Z",
+    "sum": "Stability in Iraq has rested on a federalist system that diffuses power."
    },
    {
     "hd": "Behind the Nvidia Affair: How Beijing’s Spies Find and Exploit Access",
@@ -16835,6 +16872,13 @@
     "sum": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
    },
    {
+    "hd": "EU foreign policy chief visits Israel, sees a chance to improve relations",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORTU5UXJoRGtJRTktdkpEclJOTUdtXzJuVk5TRDNVQVJlOEdBcGhLSy1CZXBTUGJKWDNsazh0cGhqejBVcXN4OGZiN0l2OGRaeVJsTXd0aGdETVlkSnBSRnBWb3h2NUZzOVkwR1NEZFp6a0dFN3pwejNBZ3EyZlphWjZPZXBXUWhBU2ROMXB0XzRqNW55TUVDYkZVek1RV2dxaENNN2tLZ1RpSDNRQ0lBZkF4QzVsZTlGUVhub3VB?oc=5",
+    "pub": "2026-12-15T11:32:14.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Venezuela pardons more than 1,000 people detained over political protests",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
@@ -16854,13 +16898,6 @@
     "url": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
     "pub": "2026-12-15T10:56:03.000Z",
     "sum": "North Korea says it is facing growing hostilities from the United States and its allies."
-   },
-   {
-    "hd": "Saudi Arabia intercepts a Houthi missile headed for Riyadh, and other Mideast news",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
-    "pub": "2026-12-15T10:50:16.000Z",
-    "sum": "Saudi Arabia says it intercepted and destroyed a missile fired by Yemen's Iran-backed Houthi rebels toward Riyadh early Tuesday"
    },
    {
     "hd": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
@@ -16889,13 +16926,6 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
     "pub": "2026-12-15T10:01:51.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-    "pub": "2026-12-15T10:01:44.000Z",
-    "sum": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale."
    },
    {
     "hd": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
@@ -16980,34 +17010,6 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRPZmI0bF9sOUR4cm1XRnc5VjlLZ3ZLZGNZTTl1VVFkemhteUJBSWJRVUZPRjBmX2VuTWtwY1dXRWdiMDBRWlR5OVZhbnpsVXlwWlhXMHB0WjVFSFlCeDdRNXZlR3NLdHRhaFJVVlJId0ZiQ3c2T1NOV0tSSjhsZmd6QkxaOU43TXpBQzY4Yi1kbU5PQVlXRkx4alloUUZObXhIZ3UzS2RJU1BzdXc?oc=5",
     "pub": "2026-12-15T05:37:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-    "pub": "2026-12-15T05:29:03.000Z",
-    "sum": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam."
-   },
-   {
-    "hd": "South Korea considers new military command amid wartime control talks with US",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE5iZlFQdEpSNHdYRzFSZHVTQ2pTVS1ESElOMGtCcFRUdUhyNkszUTVDdjJScDR1Zkdtc0Q4THRjelUyd21hbEp6a3pzZXo4UUYwSExGeS1ZZGNOSmFJMlNGU0xTa1VUeWJPdktYZGtyTGxUTldsdTk1M3dVWXJPWThaY3VZekVOU0tub2o4Y19aYUptOUZoWUZQc09STl9JVjVwVWtOYXc3WVdOQ0RwSHdJa0cwcGVob3hBQ1M4R0xPQXFMcWM0UVM1bWI?oc=5",
-    "pub": "2026-12-15T05:16:03.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Aid group criticizes G20 for ignoring conflict proliferation",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1N0SjEyVmFJWHpMMENBRDU5UHZDcUxJZzhZU0c2dDB0N3lJUG5OTzlRNDljRkNHanVidkUzVloxZ0NRMklfMDJNRHFtMHZrZkpYandqZlZ5SEEwSG4wY3RsV3l5YWVhM0JsMDBrZnlRbVlsWDJrMW1nWWEyQjM0RFIySl83el9yQ3NiVjcwTzVWeHUwMFY5RHZyTFFtRTF0X09N?oc=5",
-    "pub": "2026-12-15T05:09:46.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Lebanon on the verge of a Shia revolt over Hezbollah arrests",
-    "src": "Responsible Statecraft",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91X2czd29tTUc1V1B4VnN4Z2R3V0tnNzZVTElpanBjMkxJaTQ2QjBNSWxNMG5Scm5YSm14TG9aTTR5TG54V3lxY0JtbmRnNGhpTkgwX0tsZmVoSDZLYmgtbUJmaUNWbm1rRWkyc1Jn?oc=5",
-    "pub": "2026-12-15T05:06:37.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17026,8 +17028,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-15T12:30:13.235Z",
-  "lastAttempt": "2026-12-15T12:30:13.235Z",
+  "asOf": "2026-12-15T13:00:13.824Z",
+  "lastAttempt": "2026-12-15T13:00:13.824Z",
   "lastError": null
  }
 }
