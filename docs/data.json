@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T20:45:14.595Z",
+ "generatedAt": "2026-12-15T21:00:12.485Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-15T20:45:14.595Z"
+   "checkedAt": "2026-12-15T21:00:12.485Z"
   },
   "quotes": {
    "NVDA": {
@@ -7623,13 +7623,14 @@
   "closeFetchedFor": "2026-12-14"
  },
  "lastRun": {
-  "at": "2026-12-15T20:45:14.595Z",
+  "at": "2026-12-15T21:00:12.485Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14559,8 +14560,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-15T20:45:14.595Z",
-  "lastAttempt": "2026-12-15T20:45:14.595Z",
+  "asOf": "2026-12-15T21:00:12.485Z",
+  "lastAttempt": "2026-12-15T21:00:12.485Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15835,7 +15836,7 @@
    35.6
   ],
   "asOf": "2026-12-14T20:45:13.001Z",
-  "lastAttempt": "2026-12-15T20:45:14.595Z",
+  "lastAttempt": "2026-12-15T21:00:12.485Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15865,95 +15866,95 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-15T20:45:19.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-15T21:00:01.000Z",
   "sessionDate": "2026-12-15",
   "gainers": [
    {
     "s": "RLAY",
     "n": "Relay Therapeutics, Inc.",
-    "ch": 16.29,
-    "px": 22.77,
-    "cap": 5031247360,
-    "t": 1797367517
+    "ch": 16.5,
+    "px": 22.81,
+    "cap": 5040085504,
+    "t": 1797368400
    },
    {
     "s": "MANE",
     "n": "Veradermics, Incorporated",
-    "ch": 14.07,
-    "px": 146.87,
-    "cap": 6197248512,
-    "t": 1797367496
+    "ch": 14.24,
+    "px": 147.09,
+    "cap": 6206531584,
+    "t": 1797368393
    },
    {
     "s": "NET",
     "n": "Cloudflare, Inc.",
-    "ch": 10.9,
-    "px": 345.5,
-    "cap": 123824521216,
-    "t": 1797367518
+    "ch": 10.31,
+    "px": 343.65,
+    "cap": 123161493504,
+    "t": 1797368399
    },
    {
     "s": "ORCL",
     "n": "Oracle Corporation",
-    "ch": 10.67,
-    "px": 109.12,
-    "cap": 340204322816,
-    "t": 1797367518
+    "ch": 9.89,
+    "px": 108.35,
+    "cap": 337803673600,
+    "t": 1797368400
    },
    {
-    "s": "ABVX",
-    "n": "Abivax SA",
-    "ch": 10.33,
-    "px": 78.63,
-    "cap": 6884781056,
-    "t": 1797367514
+    "s": "IQMX",
+    "n": "IQM Quantum Computers Oyj",
+    "ch": 9.33,
+    "px": 12.3,
+    "cap": 2466979072,
+    "t": 1797368401
    }
   ],
   "losers": [
    {
     "s": "SLS",
     "n": "SELLAS Life Sciences Group, Inc",
-    "ch": -20.52,
-    "px": 11.25,
-    "cap": 2442694400,
-    "t": 1797367519
-   },
-   {
-    "s": "WRBY",
-    "n": "Warby Parker Inc.",
-    "ch": -11.19,
-    "px": 19.84,
-    "cap": 2466401280,
-    "t": 1797367519
-   },
-   {
-    "s": "GRAL",
-    "n": "GRAIL, Inc.",
-    "ch": -11.11,
-    "px": 87.08,
-    "cap": 3915305984,
-    "t": 1797367518
-   },
-   {
-    "s": "VIRT",
-    "n": "Virtu Financial, Inc.",
-    "ch": -10.63,
-    "px": 49.61,
-    "cap": 10752772096,
-    "t": 1797367519
+    "ch": -19.6,
+    "px": 11.38,
+    "cap": 2470920960,
+    "t": 1797368400
    },
    {
     "s": "ACI",
     "n": "Albertsons Companies, Inc.",
-    "ch": -10.28,
-    "px": 10.695,
-    "cap": 5031809536,
-    "t": 1797367516
+    "ch": -11.24,
+    "px": 10.58,
+    "cap": 4977703936,
+    "t": 1797368400
+   },
+   {
+    "s": "GRAL",
+    "n": "GRAIL, Inc.",
+    "ch": -11.19,
+    "px": 87,
+    "cap": 3911708928,
+    "t": 1797368401
+   },
+   {
+    "s": "WRBY",
+    "n": "Warby Parker Inc.",
+    "ch": -10.9,
+    "px": 19.905,
+    "cap": 2474481664,
+    "t": 1797368397
+   },
+   {
+    "s": "VIRT",
+    "n": "Virtu Financial, Inc.",
+    "ch": -10.56,
+    "px": 49.65,
+    "cap": 10761442304,
+    "t": 1797368394
    }
   ],
-  "asOf": "2026-12-15T20:45:14.595Z",
-  "lastAttempt": "2026-12-15T20:45:14.595Z",
+  "asOf": "2026-12-15T21:00:12.485Z",
+  "lastAttempt": "2026-12-15T21:00:12.485Z",
   "lastError": null
  },
  "sectors": {
@@ -15963,91 +15964,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 153.43,
-    "d": 0.16,
-    "t": 1797367516
+    "px": 151.96,
+    "d": -0.8,
+    "t": 1797368400
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 108.55,
-    "d": -0.28,
-    "t": 1797367516
+    "px": 107.99,
+    "d": -0.79,
+    "t": 1797368399
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 114.18,
-    "d": -1.08,
-    "t": 1797367510
+    "px": 113.63,
+    "d": -1.56,
+    "t": 1797368399
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 53.04,
-    "d": -1.16,
-    "t": 1797367519
+    "px": 52.81,
+    "d": -1.58,
+    "t": 1797368400
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 176.62,
-    "d": -1,
-    "t": 1797367519
+    "px": 175.88,
+    "d": -1.41,
+    "t": 1797368399
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 159.96,
-    "d": -1.35,
-    "t": 1797367519
+    "px": 159.21,
+    "d": -1.81,
+    "t": 1797368399
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 88.21,
-    "d": -0.95,
-    "t": 1797367519
+    "px": 87.93,
+    "d": -1.26,
+    "t": 1797368399
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 56.96,
-    "d": -2.27,
-    "t": 1797367518
+    "px": 56.94,
+    "d": -2.3,
+    "t": 1797368400
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 41.99,
-    "d": -0.39,
-    "t": 1797367517
+    "px": 41.9,
+    "d": -0.59,
+    "t": 1797368400
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 43.65,
-    "d": 0.25,
-    "t": 1797367519
+    "px": 43.52,
+    "d": -0.06,
+    "t": 1797368399
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 48.21,
-    "d": -1.81,
-    "t": 1797367520
+    "px": 48.02,
+    "d": -2.21,
+    "t": 1797368398
    }
   ],
-  "sessionTime": "2026-12-15T20:45:20.000Z",
+  "sessionTime": "2026-12-15T21:00:00.000Z",
   "sessionDate": "2026-12-15",
-  "asOf": "2026-12-15T20:45:14.595Z",
-  "lastAttempt": "2026-12-15T20:45:14.595Z",
+  "asOf": "2026-12-15T21:00:12.485Z",
+  "lastAttempt": "2026-12-15T21:00:12.485Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-15T14:30:11.774Z",
-  "lastAttempt": "2026-12-15T14:30:11.774Z",
+  "asOf": "2026-12-15T21:00:12.485Z",
+  "lastAttempt": "2026-12-15T21:00:12.485Z",
   "items": {
    "NVDA": {
     "session": "pre",
@@ -16094,6 +16095,34 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html?.tsrc=rss",
+      "pub": "2026-12-15T20:34:13.000Z",
+      "sum": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note."
+     },
+     {
+      "hd": "TerraFlow pitches new blueprint for power-hungry AI data centers",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/terraflow-pitches-blueprint-power-hungry-203000035.html?.tsrc=rss",
+      "pub": "2026-12-15T20:30:00.000Z",
+      "sum": "TerraFlow CEO Jon Parella with rendering of AI Center of Excellence (TerraFlow, Goree, Getty)Katy-based TerraFlow Energy is partnering with Nvidia and Dell Technologies to build a small data center in an attempt to design a roadmap for neighbor-friendly development. The specific location of the project is undisclosed, but TerraFlow CEO Jon Parella told the Houston Business Journal that it’ll be within driving distance of suburban Katy. The development, while smaller than other vast data center c"
+     },
+     {
+      "hd": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "src": "Yahoo Finance",
+      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips?.tsrc=rss",
+      "pub": "2026-12-15T20:26:28.000Z",
+      "sum": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips."
+     },
+     {
+      "hd": "Bill Gates Takes Aim at Trump's Corporate Interventions: 'Very Unusual' for a Republican Government",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bill-gates-takes-aim-trumps-193010177.html?.tsrc=rss",
+      "pub": "2026-12-15T19:30:10.000Z",
+      "sum": "Quick Read Bill Gates criticized the Trump administration’s reported influence over Nvidia’s boardroom decisions, calling it unusual for a Republican government to intervene in corporate governance. Gates also questioned whether Nvidia’s success depends on CEO Jensen Huang, noting that the..."
+     },
+     {
       "hd": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86%",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=a91cd207185efa6d6230d6482f54a7fd66a3d460296541d1287420b224709b26",
@@ -16127,34 +16156,6 @@
       "url": "https://finnhub.io/api/news?id=f290725c0485f06da0da49739ecca79007e5c5b666147e391b04686a7bce09e3",
       "pub": "2026-12-15T19:15:00.000Z",
       "sum": "On Monday, Cathie Wood’s ARK Invest sold 42,518 shares of Nvidia (NVDA) through its flagship ARK Innovation ETF (ARKK), worth about $5.26 million based on Monday’s closing price of $123.62. Instead, ARK made notable purchases in biotech on the same day, buying shares of CRISPR Therapeutics (CRSP) and Arcturus Therapeutics (ARCT). The latest sale extends ARK’s December selling streak in Nvidia, following earlier disposals of 15,338 shares on December 9, 37,209 shares on December 8, and 10,605 sha"
-     },
-     {
-      "hd": "Nvidia Spent Years Fighting To Keep China Sales Alive. Now It's Halting Shipments Of AI Chips Washington Hasn't Banned.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=db84bf5162058a51f12789f5f22c1094176900c88b404359f51b0abd2a36185a",
-      "pub": "2026-12-15T19:10:19.000Z",
-      "sum": "The move includes several existing products and the planned RTX Pro 5500, which reportedly drew more than $35 billion in orders from Chinese tech companies."
-     },
-     {
-      "hd": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=601ece59f490cd650e28f33c0bf0b61b5a6fee59d8c0f20c0a99c1b895ab5797",
-      "pub": "2026-12-15T18:57:34.000Z",
-      "sum": "Taiwan's benchmark lost 926 points on Tuesday even though TrendForce data show TSMC at a record 74% foundry share."
-     },
-     {
-      "hd": "Amazon Stocks Move Higher 0.22% After FT Reports Year-Long Payment Terms on Nvidia Chips",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b6b109df0f1ccdc5c52bec28aac53f48d299175b825c31dd521e884e7f68e403",
-      "pub": "2026-12-15T18:56:36.000Z",
-      "sum": "The reported 364-day window covers tens of billions of dollars of AI chips; neither company has confirmed it."
-     },
-     {
-      "hd": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e3d165cf7e05767d79493c2a62811c7c4143c917723e914ae31fcb1486d3d8dd",
-      "pub": "2026-12-15T18:55:40.000Z",
-      "sum": "The company has not commented, and its own outlook already assumed no data center compute revenue from China."
      },
      {
       "hd": "Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance",
@@ -16271,14 +16272,21 @@
     ],
     "fetched": {
      "Finnhub": 123,
-     "Yahoo": 10,
-     "Google News": 53,
+     "Yahoo": 9,
+     "Google News": 54,
      "Nasdaq": 11,
      "Seeking Alpha": 23
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-ceo-elon-musk-eyes-fsd-approval-in-uk-by-q1-2027-after-eu-greenlight/cN5yXA7RabD?.tsrc=rss",
+      "pub": "2026-12-15T20:19:30.000Z",
+      "sum": "In a reply on X, Musk responded to a British customer expecting delivery of a new vehicle in late February or early March by stating that the system would “probably” be approved in the UK by then."
+     },
      {
       "hd": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
       "src": "Yahoo Finance",
@@ -16327,13 +16335,6 @@
       "url": "https://finnhub.io/api/news?id=d56bdbc73a1127939c0964aa5f3b43c7da2678e1da499e9fb1d3e53290251980",
       "pub": "2026-12-15T17:53:07.000Z",
       "sum": "Tesla (NASDAQ:TSLA) has quietly removed China from its list of markets offering monthly Full Self-Driving (FSD) subscriptions, a day after Chinese media reported its inclusion. The change leaves Chinese drivers facing a $9,540 upfront payment for software that American customers..."
-     },
-     {
-      "hd": "Zacks Investment Ideas feature highlights: Meta Platforms, Alphabet, Tesla, Oracle and Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f5203ae6b0f7eb09807d802003764b8a0f58bccb0cad928435cf3d1779a73525",
-      "pub": "2026-12-15T17:33:00.000Z",
-      "sum": "Rising agentic AI demand, cooling real-time inflation and strong productivity gains could fuel the next phase of the AI investment boom."
      },
      {
       "hd": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
@@ -16466,6 +16467,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "SpaceX targets Dec. 20 Starship launch in bid for full rocket recovery",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+      "pub": "2026-12-15T20:45:42.000Z",
+      "sum": "The aerospace company aims to recover both stages of its spacecraft during a single mission for the first time."
+     },
+     {
       "hd": "SpaceX Secures Starlink Operating License in Syria",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=2d059350fc7729f8356057e677b749ed1840920b1e31e5e971d98401e8d432c0",
@@ -16578,13 +16586,6 @@
       "sum": ""
      },
      {
-      "hd": "SpaceX Says Starship Flight 16 Is Targeting To Launch As Early As Sunday",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=55d9fdf41bc0e13254afbd7214106e6b02b09eba70d8506f8707bf5bea37a37d",
-      "pub": "2026-12-14T15:06:36.000Z",
-      "sum": "https://www.spacex.com/launches/starship-flight-16"
-     },
-     {
       "hd": "Wells Fargo Maintains Overweight on SpaceX, Lowers Price Target to $240",
       "src": "Benzinga",
       "url": "https://finnhub.io/api/news?id=9d4da11a6178e954f18355ef33e427ed91ed980b345bcc16a52f4aba1963ba2d",
@@ -16634,19 +16635,19 @@
       "sum": ""
      },
      {
-      "hd": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade)",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4977249-spacex-a-1-4-trillion-problem-just-disappeared-rating-upgrade?source=feed_symbol_SPCX",
-      "pub": "2026-12-11T23:04:22.000Z",
-      "sum": "The bull case for SpaceX: ending Tesla merger talks removes a dilution overhang; an all-stock deal could have cut holders' forward earnings by 37%."
+      "hd": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=f3a38ae5d6b545569925e9d54eda49a08f9279f649045ad98e678cce16bd6a08",
+      "pub": "2026-12-13T09:10:51.000Z",
+      "sum": "This Week, Elon Musk and Tesla awaited a key EU vote over FSD approval, SpaceX merger faced hurdles and more."
      }
     ],
     "fetched": {
      "Finnhub": 167,
      "Yahoo": 12,
-     "Google News": 13,
+     "Google News": 14,
      "Nasdaq": 1,
-     "Seeking Alpha": 9
+     "Seeking Alpha": 10
     }
    },
    "ANT": {
@@ -16830,14 +16831,14 @@
     "fetched": {
      "Finnhub": 134,
      "Yahoo": 12,
-     "Google News": 40,
+     "Google News": 39,
      "Nasdaq": 11,
      "Seeking Alpha": 24
     }
    }
   },
-  "asOf": "2026-12-15T20:30:12.102Z",
-  "lastAttempt": "2026-12-15T20:30:12.102Z",
+  "asOf": "2026-12-15T21:00:12.485Z",
+  "lastAttempt": "2026-12-15T21:00:12.485Z",
   "lastError": null
  },
  "worldNews": {
@@ -16846,8 +16847,15 @@
     "hd": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-    "pub": "2026-12-15T20:25:23.000Z",
-    "sum": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event."
+    "pub": "2026-12-15T20:59:26.000Z",
+    "sum": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event."
+   },
+   {
+    "hd": "Why Modern Wars Last So Long",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+    "pub": "2026-12-15T20:34:19.000Z",
+    "sum": "Armed conflicts around the world aren’t just multiplying. They’re also lasting longer."
    },
    {
     "hd": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
@@ -16855,6 +16863,13 @@
     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
     "pub": "2026-12-15T20:22:36.000Z",
     "sum": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia."
+   },
+   {
+    "hd": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro’s capture",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYy1leU5pZXIxQ0lyUjJqWlA3RGpyamxraGNTMG55THBYUnVud0FlVk5BV2RSWXowQnJ4YkllRUlWeDgzX1FFX2hZRVQxMlpQNlZSMXg0TU9DYmlMaHBsdHBHYmtvRTFjOWVnXzRFWExjX3BKMGdNQWVZZHhLUjlVaGw4QTN0ekxBckhfSzZJLUVuc2VKbG8zLVltaWI?oc=5",
+    "pub": "2026-12-15T20:07:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Witkoff, Kushner demur when asked whether Russia illegally invaded Ukraine",
@@ -16924,6 +16939,13 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
     "pub": "2026-12-15T18:06:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
+    "src": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzFHV3Nva182NG1KZ2QtNmJUOVFncjZnMlZDYzdmNjhOS3F2M2M4bllpcU5RMHFQLTlqVGZrcnp6UzMwWThDX1dTbWFmOXllMnd0MnNIYk1LdEQ0OVpwNGZpNmJTZlRXWDkxY3ViWnFadHlGYjhCbzg3TWJodnMxRzJXRzdDX1VKa2VWRHlLVVlDM28xUmtaNDVic1l3TXpPVkRPckNLcXotbWR4clY0?oc=5",
+    "pub": "2026-12-15T17:40:22.000Z",
     "sum": ""
    },
    {
@@ -17025,31 +17047,10 @@
     "sum": ""
    },
    {
-    "hd": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
-    "src": "Bloomberg",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzFHV3Nva182NG1KZ2QtNmJUOVFncjZnMlZDYzdmNjhOS3F2M2M4bllpcU5RMHFQLTlqVGZrcnp6UzMwWThDX1dTbWFmOXllMnd0MnNIYk1LdEQ0OVpwNGZpNmJTZlRXWDkxY3ViWnFadHlGYjhCbzg3TWJodnMxRzJXRzdDX1VKa2VWRHlLVVlDM28xUmtaNDVic1l3TXpPVkRPckNLcXotbWR4clY0?oc=5",
-    "pub": "2026-12-15T15:35:51.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Europe's rebuke of Putin at the G20 sends a message to Trump",
     "src": "Euronews",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQUw2ZmVDTkQ2aDNMblBQR2k4bXlIaEplZlp3OGVkeGVzMVNUb0FPSDVvb2NjS0NGajFSQWdwRUtVUUdOM3BwaU1zNmJMZW11aDZza2VoTHlQNkZ2T2hWVEhucERrOVVNMGlKSm9OeXBGcm9xTzh4R0RnTVBfdTVHZU5zeGxTZjh3T2tBMnd3elF3TGdjeTlkU1ltSQ?oc=5",
     "pub": "2026-12-15T14:45:56.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "G20 Live Updates: World Leaders to Focus on Energy Security and A.I.",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-    "pub": "2026-12-15T14:38:06.000Z",
-    "sum": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with President Xi Jinping of China."
-   },
-   {
-    "hd": "President Trump discussed his relationship with world leaders after signing India deal",
-    "src": "Fox News",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Bek1ObDJVX0s5Y0F4M3VuS1FyYkhiTE9Bd3NtcFUyaW5MX1YyU1RBdVVWWXFCSlgxOG1Uem5NRDEtSzBDWnJwMEhYZ3g1elhnU3JicEJ2bTY2OTN2OEE2LXhVNzhpZHFLQ1BJOFBMUUdkNTJPbk5WU2F1a3YwZw?oc=5",
-    "pub": "2026-12-15T14:21:50.000Z",
     "sum": ""
    }
   ],
@@ -17069,8 +17070,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-15T20:30:12.102Z",
-  "lastAttempt": "2026-12-15T20:30:12.102Z",
+  "asOf": "2026-12-15T21:00:12.485Z",
+  "lastAttempt": "2026-12-15T21:00:12.485Z",
   "lastError": null
  }
 }
