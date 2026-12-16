@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T11:30:14.122Z",
+ "generatedAt": "2026-12-16T11:45:13.910Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7587,12 +7587,10 @@
   "closeFetchedFor": "2026-12-15"
  },
  "lastRun": {
-  "at": "2026-12-16T11:30:14.122Z",
+  "at": "2026-12-16T11:45:13.910Z",
   "ran": [
-   "weather",
    "alerts",
-   "stockNews",
-   "worldNews",
+   "nflScoreboard",
    "extended",
    "futures",
    "usTempGrid"
@@ -13961,62 +13959,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T11:30:14.122Z",
-  "lastAttempt": "2026-12-16T11:30:14.122Z",
+  "asOf": "2026-12-16T11:45:13.910Z",
+  "lastAttempt": "2026-12-16T11:45:13.910Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 6995.75,
-    "lastTime": 1797420026,
+    "last": 6999,
+    "lastTime": 1797420915,
     "settle": 6958.25,
     "settleDate": "2026-12-15",
     "indexClose": 6893.46,
-    "change": 37.5,
-    "changePct": 0.5389286099234721,
-    "expectedOpen": 6930.61082815363,
+    "change": 40.75,
+    "changePct": 0.5856357561168397,
+    "expectedOpen": 6933.830566593611,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26257.25,
-    "lastTime": 1797420026,
-    "settle": 26002.75,
+    "last": 26279.25,
+    "lastTime": 1797420913,
+    "settle": 26003.5,
     "settleDate": "2026-12-15",
     "indexClose": 23106.428,
-    "change": 254.5,
-    "changePct": 0.9787426329907414,
-    "expectedOpen": 23332.580461797308,
+    "change": 275.75,
+    "changePct": 1.0604341723229564,
+    "expectedOpen": 23351.4564585152,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 48199,
-    "lastTime": 1797420024,
+    "last": 48215,
+    "lastTime": 1797420914,
     "settle": 48132,
     "settleDate": "2026-12-15",
     "indexClose": 47713.51,
-    "change": 67,
-    "changePct": 0.13920053187068895,
-    "expectedOpen": 47779.927459694176,
+    "change": 83,
+    "changePct": 0.17244244992936092,
+    "expectedOpen": 47795.78834559129,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2612.4,
-    "lastTime": 1797420020,
+    "last": 2614.2,
+    "lastTime": 1797420917,
     "settle": 2606.89990234375,
     "settleDate": "2026-12-15",
     "indexClose": null,
-    "change": 5.500097656250091,
-    "changePct": 0.21098231087834227,
+    "change": 7.300097656249818,
+    "changePct": 0.2800298411798097,
     "expectedOpen": null,
     "valid": true
    }
@@ -14558,8 +14556,8 @@
     }
    }
   ],
-  "asOf": "2026-12-16T05:30:15.175Z",
-  "lastAttempt": "2026-12-16T05:30:15.175Z",
+  "asOf": "2026-12-16T11:45:13.910Z",
+  "lastAttempt": "2026-12-16T11:45:13.910Z",
   "lastError": null
  },
  "alerts": {
@@ -14570,8 +14568,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-16T11:30:14.122Z",
-  "lastAttempt": "2026-12-16T11:30:14.122Z",
+  "asOf": "2026-12-16T11:45:13.910Z",
+  "lastAttempt": "2026-12-16T11:45:13.910Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15846,8 +15844,8 @@
    35.6
   ],
   "asOf": "2026-12-14T20:45:13.001Z",
-  "lastAttempt": "2026-12-16T11:30:14.122Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-16T11:45:13.910Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16057,44 +16055,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T11:30:14.122Z",
-  "lastAttempt": "2026-12-16T11:30:14.122Z",
+  "asOf": "2026-12-16T11:45:13.910Z",
+  "lastAttempt": "2026-12-16T11:45:13.910Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 120.74,
-    "time": 1797420623,
+    "price": 121.01,
+    "time": 1797421516,
     "ref": 119.22,
     "refTime": 1797368400,
-    "change": 1.519999999999996,
-    "changePct": 1.2749538668008689
+    "change": 1.7900000000000063,
+    "changePct": 1.5014259352457693
    },
    "TSLA": {
     "session": "pre",
-    "price": 371.42,
-    "time": 1797420622,
+    "price": 371.71,
+    "time": 1797421421,
     "ref": 366.18,
     "refTime": 1797368400,
-    "change": 5.240000000000009,
-    "changePct": 1.4309902233874077
+    "change": 5.529999999999973,
+    "changePct": 1.5101862472008227
    },
    "SPCX": {
     "session": "pre",
-    "price": 150.3,
-    "time": 1797420613,
+    "price": 150.6,
+    "time": 1797421501,
     "ref": 149.25,
     "refTime": 1797368400,
-    "change": 1.0500000000000114,
-    "changePct": 0.7035175879397062
+    "change": 1.3499999999999943,
+    "changePct": 0.9045226130653228
    },
    "ANT": {
     "session": "pre",
-    "price": 134.25,
-    "time": 1797420606,
+    "price": 134.3071,
+    "time": 1797421516,
     "ref": 129.22,
     "refTime": 1797368401,
-    "change": 5.030000000000001,
-    "changePct": 3.8925862869524854
+    "change": 5.087099999999992,
+    "changePct": 3.936774493112515
    }
   }
  },
