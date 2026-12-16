@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T10:15:12.982Z",
+ "generatedAt": "2026-12-16T10:30:13.484Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -13,9 +13,9 @@
      "temp": 32,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 10,
+     "windMph": 11,
      "windDir": "WNW",
-     "observed": "2026-12-16T04:30"
+     "observed": "2026-12-16T05:30"
     },
     "today": {
      "h": 43,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-16T05:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 32,
-      "pop": 0
-     },
-     {
       "t": "2026-12-16T06:00",
       "i": "sun",
       "text": "Clear",
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 43,
       "pop": 0
+     },
+     {
+      "t": "2026-12-16T17:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 42,
+      "pop": 0
      }
     ]
    },
@@ -213,7 +213,7 @@
      "cond": "Clear",
      "windMph": 5,
      "windDir": "SE",
-     "observed": "2026-12-16T03:30"
+     "observed": "2026-12-16T04:30"
     },
     "today": {
      "h": 28,
@@ -258,7 +258,7 @@
       "text": "Snow",
       "h": 28,
       "l": 12,
-      "pop": 63
+      "pop": 57
      },
      {
       "date": "2026-12-17",
@@ -317,16 +317,9 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-16T04:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 12,
-      "pop": 0
-     },
-     {
       "t": "2026-12-16T05:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 12,
       "pop": 0
      },
@@ -348,7 +341,7 @@
       "t": "2026-12-16T08:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 13,
+      "temp": 12,
       "pop": 0
      },
      {
@@ -363,7 +356,7 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 20,
-      "pop": 1
+      "pop": 0
      },
      {
       "t": "2026-12-16T11:00",
@@ -383,7 +376,7 @@
       "t": "2026-12-16T13:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 27,
+      "temp": 28,
       "pop": 10
      },
      {
@@ -397,14 +390,21 @@
       "t": "2026-12-16T15:00",
       "i": "snow",
       "text": "Light snow",
-      "temp": 26,
-      "pop": 29
+      "temp": 27,
+      "pop": 30
+     },
+     {
+      "t": "2026-12-16T16:00",
+      "i": "snow",
+      "text": "Snow",
+      "temp": 27,
+      "pop": 57
      }
     ]
    }
   },
-  "asOf": "2026-12-16T09:30:11.859Z",
-  "lastAttempt": "2026-12-16T09:30:11.859Z",
+  "asOf": "2026-12-16T10:30:13.484Z",
+  "lastAttempt": "2026-12-16T10:30:13.484Z",
   "lastError": null
  },
  "nfl": {
@@ -7587,11 +7587,12 @@
   "closeFetchedFor": "2026-12-15"
  },
  "lastRun": {
-  "at": "2026-12-16T10:15:12.982Z",
+  "at": "2026-12-16T10:30:13.484Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13944,62 +13945,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T10:15:12.982Z",
-  "lastAttempt": "2026-12-16T10:15:12.982Z",
+  "asOf": "2026-12-16T10:30:13.484Z",
+  "lastAttempt": "2026-12-16T10:30:13.484Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7007,
-    "lastTime": 1797415515,
+    "last": 6997.5,
+    "lastTime": 1797416426,
     "settle": 6958.25,
     "settleDate": "2026-12-15",
     "indexClose": 6893.46,
-    "change": 48.75,
-    "changePct": 0.7006071929005138,
-    "expectedOpen": 6941.75607659972,
+    "change": 39.25,
+    "changePct": 0.5640786117199008,
+    "expectedOpen": 6932.344533467466,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26290.75,
-    "lastTime": 1797415515,
-    "settle": 26002.75,
+    "last": 26264,
+    "lastTime": 1797416424,
+    "settle": 26003.5,
     "settleDate": "2026-12-15",
     "indexClose": 23106.428,
-    "change": 288,
-    "changePct": 1.1075751603195816,
-    "expectedOpen": 23362.34905696513,
+    "change": 260.5,
+    "changePct": 1.0017882208164286,
+    "expectedOpen": 23337.905473955427,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 48278,
-    "lastTime": 1797415514,
+    "last": 48214,
+    "lastTime": 1797416421,
     "settle": 48132,
     "settleDate": "2026-12-15",
     "indexClose": 47713.51,
-    "change": 146,
-    "changePct": 0.30333250228538183,
-    "expectedOpen": 47858.24058381119,
+    "change": 82,
+    "changePct": 0.17036483005069394,
+    "expectedOpen": 47794.797040222715,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2616,
-    "lastTime": 1797415515,
+    "last": 2612.7,
+    "lastTime": 1797416422,
     "settle": 2606.89990234375,
     "settleDate": "2026-12-15",
     "indexClose": null,
-    "change": 9.10009765625,
-    "changePct": 0.34907737148129464,
+    "change": 5.800097656249818,
+    "changePct": 0.22249023259524478,
     "expectedOpen": null,
     "valid": true
    }
@@ -14553,8 +14554,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-16T10:15:12.982Z",
-  "lastAttempt": "2026-12-16T10:15:12.982Z",
+  "asOf": "2026-12-16T10:30:13.484Z",
+  "lastAttempt": "2026-12-16T10:30:13.484Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15829,8 +15830,8 @@
    35.6
   ],
   "asOf": "2026-12-14T20:45:13.001Z",
-  "lastAttempt": "2026-12-16T10:15:12.982Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-16T10:30:13.484Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16040,44 +16041,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T10:15:12.982Z",
-  "lastAttempt": "2026-12-16T10:15:12.982Z",
+  "asOf": "2026-12-16T10:30:13.484Z",
+  "lastAttempt": "2026-12-16T10:30:13.484Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 121.1771,
-    "time": 1797416099,
+    "price": 120.38,
+    "time": 1797417020,
     "ref": 119.22,
     "refTime": 1797368400,
-    "change": 1.957099999999997,
-    "changePct": 1.641586982049989
+    "change": 1.1599999999999966,
+    "changePct": 0.9729911088743471
    },
    "TSLA": {
     "session": "pre",
-    "price": 371.27,
-    "time": 1797416086,
+    "price": 370.53,
+    "time": 1797416973,
     "ref": 366.18,
     "refTime": 1797368400,
-    "change": 5.089999999999975,
-    "changePct": 1.3900267627942473
+    "change": 4.349999999999966,
+    "changePct": 1.1879403572013671
    },
    "SPCX": {
     "session": "pre",
-    "price": 150.26,
-    "time": 1797416112,
+    "price": 150,
+    "time": 1797417015,
     "ref": 149.25,
     "refTime": 1797368400,
-    "change": 1.009999999999991,
-    "changePct": 0.676716917922942
+    "change": 0.75,
+    "changePct": 0.5025125628140703
    },
    "ANT": {
     "session": "pre",
-    "price": 133.62,
-    "time": 1797416068,
+    "price": 133.26,
+    "time": 1797417026,
     "ref": 129.22,
     "refTime": 1797368401,
-    "change": 4.400000000000006,
-    "changePct": 3.4050456585667894
+    "change": 4.039999999999992,
+    "changePct": 3.1264510137749517
    }
   }
  },
@@ -16088,6 +16089,55 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidias-3-trillion-wipeout-in-just-49-sessions-is-one-for-the-history-books-102422016.html?.tsrc=rss",
+      "pub": "2026-12-16T10:24:22.000Z",
+      "sum": "The sell-off in Nvidia is startling."
+     },
+     {
+      "hd": "Market Chatter: Nvidia Faces New York Probe Into Huang's Relationships, Megaspeed Business Dealings",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-faces-york-101041739.html?.tsrc=rss",
+      "pub": "2026-12-16T10:10:41.000Z",
+      "sum": "Nvidia (NVDA) is under investigation by New York Attorney General Letitia James over its board's kno"
+     },
+     {
+      "hd": "US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street",
+      "src": "Yahoo Finance",
+      "url": "https://investorshub.advfn.com/market-news/article/41941/us-stock-futures-advance-as-ai-shares-recover-while-bitcoin-remains-under-pressure-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "pub": "2026-12-16T09:59:00.000Z",
+      "sum": "US stock futures moved higher on Wednesday, supported by a recovery in artificial intelligence-related shares following two consecutive sessions of losses on Wall Street. Investors continued to assess the outlook for US monetary policy, developments involving Nvidia Chief Executive Jensen Huang and weakness across cryptocurrency markets."
+     },
+     {
+      "hd": "Market Chatter: Nvidia CEO Discloses Additional Relationships With Foreign Nationals to House Panel",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-ceo-discloses-095513211.html?.tsrc=rss",
+      "pub": "2026-12-16T09:55:13.000Z",
+      "sum": "Nvidia (NVDA) CEO Jensen Huang disclosed sexual relationships with additional foreign nationals, inc"
+     },
+     {
+      "hd": "Nvidia Gets Favorable Backing From EU Court Against EC's Decision to Review its Acquisition of Run:ai",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-gets-favorable-backing-eu-094815759.html?.tsrc=rss",
+      "pub": "2026-12-16T09:48:15.000Z",
+      "sum": "Nvidia (NVDA) has received favorable backing from the Luxembourg-based General Court, which annulled"
+     },
+     {
+      "hd": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=6ea64328d936fc93404178aef853ea300f8af53a6767019cedac02ded90e1364",
+      "pub": "2026-12-16T09:38:29.000Z",
+      "sum": "Investing.com - U.S. stock futures climb on Wednesday, pointing to a reversal from a slide in the prior session, thanks largely to a jump in artificial intelligence-linked shares. Media reports point to another twist in the scandal engulfing Nvidia CEO Jensen Huang, while Bitcoin falls."
+     },
+     {
+      "hd": "Why Jensen Huang’s Battle for Survival Is Hurting Nvidia Stock",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/d90b7a7a-3e57-35b0-b61c-a9a69cc8c175/why-jensen-huang%E2%80%99s-battle-for.html?.tsrc=rss",
+      "pub": "2026-12-16T09:38:00.000Z",
+      "sum": "Nvidia stock can't escape the cloud that surrounds its CEO Jensen Huang amid further reports of affairs and investigations."
+     },
+     {
       "hd": "Nvidia chips worth more than $200M recovered from stolen trucks in California",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
@@ -16097,58 +16147,16 @@
      {
       "hd": "Where Will Nvidia Stock Be in 3 Years?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=05b99dc25d1685234c82ca44efc8812f164d82087b1622d88550ccde4b46c3dd",
       "pub": "2026-12-16T08:30:02.000Z",
       "sum": "The next phase of AI growth could be enormously lucrative for the chipmaker."
      },
      {
-      "hd": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-      "src": "Yahoo Finance",
-      "url": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge?.tsrc=rss",
-      "pub": "2026-12-16T08:06:36.000Z",
-      "sum": "Nvidia shares fell a further 3.6% on Tuesday, bringing the company's losses to half its market value since October's record high. CEO Jensen Huang reportedly admitted to multiple affairs with foreign nationals at a closed-door congressional hearing last week.View on euronews"
-     },
-     {
-      "hd": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?.tsrc=rss",
-      "pub": "2026-12-16T08:05:02.000Z",
-      "sum": "Nvidia has bounced back from past drawdowns, but it could take a while."
-     },
-     {
-      "hd": "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
-      "src": "Yahoo Finance",
-      "url": "https://247wallst.com/videos/anthropic-stock-draws-bullish-wall-street-price-targets-up-to-300-after-ipo-quiet-period/?.tsrc=rss",
-      "pub": "2026-12-16T08:00:23.000Z",
-      "sum": "Our 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre analyze whether or not Anthropic can live up to Wall Street’s massive new price targets following its historic IPO quiet period. Lee walks through major institutional price targets from Citigroup, JPMorgan, and Morgan Stanley, while examining how a 300-million-share lockup expiration and early hedge fund shorting could test momentum. Meanwhile, Doug examines Wall Street’s obsession with AI data center capital expenditures (CapEx) and compares Anthropic’s aggressive analyst consensus to Nvidia’s historic run."
-     },
-     {
-      "hd": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
-      "pub": "2026-12-16T07:44:36.000Z",
-      "sum": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings."
-     },
-     {
-      "hd": "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html?.tsrc=rss",
-      "pub": "2026-12-16T07:36:00.000Z",
-      "sum": "MU and SNDK could emerge as the next AI success stories in 2027, fueled by surging memory demand, tight supply and robust earnings growth prospects."
-     },
-     {
-      "hd": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e",
-      "pub": "2026-12-16T07:27:21.000Z",
-      "sum": "The state’s attorney general is investigating whether Nvidia’s board knew about CEO Jensen Huang’s extramarital affairs and the company’s dealings with Megaspeed."
-     },
-     {
-      "hd": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3",
-      "pub": "2026-12-16T07:00:00.000Z",
-      "sum": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year."
+      "hd": "Re-examining Nvidia’s history-smashing Jexit dip",
+      "src": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RUlZPWjJBYVRRaDgwNnBrZ0VqclczbWdUWmRCMEdJeWpWVXNNaWU1WGFiODJPWndFaWVWYkpOcFNfSUgteEZhYWYwU25nc3JoNVQxMnYtbS1yV2xNdDMxUlNzYUp0bHpkQXRaT0Q0SFA?oc=5",
+      "pub": "2026-12-16T06:55:38.000Z",
+      "sum": ""
      },
      {
       "hd": "Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia",
@@ -16254,17 +16262,10 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5",
       "pub": "2026-12-15T18:19:00.000Z",
       "sum": "Nvidia stock wipes out the gains made when CEO Jensen Huang returned. But he still has an appetite for dealmaking."
-     },
-     {
-      "hd": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5",
-      "pub": "2026-12-15T16:49:18.000Z",
-      "sum": "Historical patterns often offer clues about what’s next."
      }
     ],
     "fetched": {
-     "Finnhub": 135,
+     "Finnhub": 137,
      "Yahoo": 13,
      "Google News": 54,
      "Nasdaq": 8,
@@ -16274,9 +16275,16 @@
    "TSLA": {
     "items": [
      {
+      "hd": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD Win",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=466e6576f882023b537742b557eaa6206a954eb77b71b3695cb4728618610aa0",
+      "pub": "2026-12-16T09:37:19.000Z",
+      "sum": "Tesla Chair Robyn Denholm kept 49,387 options just as EU nations approved the automaker's assisted driving software."
+     },
+     {
       "hd": "Uber Is “One of the Most Misunderstood and Mispriced Names,” per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/uber-is-one-of-the-most-misunderstood-and-mispriced-names-per-eric-sheridan-at-a-mid-teens-p-e-time-to-buy?ref=yahoofinance&tlnk=yf-261216-4744g8ph&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=11190cc87354e52835b4f8e13bdf6f0bab7c508b006e574867d535f40a3df86c",
       "pub": "2026-12-16T08:30:19.000Z",
       "sum": "Key TakeawaysGoldman Sachs analyst Eric Sheridan believes investors are overestimating the near-term threat to Uber (UBER) from Alphabet (GOOG) and its Waymo business, as well as Tesla (TSLA). Uber’s Delivery gross bookings rose 22% in the third quarter, while DoorDash (DASH) reported 23% growth in Marketplace Gross Order Value, excluding Deliveroo."
      },
@@ -16335,13 +16343,6 @@
       "url": "https://finance.yahoo.com/m/c4b87f47-b6d4-39f4-a79f-dba935b041bb/tesla-becomes-first-carmaker.html?.tsrc=rss",
       "pub": "2026-12-15T21:01:50.000Z",
       "sum": "Tesla stock rose as much as 4.5% as it became the first car company to win EU-wide approval for a driver-assistance program."
-     },
-     {
-      "hd": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=526c77a3165723d08fc2855af611b459dcc799e9dd99821775ab9a9b1d08ac2b",
-      "pub": "2026-12-15T20:19:30.000Z",
-      "sum": "In a reply on X, Musk responded to a British customer expecting delivery of a new vehicle in late February or early March by stating that the system would “probably” be approved in the UK by then."
      },
      {
       "hd": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
@@ -16451,8 +16452,8 @@
     ],
     "fetched": {
      "Finnhub": 169,
-     "Yahoo": 10,
-     "Google News": 13,
+     "Yahoo": 11,
+     "Google News": 12,
      "Nasdaq": 5,
      "Seeking Alpha": 9
     }
@@ -16460,10 +16461,10 @@
    "SPCX": {
     "items": [
      {
-      "hd": "EU's Starlink rival to offer alternative to Starshield, Eutelsat CEO says",
+      "hd": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
-      "pub": "2026-12-16T06:36:41.000Z",
+      "pub": "2026-12-16T09:41:15.000Z",
       "sum": ""
      },
      {
@@ -16636,7 +16637,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 169,
+     "Finnhub": 168,
      "Yahoo": 13,
      "Google News": 11,
      "Nasdaq": 1,
@@ -16645,6 +16646,13 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic: Valuing The Biggest IPO In History For The Layperson, Strong Sell",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978219-anthropic-valuing-the-biggest-ipo-in-history-for-the-layperson-strong-sell?source=feed_symbol_ANT",
+      "pub": "2026-12-16T10:21:41.000Z",
+      "sum": ""
+     },
      {
       "hd": "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
       "src": "Yahoo Finance",
@@ -16674,11 +16682,25 @@
       "sum": "TeraWulf Inc. (NASDAQ:WULF) is one of the 10 Stocks Stealing the Spotlight. TeraWulf climbed by 5.74 percent on Tuesday to close at $9.21 apiece after reportedly earning the backing of Claude operator Anthropic in paying a portion of interest from its $5.25 billion bond. A report by Bloomberg said that TeraWulf Inc. (NASDAQ:WULF) will pay"
      },
      {
+      "hd": "Anthropic leads AI stock rebound as chip demand fears ease",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html?.tsrc=rss",
+      "pub": "2026-12-16T05:04:53.000Z",
+      "sum": "Artificial intelligence stocks rose in US overnight trading as speculation over Anthropic PBC's next AI model and upbeat analyst commentary on chip demand lifted sentiment."
+     },
+     {
       "hd": "Goldman Sachs sees $900 billion catch in Anthropic stock",
       "src": "Yahoo Finance",
       "url": "https://www.thestreet.com/investing/stocks/goldman-sachs-sees-900-billion-catch-anthropic-stock?.tsrc=rss",
       "pub": "2026-12-16T04:17:00.000Z",
       "sum": "Wall Street loves this stock with one caveat."
+     },
+     {
+      "hd": "Anthropic Called Self-Improving AI One of Its “Most Significant Structural Advantages,” Says David Sacks, Who Calls Foul",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/anthropic-called-self-improving-ai-one-of-its-most-significant-structural-advantages-says-david-sacks-who-calls-foul?ref=yahoofinance&tlnk=yf-261216-58p2vj97&.tsrc=rss",
+      "pub": "2026-12-16T03:41:47.000Z",
+      "sum": "Key TakeawaysDavid Sacks says Anthropic sold self-improving AI to IPO investors as a moat, then its CEO told 60 Minutes the technology needs industry-wide rules. Both pitches can hold up, since rules for every lab would cost Anthropic’s smaller rivals more than Anthropic."
      },
      {
       "hd": "Dow Jones Futures Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
@@ -16688,25 +16710,11 @@
       "sum": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners."
      },
      {
-      "hd": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
-      "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg?.tsrc=rss",
-      "pub": "2026-12-16T03:03:00.000Z",
-      "sum": "Dario Amodei is going toe to toe with Silicon Valley heavyweights."
-     },
-     {
       "hd": "Market Brief: Anthropic's First Major Unlock Meets The Index Buyers",
       "src": "Seeking Alpha",
       "url": "https://finnhub.io/api/news?id=7a80987a188e6e250c83bc0196968ced19902eafbc3e7ed5fdbd61d7237b7078",
       "pub": "2026-12-16T02:30:00.000Z",
       "sum": "Up to 303 million Anthropic shares held by pre-IPO stockholders can be sold from yesterday, December 15."
-     },
-     {
-      "hd": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
-      "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
-      "pub": "2026-12-16T01:46:39.000Z",
-      "sum": "SpaceX could control 86% of computing capacity in ARK’s simulation by 2036, driven by its expansion into orbital data centers."
      },
      {
       "hd": "Anthropic's doomer narrative boosts valuation at the AI trade's expense: Futurum",
@@ -16812,30 +16820,51 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUXJTeUdDVGRlRHdQV0hrRjBMS1VuNlNvUGVCRDQ1dFlNZGpQejQ3U0oxajV1SklLZDMwQkZLUlhFZUxfWDFBVFN0QldYM09Db1RnNVhyNXpMc2J0QWFYQjQ4MGpScDZHZlpRa09WZDVCcEwyV09wbVhhdWM5QzRLWUJkRi14UmZhLVV4RHdRcnNGT0dzVWtXYkxsdWlBbzV1R3FteGl1N3A5T3gwQlNhZlZSdUtHcVo3RlRUNmJBWVJtaFpWQndCYmI3VUo4dzg?oc=5",
       "pub": "2026-12-14T18:46:47.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Anthropic Scores Wave of Buy Ratings as Research Curbs End",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnZxcDJxcjlaZW9zU0tIZzgtQ1VMMC1rZVF0VEhFVVVkdFNLNVRYQTlrYnQ4ZUxLckpveTZhNHdEZmxyY1NobElROTUwc3FLQmJOR1dpTDJQRGVJYVRCck0zZ1BRT2FfSnBnTHhYeklHemFkNVZxbFlGX1BhaFc2NThPVVlETE1NU3U5aEQ5Mm92WGlDMWRRYm1ydnkzTU1nS29tX2tCd0JXU0MyUFJacDEtem4wQQ?oc=5",
-      "pub": "2026-12-14T16:44:27.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 133,
-     "Yahoo": 10,
+     "Yahoo": 12,
      "Google News": 36,
      "Nasdaq": 12,
      "Seeking Alpha": 24
     }
    }
   },
-  "asOf": "2026-12-16T09:30:11.859Z",
-  "lastAttempt": "2026-12-16T09:30:11.859Z",
+  "asOf": "2026-12-16T10:30:13.484Z",
+  "lastAttempt": "2026-12-16T10:30:13.484Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "On Trump’s G20 Stage, Europe Remained in the Wings",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+    "pub": "2026-12-16T10:11:10.000Z",
+    "sum": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism."
+   },
+   {
+    "hd": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-16T10:02:36.000Z",
+    "sum": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+   },
+   {
+    "hd": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
+    "pub": "2026-12-16T09:38:20.000Z",
+    "sum": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises"
+   },
+   {
+    "hd": "China enters 2027 with upper hand as US trade tensions rumble on",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
+    "pub": "2026-12-16T09:24:23.000Z",
+    "sum": ""
+   },
    {
     "hd": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
     "src": "NPR",
@@ -16872,6 +16901,13 @@
     "sum": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi."
    },
    {
+    "hd": "Italy says Ukraine aid approved years ago still undelivered",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU19pTk9hUkpLaXhhX3NoX213SkRkdkdjRC1YYUJnejJ1Z1hHUGh5VW1BMnF6a1MtdjlBV01MclU2MmJWMWZSYWtBelZqQ2xwVzBJM3BVUHZjdFRPT215ajZNUlRXQ1luUndqa1JVSmVpcWgxUHUzc0czZlN5NW5TVEdhQ1k1WnlzVUtaR2ppbng5THdJUXNjdmdLZ3RfVjJmX1Nj?oc=5",
+    "pub": "2026-12-16T08:47:39.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
@@ -16879,10 +16915,10 @@
     "sum": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises"
    },
    {
-    "hd": "China enters 2027 with upper hand as US trade tensions rumble on",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
-    "pub": "2026-12-16T07:05:29.000Z",
+    "hd": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXF3NG1TWnhoWjZZcUJxTkZzZ203ZVQ4OFBaaGZXbzA2bGIzN2tYNWtGLVRXQWl5Vmh4ZXFhSE82Nk1uZjdEcnljaXF6VEh0UkYyNDlEMi1uUGtKYm9Ca0tUVTJKaFhzeWoya3BkRkZtR3U1Q1FpdEFnNkhreDh2WmxmNUM1Q2tlQVVNWFNwUkN5WlU4eTJZc3NKYzE4SF9hdXBOVVlNRUROWk5CdHBTQ9IBtgFBVV95cUxQTmxPTzJYMXItMFJpMHlSLVBRalVhZnY4M3VXNHh2MFNGZ29PSFRnRFg4NG5oRmJnd1BZSUJ3MXo1cWRLOTFhLVQtWlFoSWhtdnF2NklWRnpwTk5janNTUDBwOVNjTVpzZFQ3OThMS05md1oyWm1sWE1wTTYwTXN1V3RNODVJaU9vQms5UjdPdDcxcVYtRnkzRUViOHZkUVZuZ2JaVTBJbDVqNkFDdURmcGRvVEVzdw?oc=5",
+    "pub": "2026-12-16T07:54:30.000Z",
     "sum": ""
    },
    {
@@ -16907,13 +16943,6 @@
     "sum": ""
    },
    {
-    "hd": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-16T05:53:15.000Z",
-    "sum": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
-   },
-   {
     "hd": "Why Modern Wars Last So Long",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
@@ -16932,13 +16961,6 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
     "pub": "2026-12-16T05:02:45.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Rubio defends Russia engagement after photos show chat with Lavrov",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhMeGpsWXdCdkNUSFdzZnBITkRfeVFUbWpUeF9lb0tLQ2huMmVGOUZtQ2xGRWRiZ2FleUNhTTNpNVBIWlJsdTFkV3BqeEY0TlVJZmltOEhrZHV0Qld4d3NXSmlMaUMwaV9FcTN1UzZwN1FHelFfb3VvdWR3bG5UR3lfNjlDd0JRck1lQ05vUkVqZjdwMURXcVIyNHBDWTlhOXljNkw3eTVZNlVu?oc=5",
-    "pub": "2026-12-16T03:43:30.000Z",
     "sum": ""
    },
    {
@@ -16980,7 +17002,7 @@
     "hd": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fdUwxdTVVVkpESGtoTUR5M01tUldDWGZfR1d2bkwzaDc1THBJd3R5YkdwRDN3ZHRqSG5oQXpFa1JIRmQyRW1XZU5jZ0ViVUJTRHpzcndaeE1aQ2h6SmhpTEtlWHBIVnNKYnFKVDNVWUhtZW5xLW0w?oc=5",
-    "pub": "2026-12-16T02:00:00.000Z",
+    "pub": "2026-12-16T02:01:40.000Z",
     "sum": ""
    },
    {
@@ -17024,27 +17046,6 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYy1leU5pZXIxQ0lyUjJqWlA3RGpyamxraGNTMG55THBYUnVud0FlVk5BV2RSWXowQnJ4YkllRUlWeDgzX1FFX2hZRVQxMlpQNlZSMXg0TU9DYmlMaHBsdHBHYmtvRTFjOWVnXzRFWExjX3BKMGdNQWVZZHhLUjlVaGw4QTN0ekxBckhfSzZJLUVuc2VKbG8zLVltaWI?oc=5",
     "pub": "2026-12-15T23:48:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway",
-    "src": "The Kyiv Independent",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLVJKZGpOczl5MXpia3U5dW1pNVQwSkI0Mi1FUVNKNS1lR2pvX21TbDEtQWp3UUZJYzREOUlrdWVOQVYteHVFeWI2YmhPb0VFcnk4dEdQLTdkcnlDcFJxWG1kUWlKV2NJQW9UMFhkMm5OZFJ5T2JiQzdkaFdCeWtzYUxTM0ZvLWJlV18zTGw5MW53bmVPeW52N085cnl3RVI1bHpoN3NlM0pINnN5YW9uY05xQQ?oc=5",
-    "pub": "2026-12-15T22:52:08.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "US government presses forward with deportations to Iran amid ongoing war",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ?oc=5",
-    "pub": "2026-12-15T22:43:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Marco Rubio 2028 presidential buzz ignites ‘internal war’ among aides over next secretary of state",
-    "src": "New York Post",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGVRbFViMndTclZMazZ3U0NXRmlEY0h5Nnh4ZzRLbzZiR29sM0l6NTRpcmhKVy1kbzZzenhOUm5xc3FjanhLTzRXX0RsdWtmdkYzUktMUVdhTGZVRmhhNUxoZmlqdGdZWEdEdlRPdFlsaU5rbEk5UW9qdWhfUXlkSnZmSUVNWEZ5MnAzU1c4MThlSTJJVFFhTTc3c1RfclRkV1J4NGdJeThxYi1Dcl9hTXNJY0tWd1djTmJLUDFnelpKV3JJNll3amNUY2dreDU5?oc=5",
-    "pub": "2026-12-15T22:31:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17063,8 +17064,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-16T09:30:11.859Z",
-  "lastAttempt": "2026-12-16T09:30:11.859Z",
+  "asOf": "2026-12-16T10:30:13.484Z",
+  "lastAttempt": "2026-12-16T10:30:13.484Z",
   "lastError": null
  }
 }
