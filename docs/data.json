@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T20:45:17.578Z",
+ "generatedAt": "2026-12-16T21:00:11.378Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-16T20:45:17.578Z"
+   "checkedAt": "2026-12-16T21:00:11.378Z"
   },
   "quotes": {
    "NVDA": {
@@ -7628,13 +7628,14 @@
   "closeFetchedFor": "2026-12-15"
  },
  "lastRun": {
-  "at": "2026-12-16T20:45:17.578Z",
+  "at": "2026-12-16T21:00:11.378Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14611,8 +14612,8 @@
   },
   "items": [],
   "asOf": "2026-12-16T20:45:17.578Z",
-  "lastAttempt": "2026-12-16T20:45:17.578Z",
-  "lastError": null
+  "lastAttempt": "2026-12-16T21:00:11.378Z",
+  "lastError": "NWS: HTTP 502 from api.weather.gov"
  },
  "cfbScoreboard": {
   "provider": "ESPN",
@@ -15886,7 +15887,7 @@
    33.4
   ],
   "asOf": "2026-12-16T20:00:11.279Z",
-  "lastAttempt": "2026-12-16T20:45:17.578Z",
+  "lastAttempt": "2026-12-16T21:00:11.378Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15916,75 +15917,75 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-16T20:45:25.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-16T20:59:54.000Z",
   "sessionDate": "2026-12-16",
   "gainers": [
    {
     "s": "ALKS",
     "n": "Alkermes plc",
-    "ch": 27.41,
-    "px": 68.02,
-    "cap": 11430321152,
-    "t": 1797453925
+    "ch": 27.1,
+    "px": 67.86,
+    "cap": 11403433984,
+    "t": 1797454794
    },
    {
     "s": "XENE",
     "n": "Xenon Pharmaceuticals Inc.",
-    "ch": 26.13,
-    "px": 53.39,
-    "cap": 5247421952,
-    "t": 1797453923
+    "ch": 24.92,
+    "px": 52.88,
+    "cap": 5197297152,
+    "t": 1797454794
    },
    {
     "s": "FRVO",
     "n": "Fervo Energy Company",
-    "ch": 22.63,
-    "px": 16.555,
-    "cap": 4884070400,
-    "t": 1797453918
+    "ch": 22.78,
+    "px": 16.575,
+    "cap": 4889971200,
+    "t": 1797454793
    },
    {
     "s": "JBL",
     "n": "Jabil Inc.",
-    "ch": 20.41,
-    "px": 286.035,
-    "cap": 29359134720,
-    "t": 1797453923
+    "ch": 20.87,
+    "px": 287.14,
+    "cap": 29472555008,
+    "t": 1797454781
    },
    {
-    "s": "CBRS",
-    "n": "Cerebras Systems Inc.",
-    "ch": 17.81,
-    "px": 128.38,
-    "cap": 31196772352,
-    "t": 1797453923
+    "s": "WOR",
+    "n": "Worthington Enterprises, Inc.",
+    "ch": 18.2,
+    "px": 64.18,
+    "cap": 3161488384,
+    "t": 1797454769
    }
   ],
   "losers": [
    {
     "s": "AG",
     "n": "First Majestic Silver Corp.",
-    "ch": -10.24,
-    "px": 10.565,
-    "cap": 5209094144,
-    "t": 1797453923
+    "ch": -10.62,
+    "px": 10.52,
+    "cap": 5186907136,
+    "t": 1797454782
    },
    {
     "s": "AXSM",
     "n": "Axsome Therapeutics, Inc.",
-    "ch": -9.35,
-    "px": 136.275,
-    "cap": 7168062464,
-    "t": 1797453908
+    "ch": -9.81,
+    "px": 135.58,
+    "cap": 7131506176,
+    "t": 1797454794
    },
    {
     "s": "PRAX",
     "n": "Praxis Precision Medicines, Inc",
-    "ch": -7.99,
-    "px": 357.58,
-    "cap": 9994915840,
-    "t": 1797453924
+    "ch": -8.51,
+    "px": 355.585,
+    "cap": 9939151872,
+    "t": 1797454793
    },
    {
     "s": "MNSO",
@@ -15992,19 +15993,19 @@
     "ch": -7.97,
     "px": 9.415,
     "cap": 2730425600,
-    "t": 1797453912
+    "t": 1797454781
    },
    {
-    "s": "TTAN",
-    "n": "ServiceTitan, Inc.",
-    "ch": -6.84,
-    "px": 66.45,
-    "cap": 6465445376,
-    "t": 1797453913
+    "s": "BETA",
+    "n": "Beta Technologies, Inc.",
+    "ch": -6.74,
+    "px": 14.175,
+    "cap": 3330601728,
+    "t": 1797454781
    }
   ],
-  "asOf": "2026-12-16T20:45:17.578Z",
-  "lastAttempt": "2026-12-16T20:45:17.578Z",
+  "asOf": "2026-12-16T21:00:11.378Z",
+  "lastAttempt": "2026-12-16T21:00:11.378Z",
   "lastError": null
  },
  "sectors": {
@@ -16014,91 +16015,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 157.03,
-    "d": 3.31,
-    "t": 1797453925
+    "px": 156.65,
+    "d": 3.06,
+    "t": 1797454781
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 108.85,
-    "d": 0.78,
-    "t": 1797453925
+    "px": 108.81,
+    "d": 0.74,
+    "t": 1797454781
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 113.5,
-    "d": -0.15,
-    "t": 1797453925
+    "px": 113.37,
+    "d": -0.26,
+    "t": 1797454782
    },
    {
     "s": "XLF",
     "n": "Financials",
     "px": 53.16,
     "d": 0.65,
-    "t": 1797453925
+    "t": 1797454781
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 176.38,
-    "d": 0.28,
-    "t": 1797453926
+    "px": 176.44,
+    "d": 0.31,
+    "t": 1797454782
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 160.14,
+    "px": 160.15,
     "d": 0.6,
-    "t": 1797453913
+    "t": 1797454782
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 87.78,
-    "d": -0.14,
-    "t": 1797453921
+    "px": 87.71,
+    "d": -0.22,
+    "t": 1797454782
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 57.19,
-    "d": 0.4,
-    "t": 1797453925
+    "px": 57.22,
+    "d": 0.46,
+    "t": 1797454782
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 42.03,
-    "d": 0.32,
-    "t": 1797453927
+    "px": 41.98,
+    "d": 0.21,
+    "t": 1797454782
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 43.8,
-    "d": 0.66,
-    "t": 1797453923
+    "px": 43.76,
+    "d": 0.56,
+    "t": 1797454781
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 48.02,
-    "d": 0.03,
-    "t": 1797453924
+    "px": 47.95,
+    "d": -0.1,
+    "t": 1797454782
    }
   ],
-  "sessionTime": "2026-12-16T20:45:27.000Z",
+  "sessionTime": "2026-12-16T20:59:42.000Z",
   "sessionDate": "2026-12-16",
-  "asOf": "2026-12-16T20:45:17.578Z",
-  "lastAttempt": "2026-12-16T20:45:17.578Z",
+  "asOf": "2026-12-16T21:00:11.378Z",
+  "lastAttempt": "2026-12-16T21:00:11.378Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T14:30:17.210Z",
-  "lastAttempt": "2026-12-16T14:30:17.210Z",
+  "asOf": "2026-12-16T21:00:11.378Z",
+  "lastAttempt": "2026-12-16T21:00:11.378Z",
   "items": {
    "NVDA": {
     "session": "pre",
@@ -16145,11 +16146,18 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/16/michael-burry-swapped-his-last-nvidia-puts-for-long-dated-calls-today-nvda-stock-is-up-4-even-as-burry-warns-of-an-extended-bear-market/?.tsrc=rss",
+      "pub": "2026-12-16T20:40:52.000Z",
+      "sum": "The investor famous for betting against the housing bubble just dumped his last NVIDIA puts, yet he still sees a long AI downturn ahead. His reasoning, plus a Senate hearing looming over China chip sales, makes the next move anything but simple."
+     },
+     {
       "hd": "Nvidia: When You Can Own The Best, No Need To Look Elsewhere",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4978404-nvidia-when-you-can-own-the-best-no-need-to-look-elsewhere?source=feed_symbol_NVDA",
       "pub": "2026-12-16T20:26:34.000Z",
-      "sum": ""
+      "sum": "The bull case for Nvidia Corporation: revenue surged 93%, EPS rose 130%, and 75% gross margins accompany a 12x forward P/E, 31% below the tech-sector median."
      },
      {
       "hd": "Nvidia shareholders face their next big test on Dec. 17",
@@ -16194,6 +16202,13 @@
       "sum": "The odds are in its favor, even as the stock continues to sink in late 2026."
      },
      {
+      "hd": "The New York attorney general is investigating Nvidia, a source tells AP",
+      "src": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVdIU2pQTnBKMTdvTFc2S2RGQVozUC1xV2tKd0VtYzE2TF9BV0RNRVB2WFFSNTZIUHR1VFNxZkxYVHM0LU95YjVjQURyMmtRc29mdEtzbndTRWtzU1Z0dV9vTVpvNFpySUVHY19TazlWVE51SzAzbDVYb2NDRElvWUdGRGhzREtjWDJWdHZsTlZOOEk?oc=5",
+      "pub": "2026-12-16T19:20:00.000Z",
+      "sum": "A source familiar confirmed the New York attorney general has joined California in probing Nvidia over Jensen Huang's affairs."
+     },
+     {
       "hd": "Musk: Agents Will Use “1000X More Tokens Than Humans” Within 2 to 3 Years. That’s Great News for Nvidia",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=1d6e2a71a4199a71a53a24771ba0187c99d51de93ed0e2e1606de55f84552457",
@@ -16213,13 +16228,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5",
       "pub": "2026-12-16T19:06:40.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b7d4bf25e87f0d685876b4b83e39444b2c970d5d52ea03d21306c1300d2f2fa7",
-      "pub": "2026-12-16T18:58:45.000Z",
-      "sum": "Investor Michael Burry closed out his remaining Nvidia put options and bought into several discounted consumer discretionary stocks."
      },
      {
       "hd": "Nvidia: Nearly $3 Trillion Eviscerated And Counting",
@@ -16311,19 +16319,12 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
       "pub": "2026-12-16T15:26:04.000Z",
       "sum": "The gap comes as Congress fights over Nvidia’s China sales, and it hands lawmakers one more question to ask the chipmaker."
-     },
-     {
-      "hd": "Nvidia, Anthropic, S&P 500, STMicroelectronics | December 16 Barron’s Daily",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXI4bEpnWGFmUUIzUnBDUFNHNm5PYnJoYTl6UUE2UWdYVFNwOUFnNXVGZC1sYnc4bFFuQVRONDZfVFg4a0JNMTFnYm1MMG5BWGotUHdkR1ptSXZ0Ym1LRmluZTByRlppTkxwc0tKSkJlbWh6bVI2anIydWhSQ3U4dQ?oc=5",
-      "pub": "2026-12-16T15:04:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 155,
-     "Yahoo": 7,
-     "Google News": 55,
+     "Yahoo": 5,
+     "Google News": 54,
      "Nasdaq": 8,
      "Seeking Alpha": 25
     }
@@ -16331,11 +16332,18 @@
    "TSLA": {
     "items": [
      {
+      "hd": "Off-Grid Power System Market Forecast to Grow from $8.06 Billion (2026) to $12.13 Billion by 2032, Profiling Schneider Electric, Tesla, SMA Solar & 21 Other Key Players",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/off-grid-power-system-market-203800708.html?.tsrc=rss",
+      "pub": "2026-12-16T20:38:00.000Z",
+      "sum": "With 685 million people lacking electricity in 2022 and solar and battery costs falling, solar-plus-storage and hybrid microgrids are expanding across remote, industrial and resilience applications.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Off Grid Power System Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Off-Grid Power System Market research report examines the technologies, applications, regional dynamics, and operating models shaping a strategi"
+     },
+     {
       "hd": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
       "src": "Yahoo Finance",
       "url": "https://247wallst.com/investing/2026/12/16/tesla-is-down-19-this-year-even-as-its-chair-kept-every-share-from-her-final-option-exercise-what-will-it-take-to-get-tsla-stock-back-to-475/?.tsrc=rss",
       "pub": "2026-12-16T20:17:47.000Z",
-      "sum": "Board chair Robyn Denholm of Tesla (NASDAQ:TSLA) broke her habit of exercising stock options and selling right away, keeping every share from her final batch in a rough year for the company. Tesla stock is down 19% year to date (YTD) at a recent price of $363.34. Over the past month, TSLA shares have slipped"
+      "sum": "Tesla's board chair just did something she has never done with her stock options, while shares slid and a SpaceX deal collapsed. Why is she betting more on the company now, and can Europe finally change the story?"
      },
      {
       "hd": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
@@ -16385,13 +16393,6 @@
       "url": "https://finnhub.io/api/news?id=9fc2b5f4ccee8904a688893bfd4a78293793e683755f948ab2ff5d8f9055b523",
       "pub": "2026-12-16T16:03:11.000Z",
       "sum": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160."
-     },
-     {
-      "hd": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=da22e42d5427935567bab450e20abe3154445864e2d8d3c8961c8a5ee34a9bee",
-      "pub": "2026-12-16T15:34:51.000Z",
-      "sum": "Tesla stock fell about 0.5% on Wednesday, as CEO Elon Musk expounded on his ambition to have Optimus robots service Cybercab robotaxis."
      },
      {
       "hd": "What a Democratic Congress Means for Tesla and SpaceX Stock",
@@ -16509,13 +16510,27 @@
     "fetched": {
      "Finnhub": 166,
      "Yahoo": 14,
-     "Google News": 15,
+     "Google News": 16,
      "Nasdaq": 6,
      "Seeking Alpha": 8
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Bernstein Says SpaceX Will Generate $792 Billion in Revenue by 2031. Here's What a $5,000 Investment Could Be Worth if That's Even Half Right.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/16/bernstein-says-spacex-will-generate-792-billion-in-revenue-by-2031-heres-what-a-5000-investment-could-be-worth-if-thats-even-half-right/?.tsrc=rss",
+      "pub": "2026-12-16T20:35:02.000Z",
+      "sum": "The math is compelling even when the numbers are conservatively crunched, even if this ticker isn’t in any position to become a ten-bagger anytime soon."
+     },
+     {
+      "hd": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/16/tesla-is-down-19-this-year-even-as-its-chair-kept-every-share-from-her-final-option-exercise-what-will-it-take-to-get-tsla-stock-back-to-475/?.tsrc=rss",
+      "pub": "2026-12-16T20:17:47.000Z",
+      "sum": "Tesla's board chair just did something she has never done with her stock options, while shares slid and a SpaceX deal collapsed. Why is she betting more on the company now, and can Europe finally change the story?"
+     },
      {
       "hd": "Musk: If SpaceX “Only Achieved 80% Growth, That Would Be a Disappointment.” Here’s What That Takes",
       "src": "Yahoo Finance",
@@ -16566,13 +16581,6 @@
       "sum": "The bill would see the creation of an independent commission to determine \"who made or approved each restriction and whether any federal official was involved.\""
      },
      {
-      "hd": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=3f38f893ff0bc6f6e3f2fd75f0058b713e116c1d70b58fd7600f3fe012c80def",
-      "pub": "2026-12-16T14:09:53.000Z",
-      "sum": "Alphabet (GOOG, GOOGL), Meta Platforms (META), SpaceX (SPCX), Anthropic (ANT), Microsoft-backed (MSF"
-     },
-     {
       "hd": "SpaceX veteran launches deep-space startup with $10M in funding",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
@@ -16585,13 +16593,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5",
       "pub": "2026-12-16T13:45:03.000Z",
       "sum": "These AI leaders have very different businesses."
-     },
-     {
-      "hd": "Jim Cramer: SpaceX Was “Dead Right to Pass.” Starlink Alone Out-Earned All of Tesla More Than 3x in Q3",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=27fc98f1bbe460ad977a335986fece5227b9647df14a99bd13b5c8f57205b549",
-      "pub": "2026-12-16T13:09:48.000Z",
-      "sum": "Key TakeawaysJim Cramer said on Mad Money on Dec. 14 that SpaceX was right to walk away from a Tesla merger at these prices, a week after the talks ended."
      },
      {
       "hd": "What a Democratic Congress Means for Tesla and SpaceX Stock",
@@ -16703,6 +16704,13 @@
    "ANT": {
     "items": [
      {
+      "hd": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/?.tsrc=rss",
+      "pub": "2026-12-16T20:33:35.000Z",
+      "sum": "Your retirement account's QQQ shares are about to take on a hot new AI name, and the timing may not be in your favor. Here is what index funds buy, when they buy it, and who already collected the gains."
+     },
+     {
       "hd": "Anthropic Engages in Creative Financing That Looks Circular",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUt4RHpyQl93Sm9obTRTbmpaSkxUZVFZVlQxX0lsX0NWaFdZcmROc3RkWUx1bGRFbDhwOC1VTmhxV0xXU083STFrMFNrdUpYNngzUEhscU94bjJiNzRpbXBGTlRCM3VfU3Jlbmt1ZWw0Z1dyend4NkJEY3FCbHN0UUt1QWpQVFJmTEZxSzBJNXpkR3dYWUJCMFc1LXFsUlBCMjVaek9kcWNsTHdUMmhQN1ZpY1NERldfNVJwZ3VIZUhTaU9n?oc=5",
@@ -16722,6 +16730,13 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stocks-rise-2-32-195437568.html?.tsrc=rss",
       "pub": "2026-12-16T19:54:37.000Z",
       "sum": "Shares extend Tuesday's gain despite a federal suit seeking to pause high-risk models; a lockup covering 303 million shares has just expired."
+     },
+     {
+      "hd": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+      "pub": "2026-12-16T19:52:28.000Z",
+      "sum": ""
      },
      {
       "hd": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
@@ -16795,8 +16810,8 @@
      },
      {
       "hd": "Anthropic Stock Could End Winning Streak After Clearing a Big Hurdle",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/e1149221-7441-3d56-98a1-fbb25527628c/anthropic-stock-could-end.html?.tsrc=rss",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80QXk0eUU4V2Z0Q1JRVkIyZkxBc3RUaUNRQjMzZHhzMUFrZTZZT1RVTWZxcDB6dHNmRDdmSk90cTQ0M3lDT1NOMkx1XzQxc0lVejJtVmdwT3hHUGhyN0dOTGF5by13eUdMc1B4QVV5RlcydW1P?oc=5",
       "pub": "2026-12-16T17:26:00.000Z",
       "sum": "Anthropic stock is on pace to snap a three-day winning streak."
      },
@@ -16862,43 +16877,43 @@
       "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
       "pub": "2026-12-16T12:19:22.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Four US states sue OpenAI, Anthropic, Google, and others to halt AI training: report",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-      "pub": "2026-12-16T12:19:22.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Anthropic: Valuing The Biggest IPO In History For The Layperson, Strong Sell",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4978219-anthropic-valuing-the-biggest-ipo-in-history-for-the-layperson-strong-sell?source=feed_symbol_ANT",
-      "pub": "2026-12-16T10:21:41.000Z",
-      "sum": "The bear case on Anthropic: 36x annualized sales prices in dominance; open-weight models dominate token use as blended prices fall 84%."
      }
     ],
     "fetched": {
      "Finnhub": 139,
-     "Yahoo": 12,
+     "Yahoo": 9,
      "Google News": 42,
      "Nasdaq": 9,
      "Seeking Alpha": 25
     }
    }
   },
-  "asOf": "2026-12-16T20:30:12.041Z",
-  "lastAttempt": "2026-12-16T20:30:12.041Z",
+  "asOf": "2026-12-16T21:00:11.378Z",
+  "lastAttempt": "2026-12-16T21:00:11.378Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-16T20:46:34.000Z",
+    "sum": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+   },
    {
     "hd": "At Trump’s G-20, Putin got a platform and Zelensky got the blame",
     "src": "The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanl3dDVOTFdxVmdnTndTUzdqamg5M3k1T3BVaG1EaGJFWkxPX3BzVmZmbE1ac3lHT3l2Ty1EMks0SDdRZDFWcDR6MklIVWh2elRKS25ORDNSeXhjVDl2VFRRWmY1STNGVEw5b1ZwTHNfalNtcGVHSV92T2JzYlhBbGtzMTlidm01Q1JPTVNVV3hZbFo2bTdiTWVzcUlFVlk?oc=5",
     "pub": "2026-12-16T20:20:13.000Z",
     "sum": "By almost any measure, it was the worst Group of 20 summit for Ukraine since Russia’s full-scale invasion began in February 2022."
+   },
+   {
+    "hd": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+    "pub": "2026-12-16T20:17:22.000Z",
+    "sum": ""
    },
    {
     "hd": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say",
@@ -16908,13 +16923,6 @@
     "sum": "Lt. Gen. Patrick Frank, who held a leadership post at the time six U.S. soldiers were killed in a drone attack, was grilled by lawmakers from both parties during his confirmation hearing last week."
    },
    {
-    "hd": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
-    "pub": "2026-12-16T19:41:14.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Pope in call with Israel president raises Gaza humanitarian crisis, settler violence",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736",
@@ -16922,11 +16930,11 @@
     "sum": "Pope Leo XIV has spoken with Israel's president to voice concern about the ongoing humanitarian crisis in the Gaza Strip and settler violence against Palestinians in the West Bank"
    },
    {
-    "hd": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-16T19:24:43.000Z",
-    "sum": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+    "hd": "Venezuela frees at least 225 prisoners, rights group says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZml4eG11aXpwdVRRYTRCUTZqQVluRUpVenc3SHJYaC1FVjNHNm1RMl9kRFBRRTlDeWU2VGo2VjJmTks1MU91N2RoeS1ueXlLRzRMQllUZjFJUWZ0aW5mWFA2WS1TcjZEYmVVYjlzZEZGRGYwSG9pejRhODZ6dVdrSFdyT3dWTC01UndaNFg2YVV6Mzc4NVRVOTRaRlFocVdkamNObkxqMA?oc=5",
+    "pub": "2026-12-16T19:09:22.000Z",
+    "sum": ""
    },
    {
     "hd": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
@@ -16934,6 +16942,13 @@
     "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
     "pub": "2026-12-16T19:04:18.000Z",
     "sum": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes."
+   },
+   {
+    "hd": "Departing UN chief Guterres blames big powers for war-ridden world",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczNIOS0xaEJNVWJDS1dYemdxV0FlQjU1clM0NU9hcjVFNXdCelpmdm5iRVUtTkgxOXVvWkFXVmY0VWtsaXlfYWZZNDNpTGNjVXVNR05vVEdkX3R1N3g5R0gxdnl1X1JnU0JaS1hpWnQ4bFAzMzkybFRURTE3YWZ4X3c5SGNsNmdwc2FpNjd1SmtacGFfd2h4a3B2WEpjRDVLbjJFcWVFSjFGbkJCYkY0NA?oc=5",
+    "pub": "2026-12-16T18:43:12.000Z",
+    "sum": ""
    },
    {
     "hd": "Ohio secretary of state demands local election board resign after missing votes in legislative race",
@@ -16989,20 +17004,6 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
     "pub": "2026-12-16T17:08:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "US terminating deportation protections for Sudanese migrants",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0RocmoxOThtUmFLTGZPN0RLeDRxbi02ZTc5TGRlaUdHTFFrMjRrS2ZyN2xsSGdNMlRWcXB6VWFrSVV4NlVjUmhURl9JUnJEaklkTjVmTmdDcFZFNS1yLURjNmVQSUktZ25rWWdORXVvN3pmTmM5Q0hISmxJWUtwdEhlRmdjdmJBY0hEUVBURnZxMmdaR1dNWnNR?oc=5",
-    "pub": "2026-12-16T16:40:29.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDFtbGRtUUdYbWQ0dld6aWpCRDVWRnUzVzJIaVd5ZjQtNTd0Ym9aemRkZFB5Z3JPTkozc2RBWExmdUdjLUpEaWlJdjJERGx6V2Y3WjJaWGhuOTZvbjZqMzRWY0wzOGdMNHd3c0NlVkRMS01IRnd2VUIybFE1WmtyVm1UeFdWTUk4Z094amRtZ3o0QWl2dVJZQ3JYbUVyLXJxVlljemFxd1lMTjhCNEtuMFk2cWcyVk0?oc=5",
-    "pub": "2026-12-16T16:34:25.000Z",
     "sum": ""
    },
    {
@@ -17120,8 +17121,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-16T20:30:12.041Z",
-  "lastAttempt": "2026-12-16T20:30:12.041Z",
+  "asOf": "2026-12-16T21:00:11.378Z",
+  "lastAttempt": "2026-12-16T21:00:11.378Z",
   "lastError": null
  }
 }
