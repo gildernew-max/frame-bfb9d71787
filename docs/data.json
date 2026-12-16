@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T07:23:26.576Z",
+ "generatedAt": "2026-12-16T07:30:11.380Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -13,9 +13,9 @@
      "temp": 32,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 6,
+     "windMph": 7,
      "windDir": "WSW",
-     "observed": "2026-12-16T01:30"
+     "observed": "2026-12-16T02:30"
     },
     "today": {
      "h": 43,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-16T02:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 32,
-      "pop": 0
-     },
-     {
       "t": "2026-12-16T03:00",
       "i": "sun",
       "text": "Clear",
@@ -150,14 +143,14 @@
       "t": "2026-12-16T06:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 32,
+      "temp": 31,
       "pop": 0
      },
      {
       "t": "2026-12-16T07:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 32,
+      "temp": 31,
       "pop": 0
      },
      {
@@ -178,7 +171,7 @@
       "t": "2026-12-16T10:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 36,
+      "temp": 35,
       "pop": 0
      },
      {
@@ -199,7 +192,14 @@
       "t": "2026-12-16T13:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 42,
+      "temp": 41,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-16T14:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 43,
       "pop": 0
      }
     ]
@@ -211,9 +211,9 @@
      "temp": 13,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 4,
-     "windDir": "SSE",
-     "observed": "2026-12-16T00:30"
+     "windMph": 5,
+     "windDir": "SE",
+     "observed": "2026-12-16T01:30"
     },
     "today": {
      "h": 29,
@@ -258,7 +258,7 @@
       "text": "Snow",
       "h": 29,
       "l": 11,
-      "pop": 66
+      "pop": 67
      },
      {
       "date": "2026-12-17",
@@ -317,23 +317,16 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-16T01:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 12,
-      "pop": 0
-     },
-     {
       "t": "2026-12-16T02:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 12,
+      "temp": 13,
       "pop": 0
      },
      {
       "t": "2026-12-16T03:00",
       "i": "sun",
-      "text": "Mostly clear",
+      "text": "Clear",
       "temp": 12,
       "pop": 0
      },
@@ -346,8 +339,8 @@
      },
      {
       "t": "2026-12-16T05:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "partly",
+      "text": "Partly cloudy",
       "temp": 11,
       "pop": 0
      },
@@ -362,14 +355,14 @@
       "t": "2026-12-16T07:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 12,
+      "temp": 13,
       "pop": 0
      },
      {
       "t": "2026-12-16T08:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 12,
+      "temp": 13,
       "pop": 0
      },
      {
@@ -383,7 +376,7 @@
       "t": "2026-12-16T10:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 19,
+      "temp": 20,
       "pop": 1
      },
      {
@@ -397,14 +390,21 @@
       "t": "2026-12-16T12:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 27,
+      "temp": 26,
       "pop": 8
+     },
+     {
+      "t": "2026-12-16T13:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 28,
+      "pop": 13
      }
     ]
    }
   },
-  "asOf": "2026-12-16T06:30:10.889Z",
-  "lastAttempt": "2026-12-16T06:30:10.889Z",
+  "asOf": "2026-12-16T07:30:11.380Z",
+  "lastAttempt": "2026-12-16T07:30:11.380Z",
   "lastError": null
  },
  "nfl": {
@@ -7587,10 +7587,13 @@
   "closeFetchedFor": "2026-12-15"
  },
  "lastRun": {
-  "at": "2026-12-16T07:23:26.576Z",
+  "at": "2026-12-16T07:30:11.380Z",
   "ran": [
-   "news",
-   "world",
+   "weather",
+   "alerts",
+   "stockNews",
+   "worldNews",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13941,62 +13944,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T07:15:14.859Z",
-  "lastAttempt": "2026-12-16T07:15:14.859Z",
+  "asOf": "2026-12-16T07:30:11.380Z",
+  "lastAttempt": "2026-12-16T07:30:11.380Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 6995.25,
-    "lastTime": 1797404714,
+    "last": 6998,
+    "lastTime": 1797405624,
     "settle": 6958.25,
     "settleDate": "2026-12-15",
     "indexClose": 6893.46,
-    "change": 37,
-    "changePct": 0.5317428951244925,
-    "expectedOpen": 6930.11548377825,
+    "change": 39.75,
+    "changePct": 0.5712643265188805,
+    "expectedOpen": 6932.839877842849,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26250,
-    "lastTime": 1797404715,
-    "settle": 26002.75,
+    "last": 26270,
+    "lastTime": 1797405624,
+    "settle": 26003.5,
     "settleDate": "2026-12-15",
     "indexClose": 23106.428,
-    "change": 247.25,
-    "changePct": 0.9508609666285297,
-    "expectedOpen": 23326.138004634126,
+    "change": 266.5,
+    "changePct": 1.0248620378026037,
+    "expectedOpen": 23343.23700886419,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 48252,
-    "lastTime": 1797404700,
+    "last": 48265,
+    "lastTime": 1797405619,
     "settle": 48132,
     "settleDate": "2026-12-15",
     "indexClose": 47713.51,
-    "change": 120,
-    "changePct": 0.24931438544003987,
-    "expectedOpen": 47832.46664422838,
+    "change": 133,
+    "changePct": 0.2763234438627109,
+    "expectedOpen": 47845.353614019776,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2616.1,
-    "lastTime": 1797404711,
+    "last": 2616.6,
+    "lastTime": 1797405627,
     "settle": 2606.89990234375,
     "settleDate": "2026-12-15",
     "indexClose": null,
-    "change": 9.200097656249909,
-    "changePct": 0.3529133453869288,
+    "change": 9.700097656249909,
+    "changePct": 0.37209321491511715,
     "expectedOpen": null,
     "valid": true
    }
@@ -14550,8 +14553,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-16T07:15:14.859Z",
-  "lastAttempt": "2026-12-16T07:15:14.859Z",
+  "asOf": "2026-12-16T07:30:11.380Z",
+  "lastAttempt": "2026-12-16T07:30:11.380Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15826,8 +15829,8 @@
    35.6
   ],
   "asOf": "2026-12-14T20:45:13.001Z",
-  "lastAttempt": "2026-12-16T07:23:26.576Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-16T07:30:11.380Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16085,6 +16088,27 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
+      "src": "Yahoo Finance",
+      "url": "https://beincrypto.com/nvidia-stock-retail-investors-long-wait/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "pub": "2026-12-16T07:00:00.000Z",
+      "sum": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year."
+     },
+     {
+      "hd": "What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-nokia-hlse-nokia-winning-061255462.html?.tsrc=rss",
+      "pub": "2026-12-16T06:12:55.000Z",
+      "sum": "Nokia Oyj (HLSE:NOKIA) agreed a major expansion of its IP Core partnership with BT Group in the UK, running through 2034. The BT deal includes a large-scale rollout of Nokia IP routing and optical platforms to support cloud and AI network services across the UK. Separately, Nokia announced AI focused work with SK Telecom and NVIDIA, plus an AI-RAN integration test milestone with Bell Canada. The expanded BT Group network upgrade and Nokia's new AI-RAN collaborations need to be weighed..."
+     },
+     {
+      "hd": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-affairs-foreign-women-054359043.html?.tsrc=rss",
+      "pub": "2026-12-16T05:43:59.000Z",
+      "sum": "Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang reportedly told a closed-door House Intelligence Committee session last week that he had affairs with more foreign nationals than he had previously acknowledged, while the company said his testimony was accurate. Closed-Door Disclosure Huang acknowledged a relationship with a woman in Taiwan and at least one other foreign woman, according to a New York Times report, citing people familiar with his presentation. He offered few details and did not name t"
+     },
+     {
       "hd": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=00a3e18d3def7ca4745578c916a77a7adc7c3fc863872161a4cb7c91116dc0b3",
@@ -16148,32 +16172,11 @@
       "sum": ""
      },
      {
-      "hd": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=80ca3d8baf8e9ff80071939edd9537ac19771efff5fd465dd60e508e54ca7531",
-      "pub": "2026-12-16T03:45:51.000Z",
-      "sum": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners."
-     },
-     {
       "hd": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
       "pub": "2026-12-16T03:13:54.000Z",
       "sum": "(RTTNews) - Nvidia Corp. (NVDA), a leading semiconductor and AI computing technology company, has reportedly suspended shipments to China of several artificial intelligence chips that comply with U.S. export restrictions, marking a reversal of its strategy to maintain sales in th"
-     },
-     {
-      "hd": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=3725fef53d05f20b8bc9f90377936a0f564b39b9fc133e6374a812dbf959cb40",
-      "pub": "2026-12-16T03:03:00.000Z",
-      "sum": "Dario Amodei is going toe to toe with Silicon Valley heavyweights."
-     },
-     {
-      "hd": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f9a5c4720aa18bbc2e7121a199d9fc0922b3be3a5ed313a4d3137eeff2360900",
-      "pub": "2026-12-16T02:42:11.000Z",
-      "sum": "Investor Ross Gerber said Tuesday that it is typically a good sign to buy when sentiment sours, as investors dump Nvidia Corp. (NASDAQ:NVDA) shares to their lowest level in more than a year and a half. Barron’s Closes Its Nvidia Call Barron’s told readers it is closing out its recommendation to buy shares in the “GPU giant” and will re-evaluate when the stock hits $100, according to a post on X by CNBC’s Carl Quintanilla. “It’s time to admit defeat—and our mistakes,” Barron’s said, just days ear"
      },
      {
       "hd": "Nvidia Chips Worth $200 Million Found in Stolen Big-Rig Trucks",
@@ -16263,9 +16266,9 @@
     "fetched": {
      "Finnhub": 131,
      "Yahoo": 13,
-     "Google News": 54,
+     "Google News": 52,
      "Nasdaq": 8,
-     "Seeking Alpha": 23
+     "Seeking Alpha": 22
     }
    },
    "TSLA": {
@@ -16457,6 +16460,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "EU's Starlink rival to offer alternative to Starshield, Eutelsat CEO says",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
+      "pub": "2026-12-16T06:36:41.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=80ca3d8baf8e9ff80071939edd9537ac19771efff5fd465dd60e508e54ca7531",
@@ -16623,19 +16633,12 @@
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
       "pub": "2026-12-13T21:08:09.000Z",
       "sum": ""
-     },
-     {
-      "hd": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=f3a38ae5d6b545569925e9d54eda49a08f9279f649045ad98e678cce16bd6a08",
-      "pub": "2026-12-13T09:10:51.000Z",
-      "sum": "This Week, Elon Musk and Tesla awaited a key EU vote over FSD approval, SpaceX merger faced hurdles and more."
      }
     ],
     "fetched": {
      "Finnhub": 169,
      "Yahoo": 13,
-     "Google News": 11,
+     "Google News": 10,
      "Nasdaq": 1,
      "Seeking Alpha": 8
     }
@@ -16827,8 +16830,8 @@
     }
    }
   },
-  "asOf": "2026-12-16T06:30:10.889Z",
-  "lastAttempt": "2026-12-16T06:30:10.889Z",
+  "asOf": "2026-12-16T07:30:11.380Z",
+  "lastAttempt": "2026-12-16T07:30:11.380Z",
   "lastError": null
  },
  "worldNews": {
@@ -16837,8 +16840,29 @@
     "hd": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-    "pub": "2026-12-16T06:26:35.000Z",
+    "pub": "2026-12-16T07:20:25.000Z",
     "sum": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader."
+   },
+   {
+    "hd": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
+    "pub": "2026-12-16T06:59:58.000Z",
+    "sum": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises"
+   },
+   {
+    "hd": "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzdPRDBuTDFsQWtLeVp3WmZGYXNtSFhzaUdVU2VQb0JuQkoxbGFid3FJRVNfNlRrMEJKV3pDYmxJalhyWXpSR1BnVGYwZWhLZjBFUjQyZm9vWUJJRFd1c3VFM3NBczdhUUNqLVdqRFh1LTlJT1lSN3dZVV9mUmNzNWl4eVpLbWRoaTJVRWhYOGNEak5FdXQ3Y0g0Wk5YT1hkdnEtYjJQTU94cmE0cHVGbS1Icw?oc=5",
+    "pub": "2026-12-16T06:49:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "China enters 2027 with upper hand as US trade tensions rumble on",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
+    "pub": "2026-12-16T06:36:58.000Z",
+    "sum": ""
    },
    {
     "hd": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
@@ -16860,13 +16884,6 @@
     "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
     "pub": "2026-12-16T05:40:11.000Z",
     "sum": "Armed conflicts around the world aren’t just multiplying. They’re also lasting longer."
-   },
-   {
-    "hd": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXkzajAzVG5oWGxTSzJNMkRQTUhCanB0UXNKQWJuOFpNWW1YR3dNbGxKczhSU1kyOWh3WUJJVW9zc1FiOTJxeXZTcVp4NWx2eWJYbGxXQWFOckJSYlB6OXhSZHppMmFHazBGRTVsU1JTNDFCMDJ0SG5VUmIweXJQNEVxU2IteHFRbzA0?oc=5",
-    "pub": "2026-12-16T05:09:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Trump says he spoke to China's Xi about Nvidia's Huang",
@@ -16897,13 +16914,6 @@
     "sum": ""
    },
    {
-    "hd": "India coal mine blast death toll rises to 8; army joins rescue effort",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-    "pub": "2026-12-16T03:21:19.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Trump and Xi met four times this year, but little has been resolved",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/15/trump-xi-have-spent-year-meetings-settled-little/",
@@ -16915,13 +16925,6 @@
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREtva0c2cExQM1N1aXF5MF9yTmRhYVNFY1h6MmJtTGtudThtbTJ6WUZVa1J6dnNxTWwyeFAyUlNYajNVQkVva1ZZdHJGX2FNSG1ZSjZ6THBoX21OUm5qSGNFQWVzRmhFeVJqak9JbTZ0YTV4Z2ZvdmJpWmptWE45bHZzd0pFeGV1QmJ0ZExKaGpLMjhQYnVkWTRVUnp1d2J1d1ZF?oc=5",
     "pub": "2026-12-16T02:50:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzdPRDBuTDFsQWtLeVp3WmZGYXNtSFhzaUdVU2VQb0JuQkoxbGFid3FJRVNfNlRrMEJKV3pDYmxJalhyWXpSR1BnVGYwZWhLZjBFUjQyZm9vWUJJRFd1c3VFM3NBczdhUUNqLVdqRFh1LTlJT1lSN3dZVV9mUmNzNWl4eVpLbWRoaTJVRWhYOGNEak5FdXQ3Y0g0Wk5YT1hkdnEtYjJQTU94cmE0cHVGbS1Icw?oc=5",
-    "pub": "2026-12-16T02:41:00.000Z",
     "sum": ""
    },
    {
@@ -17060,8 +17063,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-16T06:30:10.889Z",
-  "lastAttempt": "2026-12-16T06:30:10.889Z",
+  "asOf": "2026-12-16T07:30:11.380Z",
+  "lastAttempt": "2026-12-16T07:30:11.380Z",
   "lastError": null
  }
 }
