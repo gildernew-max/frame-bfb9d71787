@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T22:45:17.483Z",
+ "generatedAt": "2026-12-16T23:00:17.520Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7592,10 +7592,14 @@
   "closeFetchedFor": "2026-12-16"
  },
  "lastRun": {
-  "at": "2026-12-16T22:45:17.483Z",
+  "at": "2026-12-16T23:00:17.520Z",
   "ran": [
    "alerts",
-   "extended"
+   "stockNews",
+   "worldNews",
+   "extended",
+   "futures",
+   "usTempGrid"
   ]
  },
  "rates": {
@@ -13961,15 +13965,15 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T21:45:12.224Z",
-  "lastAttempt": "2026-12-16T21:45:12.224Z",
+  "asOf": "2026-12-16T23:00:17.520Z",
+  "lastAttempt": "2026-12-16T23:00:17.520Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
     "last": 7041,
-    "lastTime": 1797456918,
+    "lastTime": 1797458399,
     "settle": 7031.25,
     "settleDate": "2026-12-16",
     "indexClose": 6974.08,
@@ -13982,41 +13986,41 @@
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26559,
-    "lastTime": 1797456920,
+    "last": 26564,
+    "lastTime": 1797458398,
     "settle": 26513.5,
     "settleDate": "2026-12-16",
     "indexClose": 23448.498,
-    "change": 45.5,
-    "changePct": 0.17161068889433687,
-    "expectedOpen": 23488.738128953173,
+    "change": 50.5,
+    "changePct": 0.190469006355253,
+    "expectedOpen": 23493.16012114583,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 48350,
-    "lastTime": 1797456900,
+    "last": 48347,
+    "lastTime": 1797458397,
     "settle": 48315,
     "settleDate": "2026-12-16",
     "indexClose": 47916.42,
-    "change": 35,
-    "changePct": 0.07244127082686536,
-    "expectedOpen": 47951.131263582734,
+    "change": 32,
+    "changePct": 0.06623201904170548,
+    "expectedOpen": 47948.1560124185,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2628.3,
-    "lastTime": 1797456919,
+    "last": 2626.8,
+    "lastTime": 1797458395,
     "settle": 2625.199951171875,
     "settleDate": "2026-12-16",
     "indexClose": null,
-    "change": 3.100048828125182,
-    "changePct": 0.11808810322205501,
+    "change": 1.600048828125182,
+    "changePct": 0.060949598426242875,
     "expectedOpen": null,
     "valid": true
    }
@@ -14570,8 +14574,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-16T22:45:17.483Z",
-  "lastAttempt": "2026-12-16T22:45:17.483Z",
+  "asOf": "2026-12-16T23:00:17.520Z",
+  "lastAttempt": "2026-12-16T23:00:17.520Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15846,8 +15850,8 @@
    30.4
   ],
   "asOf": "2026-12-16T22:30:10.779Z",
-  "lastAttempt": "2026-12-16T22:30:10.779Z",
-  "lastError": null
+  "lastAttempt": "2026-12-16T23:00:17.520Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16057,44 +16061,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-16T22:45:17.483Z",
-  "lastAttempt": "2026-12-16T22:45:17.483Z",
+  "asOf": "2026-12-16T23:00:17.520Z",
+  "lastAttempt": "2026-12-16T23:00:17.520Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 124.8,
-    "time": 1797461117,
+    "price": 124.8883,
+    "time": 1797462033,
     "ref": 123.28,
     "refTime": 1797454800,
-    "change": 1.519999999999996,
-    "changePct": 1.2329656067488612
+    "change": 1.6082999999999998,
+    "changePct": 1.3045911745619727
    },
    "TSLA": {
     "session": "post",
-    "price": 365.16,
-    "time": 1797461101,
+    "price": 364.5578,
+    "time": 1797461997,
     "ref": 363.56,
     "refTime": 1797454801,
-    "change": 1.6000000000000227,
-    "changePct": 0.44009241940808197
+    "change": 0.9977999999999838,
+    "changePct": 0.27445263505335676
    },
    "SPCX": {
     "session": "post",
-    "price": 147.1544,
-    "time": 1797461117,
+    "price": 147.27,
+    "time": 1797462001,
     "ref": 147.21,
     "refTime": 1797454801,
-    "change": -0.05559999999999832,
-    "changePct": -0.03776917328985688
+    "change": 0.060000000000002274,
+    "changePct": 0.040758100672510206
    },
    "ANT": {
     "session": "post",
-    "price": 132.8019,
-    "time": 1797461076,
+    "price": 133.0664,
+    "time": 1797462014,
     "ref": 131.4,
     "refTime": 1797454800,
-    "change": 1.4018999999999835,
-    "changePct": 1.066894977168937
+    "change": 1.6663999999999817,
+    "changePct": 1.2681887366818734
    }
   }
  },
@@ -16105,11 +16109,32 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+      "src": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5",
+      "pub": "2026-12-16T22:46:00.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html?.tsrc=rss",
+      "pub": "2026-12-16T22:33:11.000Z",
+      "sum": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk’s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia."
+     },
+     {
       "hd": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59&.tsrc=rss",
       "pub": "2026-12-16T22:21:24.000Z",
       "sum": "Key TakeawaysMeta said today that it met its 2026 data center capacity target ahead of year-end and is already building capacity for 2027. Meta’s early start on 2027 cuts against the view that AI spending peaks next year, which is great news for Nvidia and Arista Networks."
+     },
+     {
+      "hd": "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
+      "src": "Yahoo Finance",
+      "url": "https://www.axios.com/2026/12/16/jensen-huang-howard-lutnick-megaspeed#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "pub": "2026-12-16T22:21:08.000Z",
+      "sum": "Commerce Secretary Howard Lutnick is set to testify before Congress on Thursday about his handling of chip exports, and it might be the most consequential testimony yet for Nvidia CEO Jensen Huang."
      },
      {
       "hd": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
@@ -16133,6 +16158,13 @@
       "sum": "Many AI-related stocks rise on Wednesday."
      },
      {
+      "hd": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/rubio-stephen-miller-signal-nvidia-213006751.html?.tsrc=rss",
+      "pub": "2026-12-16T21:30:06.000Z",
+      "sum": "Quick Read White House officials said Saudi Arabia can keep getting advanced Nvidia chips as long as it follows U.S. rules on letting third parties access them. Stephen Miller said Saudi Arabia is eager to comply. Some approved shipments are..."
+     },
+     {
       "hd": "New York Attorney General Letitia James opened probe into Nvidia",
       "src": "Yahoo Finance",
       "url": "https://www.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia?.tsrc=rss",
@@ -16145,27 +16177,6 @@
       "url": "https://finance.yahoo.com/m/f336fe9c-8f47-36b0-850c-5a225b8b595f/nvidia-stock-faces-latest.html?.tsrc=rss",
       "pub": "2026-12-16T21:17:56.000Z",
       "sum": "Nvidia stock continues to face negative headlines stemming from the conduct of Chief Executive Jensen Huang."
-     },
-     {
-      "hd": "Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6290e92b7da43d91885214c5306d944f2319a5428da9224a0fba8ad1ef4a63a2",
-      "pub": "2026-12-16T21:10:06.000Z",
-      "sum": "Bitcoin and Nvidia hit historic extremes in the same week. Nvidia's chart points back to 2008, but the Fed has changed."
-     },
-     {
-      "hd": "Token Spend Is “Broadly Accelerating in December,” per Gavin Baker. That’s Great News for Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b712f781c31988c9d1af27031fbe826f1424facf637f7df87bb91857ac09d7c7",
-      "pub": "2026-12-16T21:06:27.000Z",
-      "sum": "Key TakeawaysGavin Baker says early third-party data show token spend “broadly accelerating in December,” and GPU rental prices are still going up. A chip glut would look the opposite, and a glut is the main bear case on Nvidia."
-     },
-     {
-      "hd": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2bc58d8816d74a5a59c83a764751753f1487b00df714a2a3f281998369fe79c8",
-      "pub": "2026-12-16T20:57:31.000Z",
-      "sum": "Bank of America just dethroned NVIDIA as its favorite chip stock, and Broadcom is the one wearing the crown. But a quiet warning about further chip losses and one looming March date could decide whether the rally holds."
      },
      {
       "hd": "New York AG James Launches Probe of Nvidia and Huang Scandal",
@@ -16238,13 +16249,6 @@
       "sum": ""
      },
      {
-      "hd": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-      "src": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5",
-      "pub": "2026-12-16T17:16:00.000Z",
-      "sum": ""
-     },
-     {
       "hd": "Nvidia Stock Bounces Back—But Huang’s Battle for Survival Isn’t Over",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5",
@@ -16283,13 +16287,20 @@
     "fetched": {
      "Finnhub": 151,
      "Yahoo": 7,
-     "Google News": 56,
+     "Google News": 57,
      "Nasdaq": 8,
      "Seeking Alpha": 25
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-kicks-off-regulatory-push-223049179.html?.tsrc=rss",
+      "pub": "2026-12-16T22:30:49.000Z",
+      "sum": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state."
+     },
      {
       "hd": "Musk Admits “Traffic Will Get Much Worse With Autonomous Vehicles.” Tesla’s Robotaxi Collects on Every Extra Mile",
       "src": "Yahoo Finance",
@@ -16338,13 +16349,6 @@
       "url": "https://finnhub.io/api/news?id=398d400dbc3b9449fec8c5cd51ba1c72d25ac316a4c2b3178924e195904b8979",
       "pub": "2026-12-16T17:06:56.000Z",
       "sum": "The application is under review, DMV said, while declining to comment further."
-     },
-     {
-      "hd": "Tesla Stocks Edge Lower as EU Assisted-Driving Approval Awaits Final Publication",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=603fedd5499c628b76dc575d5a52a411a1aab0ce642bc15fe92a63c9c7fda44e",
-      "pub": "2026-12-16T16:42:35.000Z",
-      "sum": "Member states backed the supervised system on Tuesday; rollout starts only after the European Commission publishes its approval."
      },
      {
       "hd": "Tesla seeks driverless vehicle testing permit in California",
@@ -16468,8 +16472,8 @@
     ],
     "fetched": {
      "Finnhub": 168,
-     "Yahoo": 14,
-     "Google News": 15,
+     "Yahoo": 13,
+     "Google News": 16,
      "Nasdaq": 6,
      "Seeking Alpha": 8
     }
@@ -16477,18 +16481,32 @@
    "SPCX": {
     "items": [
      {
-      "hd": "4 States Sue Anthropic, SpaceX, and OpenAI to Curb AI Development",
+      "hd": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
       "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b359d5d172a38afb2530f95101f7f45e6333961f4f070405b059913e4bc589f0",
-      "pub": "2026-12-16T21:30:00.000Z",
-      "sum": "The states want independent safety oversight and restrictions on the computing power AI companies can devote to developing more powerful models."
+      "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss",
+      "pub": "2026-12-16T22:35:56.000Z",
+      "sum": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing."
+     },
+     {
+      "hd": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html?.tsrc=rss",
+      "pub": "2026-12-16T22:33:11.000Z",
+      "sum": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk’s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia."
      },
      {
       "hd": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
-      "pub": "2026-12-16T21:20:29.000Z",
+      "pub": "2026-12-16T22:28:54.000Z",
       "sum": ""
+     },
+     {
+      "hd": "4 States Sue Anthropic, SpaceX, and OpenAI to Curb AI Development",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=b359d5d172a38afb2530f95101f7f45e6333961f4f070405b059913e4bc589f0",
+      "pub": "2026-12-16T21:30:00.000Z",
+      "sum": "The states want independent safety oversight and restrictions on the computing power AI companies can devote to developing more powerful models."
      },
      {
       "hd": "Wells Fargo issues clear message on SpaceX as shares hit kids’ Trump Accounts — how high they could go",
@@ -16524,20 +16542,6 @@
       "url": "https://finnhub.io/api/news?id=c9d0dd4b113d8aa447f7887861a245c86005d81e525c8a6a4f3e4798287f01ab",
       "pub": "2026-12-16T20:17:47.000Z",
       "sum": "Tesla's board chair just did something she has never done with her stock options, while shares slid and a SpaceX deal collapsed. Why is she betting more on the company now, and can Europe finally change the story?"
-     },
-     {
-      "hd": "Musk gives update on SpaceX shares for Trump Accounts",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1873daf5c5fe5a48d7b08183a15706b8cff1e87486e9ee5f09904d1e6d1467b6",
-      "pub": "2026-12-16T19:54:22.000Z",
-      "sum": "Elon Musk says SpaceX share distribution to kids via Trump Accounts could start this week, urging parents to sign up their children as soon as possible."
-     },
-     {
-      "hd": "Musk: If SpaceX “Only Achieved 80% Growth, That Would Be a Disappointment.” Here’s What That Takes",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6fa4a36ef8622b72f32d4551d1095acecb12758a7a48c4a5aa405a77be518e4d",
-      "pub": "2026-12-16T19:31:57.000Z",
-      "sum": "Key TakeawaysElon Musk said on X that 80% annual revenue growth would disappoint him at SpaceX. Analysts expect SpaceX’s revenue to nearly quadruple in 2027 and grow another 85% in 2028."
      },
      {
       "hd": "UBS loves SpaceX and these other top picks for 2027",
@@ -16654,8 +16658,8 @@
     ],
     "fetched": {
      "Finnhub": 158,
-     "Yahoo": 9,
-     "Google News": 15,
+     "Yahoo": 10,
+     "Google News": 16,
      "Nasdaq": 1,
      "Seeking Alpha": 9
     }
@@ -16667,7 +16671,7 @@
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4978431-anthropic-when-growth-becomes-a-matter-of-survival?source=feed_symbol_ANT",
       "pub": "2026-12-16T22:29:15.000Z",
-      "sum": ""
+      "sum": "Anthropic is a Strong Sell, as more than $1 trillion in obligations dwarfs around $250 billion in liquidity, and its valuation is 27.1x 2030 forward earnings."
      },
      {
       "hd": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's What a $5,000 Investment Could Be Worth by the End of 2027.",
@@ -16696,6 +16700,13 @@
       "url": "https://finance.yahoo.com/m/d987c5b6-b0ff-3fde-af79-2c4dae7d7850/4-states-sue-anthropic%2C.html?.tsrc=rss",
       "pub": "2026-12-16T21:30:00.000Z",
       "sum": "The states want independent safety oversight and restrictions on the computing power AI companies can devote to developing more powerful models."
+     },
+     {
+      "hd": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
+      "pub": "2026-12-16T21:23:49.000Z",
+      "sum": ""
      },
      {
       "hd": "TeraWulf Soars 9% as 168 MW AI Data Center Lands “Within the Timeframes and Cost Parameters”",
@@ -16733,13 +16744,6 @@
       "sum": "Key TakeawaysAnthropic is reportedly in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone arranging the debt. That’s good news for Nvidia’s cash flow, since outside lenders would carry most of the risk on the order."
      },
      {
-      "hd": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5",
-      "pub": "2026-12-16T20:07:24.000Z",
-      "sum": ""
-     },
-     {
       "hd": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
       "src": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5",
@@ -16747,7 +16751,7 @@
       "sum": ""
      },
      {
-      "hd": "A massive trade just happened in Anthropic. Watch Options Action live",
+      "hd": "Options Action: A massive trade just happened in Anthropic",
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWxkUjBWbkRFZkl6RFRTU0dYVE52TkU3M1AtaEwtc0dFODhJeTYwb1hDdG1EdHhMS0NWQnJlcHdUWnZKZnFMOVFnRW9TRmozNzJRS3RmTC1HU3RnOFdnWTJrbmRLV3A1VzRwYWlrbmFQRHR4TTREZm02YXo2NjI1VEZSanV4ZnNsem10X0s0VTl6Nl8zNzN6Q1dRd3V3aEdpMmVWNDJESHfSAa4BQVVfeXFMTktwV0V3RUh2YXlTU09uSUlSRkNXeHMxUlJPdVd1WXNsNFVLTDJFakVYaEZjblR6MkE0YjVQS2RFYlpEbkxGWElOX3NQZDQwWmJ3dTlLMzNwZmZOZGs1X3Q1ak5vY0ExRnA5al9aUS1kU2RzeEF2aGhMcnJPNHA5NDFwTWszX2xoOW9RRlk5SXN5YTZsMmdqc19BbjM0YTFwbHVEZnFsNEk0dFBSN2hR?oc=5",
       "pub": "2026-12-16T19:00:05.000Z",
@@ -16841,24 +16845,38 @@
     "fetched": {
      "Finnhub": 139,
      "Yahoo": 8,
-     "Google News": 42,
+     "Google News": 44,
      "Nasdaq": 10,
      "Seeking Alpha": 25
     }
    }
   },
-  "asOf": "2026-12-16T22:30:10.779Z",
-  "lastAttempt": "2026-12-16T22:30:10.779Z",
+  "asOf": "2026-12-16T23:00:17.520Z",
+  "lastAttempt": "2026-12-16T23:00:17.520Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
+    "hd": "Deadly attacks in Pakistan threaten U.S.-backed mining sector eyed by Trump",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/12/16/nx-s1-6071635/deadly-attacks-in-pakistan-threaten-u-s-backed-mining-sector-eyed-by-trump",
+    "pub": "2026-12-16T22:53:49.000Z",
+    "sum": "An attack by separatists on a U.S.-backed mine in southwest Pakistan has raised new questions about the security of a sector that earlier captured the imagination of President Trump."
+   },
+   {
     "hd": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-    "pub": "2026-12-16T22:23:27.000Z",
+    "pub": "2026-12-16T22:23:28.000Z",
     "sum": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing."
+   },
+   {
+    "hd": "At Trump’s G-20, Putin got a platform and Zelensky got the blame",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanl3dDVOTFdxVmdnTndTUzdqamg5M3k1T3BVaG1EaGJFWkxPX3BzVmZmbE1ac3lHT3l2Ty1EMks0SDdRZDFWcDR6MklIVWh2elRKS25ORDNSeXhjVDl2VFRRWmY1STNGVEw5b1ZwTHNfalNtcGVHSV92T2JzYlhBbGtzMTlidm01Q1JPTVNVV3hZbFo2bTdiTWVzcUlFVlk?oc=5",
+    "pub": "2026-12-16T22:23:23.000Z",
+    "sum": "By almost any measure, it was the worst Group of 20 summit for Ukraine since Russia’s full-scale invasion began in February 2022."
    },
    {
     "hd": "Latvian security guard jailed for spying for Russia",
@@ -16872,6 +16890,13 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNW9IRWhkWlRIYUxwUzJqTHBYMXRFMlJUM2dmUnR0TmhvbmU3dmlSV3A2clVfRTVpVFdwNURrZEJPNElDY2lXekZaaUZDZlNabE9Nd3FkSEFGR096Rlkzc2NzOFUxemV0M0JWVEhJWTdqMXN6amVEc3c2amx1TENoX3VZVmJOaVdOeG5UZUExV3g3alZvMHVaS2FaWDlGcDJ4dTA3bkVwSjVNZw?oc=5",
     "pub": "2026-12-16T22:15:07.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5aYlJCZzJoWDhVQ2lhQmUxOWEyOUZiSHRObTZpUG1Mb0pmMm9mTWZZbjhpUGl6M0ljNS1LeDN2SDQ2anNZLXFaNm1ITzBZa1owUlJUS0hXdUN0NVB4UU9hUlVObXcwcVJlUmtlTVRPb2NPMjdYd0Jibnkyd2FmYlRBNnQ1SDRkRHJTd0kyR09vYzVfOEkzczRsWQ?oc=5",
+    "pub": "2026-12-16T22:01:47.000Z",
     "sum": ""
    },
    {
@@ -16903,25 +16928,11 @@
     "sum": ""
    },
    {
-    "hd": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5aYlJCZzJoWDhVQ2lhQmUxOWEyOUZiSHRObTZpUG1Mb0pmMm9mTWZZbjhpUGl6M0ljNS1LeDN2SDQ2anNZLXFaNm1ITzBZa1owUlJUS0hXdUN0NVB4UU9hUlVObXcwcVJlUmtlTVRPb2NPMjdYd0Jibnkyd2FmYlRBNnQ1SDRkRHJTd0kyR09vYzVfOEkzczRsWQ?oc=5",
-    "pub": "2026-12-16T20:48:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-16T20:46:34.000Z",
     "sum": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
-   },
-   {
-    "hd": "At Trump’s G-20, Putin got a platform and Zelensky got the blame",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanl3dDVOTFdxVmdnTndTUzdqamg5M3k1T3BVaG1EaGJFWkxPX3BzVmZmbE1ac3lHT3l2Ty1EMks0SDdRZDFWcDR6MklIVWh2elRKS25ORDNSeXhjVDl2VFRRWmY1STNGVEw5b1ZwTHNfalNtcGVHSV92T2JzYlhBbGtzMTlidm01Q1JPTVNVV3hZbFo2bTdiTWVzcUlFVlk?oc=5",
-    "pub": "2026-12-16T20:20:13.000Z",
-    "sum": "By almost any measure, it was the worst Group of 20 summit for Ukraine since Russia’s full-scale invasion began in February 2022."
    },
    {
     "hd": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
@@ -17055,13 +17066,6 @@
     "url": "https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/",
     "pub": "2026-12-16T15:53:17.000Z",
     "sum": "U.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged."
-   },
-   {
-    "hd": "Israeli military says it inadvertently struck a U.N. facility in Syria",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
-    "pub": "2026-12-16T15:43:15.000Z",
-    "sum": "It was not immediately clear whether anyone was hurt in the strike involving one artillery shell in a United Nations-monitored buffer zone."
    }
   ],
   "feeds": [
@@ -17080,8 +17084,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-16T22:30:10.779Z",
-  "lastAttempt": "2026-12-16T22:30:10.779Z",
+  "asOf": "2026-12-16T23:00:17.520Z",
+  "lastAttempt": "2026-12-16T23:00:17.520Z",
   "lastError": null
  }
 }
