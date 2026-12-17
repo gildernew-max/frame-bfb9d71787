@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T08:30:18.780Z",
+ "generatedAt": "2026-12-17T08:45:13.229Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7592,13 +7592,11 @@
   "closeFetchedFor": "2026-12-16"
  },
  "lastRun": {
-  "at": "2026-12-17T08:30:18.780Z",
+  "at": "2026-12-17T08:45:13.229Z",
   "ran": [
-   "weather",
    "alerts",
-   "stockNews",
-   "worldNews",
-   "futures"
+   "futures",
+   "usTempGrid"
   ]
  },
  "rates": {
@@ -13964,62 +13962,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-17T08:30:18.780Z",
-  "lastAttempt": "2026-12-17T08:30:18.780Z",
+  "asOf": "2026-12-17T08:45:13.229Z",
+  "lastAttempt": "2026-12-17T08:45:13.229Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7092.75,
-    "lastTime": 1797495652,
+    "last": 7090.75,
+    "lastTime": 1797496512,
     "settle": 7031.25,
     "settleDate": "2026-12-16",
     "indexClose": 6974.08,
-    "change": 61.5,
-    "changePct": 0.8746666666666667,
-    "expectedOpen": 7035.079953066666,
+    "change": 59.5,
+    "changePct": 0.8462222222222222,
+    "expectedOpen": 7033.096214755555,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 26872.25,
-    "lastTime": 1797495641,
+    "last": 26869,
+    "lastTime": 1797496513,
     "settle": 26513.5,
     "settleDate": "2026-12-16",
     "indexClose": 23448.498,
-    "change": 358.75,
-    "changePct": 1.3530842778207328,
-    "expectedOpen": 23765.775939823106,
+    "change": 355.5,
+    "changePct": 1.3408263714711373,
+    "expectedOpen": 23762.90164489788,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 48550,
-    "lastTime": 1797495639,
+    "last": 48507,
+    "lastTime": 1797496507,
     "settle": 48315,
     "settleDate": "2026-12-16",
     "indexClose": 47916.42,
-    "change": 235,
-    "changePct": 0.48639138983752456,
-    "expectedOpen": 48149.481341198385,
+    "change": 192,
+    "changePct": 0.39739211425023285,
+    "expectedOpen": 48106.83607451102,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2637.1,
-    "lastTime": 1797495634,
+    "last": 2635.1,
+    "lastTime": 1797496512,
     "settle": 2625.199951171875,
     "settleDate": "2026-12-16",
     "indexClose": null,
-    "change": 11.900048828124909,
-    "changePct": 0.4533006646908092,
+    "change": 9.900048828124909,
+    "changePct": 0.37711599162972637,
     "expectedOpen": null,
     "valid": true
    }
@@ -14573,8 +14571,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-17T08:30:18.780Z",
-  "lastAttempt": "2026-12-17T08:30:18.780Z",
+  "asOf": "2026-12-17T08:45:13.229Z",
+  "lastAttempt": "2026-12-17T08:45:13.229Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15849,8 +15847,8 @@
    17.1
   ],
   "asOf": "2026-12-17T08:15:12.087Z",
-  "lastAttempt": "2026-12-17T08:15:12.087Z",
-  "lastError": null
+  "lastAttempt": "2026-12-17T08:45:13.229Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
