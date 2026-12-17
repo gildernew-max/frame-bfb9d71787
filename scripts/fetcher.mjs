@@ -1421,7 +1421,10 @@ export async function runFetch(prevData = {}, env = {}, opts = {}) {
   let reason = null, market = ps.market || null;
   if (!key) {
     stocks.status = 'key-pending';
-    stocks.lastError = 'No Finnhub key configured (FINNHUB_KEY secret)';
+    const missingKey = 'No Finnhub key configured (FINNHUB_KEY secret)';
+    const hasPx = ps.quotes && Object.keys(ps.quotes).some(k => ps.quotes[k] && ps.quotes[k].px);
+    if (!hasPx) stocks.lastError = missingKey;
+    else if (stocks.lastError === missingKey) stocks.lastError = null;
     if (inSession && ageMin(ps.asOf, now) >= 12) reason = 'session';
     else if (closeWindow) reason = 'close';
     else if (neverFetchedIndexes || force) reason = 'initial';

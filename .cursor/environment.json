@@ -1,0 +1,9 @@
+{
+  "name": "Frame dashboard",
+  "user": "ubuntu",
+  "install": "[ ! -d '/agent/repos/frame-bfb9d71787' ] || cd '/agent/repos/frame-bfb9d71787' || exit $?\nnode -e 'const major = Number(process.versions.node.split(\".\")[0]); if (!(major >= 18)) { console.error(\"Node 18+ required, found \" + process.version); process.exit(1); } console.log(\"node \" + process.version)'\ntest -f scripts/server.mjs\ntest -f scripts/fetcher.mjs\ntest -f scripts/update.mjs\ntest -f docs/index.html\ntest -f docs/data.json\n",
+  "start": "[ ! -d '/agent/repos/frame-bfb9d71787' ] || cd '/agent/repos/frame-bfb9d71787' || exit $?\nmkdir -p .local\nif [ ! -s .local/data.json ] && [ -f docs/data.json ]; then\n  cp docs/data.json .local/data.json\nfi\nPORT=\"${PORT:-8787}\"\nif curl -sf -o /dev/null --max-time 2 \"http://127.0.0.1:${PORT}/\"; then\n  echo \"Frame dashboard already listening on port ${PORT}\"\n  exit 0\nfi\nexport PORT\nexec node scripts/server.mjs\n",
+  "ports": [
+    { "name": "dashboard", "port": 8787 }
+  ]
+}

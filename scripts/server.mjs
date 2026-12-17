@@ -12,7 +12,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DOCS = join(root, 'docs');
 const DATA = process.env.DATA_PATH || join(root, '.local', 'data.json');
 const PORT = Number(process.env.PORT || 8787);
-const TYPES = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.js': 'text/javascript' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.ico': 'image/x-icon' };
 
 async function env() {
   const e = { ...process.env };
