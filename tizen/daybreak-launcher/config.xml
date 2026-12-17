@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://gildernew-max.github.io/frame-bfb9d71787/tizen/DaybrkLnch" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="DaybrkLnch.Daybreak" package="DaybrkLnch" required_version="6.5"/>
+    <tizen:profile name="tv-samsung"/>
+    <name>Daybreak</name>
+    <description>Opens the live Daybreak board full screen.</description>
+    <author>Dave</author>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+    <feature name="http://tizen.org/feature/screen.size.all"/>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <access origin="*" subdomains="true"/>
+    <!-- Space-separated hosts the app's top window may navigate to. 192.168.68.84 is Home
+         Assistant, which serves the family scoreboards the board's tiles open. -->
+    <tizen:allow-navigation>gildernew-max.github.io 192.168.68.84</tizen:allow-navigation>
+    <!-- Permissive on purpose: the remote board relies on inline scripts and third-party tiles. -->
+    <tizen:content-security-policy>default-src * data: blob: 'unsafe-inline' 'unsafe-eval'; img-src * data: blob:; style-src * 'unsafe-inline'; script-src * 'unsafe-inline' 'unsafe-eval'</tizen:content-security-policy>
+    <tizen:setting screen-orientation="landscape" context-menu="disable" background-support="disable" encryption="disable" install-location="auto" hwkey-event="enable"/>
+</widget>
