@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T20:45:20.934Z",
+ "generatedAt": "2026-12-17T21:00:13.743Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-17T20:45:20.934Z"
+   "checkedAt": "2026-12-17T21:00:13.743Z"
   },
   "quotes": {
    "NVDA": {
@@ -7633,13 +7633,14 @@
   "closeFetchedFor": "2026-12-16"
  },
  "lastRun": {
-  "at": "2026-12-17T20:45:20.934Z",
+  "at": "2026-12-17T21:00:13.743Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14615,8 +14616,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-17T20:45:20.934Z",
-  "lastAttempt": "2026-12-17T20:45:20.934Z",
+  "asOf": "2026-12-17T21:00:13.743Z",
+  "lastAttempt": "2026-12-17T21:00:13.743Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15891,7 +15892,7 @@
    20.8
   ],
   "asOf": "2026-12-17T15:45:12.944Z",
-  "lastAttempt": "2026-12-17T20:45:20.934Z",
+  "lastAttempt": "2026-12-17T21:00:13.743Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15921,95 +15922,95 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-17T20:45:21.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-17T20:59:51.000Z",
   "sessionDate": "2026-12-17",
   "gainers": [
    {
     "s": "AGLT",
     "n": "Agility Robotics, Inc.",
-    "ch": 23.05,
-    "px": 12.65,
-    "cap": 3062436864,
-    "t": 1797540314
+    "ch": 23.83,
+    "px": 12.73,
+    "cap": 3081804288,
+    "t": 1797541170
    },
    {
     "s": "BMNR",
     "n": "BitMine Immersion Technologies,",
-    "ch": 17.21,
-    "px": 12.495,
-    "cap": 7827505152,
-    "t": 1797540318
-   },
-   {
-    "s": "CRDO",
-    "n": "Credo Technology Group Holding ",
-    "ch": 15.43,
-    "px": 106.92,
-    "cap": 20217712640,
-    "t": 1797540320
+    "ch": 17.4,
+    "px": 12.515,
+    "cap": 7840034816,
+    "t": 1797541138
    },
    {
     "s": "GLXY",
     "n": "Galaxy Digital Inc.",
-    "ch": 14.47,
-    "px": 10.325,
-    "cap": 3982734080,
-    "t": 1797540321
+    "ch": 16.19,
+    "px": 10.48,
+    "cap": 4042523136,
+    "t": 1797541170
    },
    {
-    "s": "BRVE",
-    "n": "Braveheart Bio, Inc.",
-    "ch": 14.42,
-    "px": 40.32,
-    "cap": 3309130752,
-    "t": 1797540275
+    "s": "CRDO",
+    "n": "Credo Technology Group Holding ",
+    "ch": 15.59,
+    "px": 107.07,
+    "cap": 20246077440,
+    "t": 1797541169
+   },
+   {
+    "s": "ALAB",
+    "n": "Astera Labs, Inc.",
+    "ch": 14.51,
+    "px": 237.5,
+    "cap": 41510744064,
+    "t": 1797541170
    }
   ],
   "losers": [
    {
     "s": "GRAL",
     "n": "GRAIL, Inc.",
-    "ch": -8.9,
-    "px": 90.5,
-    "cap": 4069076480,
-    "t": 1797540320
+    "ch": -8.57,
+    "px": 90.8192,
+    "cap": 4083428352,
+    "t": 1797541191
    },
    {
     "s": "FA",
     "n": "First Advantage Corporation",
-    "ch": -5.73,
-    "px": 20.065,
-    "cap": 3450583552,
-    "t": 1797540320
-   },
-   {
-    "s": "LEN-B",
-    "n": "Lennar Corporation",
-    "ch": -5.49,
-    "px": 64.34,
-    "cap": 15306500096,
-    "t": 1797540311
+    "ch": -6.25,
+    "px": 19.955,
+    "cap": 3431666688,
+    "t": 1797541191
    },
    {
     "s": "LEN",
     "n": "Lennar Corporation",
-    "ch": -5.28,
-    "px": 66.24,
-    "cap": 15758511104,
-    "t": 1797540315
+    "ch": -5.51,
+    "px": 66.08,
+    "cap": 15720448000,
+    "t": 1797541151
    },
    {
-    "s": "JBS",
-    "n": "JBS N.V.",
-    "ch": -5.28,
-    "px": 13.015,
-    "cap": 42811068416,
-    "t": 1797540317
+    "s": "SPOT",
+    "n": "Spotify Technology S.A.",
+    "ch": -5.21,
+    "px": 580.6,
+    "cap": 119328071680,
+    "t": 1797541151
+   },
+   {
+    "s": "PPC",
+    "n": "Pilgrim's Pride Corporation",
+    "ch": -5.16,
+    "px": 28.31,
+    "cap": 6740951040,
+    "t": 1797541186
    }
   ],
-  "asOf": "2026-12-17T20:45:20.934Z",
-  "lastAttempt": "2026-12-17T20:45:20.934Z",
+  "asOf": "2026-12-17T21:00:13.743Z",
+  "lastAttempt": "2026-12-17T21:00:13.743Z",
   "lastError": null
  },
  "sectors": {
@@ -16019,91 +16020,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 164.75,
-    "d": 5.24,
-    "t": 1797540320
+    "px": 165.3,
+    "d": 5.6,
+    "t": 1797541151
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 110.99,
-    "d": 2.01,
-    "t": 1797540314
+    "px": 111.08,
+    "d": 2.1,
+    "t": 1797541150
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 115.22,
-    "d": 1.67,
-    "t": 1797540319
+    "px": 115.28,
+    "d": 1.72,
+    "t": 1797541150
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 54.14,
-    "d": 1.82,
-    "t": 1797540321
+    "px": 54.2,
+    "d": 1.94,
+    "t": 1797541151
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 177.81,
-    "d": 0.84,
-    "t": 1797540321
+    "px": 177.8,
+    "d": 0.83,
+    "t": 1797541148
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 163.32,
-    "d": 2,
-    "t": 1797540321
+    "px": 163.62,
+    "d": 2.19,
+    "t": 1797541151
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 87.99,
-    "d": 0.3,
-    "t": 1797540312
+    "px": 87.97,
+    "d": 0.28,
+    "t": 1797541151
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 58.64,
-    "d": 2.54,
-    "t": 1797540321
+    "px": 58.66,
+    "d": 2.56,
+    "t": 1797541150
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 42.62,
-    "d": 1.57,
-    "t": 1797540318
+    "px": 42.7,
+    "d": 1.75,
+    "t": 1797541150
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 44.04,
-    "d": 0.64,
-    "t": 1797540321
+    "px": 44.2,
+    "d": 1.01,
+    "t": 1797541149
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 48.39,
-    "d": 0.93,
-    "t": 1797540293
+    "px": 48.47,
+    "d": 1.1,
+    "t": 1797541149
    }
   ],
-  "sessionTime": "2026-12-17T20:45:21.000Z",
+  "sessionTime": "2026-12-17T20:59:11.000Z",
   "sessionDate": "2026-12-17",
-  "asOf": "2026-12-17T20:45:20.934Z",
-  "lastAttempt": "2026-12-17T20:45:20.934Z",
+  "asOf": "2026-12-17T21:00:13.743Z",
+  "lastAttempt": "2026-12-17T21:00:13.743Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-17T14:30:11.665Z",
-  "lastAttempt": "2026-12-17T14:30:11.665Z",
+  "asOf": "2026-12-17T21:00:13.743Z",
+  "lastAttempt": "2026-12-17T21:00:13.743Z",
   "items": {
    "NVDA": {
     "session": "pre",
@@ -16150,11 +16151,46 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/17/nvidia-or-anthropic-here-s-which-stock-analysts-expect-to-perform-better-by-the-end-of-2027/?.tsrc=rss",
+      "pub": "2026-12-17T20:36:01.000Z",
+      "sum": "Analysts may see more upside potential for this one stock in 2027, but it may also carry more short- and long-term risk."
+     },
+     {
+      "hd": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "src": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+      "pub": "2026-12-17T20:35:00.000Z",
+      "sum": "Commerce Secretary Howard Lutnick defended himself against withering questions from senators and blames others for lapses on preventing AI chip smuggling."
+     },
+     {
+      "hd": "Why Michael Burry Flipped From Nvidia (NVDA) Puts to Calls",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/why-michael-burry-flipped-nvidia-203000555.html?.tsrc=rss",
+      "pub": "2026-12-17T20:30:00.000Z",
+      "sum": "“The Big Short” investor Michael Burry has closed his remaining put options on Nvidia (NVDA) and bought long-dated, far out-of-the-money call options (LEAPs). The move signals he sees room for a near-term bounce rather than more immediate downside. However, Burry is not turning bullish on Nvidia. Instead, he wants protection against a rebound in AI stocks, while lower options volatility has made the calls cheaper to buy. In a December 16 post on his Cassandra Unchained Substack, Burry wrote, “I"
+     },
+     {
+      "hd": "Opinion: There’s No “Mega Bear Case for 27 Semi Earnings,” per Warren Pies. Micron Has to Prove It Today",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/opinion-theres-no-mega-bear-case-for-27-semi-earnings-per-warren-pies-micron-has-to-prove-it-today?ref=yahoofinance&tlnk=yf-261217-w7qchw88&.tsrc=rss",
+      "pub": "2026-12-17T20:19:24.000Z",
+      "sum": "Key TakeawaysCharles Schwab’s Liz Ann Sonders says Nvidia and Micron drive about 60% of tech’s expected 2027 earnings growth, and Warren Pies doesn’t see a deep cut coming to 2027 chip earnings. Analysts still expect Micron’s normalized EPS to more than double to $175."
+     },
+     {
       "hd": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html?.tsrc=rss",
       "pub": "2026-12-17T20:15:28.000Z",
       "sum": "Investing.com -- NVIDIA (NVDA) trades at a fraction of AMD’s (AMD) valuation despite generating substantially higher profit margins, highlighting just how much future growth investors are pricing into AMD. NVIDIA trades at 13.1 times earnings, compared with 97.4 times for AMD, while its net margin is more than four times as high. That makes NVIDIA look considerably cheaper on current fundamentals, although AMD’s valuation reflects expectations for much stronger future growth."
+     },
+     {
+      "hd": "What Is Nvidia (NVDA) Telling Investors As Senate Scrutiny Of China Shipments Grows?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-telling-investors-senate-201025941.html?.tsrc=rss",
+      "pub": "2026-12-17T20:10:25.000Z",
+      "sum": "On 17 December 2026, Nvidia (NasdaqGS:NVDA) featured in a U.S. Senate Banking Committee hearing on alleged AI chip smuggling to China. Senators pressed Commerce Secretary Gina Raimondo on claims that Nvidia chips reached Chinese buyers on \"no sale\" and restricted-entity lists. Lawmakers highlighted reports that Nvidia internally blocked some customers as U.S. agencies pursue espionage and export control investigations. The Senate scrutiny of alleged Nvidia AI chip smuggling to China now sits..."
      },
      {
       "hd": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
@@ -16178,46 +16214,11 @@
       "sum": "Key TakeawaysOracle stock jumped 7% today in an Nvidia-led rally that also lifted Arm Holdings, Applied Digital, Vertiv and Sandisk. Federal regulators approved a gas pipeline for Oracle’s Project Jupiter campus in New Mexico, which clears one hurdle for its OpenAI build."
      },
      {
-      "hd": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/d3a16b19-9fd0-3df5-8169-4e6734c13e78/why-anthropic-wants-%2417.html?.tsrc=rss",
-      "pub": "2026-12-17T19:55:00.000Z",
-      "sum": "The company is reportedly in talks to raise $17 billion through the debt market to buy Nvidia chips."
-     },
-     {
-      "hd": "Apollo Soars 7% on $17 Billion Anthropic Chip Talks: Partner Sees “$1.8 Trillion of External Finance Needs”",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/apollo-soars-7-on-17-billion-anthropic-chip-talks-partner-sees-1-8-trillion-of-external-finance-needs?ref=yahoofinance&tlnk=yf-261217-684vxw8h&.tsrc=rss",
-      "pub": "2026-12-17T19:52:44.000Z",
-      "sum": "Key TakeawaysApollo shares rose 7% on reports it’s helping finance Anthropic’s talks to borrow $17 billion for Nvidia chips, as AI stocks including Wolfspeed rallied. An Apollo partner puts AI’s need for outside money at $1."
-     },
-     {
-      "hd": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-      "src": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
-      "pub": "2026-12-17T19:47:00.000Z",
-      "sum": "Commerce Secretary Howard Lutnick defended himself against withering questions from senators and blames others for lapses on preventing AI chip smuggling."
-     },
-     {
       "hd": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
       "src": "AP News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
       "pub": "2026-12-17T19:44:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2fa70418b36fb71f8e6126fe931f1b52303b76ef08986701249e14248b74b338",
-      "pub": "2026-12-17T19:42:47.000Z",
-      "sum": "Alibaba and Tencent are reportedly exploring access to advanced AI computing power through US data centers as Washington tightens semiconductor export restrictions."
-     },
-     {
-      "hd": "Lutnick 'Evaded Responsibility' in Testimony, Says Panetta",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/lutnick-evaded-responsibility-testimony-says-193459274.html?.tsrc=rss",
-      "pub": "2026-12-17T19:34:59.000Z",
-      "sum": "Leon Panetta, who served as both Defense Secretary and CIA director, said that Commerce Secretary Howard Lutnick 'evaded responsibility' during his testimony in front of the Senate Banking Committee on export controls around Nvidia chips. Panetta said that President Trump should have established an investigation into how chips were found in Chinese-affiliated facilities, instead of leaving it to Congress to call on individual members of his administration to testify."
      },
      {
       "hd": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
@@ -16327,14 +16328,21 @@
     ],
     "fetched": {
      "Finnhub": 129,
-     "Yahoo": 11,
-     "Google News": 65,
-     "Nasdaq": 9,
+     "Yahoo": 12,
+     "Google News": 63,
+     "Nasdaq": 10,
      "Seeking Alpha": 24
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?.tsrc=rss",
+      "pub": "2026-12-17T20:36:01.000Z",
+      "sum": "Stellantis is pausing every North American assembly plant it runs."
+     },
      {
       "hd": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening",
       "src": "Yahoo Finance",
@@ -16411,13 +16419,6 @@
       "url": "https://finnhub.io/api/news?id=b5ff43f0b74a6f45fbbf86ceebdb1cf31c6aa576f664ab6da50924834f1f3a5e",
       "pub": "2026-12-17T15:14:19.000Z",
       "sum": "Tesla's burgeoning robotaxi network hit a setback in Texas this week."
-     },
-     {
-      "hd": "TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=8cd9f13470dc791d6c72e4b7a35138b90ab4d0acb1a9c2817948ee250fbb7ebf",
-      "pub": "2026-12-17T15:11:00.000Z",
-      "sum": "TSLA's AI ambitions meet GM's cash flow strength and steep valuation discount. Which auto stock offers the better balance of risk and reward heading into 2027?"
      },
      {
       "hd": "GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape",
@@ -16513,8 +16514,8 @@
     ],
     "fetched": {
      "Finnhub": 158,
-     "Yahoo": 10,
-     "Google News": 18,
+     "Yahoo": 11,
+     "Google News": 19,
      "Nasdaq": 6,
      "Seeking Alpha": 8
     }
@@ -16529,16 +16530,23 @@
       "sum": "Elon Musk’s SpaceX (NASDAQ:SPCX) wants to run AI in space. But a company whose data centers ride on SpaceX rockets says orbit is better suited to a simpler job: storing data. That company is Lonestar Data Holdings, whose CEO, Stephen..."
      },
      {
+      "hd": "Firefly Aerospace (FLY) Could Be 51% Undervalued Following Eclipse Execution Questions",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-fly-could-51-201254584.html?.tsrc=rss",
+      "pub": "2026-12-17T20:12:54.000Z",
+      "sum": "Firefly Aerospace (FLY) is back on investor radar after SpaceX flew three national security missions in one week, highlighting the gap while Firefly continues engine qualification for its medium lift Eclipse rocket. That gap in launch cadence is showing up in the chart. Firefly Aerospace’s share price is down 24.87% year to date and 20.60% over the past month, yet the 1 year total shareholder return has only declined 3.67%. This points to fading near term momentum as investors reassess..."
+     },
+     {
       "hd": "SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-colossus-3-expectations-195713757.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=4986217e5fcaff8d40b3b917bdc0bf4ef60a146db281117c911bb8b4c6006f2e",
       "pub": "2026-12-17T19:57:13.000Z",
       "sum": "Space Exploration Technologies Corp. (SPCX), or SpaceX, has a Colossus 3 project that may be generating excitement, but the cash flow burden behind it raises serious questions about the stock’s valuation. The tech company with exposure to artificial intelligence (AI), space exploration, and connectivity has had a wild ride in the stock market since its initial public offering (IPO) in June. Its stock surged from its $135 debut to a peak of $225.64 before pulling back toward its IPO price amid De"
      },
      {
       "hd": "Could SpaceX Actually Climb 99%? Or Is Morgan Stanley Totally Wrong?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/could-spacex-actually-climb-99-or-is-morgan-stanley-totally-wrong?ref=yahoofinance&tlnk=yf-261217-6cw4v4p2&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=d1093bc14b47241a7924d176f0a586ff9ae9328b84010294fca66a4af98f7ce5",
       "pub": "2026-12-17T19:09:18.000Z",
       "sum": "Key TakeawaysMorgan Stanley kept its $300 price target on SpaceX on Dec. 16."
      },
@@ -16552,7 +16560,7 @@
      {
       "hd": "Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/broadcom-soars-7-in-chip-rally-as-musk-calls-spacex-chip-report-not-true?ref=yahoofinance&tlnk=yf-261217-cmc9cf23&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=1b669fa37a50b4c6cedc1201d09c002695656cf9645852723d056f1ad7dde157",
       "pub": "2026-12-17T19:05:28.000Z",
       "sum": "Key TakeawaysBroadcom shares rose 7% as a chip rally carried into a second day, with Seagate and Lam Research up too. Elon Musk called a Reuters report that SpaceX is building an AI chip with Broadcom “not true."
      },
@@ -16590,13 +16598,6 @@
       "url": "https://finnhub.io/api/news?id=2d646c8aae0f9bc64984c26b42fba8c287b5d707832df13ae6fabb535b0155c3",
       "pub": "2026-12-17T17:20:36.000Z",
       "sum": "Key TakeawaysStarlink’s Mini 2 is shipping to preorder customers, but only with Residential Max, in a $999 bundle with a year of Roam Unlimited. SpaceX is using the new dish to lift revenue per user, which fell to $69 a month in the third quarter from $83 a year earlier."
-     },
-     {
-      "hd": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4ba010a8c4db3f6cc7dd8a9605222056ed3ca52fc1d2adca9eaf93b40007e9e1",
-      "pub": "2026-12-17T17:17:04.000Z",
-      "sum": "Tesla's most direct route to SpaceX's upside just collapsed, yet shares are rebounding and the stock still trades at a steep premium. Can autonomy and energy justify the price without a rocket company attached?"
      },
      {
       "hd": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
@@ -16698,7 +16699,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 157,
+     "Finnhub": 154,
      "Yahoo": 10,
      "Google News": 21,
      "Nasdaq": 1,
@@ -16707,6 +16708,20 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "4 Reasons Why Anthropic Stock (ANT) Could Double in 2027",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/4-reasons-why-anthropic-stock-204400969.html?.tsrc=rss",
+      "pub": "2026-12-17T20:44:00.000Z",
+      "sum": "Anthropic (ANT) stock could double in price by the end of 2027, even without an expansion in its valuation multiple. Few companies in the exclusive trillion-dollar club offer a remotely reasonable case for doubling over the next 12 months, yet ANT may be one of them. Since its initial public offering (IPO) in November, priced at $83 per share, ANT has already posted gains of more than 50%. The company is now worth nearly $1.65 trillion, and Wall Street has been raising its long-term revenue proj"
+     },
+     {
+      "hd": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/17/nvidia-or-anthropic-here-s-which-stock-analysts-expect-to-perform-better-by-the-end-of-2027/?.tsrc=rss",
+      "pub": "2026-12-17T20:36:01.000Z",
+      "sum": "Analysts may see more upside potential for this one stock in 2027, but it may also carry more short- and long-term risk."
+     },
      {
       "hd": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
       "src": "Yahoo Finance",
@@ -16762,20 +16777,6 @@
       "url": "https://www.tikr.com/blog/ge-vernova-rises-5-eaton-up-5-as-anthropic-seeks-17-billion-loan-for-nvidia-chips?ref=yahoofinance&tlnk=yf-261217-cm2r6cj5&.tsrc=rss",
       "pub": "2026-12-17T18:00:13.000Z",
       "sum": "Key TakeawaysGE Vernova rose 5% after Bloomberg reported that Anthropic is in talks to borrow about $17 billion for Nvidia chips, and Eaton, Vertiv, Quanta Services and Innio rose too. The report eases the AI-financing worry behind December’s slide, and GE Vernova’s orders kept growing despite two downgrades."
-     },
-     {
-      "hd": "TeraWulf Rises 3% on $5.25 Billion Anthropic-Backed Bond Pricing: “Significant Positive”",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/terawulf-rises-3-on-5-25-billion-anthropic-backed-bond-pricing-significant-positive?ref=yahoofinance&tlnk=yf-261217-43v24gj9&.tsrc=rss",
-      "pub": "2026-12-17T17:59:29.000Z",
-      "sum": "Key TakeawaysTeraWulf shares rose 3% after the company priced $5. 25 billion of 10."
-     },
-     {
-      "hd": "Four states sue Anthropic, and they don't even want its money",
-      "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/technology/anthropic-lawsuit-wants-freeze-on-ai-artificial-intelligence-bigger-risk-than-fine?.tsrc=rss",
-      "pub": "2026-12-17T17:34:44.000Z",
-      "sum": "The complaint seeks no fines from Anthropic or its rivals. What it wants from a judge could cost shareholders far more."
      },
      {
       "hd": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
@@ -16884,20 +16885,27 @@
      }
     ],
     "fetched": {
-     "Finnhub": 138,
-     "Yahoo": 7,
+     "Finnhub": 137,
+     "Yahoo": 9,
      "Google News": 44,
      "Nasdaq": 10,
      "Seeking Alpha": 25
     }
    }
   },
-  "asOf": "2026-12-17T20:30:17.609Z",
-  "lastAttempt": "2026-12-17T20:30:17.609Z",
+  "asOf": "2026-12-17T21:00:13.743Z",
+  "lastAttempt": "2026-12-17T21:00:13.743Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+    "pub": "2026-12-17T20:35:57.000Z",
+    "sum": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force."
+   },
    {
     "hd": "Federal judge blasts Pentagon for continued restrictions on transgender service members",
     "src": "Politico",
@@ -16934,17 +16942,24 @@
     "sum": ""
    },
    {
-    "hd": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-    "pub": "2026-12-17T18:57:04.000Z",
-    "sum": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force."
+    "hd": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
+    "src": "ProPublica",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13Mjd1ZXVGaHJLMlg2THhldjdqcE9rME9wYlZfekNGNWtXM1IyRmZpb1U4X0g0MkRwc3Y2SlE5UGt5MnFPUHEtSTJ3eUdzM0V6bXNvRWZ3TFd4bjlTbV8teG5XNm04Mk1EaTFWZnpwaW5RUWltdXpHYVh2X2hrakk?oc=5",
+    "pub": "2026-12-17T18:50:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
     "pub": "2026-12-17T18:44:09.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
+    "src": "The Kyiv Independent",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3ZvZ1FtcVlkS2RTWDhtcjd2ZFQxMnpldWhvUTBlRnQ2c1h0cG1TQmtOc3JvSGdKZmpMbWZITFhqdTVTaFhlak44MzVzajZWSjFoSktOaHV5MlpZMmViWURWeUVGVl91RFFQcXhxWW1peXplR25lV1VfX0xmLUlOTzFTc2VWVnR5dXlCUlg4TFBDUU1aS1UtbXJ0aEtXanZoMTBQaHlJb20xekI4LTZQb0MtNldwbERpVUxYMWo2SlZJdklid2xaU1RrckRabzZZUFpESGln?oc=5",
+    "pub": "2026-12-17T18:21:42.000Z",
     "sum": ""
    },
    {
@@ -17039,18 +17054,18 @@
     "sum": ""
    },
    {
-    "hd": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’",
-    "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
-    "pub": "2026-12-17T17:17:26.000Z",
-    "sum": ""
-   },
-   {
     "hd": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
     "pub": "2026-12-17T17:17:26.000Z",
     "sum": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk."
+   },
+   {
+    "hd": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’",
+    "src": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+    "pub": "2026-12-17T17:17:26.000Z",
+    "sum": ""
    },
    {
     "hd": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
@@ -17093,20 +17108,6 @@
     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
     "pub": "2026-12-17T15:31:27.000Z",
     "sum": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president."
-   },
-   {
-    "hd": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-    "src": "PBS",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclhKUDlsN2ZJVy1KckZqT3N3dUFvQjVYd2R2Z2owNlpaQjQxcVNrUmF4bk85R2luY0wtaGR5Uk5oX3J5Wk5ya293VlhTcEtCU1E3SjBSNTNPWk9HNVA5MXo0QmN5LXZTRndkVjJuOE4wWFY4Y1ZRdEJfd21YRFZNREFRZWtuTXp2a2w0bk1ZVXhoQ2hhSTlMRGx4azllVjlWN0VrRkFaMkc3OG55LXpibnhEOXRqaHM0?oc=5",
-    "pub": "2026-12-17T15:28:56.000Z",
-    "sum": "Prime Minister Andy Burnham says the U.K. will abolish Parliament’s unelected 700-year-old House of Lords under sweeping reforms designed to carry out the “rewiring” of the British state and spread power around the country"
-   },
-   {
-    "hd": "Netanyahu calls for new rally against government after days of violent protests",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
-    "pub": "2026-12-17T15:25:46.000Z",
-    "sum": "The former prime minister also condemned violence by his supporters, saying it could undermine “the just struggle to topple the government of fraud and surrender.”"
    }
   ],
   "feeds": [
@@ -17125,8 +17126,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-17T20:30:17.609Z",
-  "lastAttempt": "2026-12-17T20:30:17.609Z",
+  "asOf": "2026-12-17T21:00:13.743Z",
+  "lastAttempt": "2026-12-17T21:00:13.743Z",
   "lastError": null
  }
 }
