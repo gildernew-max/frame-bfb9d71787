@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T07:15:17.278Z",
+ "generatedAt": "2026-12-18T07:30:15.670Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 37,
+     "temp": 36,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 3,
-     "windDir": "NNW",
-     "observed": "2026-12-18T01:30"
+     "windMph": 4,
+     "windDir": "NW",
+     "observed": "2026-12-18T02:30"
     },
     "today": {
      "h": 49,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-18T02:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 36,
-      "pop": 0
-     },
-     {
       "t": "2026-12-18T03:00",
       "i": "sun",
       "text": "Clear",
@@ -136,7 +129,7 @@
       "t": "2026-12-18T04:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 35,
+      "temp": 34,
       "pop": 0
      },
      {
@@ -149,7 +142,7 @@
      {
       "t": "2026-12-18T06:00",
       "i": "cloud",
-      "text": "Overcast",
+      "text": "Fog",
       "temp": 33,
       "pop": 0
      },
@@ -157,34 +150,34 @@
       "t": "2026-12-18T07:00",
       "i": "cloud",
       "text": "Fog",
-      "temp": 33,
+      "temp": 34,
       "pop": 0
      },
      {
       "t": "2026-12-18T08:00",
       "i": "cloud",
       "text": "Fog",
-      "temp": 33,
+      "temp": 34,
       "pop": 0
      },
      {
       "t": "2026-12-18T09:00",
       "i": "cloud",
       "text": "Fog",
-      "temp": 34,
+      "temp": 35,
       "pop": 0
      },
      {
       "t": "2026-12-18T10:00",
       "i": "cloud",
       "text": "Fog",
-      "temp": 37,
+      "temp": 36,
       "pop": 0
      },
      {
       "t": "2026-12-18T11:00",
       "i": "cloud",
-      "text": "Fog",
+      "text": "Overcast",
       "temp": 40,
       "pop": 0
      },
@@ -192,14 +185,21 @@
       "t": "2026-12-18T12:00",
       "i": "partly",
       "text": "Partly cloudy",
-      "temp": 44,
+      "temp": 42,
       "pop": 0
      },
      {
       "t": "2026-12-18T13:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 47,
+      "temp": 46,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-18T14:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 48,
       "pop": 0
      }
     ]
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 18,
+     "temp": 17,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 4,
-     "windDir": "NW",
-     "observed": "2026-12-18T00:30"
+     "windMph": 6,
+     "windDir": "N",
+     "observed": "2026-12-18T01:30"
     },
     "today": {
      "h": 26,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-18T01:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 18,
-      "pop": 0
-     },
-     {
       "t": "2026-12-18T02:00",
       "i": "sun",
       "text": "Clear",
@@ -348,7 +341,7 @@
       "t": "2026-12-18T05:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 15,
+      "temp": 14,
       "pop": 0
      },
      {
@@ -381,8 +374,8 @@
      },
      {
       "t": "2026-12-18T10:00",
-      "i": "sun",
-      "text": "Clear",
+      "i": "partly",
+      "text": "Partly cloudy",
       "temp": 17,
       "pop": 0
      },
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 23,
       "pop": 0
+     },
+     {
+      "t": "2026-12-18T13:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 24,
+      "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-18T06:30:15.422Z",
-  "lastAttempt": "2026-12-18T06:30:15.422Z",
+  "asOf": "2026-12-18T07:30:15.670Z",
+  "lastAttempt": "2026-12-18T07:30:15.670Z",
   "lastError": null
  },
  "nfl": {
@@ -7597,11 +7597,12 @@
   "closeFetchedFor": "2026-12-17"
  },
  "lastRun": {
-  "at": "2026-12-18T07:15:17.278Z",
+  "at": "2026-12-18T07:30:15.670Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13969,62 +13970,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-18T07:15:17.278Z",
-  "lastAttempt": "2026-12-18T07:15:17.278Z",
+  "asOf": "2026-12-18T07:30:15.670Z",
+  "lastAttempt": "2026-12-18T07:30:15.670Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7227,
-    "lastTime": 1797577510,
+    "last": 7235.75,
+    "lastTime": 1797578423,
     "settle": 7267.75,
     "settleDate": "2026-12-17",
     "indexClose": 7196.6,
-    "change": -40.75,
-    "changePct": -0.5606962264799973,
-    "expectedOpen": 7156.248935365141,
+    "change": -32,
+    "changePct": -0.4403013312235561,
+    "expectedOpen": 7164.913274397166,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27414.25,
-    "lastTime": 1797577517,
+    "last": 27463.25,
+    "lastTime": 1797578426,
     "settle": 27697.5,
     "settleDate": "2026-12-17",
     "indexClose": 24420.176,
-    "change": -283.25,
-    "changePct": -1.0226554743207872,
-    "expectedOpen": 24170.44173329723,
+    "change": -234.25,
+    "changePct": -0.8457442007401389,
+    "expectedOpen": 24213.643777669466,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 49313,
-    "lastTime": 1797577506,
+    "last": 49350,
+    "lastTime": 1797578422,
     "settle": 49400,
     "settleDate": "2026-12-17",
     "indexClose": 48973.79,
-    "change": -87,
-    "changePct": -0.17611336032388664,
-    "expectedOpen": 48887.54061275304,
+    "change": -50,
+    "changePct": -0.10121457489878542,
+    "expectedOpen": 48924.22138663968,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2683.2,
-    "lastTime": 1797577505,
+    "last": 2685,
+    "lastTime": 1797578422,
     "settle": 2690.199951171875,
     "settleDate": "2026-12-17",
     "indexClose": null,
-    "change": -6.999951171875182,
-    "changePct": -0.2602018920127458,
+    "change": -5.199951171875,
+    "changePct": -0.19329236734280122,
     "expectedOpen": null,
     "valid": true
    }
@@ -14578,8 +14579,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-18T07:15:17.278Z",
-  "lastAttempt": "2026-12-18T07:15:17.278Z",
+  "asOf": "2026-12-18T07:30:15.670Z",
+  "lastAttempt": "2026-12-18T07:30:15.670Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15854,7 +15855,7 @@
    14.2
   ],
   "asOf": "2026-12-17T22:31:34.732Z",
-  "lastAttempt": "2026-12-18T07:15:17.278Z",
+  "lastAttempt": "2026-12-18T07:30:15.670Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16113,11 +16114,25 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/huawei-targets-doubling-ai-chip-063224588.html?.tsrc=rss",
+      "pub": "2026-12-18T06:32:24.000Z",
+      "sum": "Investing.com-- Huawei Technologies aims to more than double shipments of its artificial intelligence chips to over 2 million units in 2027, seeking to gain market share from U.S. rival Nvidia (NASDAQ:NVDA) in China, Reuters reported on Friday, citing people familiar with the matter."
+     },
+     {
       "hd": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=2f782f60ba867ac9aef5a8b91cdbf0f51ff7eeadc9ea1c44d3177079224700c0",
       "pub": "2026-12-18T05:40:48.000Z",
       "sum": "S3 Partners founder Bob Sloan believes short covering could fuel further rallies as bearish investors buy back shares to lock in profits."
+     },
+     {
+      "hd": "Investigations deepen around Nvidia and Jensen Huang",
+      "src": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "pub": "2026-12-18T05:32:04.000Z",
+      "sum": ""
      },
      {
       "hd": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?",
@@ -16139,6 +16154,13 @@
       "url": "https://finnhub.io/api/news?id=10a7e0cd816c68e873a2803000264fe52cddde4c86d5c8eda09aeb1cb6a99eab",
       "pub": "2026-12-18T04:51:13.000Z",
       "sum": "He cautioned against abandoning AI too soon, highlighting how Google and Amazon shares averaged 146 times their August 2004 prices at their respective 2026 peaks."
+     },
+     {
+      "hd": "Nvidia: Lutnick’s Finger-Pointing Will Rouse Beijing",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEJIaWhzWmlNWFVqOVBiVWU0YXBsVDlhVGpUMlIxRWVOYWtoOENrR2lIZHlSNmtOU2lzSkV3ZGpyOWhOQXZUWjVZTVZ1c3ZwUHQwWGc0TU9Tclk1NmlwcERFckwxT1hOUlBCNHFhZll5UTZ5RVN6Z05tTVV3NWY4X2RXMjNIVExKVXA0SkRVbE1TUURlSExfYVp6aDQ2ZElMM3ZUODJQNVM?oc=5",
+      "pub": "2026-12-18T04:45:00.000Z",
+      "sum": ""
      },
      {
       "hd": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
@@ -16167,20 +16189,6 @@
       "url": "https://finnhub.io/api/news?id=50dc52a556c03d3d097474b82bfc3e392a1926b48e91a7c052dc4c3605dc683f",
       "pub": "2026-12-18T04:17:00.000Z",
       "sum": "Here is what Morgan Stanley says could happen to Nvidia shares next."
-     },
-     {
-      "hd": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
-      "pub": "2026-12-18T04:05:05.000Z",
-      "sum": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late."
-     },
-     {
-      "hd": "Investigations deepen around Nvidia and Jensen Huang",
-      "src": "The Verge",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
-      "pub": "2026-12-18T02:32:04.000Z",
-      "sum": ""
      },
      {
       "hd": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
@@ -16215,6 +16223,13 @@
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVcxU0VKWUtRUVVtck8teWRUVXRCcFhRSmd0bFhNM1o3SURHYlVqdFRYd1NUa2YtQlF5NHlKUFRmVFotYlkzdWpNcS1fQ1k1OEFTZHJLeHV0SjM0N29RYnFPV3pPbjY4dF9FbDAwd1Zqa3pYTklyYUlLbW95RUpadEJFRURnaHNSTi1lVEVJQzFqdU94RXlOc3JNRFE?oc=5",
       "pub": "2026-12-17T22:20:00.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "COMMENTARY: TRADING DAY Nvidia supercharges Wall Street surge",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcG15d3ZHazZ2ZHpLaE5PbXVxOWViYlptcHVKdS0zdnZfMmdPN1kyTDNlcXZqaEZOMmhqN2N3U2d1UzJaMnBwZ3NPMzF1TS1La1VXQWs2Q0c4MTVLMjNUYmxEczloWkNFRzlCUFU5QmtWU2ZqeDBSaDh3d1hOa1h2cmlSSmszQkE5N3QtUFZMenhkZ1JSajE3MWRVYmRpcDItVTlYeFhR?oc=5",
+      "pub": "2026-12-17T22:04:40.000Z",
       "sum": ""
      },
      {
@@ -16272,26 +16287,12 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTBQUjMxTEJsYndDNGFIZUdabFZNRjI4eDY2MGtueUVITi1Tb2x3TEtMbUZ4alNkbUI4YklveFBUdW40SGZIUm9oTEp3bXc2aFZxUHh4VmdoN2RlR0IzWnFNX0hZSmJ0aWZLU0ttUEdfX2JkX1ltV1pxaE5NRUFucVNNd0dONHhnM09jUHlqeVg?oc=5",
       "pub": "2026-12-17T19:13:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Nvidia shares jump as Lutnick defends China chip controls",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
-      "pub": "2026-12-17T19:11:30.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Nvidia considers revenue sharing with cloud firms under its new GPU leasing plan: report",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-      "pub": "2026-12-17T19:09:14.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 126,
-     "Yahoo": 12,
-     "Google News": 61,
+     "Yahoo": 13,
+     "Google News": 63,
      "Nasdaq": 11,
      "Seeking Alpha": 23
     }
@@ -16485,6 +16486,20 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Musk, SpaceX commit to additional monthly shares for U.S. children",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+      "pub": "2026-12-18T07:10:14.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Space Exploration Technologies (SPCX) Faces Senate Probe Over $42.5 Billion Broadband Program",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-faces-061344473.html?.tsrc=rss",
+      "pub": "2026-12-18T06:13:44.000Z",
+      "sum": "Space Exploration Technologies (NasdaqGS:SPCX) faces a Senate inquiry into alleged favoritism in a US$42.5b federal broadband subsidy program. Lawmakers are examining how Starlink was evaluated in that broadband initiative and whether rival bidders faced uneven treatment. Separate proposed legislation in Congress seeks to freeze new US government funding for SpaceX while Ukraine related Starlink use is investigated. The Senate broadband favoritism probe and proposed Ukraine funding halt only..."
+     },
+     {
       "hd": "SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile",
       "src": "Yahoo Finance",
       "url": "https://stocktwits.com/news-articles/markets/equity/spcx-outruns-pl-rklb-cant-catch-asts-week-space-race-yss-trails-by-a-mile/cNddXkdRaPi?.tsrc=rss",
@@ -16504,6 +16519,13 @@
       "url": "https://finnhub.io/api/news?id=b6097ec10da90d79e9f5299e1d1b5c42824b823796f7a2c79def652e4d30b22d",
       "pub": "2026-12-18T04:19:16.000Z",
       "sum": "\"SpaceX and I will donate incremental shares every month as more parents activate their kids' accounts,\" the billionaire tech founder announced on X Thursday night."
+     },
+     {
+      "hd": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
+      "pub": "2026-12-18T02:41:17.000Z",
+      "sum": ""
      },
      {
       "hd": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
@@ -16553,13 +16575,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2R3dF94X0h0QzZaSmlHRnRJUC1BN0ExOUZVc3R4Q29ISG1XakJWLS03TERfRm9GekFYWFBEX2pvc1YyQXFnY21DLXg1aHB2RWl4ZlBvVWhBMjh0cnd2UWJMRGstdzQzdWRrQkNtMGkwVDc1Nk1peWcwZW0xWmRmbzFaaEZ5aUluYnNIMVg5ajZzNXfSAZgBQVVfeXFMTV9DOElTRTlfRFBYSFVhc1FSMW9wenpmeUNtZEM4TUlEX0FYNTMtZi1UZTBGT21TRVhIbmJmSFdRbzN4UHVLQjN3N25MNXc0THh6SzJ2SDZfU3VqRE5HOVZOQWtqdW9iQlNrc1A0ejdfdVVaYk5iRDRXazJ2UmVTNnpVREVDZE9oSG1FaFZiQzBWWlRvZXVDSkU?oc=5",
       "pub": "2026-12-17T21:40:31.000Z",
       "sum": ""
-     },
-     {
-      "hd": "‘Not True’: What to Know as Elon Musk Denies Claims That Broadcom Is Making AI Chips for SpaceX",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7e6fe0a43f5098bbe9c88d30e3bbbf27597d55e1e60538d1bd770ca7ccde4c38",
-      "pub": "2026-12-17T20:44:38.000Z",
-      "sum": "Elon Musk refutes media reports that Broadcom is making custom AI chips for SpaceX. Here’s what his denial means for AVGO stock."
      },
      {
       "hd": "SpaceX: A Potential $10 Billion Trump Account Giveaway Changes Little",
@@ -16644,31 +16659,15 @@
       "url": "https://finnhub.io/api/news?id=83a6bc18887411b215f8d21915859c46587515781637705b8ee24ddab7e0fedf",
       "pub": "2026-12-17T08:15:07.000Z",
       "sum": "SpaceX outlines three-phase permitting for Louisiana Starbase, targeting a 2029 launch and 3,000 jobs in the area."
-     },
-     {
-      "hd": "‘Focused Like a Laser’: Elon Musk Spent 2 Hours on SpaceX’s Raptor Heat Shield as Twitter Approved His $44 Billion Takeover, Says Walter Isaacson",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=fcf4523618e4a4a20faa6c0327f8956fe6b10b5a158c25975e9e55c16a66c6cc",
-      "pub": "2026-12-17T07:15:07.000Z",
-      "sum": "On the day Twitter approved his takeover, Musk spent two hours refining SpaceX’s Raptor heat shield, showcasing his intense focus."
-     },
-     {
-      "hd": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
-      "pub": "2026-12-17T06:25:07.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 157,
      "Yahoo": 15,
+     "Google News": 24,
      "Nasdaq": 1,
-     "Seeking Alpha": 13
-    },
-    "errors": [
-     "Google News: HTTP 429 from news.google.com"
-    ]
+     "Seeking Alpha": 14
+    }
    },
    "ANT": {
     "items": [
@@ -16676,7 +16675,7 @@
       "hd": "Anthropic debates whether AI chatbot might deserve rights",
       "src": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5",
-      "pub": "2026-12-18T05:10:52.000Z",
+      "pub": "2026-12-18T05:21:05.000Z",
       "sum": ""
      },
      {
@@ -16851,18 +16850,39 @@
     "fetched": {
      "Finnhub": 137,
      "Yahoo": 7,
-     "Google News": 47,
-     "Nasdaq": 10,
-     "Seeking Alpha": 24
+     "Google News": 48,
+     "Nasdaq": 11,
+     "Seeking Alpha": 23
     }
    }
   },
-  "asOf": "2026-12-18T06:30:15.422Z",
-  "lastAttempt": "2026-12-18T06:30:15.422Z",
+  "asOf": "2026-12-18T07:30:15.670Z",
+  "lastAttempt": "2026-12-18T07:30:15.670Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQck02TklQYzZlSDBELWtjd2VBbkZpeEZacll2blZzNVoxbDk0d1k0WU0weXhuakUyNDg5VkUtZGhuaGFrcVdBSk5qVnprN3RVcmN5RUlmbzlPcnc2WWJwWVFXNnRfSW5rYUFVRUlzWm9GRWVnSEhwajNWNzNwOE44SVV6cU5kTDV6Yzl2RXI0M2lFR3Y3OTlfWlBsWEN0NlFQ?oc=5",
+    "pub": "2026-12-18T07:23:16.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-18T07:05:36.000Z",
+    "sum": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner."
+   },
+   {
+    "hd": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+    "pub": "2026-12-18T06:40:37.000Z",
+    "sum": ""
+   },
    {
     "hd": "Chinese battery company CATL sues US over military designation",
     "src": "Reuters",
@@ -16876,6 +16896,13 @@
     "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
     "pub": "2026-12-18T05:01:12.000Z",
     "sum": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations."
+   },
+   {
+    "hd": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2NReThxMDROQ21GZnZnSHZwV1BkbFdyNGdvZXlBNlhFaVJITm5BSTJhOXBYMGNPbkZEMVh1N2l3RFNBcXhzc2ZKVE1oU1VKM19FMnRWVEJBOGFhMXdWZ3BheDV3UGQ5ang1TTY5ck5ud0pZMHdha01PQmoxNGFGU3c5d3l2N0dXYnVUYnlwYU5aR3o4Z1Z0blJqd3hDNHpRVS1EVjNpa011UXJnYWFPUFdTMDM?oc=5",
+    "pub": "2026-12-18T03:38:00.000Z",
+    "sum": ""
    },
    {
     "hd": "US military says strike killed three in Caribbean",
@@ -16920,13 +16947,6 @@
     "sum": ""
    },
    {
-    "hd": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
-    "pub": "2026-12-18T00:59:16.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
     "src": "Fox News",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMk1URTF5SWZIampVaC1jbUFuemE1ZW0xOGZ2ZHNkSzN2Q21sTlFKMFFZdy1saGVHcFhacktVQzlTbjI5VEVUaHBxSWlJNWh6UTdfZlQ2czhGVGN1eU81ejFpWXUtTDdQQ1BVSFprWTFYMUhiTDVoMTRybmxhV0J0VHN0TGtJckFfR0tiZThqNGJEdnNLakFiYW9rYUpVRTNoUWRwVE1JNG9UaUV6MmfSAbMBQVVfeXFMTzZvNjNUV3g4a1N6bWpVLXpvU2txZVFtZXBCU013eWdDTjJNYlp3V3JKNHFNQjZIemhIekZ6OFFMTkgtUzRrTnh2dUFzNzZZa29Vbl8tVG0zQmQ1UlgxZG9Uang4cGNKMEdtZWMyTE1YWTlOazZ1Q2tuYW9SakJvMmIwRzdnTnQySzhVQ3BtdXloTGNOV2tlcUxTWTg3YUp2Q3RiZjhwYmJzb3hVSzlDekRrekU?oc=5",
@@ -16967,6 +16987,13 @@
     "url": "https://www.washingtonpost.com/world/2026/12/17/icc-seeks-venezuelan-military-officials-over-alleged-crimes-against-humanity/",
     "pub": "2026-12-17T22:56:54.000Z",
     "sum": "The International Criminal Court unsealed arrest warrants for the officials, accused of carrying out the crimes during the Maduro government's crackdown on dissent."
+   },
+   {
+    "hd": "Israeli police blast protesters with water cannons as Netanyahu calls to 'bring down' government",
+    "src": "Fox News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemlmdS0tNjJoZkVTcWxPdzRHcEE1MUpxN1ZVdTRrRkI2MUU4Nmk0Z0lEaG94MkJKQ1pIamRWTjBfTXlnWlNUY0UwNXgzOG4yZ2hUSUxKTFBhRzNUaFM5M24zZENyMnJta3U5b0paSzlFVkJjZUpYWkg1dldUd2MwcTdCSllkTjVYVGYtZEFwUVVtZlJoXzlrLXU1aHJ0ZDJZOGN2d2tkdDYwUjJiWldORS1yVdIBuAFBVV95cUxNZ2hrNl9SVEpxeWxwOXhWZTRjOEZvdmh6b2l1UEZ6eS0wd0tKYXp0QzlmQ1JSdG1qeV9ab3p4RDgyODBVSDN5YlpSNzF4QWVUNHNDdFozOXd3aElpTDFKby1FNjhWcUVSVTQyVXVJNUJyWHNOQlN2VmNGLVJ0VTBJNHdvMlNqd0F3Slk3NTBmWUFadFp0ZEZ4SjVkQ0xWWXRlMmtwY1BRc0sxWFljTVF4RjBJbFE3RjZt?oc=5",
+    "pub": "2026-12-17T22:21:46.000Z",
+    "sum": ""
    },
    {
     "hd": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
@@ -17025,6 +17052,13 @@
     "sum": ""
    },
    {
+    "hd": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+    "pub": "2026-12-17T20:42:57.000Z",
+    "sum": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London"
+   },
+   {
     "hd": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWElvMGZoVzQ3V2w3d1Y2WUVFc0t0dDZPNGRhUkc5VC1DYXlSaFBUX05kUjhQUnRhNVJEMGNSYm1LNkxYRVE1N3ViamhmOXo5REhrQmZEM2NBcklSZkczZUpQbGlVVkhoYlFqR01hakF5bEFaekRzV1Q2R0NNQzZITkR6ejdxV3BESV93alNpemNud2hoU3laOWdNejJnZGtfeXFKNmVWX0dSVjjSAbABQVVfeXFMT2FOaWt4clZWV05IY3hhNHQ2SEVUQlFhbFhOYldMU3k3MXptZ0M0R3BIVVZQM3lwVURyZk9lbkRIUGdWakt2YmtCWXVZY2J4N2J4UEF0UEt1NTdwSTZRUEpRM1JrcHRIbUh3S0lIUVhpWUxUYktzdmlYVWlvZ3k1a0xsQ3VtbzlwYmhqRFpoeHU1enhnTlIxbDRGQTB2NVgySjVGNHo4cTk5cDJsTUZEWDI?oc=5",
@@ -17037,41 +17071,6 @@
     "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
     "pub": "2026-12-17T20:35:57.000Z",
     "sum": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force."
-   },
-   {
-    "hd": "ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanity probe",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLUd1MDYweTlWRjNnaDNfb29jTUxRb2xJZ21XVncwb1d1eW1zZjU2WThmbFBIR3k0TDVnTERiZzctT0t4eU1la01zSng3OTdBbS1LUk1pMHBWVzlfWVQ4MWl5VnRaMjVzTmJZeUlSNXhUYjVHSFF0YVNQSkwwMl93QUlDdnR6U2U5LV9QdHBVdnB4Smx0WGNPeVNGYw?oc=5",
-    "pub": "2026-12-17T20:27:00.000Z",
-    "sum": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles."
-   },
-   {
-    "hd": "Federal judge blasts Pentagon for continued restrictions on transgender service members",
-    "src": "Politico",
-    "url": "https://www.politico.com/news/2026/12/17/federal-judge-blasts-pentagon-for-continued-restrictions-on-transgender-servicemembers-01218686",
-    "pub": "2026-12-17T20:14:56.000Z",
-    "sum": "A district court justice threatened to hold government officials in contempt if they continue working to force the troops from the ranks."
-   },
-   {
-    "hd": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
-    "pub": "2026-12-17T20:08:50.000Z",
-    "sum": "Two Iranian men have been convicted of spying for Iran on journalists who work for a Persian-language broadcaster in London"
-   },
-   {
-    "hd": "Iran attacks most tankers in single day since start of war",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
-    "pub": "2026-12-17T19:48:29.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaURKcjBpYV9tQkRZQm81VndLM0VVVHlSUUM1QUVldHJkZ1BMM2haaUxSNFIyb2JJYVRVdVVKSnZ1d3Z0VFMzZk5hMWo3Z0lmZXBKbWdwNFRQYTFkVENyMTliUkt6T0pMLXFNMk1SYjRXbXB0bFp5UXU3aUZEMF95UWVhQ1hSRDdhR19vNUZXOXdpaHg3QUlCVmNmbDdfMVQ5ZmprWjAtNUcwOEVZTVFLVmhyU19mUnM?oc=5",
-    "pub": "2026-12-17T19:31:39.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17090,8 +17089,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-18T06:30:15.422Z",
-  "lastAttempt": "2026-12-18T06:30:15.422Z",
+  "asOf": "2026-12-18T07:30:15.670Z",
+  "lastAttempt": "2026-12-18T07:30:15.670Z",
   "lastError": null
  }
 }
