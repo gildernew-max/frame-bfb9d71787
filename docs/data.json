@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T23:06:51.370Z",
+ "generatedAt": "2026-12-18T23:15:34.425Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7602,10 +7602,12 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-18T23:06:51.370Z",
+  "at": "2026-12-18T23:15:34.425Z",
   "ran": [
-   "news",
-   "world",
+   "alerts",
+   "nflScoreboard",
+   "cfbScoreboard",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14569,8 +14571,8 @@
     }
    }
   ],
-  "asOf": "2026-12-18T17:15:17.402Z",
-  "lastAttempt": "2026-12-18T17:15:17.402Z",
+  "asOf": "2026-12-18T23:15:34.425Z",
+  "lastAttempt": "2026-12-18T23:15:34.425Z",
   "lastError": null
  },
  "alerts": {
@@ -14581,8 +14583,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-18T23:00:34.600Z",
-  "lastAttempt": "2026-12-18T23:00:34.600Z",
+  "asOf": "2026-12-18T23:15:34.425Z",
+  "lastAttempt": "2026-12-18T23:15:34.425Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14891,11 +14893,11 @@
    {
     "id": "401874406",
     "start": "2026-12-18T19:30Z",
-    "state": "in",
-    "status": "Q4 0:57",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "0:57",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "Cincinnati Bearcats",
      "short": "Cincinnati",
@@ -14903,7 +14905,7 @@
      "abbrev": "CIN",
      "score": "27",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
-     "record": "6-6",
+     "record": "6-7",
      "winner": false,
      "color": "#000000",
      "rank": null
@@ -14915,8 +14917,8 @@
      "abbrev": "ALA",
      "score": "37",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-     "record": "9-3",
-     "winner": false,
+     "record": "10-3",
+     "winner": true,
      "color": "#9e1b32",
      "rank": 13
     }
@@ -15121,8 +15123,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-18T23:00:34.600Z",
-  "lastAttempt": "2026-12-18T23:00:34.600Z",
+  "asOf": "2026-12-18T23:15:34.425Z",
+  "lastAttempt": "2026-12-18T23:15:34.425Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15857,7 +15859,7 @@
    14.2
   ],
   "asOf": "2026-12-17T22:31:34.732Z",
-  "lastAttempt": "2026-12-18T23:06:51.370Z",
+  "lastAttempt": "2026-12-18T23:15:34.425Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16068,44 +16070,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-18T23:00:34.600Z",
-  "lastAttempt": "2026-12-18T23:00:34.600Z",
+  "asOf": "2026-12-18T23:15:34.425Z",
+  "lastAttempt": "2026-12-18T23:15:34.425Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 141.4145,
-    "time": 1797634969,
+    "price": 141.2387,
+    "time": 1797635732,
     "ref": 141.22,
     "refTime": 1797627601,
-    "change": 0.194500000000005,
-    "changePct": 0.13772836708681843
+    "change": 0.018699999999995498,
+    "changePct": 0.01324175046027156
    },
    "TSLA": {
     "session": "post",
-    "price": 393.56,
-    "time": 1797634958,
+    "price": 393.25,
+    "time": 1797635711,
     "ref": 393.33,
     "refTime": 1797627600,
-    "change": 0.2300000000000182,
-    "changePct": 0.05847507182264719
+    "change": -0.07999999999998408,
+    "changePct": -0.02033915541656728
    },
    "SPCX": {
     "session": "post",
-    "price": 154.47,
-    "time": 1797634968,
+    "price": 154.31,
+    "time": 1797635715,
     "ref": 154,
     "refTime": 1797627600,
-    "change": 0.46999999999999886,
-    "changePct": 0.30519480519480446
+    "change": 0.3100000000000023,
+    "changePct": 0.20129870129870275
    },
    "ANT": {
     "session": "post",
-    "price": 153.7484,
-    "time": 1797634968,
+    "price": 154.2448,
+    "time": 1797635732,
     "ref": 155.07,
     "refTime": 1797627601,
-    "change": -1.3215999999999894,
-    "changePct": -0.8522602695556778
+    "change": -0.8251999999999953,
+    "changePct": -0.5321467724253532
    }
   }
  },
