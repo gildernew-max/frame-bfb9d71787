@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T21:15:16.379Z",
+ "generatedAt": "2026-12-18T21:30:26.778Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 52,
+     "temp": 50,
      "i": "sun",
      "cond": "Clear",
      "windMph": 5,
      "windDir": "NW",
-     "observed": "2026-12-18T15:30"
+     "observed": "2026-12-18T16:30"
     },
     "today": {
      "h": 53,
@@ -49,7 +49,7 @@
       "text": "Overcast",
       "h": 59,
       "l": 43,
-      "pop": 1
+      "pop": 0
      }
     ],
     "days7": [
@@ -87,7 +87,7 @@
       "text": "Overcast",
       "h": 59,
       "l": 43,
-      "pop": 1
+      "pop": 0
      },
      {
       "date": "2026-12-22",
@@ -105,7 +105,7 @@
       "text": "Showers",
       "h": 60,
       "l": 49,
-      "pop": 86
+      "pop": 89
      },
      {
       "date": "2026-12-24",
@@ -118,13 +118,6 @@
      }
     ],
     "hourly": [
-     {
-      "t": "2026-12-18T16:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 52,
-      "pop": 0
-     },
      {
       "t": "2026-12-18T17:00",
       "i": "sun",
@@ -201,6 +194,13 @@
       "text": "Overcast",
       "temp": 37,
       "pop": 0
+     },
+     {
+      "t": "2026-12-19T04:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 35,
+      "pop": 1
      }
     ]
    },
@@ -211,9 +211,9 @@
      "temp": 27,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 2,
-     "windDir": "S",
-     "observed": "2026-12-18T14:30"
+     "windMph": 3,
+     "windDir": "SW",
+     "observed": "2026-12-18T15:30"
     },
     "today": {
      "h": 27,
@@ -229,7 +229,7 @@
       "text": "Overcast",
       "h": 44,
       "l": 19,
-      "pop": 10
+      "pop": 6
      },
      {
       "date": "2026-12-20",
@@ -238,7 +238,7 @@
       "text": "Light rain",
       "h": 37,
       "l": 32,
-      "pop": 9
+      "pop": 6
      },
      {
       "date": "2026-12-21",
@@ -247,7 +247,7 @@
       "text": "Drizzle",
       "h": 40,
       "l": 30,
-      "pop": 3
+      "pop": 2
      }
     ],
     "days7": [
@@ -267,7 +267,7 @@
       "text": "Overcast",
       "h": 44,
       "l": 19,
-      "pop": 10
+      "pop": 6
      },
      {
       "date": "2026-12-20",
@@ -276,7 +276,7 @@
       "text": "Light rain",
       "h": 37,
       "l": 32,
-      "pop": 9
+      "pop": 6
      },
      {
       "date": "2026-12-21",
@@ -285,7 +285,7 @@
       "text": "Drizzle",
       "h": 40,
       "l": 30,
-      "pop": 3
+      "pop": 2
      },
      {
       "date": "2026-12-22",
@@ -294,7 +294,7 @@
       "text": "Drizzle",
       "h": 45,
       "l": 34,
-      "pop": 14
+      "pop": 22
      },
      {
       "date": "2026-12-23",
@@ -303,7 +303,7 @@
       "text": "Snow",
       "h": 34,
       "l": 24,
-      "pop": 55
+      "pop": 54
      },
      {
       "date": "2026-12-24",
@@ -312,17 +312,10 @@
       "text": "Overcast",
       "h": 24,
       "l": 20,
-      "pop": 25
+      "pop": 28
      }
     ],
     "hourly": [
-     {
-      "t": "2026-12-18T15:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 27,
-      "pop": 0
-     },
      {
       "t": "2026-12-18T16:00",
       "i": "sun",
@@ -391,20 +384,27 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 20,
-      "pop": 2
+      "pop": 1
      },
      {
       "t": "2026-12-19T02:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 21,
-      "pop": 3
+      "pop": 1
+     },
+     {
+      "t": "2026-12-19T03:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 23,
+      "pop": 4
      }
     ]
    }
   },
-  "asOf": "2026-12-18T20:30:19.916Z",
-  "lastAttempt": "2026-12-18T20:30:19.916Z",
+  "asOf": "2026-12-18T21:30:26.778Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "lastError": null
  },
  "nfl": {
@@ -7602,16 +7602,13 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-18T21:15:16.379Z",
+  "at": "2026-12-18T21:30:26.778Z",
   "ran": [
+   "weather",
    "alerts",
    "cfbScoreboard",
-   "news",
-   "world",
-   "movers",
-   "sectors",
-   "stocks:close",
-   "series",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13980,35 +13977,35 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-18T21:15:16.379Z",
-  "lastAttempt": "2026-12-18T21:15:16.379Z",
+  "asOf": "2026-12-18T21:30:26.778Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7373.75,
-    "lastTime": 1797627914,
+    "last": 7372.25,
+    "lastTime": 1797628960,
     "settle": 7375,
     "settleDate": "2026-12-18",
     "indexClose": 7301.33,
-    "change": -1.25,
-    "changePct": -0.01694915254237288,
-    "expectedOpen": 7300.092486440678,
+    "change": -2.75,
+    "changePct": -0.03728813559322034,
+    "expectedOpen": 7298.6074701694915,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28119.25,
-    "lastTime": 1797627916,
+    "last": 28105.5,
+    "lastTime": 1797628960,
     "settle": 28130,
     "settleDate": "2026-12-18",
     "indexClose": 24888.18,
-    "change": -10.75,
-    "changePct": -0.03821542836829008,
-    "expectedOpen": 24878.66887539993,
+    "change": -24.5,
+    "changePct": -0.08709562744400995,
+    "expectedOpen": 24866.503483469605,
     "valid": true
    },
    "DOW": {
@@ -14016,7 +14013,7 @@
     "label": "YM",
     "name": "Dow",
     "last": 50020,
-    "lastTime": 1797627920,
+    "lastTime": 1797628956,
     "settle": 50021,
     "settleDate": "2026-12-18",
     "indexClose": 49574.63,
@@ -14029,13 +14026,13 @@
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2708.6,
-    "lastTime": 1797627924,
+    "last": 2705.8,
+    "lastTime": 1797628960,
     "settle": 2709,
     "settleDate": "2026-12-18",
     "indexClose": null,
-    "change": -0.40000000000009095,
-    "changePct": -0.014765596160948356,
+    "change": -3.199999999999818,
+    "changePct": -0.11812476928755326,
     "expectedOpen": null,
     "valid": true
    }
@@ -14589,8 +14586,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-18T21:15:16.379Z",
-  "lastAttempt": "2026-12-18T21:15:16.379Z",
+  "asOf": "2026-12-18T21:30:26.778Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15129,8 +15126,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-18T21:15:16.379Z",
-  "lastAttempt": "2026-12-18T21:15:16.379Z",
+  "asOf": "2026-12-18T21:30:26.778Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15865,7 +15862,7 @@
    14.2
   ],
   "asOf": "2026-12-17T22:31:34.732Z",
-  "lastAttempt": "2026-12-18T21:15:16.379Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16076,44 +16073,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-18T21:15:16.379Z",
-  "lastAttempt": "2026-12-18T21:15:16.379Z",
+  "asOf": "2026-12-18T21:30:26.778Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 140.95,
-    "time": 1797628518,
+    "price": 140.6506,
+    "time": 1797629558,
     "ref": 141.22,
     "refTime": 1797627601,
-    "change": -0.27000000000001023,
-    "changePct": -0.1911910494264341
+    "change": -0.5694000000000017,
+    "changePct": -0.40320067979039914
    },
    "TSLA": {
     "session": "post",
-    "price": 393.2949,
-    "time": 1797628520,
+    "price": 393.24,
+    "time": 1797629514,
     "ref": 393.33,
     "refTime": 1797627600,
-    "change": -0.03509999999999991,
-    "changePct": -0.008923804439020647
+    "change": -0.08999999999997499,
+    "changePct": -0.022881549843636384
    },
    "SPCX": {
     "session": "post",
-    "price": 154.3266,
-    "time": 1797628519,
+    "price": 154.38,
+    "time": 1797629556,
     "ref": 154,
     "refTime": 1797627600,
-    "change": 0.3266000000000133,
-    "changePct": 0.21207792207793072
+    "change": 0.37999999999999545,
+    "changePct": 0.24675324675324378
    },
    "ANT": {
     "session": "post",
-    "price": 153.65,
-    "time": 1797628520,
+    "price": 155.4036,
+    "time": 1797629559,
     "ref": 155.07,
     "refTime": 1797627601,
-    "change": -1.4199999999999875,
-    "changePct": -0.9157154833301009
+    "change": 0.3336000000000183,
+    "changePct": 0.21512865157671912
    }
   }
  },
@@ -16123,6 +16120,27 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56&.tsrc=rss",
+      "pub": "2026-12-18T21:12:43.000Z",
+      "sum": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn’t think capital markets can fund $1. 6 trillion to $1."
+     },
+     {
+      "hd": "Michael Burry sees new risk for Nvidia and Oracle stock",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock?.tsrc=rss",
+      "pub": "2026-12-18T21:07:00.000Z",
+      "sum": "The numbers look impressive today, but Burry is focused on what happens further down the road."
+     },
+     {
+      "hd": "Nvidia’s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
+      "src": "Yahoo Finance",
+      "url": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
+      "pub": "2026-12-18T20:58:00.000Z",
+      "sum": "According to a letter sent to Senator Cory Booker, Nvidia‘s board began speaking with President Donald Trump‘s administration about Jensen Huang just one day after the CEO resigned on November 11, raising curiosity about a comment from chairman Harvey Jones to investors on November 17 saying that the board had no intention of reinstating him."
+     },
      {
       "hd": "“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder",
       "src": "Yahoo Finance",
@@ -16159,32 +16177,11 @@
       "sum": "Key TakeawaysWells Fargo cut its NVIDIA price target to $200 from $250 on Dec. 17 and kept its Overweight rating."
      },
      {
-      "hd": "Beyond NVIDIA: 1 Beaten-Down AI Stock That Could Soar in 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/beyond-nvidia-1-beaten-down-190000208.html?.tsrc=rss",
-      "pub": "2026-12-18T19:00:00.000Z",
-      "sum": "SoundHound AI's stock has plunged 74.1% in 2026, but strong revenue growth and 2027 catalysts could set the stage for a major rebound."
-     },
-     {
       "hd": "See How Much Nvidia Stock Is Held by Members of Congress",
       "src": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
       "pub": "2026-12-18T19:00:00.000Z",
       "sum": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
-     },
-     {
-      "hd": "Opinion: A Watched AI Bubble “Never Pops.” All the Worry May Keep Nvidia and Microsoft Afloat",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/opinion-a-watched-ai-bubble-never-pops-all-the-worry-may-keep-nvidia-and-microsoft-afloat?ref=yahoofinance&tlnk=yf-261218-38fpcjhm&.tsrc=rss",
-      "pub": "2026-12-18T18:47:33.000Z",
-      "sum": "Key TakeawaysA guest on the Hard Fork podcast’s year-end episode argued that tech bubbles burst only after investors stop worrying about them. Investors haven’t stopped worrying about AI, and the forward multiples of Nvidia and Microsoft show that fear is already in their prices."
-     },
-     {
-      "hd": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=dae2f08383fe382031ddb7005f22042d6525a0faaf989eceb4fa50d5ec60f50d",
-      "pub": "2026-12-18T18:29:28.000Z",
-      "sum": "The stock market rebounded bigtime this week, with Nvidia leading the charge despite Commerce Secretary Howard Lutnick‘s testimony on the Jensen Huang scandal Thursday. According to CNN, the Dow climbed 1,057 points, or 2.2 percent, on December 17 — marking the biggest one-day increase since Huang, 63, was reinstated as CEO of the company last"
      },
      {
       "hd": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
@@ -16301,11 +16298,13 @@
     ],
     "fetched": {
      "Finnhub": 113,
-     "Yahoo": 6,
-     "Google News": 67,
-     "Nasdaq": 10,
+     "Yahoo": 5,
+     "Google News": 66,
      "Seeking Alpha": 24
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "TSLA": {
     "items": [
@@ -16489,12 +16488,28 @@
      "Finnhub": 157,
      "Yahoo": 14,
      "Google News": 22,
-     "Nasdaq": 10,
      "Seeking Alpha": 9
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Elon Musk’s SpaceX Aims for a Historic Starship Double Catch. Traders See Sunday’s Launch as a Coin Flip",
+      "src": "Yahoo Finance",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64319976/spacex-starship-flight-16-catch?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "pub": "2026-12-18T21:00:05.000Z",
+      "sum": "Last month, Elon Musk’s SpaceX (NASDAQ:SPCX) became the first company to catch a spacecraft returning from orbit at its launch tower. SpaceX had already caught three Super Heavy boosters, but November’s booster never made it back. As early as Sunday,..."
+     },
+     {
+      "hd": "Musk: Starship Super Heavy Is “on the New Launchpad at the Cape.” His Florida Promise Is Finally Within Reach",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-starship-super-heavy-is-on-the-new-launchpad-at-the-cape-his-florida-promise-is-finally-within-reach?ref=yahoofinance&tlnk=yf-261218-w5fvxwch&.tsrc=rss",
+      "pub": "2026-12-18T20:41:39.000Z",
+      "sum": "Key TakeawaysSpaceX put Super Heavy Booster 24 on the launch mount at pad 39A in Florida this week and targeted today for the new pad’s first propellant load. A second Starship site gives SpaceX more room to launch Starlink V3 satellites, and Starlink earned $2."
+     },
      {
       "hd": "SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030.",
       "src": "Yahoo Finance",
@@ -16536,20 +16551,6 @@
       "url": "https://finnhub.io/api/news?id=b120a2c3e57df77784011428287990dc20648c7e1297d7755b94e749c0602687",
       "pub": "2026-12-18T17:04:22.000Z",
       "sum": "The billionaire and his space exploration company plan to distribute additional shares as more families activate eligible investment accounts."
-     },
-     {
-      "hd": "Jim Cramer has a new verdict on SpaceX, Nvidia and Micron stocks",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=11df37e22aedaa2313e2b5fff8d4c1ee862a5bdd5b327ad1f8946f8fcf38f674",
-      "pub": "2026-12-18T17:03:00.000Z",
-      "sum": "Jim Cramer’s latest call has SpaceX, Nvidia and Micron investors paying attention."
-     },
-     {
-      "hd": "Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ba4b0ac4d3aac6f3a39cf6fe691458c4035c2ce0b77d7c691060060bb58f9b82",
-      "pub": "2026-12-18T17:02:19.000Z",
-      "sum": "Elon Musk is providing more updates on the shares he and his company, SpaceX, plan to give to children for their Trump accounts. “SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts,” the world’s richest man, 55, explained in an X post on Thursday, December 17. In another"
      },
      {
       "hd": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
@@ -16675,12 +16676,28 @@
      "Finnhub": 161,
      "Yahoo": 16,
      "Google News": 25,
-     "Nasdaq": 1,
      "Seeking Alpha": 13
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic’s Amodei Charms on 60 Minutes Before Nasdaq-100 Entry",
+      "src": "Yahoo Finance",
+      "url": "https://app.moby.co/home/news/news-amodei-charms-on-60-minutes-before-nasdaq-100-entry?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "pub": "2026-12-18T21:16:43.000Z",
+      "sum": "Anthropic on Monday will be included in the most exclusive equity index in the world."
+     },
+     {
+      "hd": "Anthropic gains 12% as Nasdaq 100 inclusion approaches",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+      "pub": "2026-12-18T21:15:16.000Z",
+      "sum": "Researchers say index inclusion isn’t the bullish catalyst it once was."
+     },
      {
       "hd": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "src": "Yahoo Finance",
@@ -16689,17 +16706,17 @@
       "sum": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
      },
      {
+      "hd": "Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/c7cd396d-be54-33f2-85b5-8face8b7c175/anthropic%E2%80%99s-furious-stock.html?.tsrc=rss",
+      "pub": "2026-12-18T20:19:00.000Z",
+      "sum": "Anthropic stock hit a record high of $146.84 on Friday, surging 77% from its initial public offering price of $83."
+     },
+     {
       "hd": "What We Learned About Anthropic From Its 40 Buy Ratings",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGRmWk9qOXdhbDN6TTQzaG9oZ0dkR3hNQVdKcGlGQ3ZNdFVFYWRqSDRjclozQ1VrcC1sTEdnaWp6RkhISnZmR0loWmZtdjBWejQ2RFVWSTFCU0hRMFFVOXhVVUNnR0szTFpIbENBTmxYWE9UNWNudUNaYnVlWjFwMDNROWtGSmhDLUcxN1JuYlhmMk10WGJCQmxkZ0RCZw?oc=5",
       "pub": "2026-12-18T20:16:03.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aN01xS05RaDVmX2M3YlR5cGdHdHA0dTZkNWFtWGpSdXJ2SC12M3hKRkhKQ1FFaGFHNVNPbGpTQjZpd2cyN2VhN195ZVVvNGhmVzhxeG1kMHo3MlFmekVtdHBNclBNZm1jTXRjYXlpUC1DajJKUFg3TnhUQQ?oc=5",
-      "pub": "2026-12-18T19:55:40.000Z",
       "sum": ""
      },
      {
@@ -16715,13 +16732,6 @@
       "url": "https://www.tikr.com/blog/open-models-do-most-of-the-job-for-10-of-the-price-per-scott-galloway-thats-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261218-r539352w&.tsrc=rss",
       "pub": "2026-12-18T19:38:28.000Z",
       "sum": "Key TakeawaysScott Galloway said on Pivot that open-weight models offer 70-80% of what the frontier labs do for 10% of the price. Anthropic’s premium pricing looks safe only on the hardest tasks, which caps what it can earn per token as open models take everyday work."
-     },
-     {
-      "hd": "Why Anthropic Stock Is Up Again",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/?.tsrc=rss",
-      "pub": "2026-12-18T19:37:02.000Z",
-      "sum": "Anthropic's IPO drew a wave of bullish analysts, while the growth of Palantir's U.S. commercial business is accelerating."
      },
      {
       "hd": "Own Amazon? Its Anthropic Profit Isn't Cash",
@@ -16743,13 +16753,6 @@
       "url": "https://finance.yahoo.com/m/04b0f1f3-bf24-32a0-808f-52dd60eab555/anthropic-eyes-another-record.html?.tsrc=rss",
       "pub": "2026-12-18T19:04:37.000Z",
       "sum": "The stock market is rallying to close out the final full trading week of 2026."
-     },
-     {
-      "hd": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html?.tsrc=rss",
-      "pub": "2026-12-18T18:38:32.000Z",
-      "sum": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red. Today's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti."
      },
      {
       "hd": "Opinion | Anthropic’s End of the Beginning",
@@ -16859,15 +16862,17 @@
     ],
     "fetched": {
      "Finnhub": 126,
-     "Yahoo": 14,
-     "Google News": 52,
-     "Nasdaq": 12,
-     "Seeking Alpha": 21
-    }
+     "Yahoo": 13,
+     "Google News": 53,
+     "Seeking Alpha": 22
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    }
   },
-  "asOf": "2026-12-18T21:00:17.969Z",
-  "lastAttempt": "2026-12-18T21:00:17.969Z",
+  "asOf": "2026-12-18T21:30:26.778Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "lastError": null
  },
  "worldNews": {
@@ -16891,6 +16896,13 @@
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1JPelFROUl5NEE2LXdPREJZcVRmVExBMXduTVVELWRiVDZDd25IN0hyazJzR2xWWmk3SXJXOGF2NVdzTXJjWTE4NzdScmdPNUZsRVVTQmdZd3NWNDI5OTc3OUhRa0hQSjhFRGJBVDZwM3AyRmZBeUZyY2ZiUHZpNU5KVV9ZeUV5YmY0cVd5RmU5UXFFMUJwY290Tl9kUkgwOEdYMTJYR1lNRzl1djRtblBnRERKbi1xRXlpenFSTFQ?oc=5",
     "pub": "2026-12-18T20:24:10.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Iraq militia rejects weapons confiscations, defying prime minister",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
+    "pub": "2026-12-18T20:04:18.000Z",
     "sum": ""
    },
    {
@@ -16968,13 +16980,6 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
     "pub": "2026-12-18T18:11:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-    "pub": "2026-12-18T17:33:43.000Z",
     "sum": ""
    },
    {
@@ -17099,8 +17104,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-18T21:00:17.969Z",
-  "lastAttempt": "2026-12-18T21:00:17.969Z",
+  "asOf": "2026-12-18T21:30:26.778Z",
+  "lastAttempt": "2026-12-18T21:30:26.778Z",
   "lastError": null
  }
 }
