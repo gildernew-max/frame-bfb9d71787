@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T16:30:20.152Z",
+ "generatedAt": "2026-12-18T16:45:15.916Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -707,7 +707,7 @@
  "stocks": {
   "provider": "Finnhub",
   "status": "live",
-  "lastError": null,
+  "lastError": "market-status: This operation was aborted",
   "market": {
    "isOpen": true,
    "session": "regular",
@@ -7638,16 +7638,11 @@
   "closeFetchedFor": "2026-12-17"
  },
  "lastRun": {
-  "at": "2026-12-18T16:30:20.152Z",
+  "at": "2026-12-18T16:45:15.916Z",
   "ran": [
-   "weather",
    "alerts",
-   "stockNews",
-   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
    "usTempGrid"
   ]
  },
@@ -14623,8 +14618,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-18T16:30:20.152Z",
-  "lastAttempt": "2026-12-18T16:30:20.152Z",
+  "asOf": "2026-12-18T16:45:15.916Z",
+  "lastAttempt": "2026-12-18T16:45:15.916Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15899,8 +15894,8 @@
    14.2
   ],
   "asOf": "2026-12-17T22:31:34.732Z",
-  "lastAttempt": "2026-12-18T16:30:20.152Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-18T16:45:15.916Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -15930,94 +15925,94 @@
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
   "marketState": "REGULAR",
-  "sessionTime": "2026-12-18T16:30:36.000Z",
+  "sessionTime": "2026-12-18T16:45:05.000Z",
   "sessionDate": "2026-12-18",
   "gainers": [
    {
-    "s": "LEGN",
-    "n": "Legend Biotech Corporation",
-    "ch": 12.78,
-    "px": 20.38,
-    "cap": 3953088512,
-    "t": 1797611412
-   },
-   {
     "s": "BB",
     "n": "BlackBerry Limited",
-    "ch": 12.59,
-    "px": 13.185,
-    "cap": 7740020736,
-    "t": 1797611415
+    "ch": 13.45,
+    "px": 13.285,
+    "cap": 7798723584,
+    "t": 1797612268
    },
    {
-    "s": "NTSK",
-    "n": "Netskope, Inc.",
-    "ch": 10.72,
-    "px": 39.905,
-    "cap": 16623571968,
-    "t": 1797611413
-   },
-   {
-    "s": "QNT",
-    "n": "Quantinuum Inc.",
-    "ch": 10.49,
-    "px": 64.35,
-    "cap": 17238992896,
-    "t": 1797611413
+    "s": "LEGN",
+    "n": "Legend Biotech Corporation",
+    "ch": 13.06,
+    "px": 20.43,
+    "cap": 3962787328,
+    "t": 1797612268
    },
    {
     "s": "RGTI",
     "n": "Rigetti Computing, Inc.",
-    "ch": 10.09,
-    "px": 12.385,
-    "cap": 4245367552,
-    "t": 1797611412
+    "ch": 10.71,
+    "px": 12.455,
+    "cap": 4269362432,
+    "t": 1797612266
+   },
+   {
+    "s": "QNT",
+    "n": "Quantinuum Inc.",
+    "ch": 10.27,
+    "px": 64.2204,
+    "cap": 17204273152,
+    "t": 1797612257
+   },
+   {
+    "s": "NTSK",
+    "n": "Netskope, Inc.",
+    "ch": 10.13,
+    "px": 39.69,
+    "cap": 16534007808,
+    "t": 1797612266
    }
   ],
   "losers": [
    {
     "s": "BRVE",
     "n": "Braveheart Bio, Inc.",
-    "ch": -13.43,
-    "px": 34.56,
-    "cap": 2836397824,
-    "t": 1797611388
+    "ch": -13.19,
+    "px": 34.655,
+    "cap": 2844194560,
+    "t": 1797612205
+   },
+   {
+    "s": "PRAX",
+    "n": "Praxis Precision Medicines, Inc",
+    "ch": -9.68,
+    "px": 326.545,
+    "cap": 9127440384,
+    "t": 1797612304
    },
    {
     "s": "SNDK",
     "n": "Sandisk Corporation",
-    "ch": -9.19,
-    "px": 87.675,
-    "cap": 99801759744,
-    "t": 1797611436
+    "ch": -8.93,
+    "px": 87.93,
+    "cap": 100092026880,
+    "t": 1797612305
    },
    {
     "s": "MU",
     "n": "Micron Technology, Inc.",
-    "ch": -8.8,
-    "px": 784.15,
-    "cap": 889958760448,
-    "t": 1797611435
+    "ch": -8.45,
+    "px": 787.19,
+    "cap": 893408903168,
+    "t": 1797612304
    },
    {
     "s": "AAOI",
     "n": "Applied Optoelectronics, Inc.",
-    "ch": -6.82,
-    "px": 34.7,
-    "cap": 3149771264,
-    "t": 1797611431
-   },
-   {
-    "s": "KOD",
-    "n": "Kodiak Sciences Inc",
-    "ch": -6.76,
-    "px": 125.32,
-    "cap": 8195370496,
-    "t": 1797611396
+    "ch": -6.39,
+    "px": 34.86,
+    "cap": 3164294656,
+    "t": 1797612305
    }
   ],
-  "asOf": "2026-12-18T16:30:20.152Z",
-  "lastAttempt": "2026-12-18T16:30:20.152Z",
+  "asOf": "2026-12-18T16:45:15.916Z",
+  "lastAttempt": "2026-12-18T16:45:15.916Z",
   "lastError": null
  },
  "sectors": {
@@ -16027,85 +16022,85 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 167.03,
-    "d": 0.94,
-    "t": 1797611432
+    "px": 167.19,
+    "d": 1.03,
+    "t": 1797612315
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 113.9,
-    "d": 2.5,
-    "t": 1797611432
+    "px": 113.87,
+    "d": 2.47,
+    "t": 1797612298
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 118.15,
-    "d": 2.42,
-    "t": 1797611432
+    "px": 118.2,
+    "d": 2.46,
+    "t": 1797612304
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 55.22,
-    "d": 1.79,
-    "t": 1797611431
+    "px": 55.26,
+    "d": 1.85,
+    "t": 1797612316
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 178.84,
-    "d": 0.58,
-    "t": 1797611432
+    "px": 179.23,
+    "d": 0.8,
+    "t": 1797612314
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 166.33,
-    "d": 1.64,
-    "t": 1797611432
+    "px": 166.7,
+    "d": 1.87,
+    "t": 1797612315
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 89.65,
-    "d": 1.85,
-    "t": 1797611435
+    "px": 89.79,
+    "d": 2.01,
+    "t": 1797612314
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 60,
-    "d": 2.23,
-    "t": 1797611429
+    "px": 60.05,
+    "d": 2.32,
+    "t": 1797612312
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 43.06,
-    "d": 0.8,
-    "t": 1797611436
+    "px": 43.13,
+    "d": 0.96,
+    "t": 1797612310
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 44.73,
-    "d": 1.18,
-    "t": 1797611426
+    "px": 44.78,
+    "d": 1.29,
+    "t": 1797612303
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 49.18,
-    "d": 1.45,
-    "t": 1797611436
+    "px": 49.23,
+    "d": 1.56,
+    "t": 1797612309
    }
   ],
-  "sessionTime": "2026-12-18T16:30:36.000Z",
+  "sessionTime": "2026-12-18T16:45:16.000Z",
   "sessionDate": "2026-12-18",
-  "asOf": "2026-12-18T16:30:20.152Z",
-  "lastAttempt": "2026-12-18T16:30:20.152Z",
+  "asOf": "2026-12-18T16:45:15.916Z",
+  "lastAttempt": "2026-12-18T16:45:15.916Z",
   "lastError": null
  },
  "extended": {
