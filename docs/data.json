@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T20:45:18.192Z",
+ "generatedAt": "2026-12-18T21:00:17.969Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-18T20:45:18.192Z"
+   "checkedAt": "2026-12-18T21:00:17.969Z"
   },
   "quotes": {
    "NVDA": {
@@ -7638,14 +7638,15 @@
   "closeFetchedFor": "2026-12-17"
  },
  "lastRun": {
-  "at": "2026-12-18T20:45:18.192Z",
+  "at": "2026-12-18T21:00:17.969Z",
   "ran": [
    "alerts",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14621,8 +14622,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-18T20:45:18.192Z",
-  "lastAttempt": "2026-12-18T20:45:18.192Z",
+  "asOf": "2026-12-18T21:00:17.969Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14932,9 +14933,9 @@
     "id": "401874406",
     "start": "2026-12-18T19:30Z",
     "state": "in",
-    "status": "Q2 2:10",
+    "status": "Q2 0:33",
     "period": 2,
-    "clock": "2:10",
+    "clock": "0:33",
     "completed": false,
     "away": {
      "name": "Cincinnati Bearcats",
@@ -14953,7 +14954,7 @@
      "short": "Alabama",
      "id": "333",
      "abbrev": "ALA",
-     "score": "12",
+     "score": "13",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
      "record": "9-3",
      "winner": false,
@@ -15161,8 +15162,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-18T20:45:18.192Z",
-  "lastAttempt": "2026-12-18T20:45:18.192Z",
+  "asOf": "2026-12-18T21:00:17.969Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15897,7 +15898,7 @@
    14.2
   ],
   "asOf": "2026-12-17T22:31:34.732Z",
-  "lastAttempt": "2026-12-18T20:45:18.192Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15927,95 +15928,95 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-18T20:45:18.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-18T21:00:01.000Z",
   "sessionDate": "2026-12-18",
   "gainers": [
    {
     "s": "RGTI",
     "n": "Rigetti Computing, Inc.",
-    "ch": 14.98,
-    "px": 12.935,
-    "cap": 4433898496,
-    "t": 1797626717
+    "ch": 17.42,
+    "px": 13.21,
+    "cap": 4528163328,
+    "t": 1797627600
    },
    {
     "s": "QNT",
     "n": "Quantinuum Inc.",
-    "ch": 13.95,
-    "px": 66.365,
-    "cap": 17778798592,
-    "t": 1797626715
+    "ch": 16.24,
+    "px": 67.7,
+    "cap": 18136438784,
+    "t": 1797627600
    },
    {
-    "s": "IQMX",
-    "n": "IQM Quantum Computers Oyj",
-    "ch": 12.55,
-    "px": 15.115,
-    "cap": 3031576320,
-    "t": 1797626714
+    "s": "ANT",
+    "n": "Anthropic, PBC",
+    "ch": 12.78,
+    "px": 155.07,
+    "cap": 2072765399040,
+    "t": 1797627601
    },
    {
     "s": "FLY",
     "n": "Firefly Aerospace Inc.",
-    "ch": 11.93,
-    "px": 21.21,
-    "cap": 3642941184,
-    "t": 1797626715
+    "ch": 12.24,
+    "px": 21.27,
+    "cap": 3653246720,
+    "t": 1797627601
    },
    {
     "s": "DAN",
     "n": "Dana Incorporated",
-    "ch": 11.33,
-    "px": 20.885,
-    "cap": 2036851712,
-    "t": 1797626717
+    "ch": 11.83,
+    "px": 20.98,
+    "cap": 2046116736,
+    "t": 1797627600
    }
   ],
   "losers": [
    {
-    "s": "BRVE",
-    "n": "Braveheart Bio, Inc.",
-    "ch": -12.1,
-    "px": 35.09,
-    "cap": 2879895808,
-    "t": 1797626715
-   },
-   {
     "s": "PRAX",
     "n": "Praxis Precision Medicines, Inc",
-    "ch": -12.01,
-    "px": 318.115,
-    "cap": 8891807744,
-    "t": 1797626713
+    "ch": -13.1,
+    "px": 314.19,
+    "cap": 8782098432,
+    "t": 1797627601
    },
    {
     "s": "KOD",
     "n": "Kodiak Sciences Inc",
-    "ch": -8.97,
-    "px": 122.34,
-    "cap": 8000491520,
-    "t": 1797626697
+    "ch": -9.91,
+    "px": 121.08,
+    "cap": 7918093312,
+    "t": 1797627601
    },
    {
-    "s": "MU",
-    "n": "Micron Technology, Inc.",
-    "ch": -6.63,
-    "px": 802.82,
-    "cap": 911147925504,
-    "t": 1797626718
+    "s": "XENE",
+    "n": "Xenon Pharmaceuticals Inc.",
+    "ch": -7.17,
+    "px": 52.14,
+    "cap": 5124566016,
+    "t": 1797627600
+   },
+   {
+    "s": "BRVE",
+    "n": "Braveheart Bio, Inc.",
+    "ch": -7.14,
+    "px": 37.07,
+    "cap": 3042397696,
+    "t": 1797627601
    },
    {
     "s": "RCUS",
     "n": "Arcus Biosciences, Inc.",
-    "ch": -6.11,
-    "px": 16.13,
-    "cap": 2322568448,
-    "t": 1797626706
+    "ch": -6.61,
+    "px": 16.045,
+    "cap": 2310329344,
+    "t": 1797627587
    }
   ],
-  "asOf": "2026-12-18T20:45:18.192Z",
-  "lastAttempt": "2026-12-18T20:45:18.192Z",
+  "asOf": "2026-12-18T21:00:17.969Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "lastError": null
  },
  "sectors": {
@@ -16025,91 +16026,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 167.89,
-    "d": 1.46,
-    "t": 1797626718
+    "px": 168.3,
+    "d": 1.7,
+    "t": 1797627599
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 113.96,
-    "d": 2.56,
-    "t": 1797626714
+    "px": 114.01,
+    "d": 2.6,
+    "t": 1797627600
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 117.74,
-    "d": 2.06,
-    "t": 1797626714
+    "px": 117.68,
+    "d": 2.01,
+    "t": 1797627599
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 55,
-    "d": 1.37,
-    "t": 1797626718
+    "px": 54.92,
+    "d": 1.24,
+    "t": 1797627600
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 178.3,
-    "d": 0.28,
-    "t": 1797626717
+    "px": 178.09,
+    "d": 0.16,
+    "t": 1797627600
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 166.2,
-    "d": 1.56,
-    "t": 1797626717
+    "px": 165.99,
+    "d": 1.44,
+    "t": 1797627599
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 89.16,
-    "d": 1.3,
-    "t": 1797626708
+    "px": 89.13,
+    "d": 1.26,
+    "t": 1797627599
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 59.99,
-    "d": 2.21,
-    "t": 1797626717
+    "px": 60.07,
+    "d": 2.35,
+    "t": 1797627600
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 43.03,
-    "d": 0.71,
-    "t": 1797626705
+    "px": 42.98,
+    "d": 0.6,
+    "t": 1797627599
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 44.52,
-    "d": 0.7,
-    "t": 1797626715
+    "px": 44.3,
+    "d": 0.2,
+    "t": 1797627599
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 49.03,
-    "d": 1.16,
-    "t": 1797626714
+    "px": 48.98,
+    "d": 1.04,
+    "t": 1797627599
    }
   ],
-  "sessionTime": "2026-12-18T20:45:18.000Z",
+  "sessionTime": "2026-12-18T21:00:00.000Z",
   "sessionDate": "2026-12-18",
-  "asOf": "2026-12-18T20:45:18.192Z",
-  "lastAttempt": "2026-12-18T20:45:18.192Z",
+  "asOf": "2026-12-18T21:00:17.969Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-18T14:30:18.148Z",
-  "lastAttempt": "2026-12-18T14:30:18.148Z",
+  "asOf": "2026-12-18T21:00:17.969Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "items": {
    "NVDA": {
     "session": "pre",
@@ -16333,14 +16334,21 @@
     ],
     "fetched": {
      "Finnhub": 113,
-     "Yahoo": 7,
-     "Google News": 66,
+     "Yahoo": 6,
+     "Google News": 67,
      "Nasdaq": 10,
      "Seeking Alpha": 24
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+      "pub": "2026-12-18T20:45:10.000Z",
+      "sum": ""
+     },
      {
       "hd": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”",
       "src": "Yahoo Finance",
@@ -16508,21 +16516,14 @@
       "url": "https://finnhub.io/api/news?id=8faa7b18c899adef91a5997a8ba012d0b64f7fd4096efb614719adb977430b08",
       "pub": "2026-12-16T19:21:50.000Z",
       "sum": "Not officially bulletproof, a Tesla Cybertruck showed its capabilities in a gunfire attack."
-     },
-     {
-      "hd": "Tokenized NVDA, TSLA, ANT Are the Rage, but Aren't Stocks Better?",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=ead7c443d94db284015a3b20b4baf8c6f2575619454b327ca8fae6d63b43059a",
-      "pub": "2026-12-16T18:30:11.000Z",
-      "sum": "Tokenized Nvidia, Tesla and Anthropic assets could expand DeFi and global access, but liquidity, ownership, interoperability and regulatory risks persist."
      }
     ],
     "fetched": {
      "Finnhub": 157,
      "Yahoo": 14,
-     "Google News": 21,
+     "Google News": 22,
      "Nasdaq": 10,
-     "Seeking Alpha": 8
+     "Seeking Alpha": 9
     }
    },
    "SPCX": {
@@ -16714,10 +16715,24 @@
    "ANT": {
     "items": [
      {
+      "hd": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-wants-pace-ai-development-204826757.html?.tsrc=rss",
+      "pub": "2026-12-18T20:48:26.000Z",
+      "sum": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+     },
+     {
       "hd": "What We Learned About Anthropic From Its 40 Buy Ratings",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGRmWk9qOXdhbDN6TTQzaG9oZ0dkR3hNQVdKcGlGQ3ZNdFVFYWRqSDRjclozQ1VrcC1sTEdnaWp6RkhISnZmR0loWmZtdjBWejQ2RFVWSTFCU0hRMFFVOXhVVUNnR0szTFpIbENBTmxYWE9UNWNudUNaYnVlWjFwMDNROWtGSmhDLUcxN1JuYlhmMk10WGJCQmxkZ0RCZw?oc=5",
       "pub": "2026-12-18T20:16:03.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aN01xS05RaDVmX2M3YlR5cGdHdHA0dTZkNWFtWGpSdXJ2SC12M3hKRkhKQ1FFaGFHNVNPbGpTQjZpd2cyN2VhN195ZVVvNGhmVzhxeG1kMHo3MlFmekVtdHBNclBNZm1jTXRjYXlpUC1DajJKUFg3TnhUQQ?oc=5",
+      "pub": "2026-12-18T19:55:40.000Z",
       "sum": ""
      },
      {
@@ -16768,13 +16783,6 @@
       "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html?.tsrc=rss",
       "pub": "2026-12-18T18:38:32.000Z",
       "sum": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red. Today's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti."
-     },
-     {
-      "hd": "Anthropic Takes On OpenAI Ahead of Nasdaq-100 Debut",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-takes-openai-ahead-nasdaq-183311878.html?.tsrc=rss",
-      "pub": "2026-12-18T18:33:11.000Z",
-      "sum": "Claude's latest upgrade could reshape its growing business."
      },
      {
       "hd": "Opinion | Anthropic’s End of the Beginning",
@@ -16880,30 +16888,37 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
       "pub": "2026-12-17T18:00:01.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=1bd31741637a4aa8aa5a6f3f86089c0ae4e8f484c837231ffdd36a7277679704",
-      "pub": "2026-12-17T17:05:02.000Z",
-      "sum": "Nvidia jumps 12% as chip stocks add $900 billion on Anthropic's $17 billion chip financing talks. SOXX extends a two-day rebound."
      }
     ],
     "fetched": {
      "Finnhub": 126,
      "Yahoo": 14,
-     "Google News": 51,
+     "Google News": 52,
      "Nasdaq": 12,
      "Seeking Alpha": 21
     }
    }
   },
-  "asOf": "2026-12-18T20:30:19.916Z",
-  "lastAttempt": "2026-12-18T20:30:19.916Z",
+  "asOf": "2026-12-18T21:00:17.969Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQck02TklQYzZlSDBELWtjd2VBbkZpeEZacll2blZzNVoxbDk0d1k0WU0weXhuakUyNDg5VkUtZGhuaGFrcVdBSk5qVnprN3RVcmN5RUlmbzlPcnc2WWJwWVFXNnRfSW5rYUFVRUlzWm9GRWVnSEhwajNWNzNwOE44SVV6cU5kTDV6Yzl2RXI0M2lFR3Y3OTlfWlBsWEN0NlFQ?oc=5",
+    "pub": "2026-12-18T20:53:17.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Three Black Sea ships struck by drones, Romania says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+    "pub": "2026-12-18T20:28:26.000Z",
+    "sum": ""
+   },
    {
     "hd": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset",
     "src": "WSJ",
@@ -16923,6 +16938,13 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3?oc=5",
     "pub": "2026-12-18T19:49:23.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Turkey wants to dispose of Russian S-400s, defence minister says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
+    "pub": "2026-12-18T19:44:40.000Z",
     "sum": ""
    },
    {
@@ -16968,6 +16990,13 @@
     "sum": ""
    },
    {
+    "hd": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+    "pub": "2026-12-18T18:11:49.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
@@ -16975,31 +17004,10 @@
     "sum": ""
    },
    {
-    "hd": "Turkey wants to dispose of Russian S-400s, defence minister says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
-    "pub": "2026-12-18T17:34:42.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
     "pub": "2026-12-18T17:33:43.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
-    "pub": "2026-12-18T17:32:17.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-    "pub": "2026-12-18T16:50:29.000Z",
     "sum": ""
    },
    {
@@ -17015,13 +17023,6 @@
     "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
     "pub": "2026-12-18T13:36:05.000Z",
     "sum": "Japan on Friday adopted a new national security and defense strategy documents stressing the need to mobilize all resources, including manufacturing, technology and investment, to bolster weapons production and supply capability to help the country’s f..."
-   },
-   {
-    "hd": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQck02TklQYzZlSDBELWtjd2VBbkZpeEZacll2blZzNVoxbDk0d1k0WU0weXhuakUyNDg5VkUtZGhuaGFrcVdBSk5qVnprN3RVcmN5RUlmbzlPcnc2WWJwWVFXNnRfSW5rYUFVRUlzWm9GRWVnSEhwajNWNzNwOE44SVV6cU5kTDV6Yzl2RXI0M2lFR3Y3OTlfWlBsWEN0NlFQ?oc=5",
-    "pub": "2026-12-18T13:23:17.000Z",
-    "sum": ""
    },
    {
     "hd": "On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare",
@@ -17131,8 +17132,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-18T20:30:19.916Z",
-  "lastAttempt": "2026-12-18T20:30:19.916Z",
+  "asOf": "2026-12-18T21:00:17.969Z",
+  "lastAttempt": "2026-12-18T21:00:17.969Z",
   "lastError": null
  }
 }
