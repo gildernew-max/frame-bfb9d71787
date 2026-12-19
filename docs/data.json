@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T16:15:15.187Z",
+ "generatedAt": "2026-12-19T16:30:20.499Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 38,
+     "temp": 39,
      "i": "sun",
      "cond": "Clear",
      "windMph": 11,
      "windDir": "NNW",
-     "observed": "2026-12-19T10:30"
+     "observed": "2026-12-19T11:30"
     },
     "today": {
      "h": 46,
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T11:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 40,
-      "pop": 0
-     },
-     {
       "t": "2026-12-19T12:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 42,
+      "temp": 41,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 34,
       "pop": 0
+     },
+     {
+      "t": "2026-12-19T23:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 33,
+      "pop": 0
      }
     ]
    },
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 34,
+     "temp": 37,
      "i": "partly",
      "cond": "Partly cloudy",
      "windMph": 10,
-     "windDir": "SW",
-     "observed": "2026-12-19T09:30"
+     "windDir": "WSW",
+     "observed": "2026-12-19T10:30"
     },
     "today": {
      "h": 47,
@@ -225,8 +225,8 @@
      {
       "date": "2026-12-20",
       "d": "Sun",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "rain",
+      "text": "Drizzle",
       "h": 42,
       "l": 30,
       "pop": 31
@@ -263,8 +263,8 @@
      {
       "date": "2026-12-20",
       "d": "Sun",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "rain",
+      "text": "Drizzle",
       "h": 42,
       "l": 30,
       "pop": 31
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T10:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 36,
-      "pop": 0
-     },
-     {
       "t": "2026-12-19T11:00",
       "i": "sun",
       "text": "Clear",
@@ -348,27 +341,27 @@
       "t": "2026-12-19T14:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 46,
+      "temp": 47,
       "pop": 0
      },
      {
       "t": "2026-12-19T15:00",
-      "i": "sun",
-      "text": "Mostly clear",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 47,
       "pop": 0
      },
      {
       "t": "2026-12-19T16:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "partly",
+      "text": "Partly cloudy",
       "temp": 44,
       "pop": 0
      },
      {
       "t": "2026-12-19T17:00",
       "i": "sun",
-      "text": "Clear",
+      "text": "Mostly clear",
       "temp": 41,
       "pop": 0
      },
@@ -381,30 +374,37 @@
      },
      {
       "t": "2026-12-19T19:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 37,
+      "i": "sun",
+      "text": "Mostly clear",
+      "temp": 36,
       "pop": 0
      },
      {
       "t": "2026-12-19T20:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 38,
+      "temp": 35,
       "pop": 1
      },
      {
       "t": "2026-12-19T21:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 36,
+      "temp": 34,
+      "pop": 1
+     },
+     {
+      "t": "2026-12-19T22:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 34,
       "pop": 1
      }
     ]
    }
   },
-  "asOf": "2026-12-19T15:30:13.153Z",
-  "lastAttempt": "2026-12-19T15:30:13.153Z",
+  "asOf": "2026-12-19T16:30:20.499Z",
+  "lastAttempt": "2026-12-19T16:30:20.499Z",
   "lastError": null
  },
  "nfl": {
@@ -7602,10 +7602,13 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-19T16:15:15.187Z",
+  "at": "2026-12-19T16:30:20.499Z",
   "ran": [
+   "weather",
    "alerts",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14585,8 +14588,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-19T16:15:15.187Z",
-  "lastAttempt": "2026-12-19T16:15:15.187Z",
+  "asOf": "2026-12-19T16:30:20.499Z",
+  "lastAttempt": "2026-12-19T16:30:20.499Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15125,8 +15128,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-19T16:15:15.187Z",
-  "lastAttempt": "2026-12-19T16:15:15.187Z",
+  "asOf": "2026-12-19T16:30:20.499Z",
+  "lastAttempt": "2026-12-19T16:30:20.499Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15861,8 +15864,8 @@
    17.3
   ],
   "asOf": "2026-12-19T14:15:15.163Z",
-  "lastAttempt": "2026-12-19T16:15:15.187Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-19T16:30:20.499Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16120,28 +16123,42 @@
    "NVDA": {
     "items": [
      {
+      "hd": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+      "pub": "2026-12-19T15:52:08.000Z",
+      "sum": "Key TakeawaysGoldman Sachs’ Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. That money comes from Microsoft, Meta, Alphabet and Amazon, and it lands as revenue at suppliers like Nvidia."
+     },
+     {
+      "hd": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462",
+      "pub": "2026-12-19T15:21:38.000Z",
+      "sum": "Key TakeawaysJosh Brown said Nvidia could pay a hypothetical $50 billion fine and move on, but a data center moratorium would be a bigger problem. Nvidia held $52."
+     },
+     {
       "hd": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-selloff-puts-palo-alto-150932159.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=570e4764d3a1aff4384dfc363b6a28fc21b43c26b4b1911670a798e44e0b95b4",
       "pub": "2026-12-19T15:09:32.000Z",
       "sum": "Nvidia’s 40% valuation reset has not just reshaped headline indices. It has shaken how investors think about AI-linked growth and the risks that come with it. That mix of dependence and doubt can create opportunity for anyone tracking the companies most exposed to this AI buildout story. This article walks through 3 stocks from our US AI-linked large-cap screener that are closely tied to the same forces now driving Nvidia’s fortunes. The stocks highlighted below are only a starter set, while..."
      },
      {
       "hd": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=8bf11b7ec668c2e24ebe793c41414cf777ce2d8ef4d1696c90ac0dd9ef9dc845",
       "pub": "2026-12-19T14:52:40.000Z",
       "sum": "Huawei wants to double its AI chip output next year, but a bottleneck far from the processors themselves could decide whether that target holds. Nvidia investors may be watching the wrong risk in China."
      },
      {
       "hd": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/19/nvidia-is-having-its-worst-year-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=2f581e6d3b3a46136a0af74d7cb2f0d8f3d7d95b70e85f5a14c5cc90b7a20f3c",
       "pub": "2026-12-19T14:50:02.000Z",
       "sum": "Nvidia rebounded incredibly the last time it finished a year in the red."
      },
      {
-      "hd": "When I Come Back Like Jordan: Chicago Bulls Vs. Nvidia Bulls",
+      "hd": "When I Come Back Like Jordan: Chicago Bulls Vs Nvidia Bulls",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4979068-when-i-come-back-like-jordan-chicago-bulls-vs-nvidia-bulls?source=feed_symbol_NVDA",
       "pub": "2026-12-19T14:00:00.000Z",
@@ -16150,7 +16167,7 @@
      {
       "hd": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261219-54gf7p2w&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a6bb28afb1192e6207b64ddba4551f46fb8a5b679f3866db51eb8333ac8ea4b8",
       "pub": "2026-12-19T13:36:25.000Z",
       "sum": "Key TakeawaysNvidia has reportedly proposed keeping ownership of the servers it places with cloud providers outside the US and taking roughly the first $5 an hour of GPU rental revenue. That would leave CoreWeave, Nebius and IREN with whatever revenue is left after Nvidia’s cut, and Nvidia would keep the most profitable part of a GPU cloud."
      },
@@ -16167,20 +16184,6 @@
       "url": "https://finnhub.io/api/news?id=1423a76a39a38b03a3b2807a2e4c41c6f34d11bac3f5c984143f09dfa38cd0a0",
       "pub": "2026-12-19T12:50:02.000Z",
       "sum": "The world's most famous stock portfolio holds zero chip stocks. That's not an accident."
-     },
-     {
-      "hd": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4e7d77b330be9278fb4899dc388017c327bc70acdcc6d287ed53b79bc5d40fb0",
-      "pub": "2026-12-19T12:30:00.000Z",
-      "sum": "Commerce Secretary Howard Lutnick told senators that Nvidia CEO Jensen Huang had complained that export licenses had cost the company $40 billion in sales."
-     },
-     {
-      "hd": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d1b926245dc257f924f0a282b9186ad4bbec60db4b605058534f5a4a5fedb4ae",
-      "pub": "2026-12-19T11:45:04.000Z",
-      "sum": "Quick Read Michael Burry, the investor known for predicting the 2008 financial crisis, closed his remaining Nvidia puts and bought long-dated call options — a surprising move from one of the chipmaker’s most prominent bears. Burry says the calls are..."
      },
      {
       "hd": "Anthropic, Micron, Oracle and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
@@ -16296,9 +16299,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 103,
+     "Finnhub": 104,
      "Yahoo": 7,
-     "Google News": 71,
+     "Google News": 70,
      "Nasdaq": 10,
      "Seeking Alpha": 24
     }
@@ -16306,23 +16309,30 @@
    "TSLA": {
     "items": [
      {
+      "hd": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/tesla-built-its-30000th-megapack-2-xl-over-117-gwh-in-4-years-can-energy-carry-tesla-while-cars-stall?ref=yahoofinance&tlnk=yf-261219-hr82976r&.tsrc=rss",
+      "pub": "2026-12-19T15:36:31.000Z",
+      "sum": "Key TakeawaysTesla’s California Megafactory just built its 30,000th Megapack 2 XL, adding up to more than 117 GWh of energy storage in four years. Energy earns Tesla’s best margins but made up only about a tenth of third-quarter revenue, too small to carry the company yet."
+     },
+     {
       "hd": "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/19/lucids-technology-could-be-more-valuable-than-its-current-vehicle-sales-suggest/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=89f4119309f0be3a8a1a5d4cc2683055d52923b41df52e1e240e3d18a4c6181e",
       "pub": "2026-12-19T15:03:18.000Z",
       "sum": "Lucid stock has cratered this year, yet the company keeps stacking robotaxi deals, a Saudi factory, and a new platform. What is the market missing about a carmaker valued at barely more than a billion dollars?"
      },
      {
       "hd": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/tesla-earns-9x-waymos-profit-per-ride-says-wells-fargo-alphabet-has-a-robotaxi-problem?ref=yahoofinance&tlnk=yf-261219-925339r7&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=07e3318b80d1925b7b696c3c4d785e79159aacdf00313fbf8ce991da92340102",
       "pub": "2026-12-19T13:50:51.000Z",
       "sum": "Key TakeawaysWells Fargo estimates Tesla’s robotaxi keeps $8. 79 of contribution profit on a ride of just under $23, against $2."
      },
      {
       "hd": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3691f275083993c0f6a32bc0190cc4a156004eb8b8cb15310380f6acf4bc2113",
       "pub": "2026-12-19T13:50:01.000Z",
       "sum": "Collecting data and developing autonomous technology will play a huge role for companies like Rivian, and it could catch up to Tesla faster than you might think."
      },
@@ -16381,13 +16391,6 @@
       "url": "https://finnhub.io/api/news?id=cae235241e5696ccbb0ed218940aeff314a4b0ac8b8ce04a370b45542d585b24",
       "pub": "2026-12-18T23:30:08.000Z",
       "sum": "Quick Read Elon Musk is no longer a trillionaire after declines in Tesla and SpaceX shares pulled his estimated fortune below the milestone — but he remains the world’s richest person. Bloomberg’s estimate put Musk’s net worth at $925 billion..."
-     },
-     {
-      "hd": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cb04a7f919d552dd797615fe40dce7ede2f50e559d017a737a4547200d76c587",
-      "pub": "2026-12-18T22:34:04.000Z",
-      "sum": "Seaport Research raised its price target on TSLA to $483 from $475 while maintaining a ‘Buy’ rating on TSLA stock."
      },
      {
       "hd": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
@@ -16486,11 +16489,32 @@
      "Yahoo": 10,
      "Google News": 22,
      "Nasdaq": 9,
-     "Seeking Alpha": 10
+     "Seeking Alpha": 9
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Viasat’s 660-Plane Backlog Faces Starlink’s Roughly 8,000 as Musk Targets “Commercial Airliners”",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/viasats-660-plane-backlog-faces-starlinks-roughly-8000-as-musk-targets-commercial-airliners?ref=yahoofinance&tlnk=yf-261219-7jp5xx7c&.tsrc=rss",
+      "pub": "2026-12-19T16:05:52.000Z",
+      "sum": "Key TakeawaysElon Musk says Starlink’s gigabit Wi-Fi “will also be in commercial airliners,” and Copa Holdings now has Starlink on 30% of its fleet. At the end of September, SpaceX still had roughly 8,000 contracted aircraft to fit, more than 10 times Viasat’s backlog of about 660, and United Airlines alone was adding Starlink to about three planes a day."
+     },
+     {
+      "hd": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+      "pub": "2026-12-19T15:49:36.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=3cc32b9a259fa8275dcfbff068e91af2186c3447ef57d160d26a13d7d997c856",
+      "pub": "2026-12-19T15:37:00.000Z",
+      "sum": "Two sudden moves just changed the giveaway timeline."
+     },
      {
       "hd": "I Expected Tesla and SpaceX to Merge by Christmas. I Was Wrong, and This Is What I'm Doing With Both Stocks in 2027",
       "src": "Yahoo Finance",
@@ -16532,20 +16556,6 @@
       "url": "https://finnhub.io/api/news?id=f09dbba3f5b90a69a9115e98a51a4af06e02630d727673d0b77c664e901a8936",
       "pub": "2026-12-19T01:30:06.000Z",
       "sum": "Quick Read Jim Cramer named SpaceX his top stock to own over the next 10 years, calling the company \"amazing\" and Elon Musk a \"visionary\" despite saying he disagrees with Musk’s politics. Cramer also argued that SpaceX shareholders may have..."
-     },
-     {
-      "hd": "Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=a4a117dfa3cb6d890205d0f18b2f7e261a3f256a585311a529890562f06c21ff",
-      "pub": "2026-12-19T01:12:28.000Z",
-      "sum": "Gogo is back in focus after a major firm cut its price target on the stock to US$5, while some analysts still see room for higher equity value if spectrum assets are fully appreciated. This split view on Gogo reflects a debate between concerns over execution and competition from SpaceX and optimism around spectrum optionality, tower deals, and new connectivity agreements. Ahead, you will see how to track these shifting assumptions so you can follow the evolving narrative around Gogo with more..."
-     },
-     {
-      "hd": "SPCX Stock Clocks Gains This Week: Citi Points To Quickening Starship Cadence Before Flight 16 And A 20-Year Competitive Lead",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=073605a033e6f28f6308bca5c293714d3622c1ec99316243b176148954463259",
-      "pub": "2026-12-19T01:01:29.000Z",
-      "sum": "Flight 16 is scheduled as early as December 20—just over a month after Flight 15 and one of the shortest intervals in the Starship program’s history, Citi noted."
      },
      {
       "hd": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
@@ -16658,25 +16668,39 @@
       "url": "https://finnhub.io/api/news?id=8c2345a46827356210f60114edb16e764a7e79d5caa641dde0b7a3d0a0726891",
       "pub": "2026-12-17T17:10:24.000Z",
       "sum": "https://www.commerce.senate.gov/press/dem/release/cantwell-schumer-commerce-democrats-demand-answers-from-lutnick-on-unacceptable-bead-program-delays-and-spacex-favoritism/"
-     },
-     {
-      "hd": "ARK’s $46 Trillion SpaceX Vision Could Take AI Data Centers Into Orbit: Which ETFs Could Benefit?",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=7e94a1e75097535b2899ff1c7f0909ff8f5b34caa9f35e058a3b3eeb119cf7ff",
-      "pub": "2026-12-17T15:05:27.000Z",
-      "sum": "ARK's $46T SpaceX scenario puts orbital data centers and space ETFs ARKX and WARP in focus."
      }
     ],
     "fetched": {
      "Finnhub": 158,
-     "Yahoo": 17,
-     "Google News": 27,
+     "Yahoo": 18,
+     "Google News": 28,
      "Nasdaq": 1,
-     "Seeking Alpha": 12
+     "Seeking Alpha": 13
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Arm Soars 24% in a Week on Anthropic’s Robotics Tie-Up and a Chip Rebound. Time to Buy?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy?ref=yahoofinance&tlnk=yf-261219-hrgc26qj&.tsrc=rss",
+      "pub": "2026-12-19T16:08:09.000Z",
+      "sum": "Key TakeawaysArm Holdings is up 24% in the past week as chip stocks rebounded on Oracle’s results and a report that Anthropic is seeking $17 billion to buy chips. Arm more than doubled a fellow chip stock’s gain, and it had news of its own: it’s co-developing Anthropic’s standard for AI agents that run robots and factory machines."
+     },
+     {
+      "hd": "Anthropic boosting safeguards for using Claude in AI research",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+      "pub": "2026-12-19T15:53:29.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Anthropic, Jensen, and the year of AI’s reputation problem",
+      "src": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0FMNnZoWjZtbHVKdDVWWGZNYU5Edl9BTlNUT1BScGhIblJYMkw3UVdSLWxZQTNLOU95ZEFrYWhHNDZXRWw5VDBjWFh6aHBOVC1fT1pBbWV6c3RuZHFEQklmWjVmUUN4WkdqTEY3M1Nqd09hcndxSzFXS0o0RlNxZTBzSEhaUDBQWHdiYndOTEhBOXVSTWE1WE1NZnNIOENCMTREQmt6bHpqVTlNTFB3?oc=5",
+      "pub": "2026-12-19T15:00:00.000Z",
+      "sum": ""
+     },
      {
       "hd": "Why Cryptographers Want OpenAI and Anthropic to Open Frontier Models to Defenders",
       "src": "Yahoo Finance",
@@ -16746,20 +16770,6 @@
       "url": "https://finnhub.io/api/news?id=e90cc6284bc17a8d2b2b351c4ff896ad4b5b503e565872fe0b30630d3c68d8a5",
       "pub": "2026-12-19T08:30:00.000Z",
       "sum": "Anthropic, priced at $83/share back on November 18th, saw an initial bounce and then closed slightly below that price on 11/24."
-     },
-     {
-      "hd": "Anthropic expands Claude safeguards on AI research",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-      "pub": "2026-12-19T05:19:09.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ae18c171a42a943a5ffc28ce7ea3c8ce0fd232634a2ee1c5f5cb8a4a70593471",
-      "pub": "2026-12-19T00:52:02.000Z",
-      "sum": "Anthropic looks like a smart buy -- if its growth continues."
      },
      {
       "hd": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
@@ -16844,50 +16854,64 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUTR5Q3hhTDNVTHJVM01xMVVtQXpvWlQ1Q2hmaDNHX2x6WkNoOXJTcmM3UE8tbzI4R0pHRGp2S3ZsVUxDYnMwMEtta3BoUnRjMmw1SjdQYTN3Z1BzTFRYM3FCaXREeGpIWGkzQjRsckFsd2htSkZKdDRiM3NHelg0VXhlSF9CZUR4NWM3b2NMbFo4Q1JlNTA4X05oVlRjQUQ1TUJGeTR6T19tanM?oc=5",
       "pub": "2026-12-18T12:29:30.000Z",
       "sum": "Anthropic PBC’s UK workers earned about £1.2 million ($1.5 million) on average in 2025, more than double the previous year’s figure, highlighting the wealth on offer to staff working in artificial intelligence."
-     },
-     {
-      "hd": "Anthropic rolls out voice dictation, live translation in Claude app",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-      "pub": "2026-12-18T11:50:01.000Z",
-      "sum": "(RTTNews) - AI company Anthropic PBC's (ANT) Claude artificial intelligence models, is launching quick write in beta in the Claude desktop app, with new voice features. The users can now talk instead of type with Claude in almost any app or website on their computer, or to have C"
      }
     ],
     "fetched": {
      "Finnhub": 120,
-     "Yahoo": 11,
-     "Google News": 54,
+     "Yahoo": 10,
+     "Google News": 55,
      "Nasdaq": 12,
-     "Seeking Alpha": 22
+     "Seeking Alpha": 23
     }
    }
   },
-  "asOf": "2026-12-19T15:30:13.153Z",
-  "lastAttempt": "2026-12-19T15:30:13.153Z",
+  "asOf": "2026-12-19T16:30:20.499Z",
+  "lastAttempt": "2026-12-19T16:30:20.499Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-19T16:20:25.000Z",
+    "sum": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+   },
+   {
+    "hd": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+    "pub": "2026-12-19T16:20:05.000Z",
+    "sum": "There were drone attacks on three commercial vessels in the Black Sea."
+   },
+   {
+    "hd": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+    "pub": "2026-12-19T16:18:31.000Z",
+    "sum": "French authorities have deployed 70,000 police officers and banned demonstrations in response to new protests over the cost of living"
+   },
+   {
+    "hd": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+    "pub": "2026-12-19T16:03:15.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-19T15:59:59.000Z",
+    "sum": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+   },
    {
     "hd": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
     "pub": "2026-12-19T15:26:28.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-19T15:05:05.000Z",
-    "sum": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine."
-   },
-   {
-    "hd": "Ukraine charges suspect for car bomb that killed military commander",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
-    "pub": "2026-12-19T15:02:51.000Z",
-    "sum": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services."
    },
    {
     "hd": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
@@ -16932,13 +16956,6 @@
     "sum": "Pope Leo’s top representative in the Holy Land visited flood-stricken Gaza in the run-up to Christmas this week, walking through muddy waters to witness the dire conditions that hundreds of thousands of displaced Palestinians continue to endure after more than three years of war."
    },
    {
-    "hd": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
-    "pub": "2026-12-19T13:12:12.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Retailers fear shopping disruption as France braces for pre-Christmas protests",
     "src": "CNN",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZWdzRGxVOTNhczNqTEgxVTJYTlRUZzNteVJRTzNadG9WSEcxM2dWZ2JjcnczYTVOUFVVY3M2RVhFem9uOXVKdnQxcG1Ia2ZzbzBSS0lZaGJ0MlFYQ2dMdXRCMTlBbC03RF94dlZ4RE9wMEx4?oc=5",
@@ -16946,11 +16963,11 @@
     "sum": ""
    },
    {
-    "hd": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
-    "pub": "2026-12-19T12:50:28.000Z",
-    "sum": "Authorities have deployed 70,000 police officers across France in response to calls for new protests over the cost of living and other grievances"
+    "hd": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR?oc=5",
+    "pub": "2026-12-19T12:50:16.000Z",
+    "sum": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force."
    },
    {
     "hd": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
@@ -17063,20 +17080,6 @@
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHVRT2V2V3l5clNOdFRVUlNvdm8wN1ZmdXA1Wm1mcWdzUVlIMktuZGhKVEptOUp5UjJacENpYU5DNjNxdTh6R2tPX1N1Z1I5ZlgxTnF2Um1TT1FpeFZzYjlmbExOekJaVHRXakN2UUNaem95NGpObEV1aDNMd0ZMc21hREFZRzUtQ2JubHhRWGZ4Q05tT18wV3VTdEd3OWkzVTRvWVVJTTNrcDFiOUZ3b0M5M0dtQ0ZTOC1JYkhRSC01VERIVnJSR29EWk1KblRU?oc=5",
     "pub": "2026-12-18T23:24:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Exclusive | Jensen Huang’s Chinese 'spy' lover back to business in Shanghai, where she’s become a minor celeb",
-    "src": "New York Post",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYk5PcGJQbXpTYUQ1V3EwdVRmVnpEblJQQnRGbnVlRGlFTVFqTk9hZlBxbHowRWZXMU1mM2FMdGhTU21hSUNrRlA1eXp4SFJ5RFFTaEVvR0NTalZwTHZHcXJsX1BaNFNhUDBlcUdEd21TM0tzV215bmVGLWhsdkxNNE5tRTdXNG5tRC1DVXRuR0pxU2picDBCYWZUbDNVaGVhSFBhV2tFdHM1RU94aVdxOHBnRzczWm9sVWdwbW9ETG9udXFNUENj?oc=5",
-    "pub": "2026-12-18T22:17:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQck02TklQYzZlSDBELWtjd2VBbkZpeEZacll2blZzNVoxbDk0d1k0WU0weXhuakUyNDg5VkUtZGhuaGFrcVdBSk5qVnprN3RVcmN5RUlmbzlPcnc2WWJwWVFXNnRfSW5rYUFVRUlzWm9GRWVnSEhwajNWNzNwOE44SVV6cU5kTDV6Yzl2RXI0M2lFR3Y3OTlfWlBsWEN0NlFQ?oc=5",
-    "pub": "2026-12-18T20:53:17.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17095,8 +17098,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-19T16:00:17.052Z",
-  "lastAttempt": "2026-12-19T16:00:17.052Z",
+  "asOf": "2026-12-19T16:30:20.499Z",
+  "lastAttempt": "2026-12-19T16:30:20.499Z",
   "lastError": null
  }
 }
