@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T18:45:17.052Z",
+ "generatedAt": "2026-12-19T19:00:15.877Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7602,13 +7602,12 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-19T18:45:17.052Z",
+  "at": "2026-12-19T19:00:15.877Z",
   "ran": [
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "news",
-   "world",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14576,8 +14575,8 @@
     }
    }
   ],
-  "asOf": "2026-12-19T18:45:17.052Z",
-  "lastAttempt": "2026-12-19T18:45:17.052Z",
+  "asOf": "2026-12-19T19:00:15.877Z",
+  "lastAttempt": "2026-12-19T19:00:15.877Z",
   "lastError": null
  },
  "alerts": {
@@ -14588,8 +14587,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-19T18:45:17.052Z",
-  "lastAttempt": "2026-12-19T18:45:17.052Z",
+  "asOf": "2026-12-19T19:00:15.877Z",
+  "lastAttempt": "2026-12-19T19:00:15.877Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14800,9 +14799,9 @@
     "id": "401874296",
     "start": "2026-12-19T17:00Z",
     "state": "in",
-    "status": "Q2 0:20",
+    "status": "Halftime",
     "period": 2,
-    "clock": "0:20",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "Iowa Hawkeyes",
@@ -15128,8 +15127,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-19T18:45:17.052Z",
-  "lastAttempt": "2026-12-19T18:45:17.052Z",
+  "asOf": "2026-12-19T19:00:15.877Z",
+  "lastAttempt": "2026-12-19T19:00:15.877Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15864,8 +15863,8 @@
    17.3
   ],
   "asOf": "2026-12-19T14:15:15.163Z",
-  "lastAttempt": "2026-12-19T18:45:17.052Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-19T19:00:15.877Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16872,6 +16871,20 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Suspect charged in Kyiv car bombing that killed a military commander",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642",
+    "pub": "2026-12-19T18:42:21.000Z",
+    "sum": "A bombing in Kyiv killed a decorated Ukrainian commander and three others."
+   },
+   {
+    "hd": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+    "src": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+    "pub": "2026-12-19T18:39:05.000Z",
+    "sum": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700."
+   },
+   {
     "hd": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
@@ -16879,11 +16892,18 @@
     "sum": ""
    },
    {
-    "hd": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-    "pub": "2026-12-19T18:04:48.000Z",
-    "sum": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700."
+    "hd": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+    "pub": "2026-12-19T18:10:14.000Z",
+    "sum": "French authorities deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living"
+   },
+   {
+    "hd": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+    "pub": "2026-12-19T18:02:27.000Z",
+    "sum": "There were drone attacks on three commercial vessels in the Black Sea."
    },
    {
     "hd": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -16891,20 +16911,6 @@
     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-19T17:22:40.000Z",
     "sum": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
-   },
-   {
-    "hd": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
-    "pub": "2026-12-19T16:51:03.000Z",
-    "sum": "French authorities have deployed 70,000 police officers and banned demonstrations in response to new protests over the cost of living"
-   },
-   {
-    "hd": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-    "pub": "2026-12-19T16:20:05.000Z",
-    "sum": "There were drone attacks on three commercial vessels in the Black Sea."
    },
    {
     "hd": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
@@ -16935,6 +16941,13 @@
     "sum": ""
    },
    {
+    "hd": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
+    "src": "The Kyiv Independent",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXh4dG9HSk93SVNXc2hQNU5zTDcwNnM1UHFOY1BRNGU5YlBsc2M1cDBSSjRLdWpzUVFOWjVseTFKNG1CRmN6bllXb0R0bU5wb3otd2o5VnVOT3BXY1NPYXl5X2tuYnVnV0QyQzJqQl9Od1o4a0lMeHhrLXVrLWN6eDFMX3cwQVZtdnNkanhYalBIOWFjOUJKaUFvTUdYby1Oc1lrZkdaMmNXbWt5bFd5aXJtdzZ4eFlxTEtkeQ?oc=5",
+    "pub": "2026-12-19T14:38:50.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
@@ -16944,7 +16957,7 @@
    {
     "hd": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
     "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
+    "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
     "pub": "2026-12-19T14:13:35.000Z",
     "sum": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned."
    },
@@ -17066,20 +17079,6 @@
     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-19T07:27:23.000Z",
     "sum": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-   },
-   {
-    "hd": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak9IRUZ4UWY4bXktSG5EaG9YWFdfUUJjcDJJNml0Z3RQREhqY0ZONmRDazhvY1RuRWtGZ1R6Q09NR3hoemtYRzZ4aWhBbjFUaXM5QW9nWWR5VFluanVNT24xYVczX19jSzZ0U3VIRHVHRWdwWXdPZkRnWHhBeE1NcFFYLTBRclQzbGc2akRoa0kzbVg5YkZaWXEwZXR4TXlEWFBXZNIBqgFBVV95cUxQNjNBakpWMnJDdHFXdWRsaHdnSXdEZGNxMnVxaE1UM183VmtHWXNzWG1qdlNTdUdQNllqdnlUdDc4Tm5VNXRGT09TRjVxSlZCMHFsN2E5MmVLSHZTYm5RZmd6VnlWTmZ4ZVFFb2JkWGNYNVY4VzlJTWlrc3pWZ1hJZkFUbTdHa2R2Nm5HdU1xN1JaRnlGbjB3UUFqUmhyWEQ0d0w4S2lNd3JUZw?oc=5",
-    "pub": "2026-12-19T06:36:05.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack",
-    "src": "The Kyiv Independent",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUIyV01YNlZCT212aUhwV2IweTNLUU1qZTJ3TU03VzdqQk0zX2lVYjF5T1dpbHBhRmVWVHlwREF3WERlcmc4MG1USlB6UzdPek5pVFhESnJrYnBVMHRWeG9BUlBiSkVpTUJEelgxSTBLOWthX0ZRTV9pbkJCVWltQUZ1MzZLakpaUWw5UVFFNGJlSXJBX1dmUHo1VlJyVHNsUU1JNU1mUl9CQQ?oc=5",
-    "pub": "2026-12-19T05:50:47.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17098,8 +17097,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-19T18:30:16.740Z",
-  "lastAttempt": "2026-12-19T18:30:16.740Z",
+  "asOf": "2026-12-19T19:00:15.877Z",
+  "lastAttempt": "2026-12-19T19:00:15.877Z",
   "lastError": null
  }
 }
