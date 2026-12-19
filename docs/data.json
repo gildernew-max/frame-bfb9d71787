@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T19:15:14.870Z",
+ "generatedAt": "2026-12-19T19:30:13.952Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 45,
+     "temp": 47,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 10,
-     "windDir": "NNW",
-     "observed": "2026-12-19T13:30"
+     "windMph": 12,
+     "windDir": "NW",
+     "observed": "2026-12-19T14:30"
     },
     "today": {
      "h": 47,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T14:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 46,
-      "pop": 0
-     },
-     {
       "t": "2026-12-19T15:00",
       "i": "sun",
       "text": "Clear",
@@ -171,7 +164,7 @@
       "t": "2026-12-19T21:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 35,
+      "temp": 36,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 33,
       "pop": 0
+     },
+     {
+      "t": "2026-12-20T02:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
      }
     ]
    },
@@ -208,15 +208,15 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 45,
+     "temp": 46,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 15,
+     "windMph": 16,
      "windDir": "WNW",
-     "observed": "2026-12-19T12:30"
+     "observed": "2026-12-19T13:30"
     },
     "today": {
-     "h": 47,
+     "h": 46,
      "l": 22,
      "sunrise": "07:46",
      "sunset": "16:32"
@@ -225,11 +225,11 @@
      {
       "date": "2026-12-20",
       "d": "Sun",
-      "i": "rain",
-      "text": "Light rain",
+      "i": "cloud",
+      "text": "Overcast",
       "h": 42,
       "l": 30,
-      "pop": 33
+      "pop": 34
      },
      {
       "date": "2026-12-21",
@@ -256,18 +256,18 @@
       "d": "Sat",
       "i": "cloud",
       "text": "Overcast",
-      "h": 47,
+      "h": 46,
       "l": 22,
       "pop": 4
      },
      {
       "date": "2026-12-20",
       "d": "Sun",
-      "i": "rain",
-      "text": "Light rain",
+      "i": "cloud",
+      "text": "Overcast",
       "h": 42,
       "l": 30,
-      "pop": 33
+      "pop": 34
      },
      {
       "date": "2026-12-21",
@@ -317,31 +317,24 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T13:00",
+      "t": "2026-12-19T14:00",
       "i": "sun",
       "text": "Clear",
       "temp": 46,
       "pop": 0
      },
      {
-      "t": "2026-12-19T14:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 47,
-      "pop": 0
-     },
-     {
       "t": "2026-12-19T15:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 47,
+      "temp": 46,
       "pop": 0
      },
      {
       "t": "2026-12-19T16:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 44,
+      "temp": 43,
       "pop": 0
      },
      {
@@ -362,7 +355,7 @@
       "t": "2026-12-19T19:00",
       "i": "partly",
       "text": "Partly cloudy",
-      "temp": 35,
+      "temp": 34,
       "pop": 0
      },
      {
@@ -374,10 +367,10 @@
      },
      {
       "t": "2026-12-19T21:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Clear",
       "temp": 33,
-      "pop": 1
+      "pop": 0
      },
      {
       "t": "2026-12-19T22:00",
@@ -390,21 +383,28 @@
       "t": "2026-12-19T23:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 33,
+      "temp": 32,
       "pop": 2
      },
      {
       "t": "2026-12-20T00:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 33,
+      "temp": 32,
       "pop": 3
+     },
+     {
+      "t": "2026-12-20T01:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 32,
+      "pop": 4
      }
     ]
    }
   },
-  "asOf": "2026-12-19T18:30:16.740Z",
-  "lastAttempt": "2026-12-19T18:30:16.740Z",
+  "asOf": "2026-12-19T19:30:13.952Z",
+  "lastAttempt": "2026-12-19T19:30:13.952Z",
   "lastError": null
  },
  "nfl": {
@@ -7602,11 +7602,14 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-19T19:15:14.870Z",
+  "at": "2026-12-19T19:30:13.952Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14574,8 +14577,8 @@
     }
    }
   ],
-  "asOf": "2026-12-19T19:15:14.870Z",
-  "lastAttempt": "2026-12-19T19:15:14.870Z",
+  "asOf": "2026-12-19T19:30:13.952Z",
+  "lastAttempt": "2026-12-19T19:30:13.952Z",
   "lastError": null
  },
  "alerts": {
@@ -14586,8 +14589,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-19T19:15:14.870Z",
-  "lastAttempt": "2026-12-19T19:15:14.870Z",
+  "asOf": "2026-12-19T19:30:13.952Z",
+  "lastAttempt": "2026-12-19T19:30:13.952Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14798,9 +14801,9 @@
     "id": "401874296",
     "start": "2026-12-19T17:00Z",
     "state": "in",
-    "status": "Q3 12:15",
+    "status": "Q3 4:49",
     "period": 3,
-    "clock": "12:15",
+    "clock": "4:49",
     "completed": false,
     "away": {
      "name": "Iowa Hawkeyes",
@@ -14819,7 +14822,7 @@
      "short": "Tennessee",
      "id": "2633",
      "abbrev": "TENN",
-     "score": "7",
+     "score": "10",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
      "record": "10-2",
      "winner": false,
@@ -15126,8 +15129,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-19T19:15:14.870Z",
-  "lastAttempt": "2026-12-19T19:15:14.870Z",
+  "asOf": "2026-12-19T19:30:13.952Z",
+  "lastAttempt": "2026-12-19T19:30:13.952Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15862,8 +15865,8 @@
    17.3
   ],
   "asOf": "2026-12-19T14:15:15.163Z",
-  "lastAttempt": "2026-12-19T19:15:14.870Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-19T19:30:13.952Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16121,6 +16124,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss",
+      "pub": "2026-12-19T19:06:36.000Z",
+      "sum": "BlackRock (NYSE:BLK) faces fresh scrutiny as AI infrastructure lender exposure comes into focus following concerns around CoreWeave's financial health. CoreWeave, a major Nvidia customer and AI data center operator, is reported to be at risk of a potential loan default. Analysts are highlighting circular financing links between CoreWeave and large tech partners such as Nvidia as a possible source of systemic stress. The emerging CoreWeave default risk sits against wider AI infrastructure..."
+     },
+     {
       "hd": "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss",
@@ -16182,13 +16192,6 @@
       "url": "https://seekingalpha.com/article/4979068-when-i-come-back-like-jordan-chicago-bulls-vs-nvidia-bulls?source=feed_symbol_NVDA",
       "pub": "2026-12-19T14:00:00.000Z",
       "sum": "We had previously upgraded Nvidia Corporation to Hold from Strong Sell on oversold conditions. Of course, we did not see NVDA CEO Jensen Huang's reinstatement coming."
-     },
-     {
-      "hd": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=a6bb28afb1192e6207b64ddba4551f46fb8a5b679f3866db51eb8333ac8ea4b8",
-      "pub": "2026-12-19T13:36:25.000Z",
-      "sum": "Key TakeawaysNvidia has reportedly proposed keeping ownership of the servers it places with cloud providers outside the US and taking roughly the first $5 an hour of GPU rental revenue. That would leave CoreWeave, Nebius and IREN with whatever revenue is left after Nvidia’s cut, and Nvidia would keep the most profitable part of a GPU cloud."
      },
      {
       "hd": "Anthropic, Micron, Oracle and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
@@ -16298,8 +16301,8 @@
     ],
     "fetched": {
      "Finnhub": 106,
-     "Yahoo": 8,
-     "Google News": 70,
+     "Yahoo": 10,
+     "Google News": 67,
      "Nasdaq": 11,
      "Seeking Alpha": 24
     }
@@ -16319,6 +16322,13 @@
       "url": "https://finnhub.io/api/news?id=557282dabf352d061d9cfbfd917db16f44a64ff030d656bb73da66d33608b3c8",
       "pub": "2026-12-19T17:20:02.000Z",
       "sum": "2026 is almost over, but Tesla's biggest transformation still lies ahead."
+     },
+     {
+      "hd": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
+      "pub": "2026-12-19T16:00:12.000Z",
+      "sum": ""
      },
      {
       "hd": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
@@ -16473,19 +16483,12 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnRQbUpsWHdQeVJfQ0NXSjlxZmsweHJTSXVZREV0Ym12RXpfMTUyd0Zvcktlc3VVcmMtcDFhWHJvcVl3dExMN1N3MENLSW9taWFzZEg4ZDd5eEVjRlREbUY1N1FVaXZhbjdmQjNoZkd6eV9rZ1F6T2x2c1VqRGo0cGdRVWJYVFhtRXJ3RUhBLTNzbmEtOXpFSkhHRjlPRm1KazRvMdIBqgFBVV95cUxPS0FzNG1ET2Izd3pGVEdsbm40Y3NQa3ZmVDZCTTZXdDdYektNVVg2bnVWUWRvMkhSVDBzUUJKTkdYTUxNcHg2QWZ1dmpoVnVmYTBlR2FubXBGYVppMUlTczFuOTd5bkgzMUFCU08tVjJVNFN5LTBkODZDNlFIdXhQbUZpOHZxWnU5NEt3bHhWRFA0dV9QX3drUlJzVVNZRHEya2s2bVV3S0g5Zw?oc=5",
       "pub": "2026-12-17T23:38:41.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Final Trade: DIS, SKYD, AAPL, TSLA",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wWFBCSGttUTItUWlCUGZwOG1yQ2dHN1VwSmtEMFdZTGt0NzIxWGZ6d1JNdmFxa2ZFNkZtd3lmamZNSkNGdnRlRVFETEt0UndjV21oOVJIT2RrUXZrV0NKYWNjZXVaSGV6a2YtQTdOLS1QUUtSRC1ieWNkblhFUQ?oc=5",
-      "pub": "2026-12-17T23:04:00.000Z",
-      "sum": "The final trades of the day with CNBC's Melissa Lee and the 'Fast Money' traders."
      }
     ],
     "fetched": {
      "Finnhub": 152,
      "Yahoo": 12,
-     "Google News": 22,
+     "Google News": 23,
      "Nasdaq": 10,
      "Seeking Alpha": 9
     }
@@ -16679,6 +16682,13 @@
    "ANT": {
     "items": [
      {
+      "hd": "China Could Win the AI Race as US Stocks Face Greater Risk in 2027",
+      "src": "Yahoo Finance",
+      "url": "https://beincrypto.com/china-ai-race-us-tech-stocks-risk-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "pub": "2026-12-19T18:20:49.000Z",
+      "sum": "Chinese models dominate open-weight AI usage as costs plunge 84%, raising questions about Nvidia, Anthropic and OpenAI’s valuations heading into 2027."
+     },
+     {
       "hd": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/amazon-anthropic-stake-worth-505-billion-forward-pe?ref=yahoofinance&tlnk=yf-261219-4pc9c2f8&.tsrc=rss",
@@ -16747,13 +16757,6 @@
       "url": "https://www.tikr.com/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill?ref=yahoofinance&tlnk=yf-261219-x8chq263&.tsrc=rss",
       "pub": "2026-12-19T13:06:39.000Z",
       "sum": "Key TakeawaysSen. Angus King’s bill would hold AI developers such as Alphabet and Anthropic strictly liable for cyberattacks on critical infrastructure that use their models, without proof of negligence."
-     },
-     {
-      "hd": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=9181b08c5d12f2345b9c7baca1dfa33952ebaec07e384d396901cc2a316cdd49",
-      "pub": "2026-12-19T12:47:37.000Z",
-      "sum": "Alphabet's earnings multiple has sunk near a ten-year low while its free cash flow turns negative, and a paper fortune tied to Anthropic muddies the picture. Which earnings number should investors actually trust?"
      },
      {
       "hd": "Anthropic, Micron, Oracle and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
@@ -16856,32 +16859,46 @@
     ],
     "fetched": {
      "Finnhub": 120,
-     "Yahoo": 11,
-     "Google News": 53,
+     "Yahoo": 12,
+     "Google News": 54,
      "Nasdaq": 12,
      "Seeking Alpha": 23
     }
    }
   },
-  "asOf": "2026-12-19T18:30:16.740Z",
-  "lastAttempt": "2026-12-19T18:30:16.740Z",
+  "asOf": "2026-12-19T19:30:13.952Z",
+  "lastAttempt": "2026-12-19T19:30:13.952Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+    "pub": "2026-12-19T19:27:45.000Z",
+    "sum": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700."
+   },
+   {
+    "hd": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+    "pub": "2026-12-19T19:21:33.000Z",
+    "sum": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence."
+   },
+   {
+    "hd": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+    "pub": "2026-12-19T19:14:37.000Z",
+    "sum": ""
+   },
    {
     "hd": "Suspect charged in Kyiv car bombing that killed a military commander",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642",
     "pub": "2026-12-19T18:42:21.000Z",
     "sum": "A bombing in Kyiv killed a decorated Ukrainian commander and three others."
-   },
-   {
-    "hd": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-    "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
-    "pub": "2026-12-19T18:39:05.000Z",
-    "sum": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700."
    },
    {
     "hd": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
@@ -16910,6 +16927,20 @@
     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-19T17:22:40.000Z",
     "sum": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+   },
+   {
+    "hd": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+    "src": "New York Post",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
+    "pub": "2026-12-19T16:56:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Exclusive: Drone chief Magyar unveils Operation Griffin's Claws, Kyiv's master plan to cut off Crimea",
+    "src": "The Kyiv Independent",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1B1Y1F4Q3dHWmg5RXU2dXJTMlZZYVA1UTlERmJsXzMwajN1WEdRZHVXM2gxcmYtdjFKOTZueFpHLXlDakdQemdtMk5kT0xYMUMyd3RNMzNwU1NZSUNPWE1LaWYwTkREdGlHZkQ0Q05OV2ZhY2oxQzVnekFIekk2RTQxNDVyWWdRT3VONGxaajRxZ2h0WVR1NFVUX0tKZzN2TXFmRVNzeVltc3VzOWRYWUowZXBQb0NMeHJadUVuaE9PTU9Q?oc=5",
+    "pub": "2026-12-19T16:41:41.000Z",
+    "sum": ""
    },
    {
     "hd": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
@@ -16952,13 +16983,6 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
     "pub": "2026-12-19T14:31:24.000Z",
     "sum": ""
-   },
-   {
-    "hd": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-    "pub": "2026-12-19T14:13:35.000Z",
-    "sum": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned."
    },
    {
     "hd": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
@@ -17057,27 +17081,6 @@
     "url": "https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250",
     "pub": "2026-12-19T09:50:15.000Z",
     "sum": "The eastern Ukrainian city of Kramatorsk is being overtaken by an expanding kill zone where drones fire on anything that moves, leaving its few remaining residents in peril"
-   },
-   {
-    "hd": "US Treasury lifts sanctions on six companies and nine tankers",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-    "pub": "2026-12-19T09:17:43.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-    "pub": "2026-12-19T07:46:10.000Z",
-    "sum": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth."
-   },
-   {
-    "hd": "US says thousands of Somali refugees could be deported",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-19T07:27:23.000Z",
-    "sum": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
    }
   ],
   "feeds": [
@@ -17096,8 +17099,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-19T19:00:15.877Z",
-  "lastAttempt": "2026-12-19T19:00:15.877Z",
+  "asOf": "2026-12-19T19:30:13.952Z",
+  "lastAttempt": "2026-12-19T19:30:13.952Z",
   "lastError": null
  }
 }
