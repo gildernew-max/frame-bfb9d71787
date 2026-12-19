@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T20:30:18.018Z",
+ "generatedAt": "2026-12-19T20:45:34.672Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -473,6 +473,20 @@
   "kind": "ai",
   "items": [
    {
+    "hd": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "src": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "pub": "2026-12-19T20:43:28.000Z",
+    "sum": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+   },
+   {
+    "hd": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "src": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "pub": "2026-12-19T20:05:57.000Z",
+    "sum": "Anthropic said, \"We expect this approach to be unpopular.\""
+   },
+   {
     "hd": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
     "src": "The Information",
     "url": "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers",
@@ -667,20 +681,6 @@
     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
     "pub": "2026-12-18T22:19:44.000Z",
     "sum": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-   },
-   {
-    "hd": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-    "src": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-    "pub": "2026-12-18T22:13:40.000Z",
-    "sum": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut."
-   },
-   {
-    "hd": "Mom sues Google, says Gemini urged teen daughter to run away",
-    "src": "Ars Technica",
-    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "pub": "2026-12-18T21:59:31.000Z",
-    "sum": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
    }
   ],
   "feeds": [
@@ -690,18 +690,18 @@
    "Ars Technica",
    "CNBC",
    "The Information",
-   "Wired",
-   "Google News",
-   "Reuters",
-   "Bloomberg",
-   "Axios"
+   "Wired"
   ],
   "feedErrors": [
-   "VentureBeat: HTTP 429 from venturebeat.com"
+   "VentureBeat: HTTP 429 from venturebeat.com",
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "Bloomberg (Google News): HTTP 503 from news.google.com",
+   "Axios (Google News): HTTP 503 from news.google.com"
   ],
-  "asOf": "2026-12-19T19:45:17.735Z",
-  "lastAttempt": "2026-12-19T19:45:17.735Z",
-  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
+  "asOf": "2026-12-19T20:45:34.672Z",
+  "lastAttempt": "2026-12-19T20:45:34.672Z",
+  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired",
   "lastError": null
  },
  "stocks": {
@@ -7602,14 +7602,13 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-19T20:30:18.018Z",
+  "at": "2026-12-19T20:45:34.672Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "stockNews",
-   "worldNews",
+   "news",
+   "world",
    "usTempGrid"
   ]
  },
@@ -14577,8 +14576,8 @@
     }
    }
   ],
-  "asOf": "2026-12-19T20:30:18.018Z",
-  "lastAttempt": "2026-12-19T20:30:18.018Z",
+  "asOf": "2026-12-19T20:45:34.672Z",
+  "lastAttempt": "2026-12-19T20:45:34.672Z",
   "lastError": null
  },
  "alerts": {
@@ -14589,8 +14588,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-19T20:30:18.018Z",
-  "lastAttempt": "2026-12-19T20:30:18.018Z",
+  "asOf": "2026-12-19T20:45:34.672Z",
+  "lastAttempt": "2026-12-19T20:45:34.672Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14734,10 +14733,10 @@
    {
     "id": "401874297",
     "start": "2026-12-19T20:30Z",
-    "state": "pre",
-    "status": "Sat 3:30 PM ET",
-    "period": 0,
-    "clock": "0:00",
+    "state": "in",
+    "status": "Q1 11:53",
+    "period": 1,
+    "clock": "11:53",
     "completed": false,
     "away": {
      "name": "Boise State Broncos",
@@ -14800,11 +14799,11 @@
    {
     "id": "401874296",
     "start": "2026-12-19T17:00Z",
-    "state": "in",
-    "status": "Q4 2:07",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "2:07",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "Iowa Hawkeyes",
      "short": "Iowa",
@@ -14812,8 +14811,8 @@
      "abbrev": "IOWA",
      "score": "25",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-     "record": "10-2",
-     "winner": false,
+     "record": "11-2",
+     "winner": true,
      "color": "#231f20",
      "rank": 11
     },
@@ -14824,7 +14823,7 @@
      "abbrev": "TENN",
      "score": "24",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-     "record": "10-2",
+     "record": "10-3",
      "winner": false,
      "color": "#ff8200",
      "rank": 7
@@ -15129,8 +15128,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-19T20:30:18.018Z",
-  "lastAttempt": "2026-12-19T20:30:18.018Z",
+  "asOf": "2026-12-19T20:45:34.672Z",
+  "lastAttempt": "2026-12-19T20:45:34.672Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15865,30 +15864,33 @@
    17.3
   ],
   "asOf": "2026-12-19T14:15:15.163Z",
-  "lastAttempt": "2026-12-19T20:30:18.018Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-19T20:45:34.672Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
-   {
-    "src": "Reuters",
-    "hd": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-    "pub": "2026-12-19T19:14:37.000Z"
-   },
    {
     "src": "BBC News",
     "hd": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
     "pub": "2026-12-19T19:12:38.000Z"
    },
    {
-    "src": "The New York Times",
-    "hd": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-    "pub": "2026-12-19T17:26:27.000Z"
+    "src": "BBC News",
+    "hd": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "pub": "2026-12-19T17:22:40.000Z"
+   },
+   {
+    "src": "BBC News",
+    "hd": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "pub": "2026-12-19T15:59:59.000Z"
    }
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-19T19:45:17.735Z",
-  "lastAttempt": "2026-12-19T19:45:17.735Z",
+  "feedErrors": [
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters: HTTP 503 from news.google.com"
+  ],
+  "asOf": "2026-12-19T20:45:34.672Z",
+  "lastAttempt": "2026-12-19T20:45:34.672Z",
   "lastError": null
  },
  "movers": {
