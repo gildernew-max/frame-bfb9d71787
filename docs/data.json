@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T04:30:17.316Z",
+ "generatedAt": "2026-12-20T04:45:27.209Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -699,8 +699,8 @@
   "feedErrors": [
    "VentureBeat: HTTP 429 from venturebeat.com"
   ],
-  "asOf": "2026-12-20T03:45:14.838Z",
-  "lastAttempt": "2026-12-20T03:45:14.838Z",
+  "asOf": "2026-12-20T04:45:27.209Z",
+  "lastAttempt": "2026-12-20T04:45:27.209Z",
   "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
   "lastError": null
  },
@@ -7602,14 +7602,13 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-20T04:30:17.316Z",
+  "at": "2026-12-20T04:45:27.209Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "stockNews",
-   "worldNews",
+   "news",
+   "world",
    "usTempGrid"
   ]
  },
@@ -14049,39 +14048,6 @@
   "byes": [],
   "games": [
    {
-    "id": "401873126",
-    "start": "2026-12-20T01:20Z",
-    "state": "in",
-    "status": "Q4 0:23",
-    "period": 4,
-    "clock": "0:23",
-    "completed": false,
-    "away": {
-     "name": "Chicago Bears",
-     "short": "Bears",
-     "id": "3",
-     "abbrev": "CHI",
-     "score": "28",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-     "record": "11-2",
-     "winner": false,
-     "color": "#0b1c3a",
-     "rank": null
-    },
-    "home": {
-     "name": "Buffalo Bills",
-     "short": "Bills",
-     "id": "2",
-     "abbrev": "BUF",
-     "score": "34",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-     "record": "11-2",
-     "winner": false,
-     "color": "#00338d",
-     "rank": null
-    }
-   },
-   {
     "id": "401873127",
     "start": "2026-12-20T18:00Z",
     "state": "pre",
@@ -14575,10 +14541,43 @@
      "color": "#06424d",
      "rank": null
     }
+   },
+   {
+    "id": "401873126",
+    "start": "2026-12-20T01:20Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Chicago Bears",
+     "short": "Bears",
+     "id": "3",
+     "abbrev": "CHI",
+     "score": "28",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+     "record": "11-3",
+     "winner": false,
+     "color": "#0b1c3a",
+     "rank": null
+    },
+    "home": {
+     "name": "Buffalo Bills",
+     "short": "Bills",
+     "id": "2",
+     "abbrev": "BUF",
+     "score": "34",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+     "record": "12-2",
+     "winner": true,
+     "color": "#00338d",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-20T04:30:17.316Z",
-  "lastAttempt": "2026-12-20T04:30:17.316Z",
+  "asOf": "2026-12-20T04:45:27.209Z",
+  "lastAttempt": "2026-12-20T04:45:27.209Z",
   "lastError": null
  },
  "alerts": {
@@ -14589,8 +14588,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-20T04:30:17.316Z",
-  "lastAttempt": "2026-12-20T04:30:17.316Z",
+  "asOf": "2026-12-20T04:45:27.209Z",
+  "lastAttempt": "2026-12-20T04:45:27.209Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14768,16 +14767,16 @@
     "id": "401874298",
     "start": "2026-12-20T00:30Z",
     "state": "in",
-    "status": "Q4 0:23",
-    "period": 4,
-    "clock": "0:23",
+    "status": "OT",
+    "period": 5,
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "Texas Tech Red Raiders",
      "short": "Texas Tech",
      "id": "2641",
      "abbrev": "TTU",
-     "score": "20",
+     "score": "27",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
      "record": "11-2",
      "winner": false,
@@ -14789,7 +14788,7 @@
      "short": "Miami",
      "id": "2390",
      "abbrev": "MIA",
-     "score": "17",
+     "score": "20",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
      "record": "11-2",
      "winner": false,
@@ -15129,8 +15128,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-20T04:30:17.316Z",
-  "lastAttempt": "2026-12-20T04:30:17.316Z",
+  "asOf": "2026-12-20T04:45:27.209Z",
+  "lastAttempt": "2026-12-20T04:45:27.209Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15865,30 +15864,30 @@
    17.3
   ],
   "asOf": "2026-12-19T14:15:15.163Z",
-  "lastAttempt": "2026-12-20T04:30:17.316Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-20T04:45:27.209Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
    {
     "src": "Reuters",
-    "hd": "US strike on alleged drug boat in Caribbean kills four",
-    "pub": "2026-12-20T03:17:16.000Z"
+    "hd": "Jordan executes three men over deadly church attack, state media says",
+    "pub": "2026-12-20T04:03:49.000Z"
    },
    {
     "src": "Kyiv Post",
     "hd": "Cigarette-Smuggling Balloons Strike Ryanair Plane at Lithuania’s Kaunas Airport",
-    "pub": "2026-12-20T01:01:08.000Z"
+    "pub": "2026-12-20T04:02:43.000Z"
    },
    {
-    "src": "Al Jazeera",
-    "hd": "Jordan to execute three men for deadly church attack, state media say",
-    "pub": "2026-12-20T00:56:15.000Z"
+    "src": "BBC News",
+    "hd": "Police officers injured as Israel anti-government protests turn violent",
+    "pub": "2026-12-20T00:05:23.000Z"
    }
   ],
   "feedErrors": [],
-  "asOf": "2026-12-20T03:45:14.838Z",
-  "lastAttempt": "2026-12-20T03:45:14.838Z",
+  "asOf": "2026-12-20T04:45:27.209Z",
+  "lastAttempt": "2026-12-20T04:45:27.209Z",
   "lastError": null
  },
  "movers": {
