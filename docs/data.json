@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T01:15:17.093Z",
+ "generatedAt": "2026-12-20T01:30:15.227Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 39,
+     "temp": 38,
      "i": "sun",
      "cond": "Clear",
      "windMph": 5,
-     "windDir": "NW",
-     "observed": "2026-12-19T19:30"
+     "windDir": "WNW",
+     "observed": "2026-12-19T20:30"
     },
     "today": {
      "h": 49,
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T20:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 38,
-      "pop": 0
-     },
-     {
       "t": "2026-12-19T21:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 36,
+      "temp": 37,
       "pop": 0
      },
      {
@@ -164,7 +157,7 @@
       "t": "2026-12-20T02:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 32,
+      "temp": 33,
       "pop": 0
      },
      {
@@ -185,7 +178,7 @@
       "t": "2026-12-20T05:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 32,
+      "temp": 31,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 32,
       "pop": 0
+     },
+     {
+      "t": "2026-12-20T08:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
      }
     ]
    },
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 36,
-     "i": "partly",
-     "cond": "Partly cloudy",
-     "windMph": 8,
+     "temp": 35,
+     "i": "sun",
+     "cond": "Clear",
+     "windMph": 6,
      "windDir": "W",
-     "observed": "2026-12-19T18:30"
+     "observed": "2026-12-19T19:30"
     },
     "today": {
      "h": 46,
@@ -229,7 +229,7 @@
       "text": "Overcast",
       "h": 42,
       "l": 27,
-      "pop": 15
+      "pop": 18
      },
      {
       "date": "2026-12-21",
@@ -267,7 +267,7 @@
       "text": "Overcast",
       "h": 42,
       "l": 27,
-      "pop": 15
+      "pop": 18
      },
      {
       "date": "2026-12-21",
@@ -317,23 +317,16 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T19:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 36,
-      "pop": 0
-     },
-     {
       "t": "2026-12-19T20:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Clear",
       "temp": 34,
       "pop": 0
      },
      {
       "t": "2026-12-19T21:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Clear",
       "temp": 33,
       "pop": 0
      },
@@ -348,7 +341,7 @@
       "t": "2026-12-19T23:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
+      "temp": 33,
       "pop": 1
      },
      {
@@ -362,8 +355,8 @@
       "t": "2026-12-20T01:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
-      "pop": 3
+      "temp": 33,
+      "pop": 7
      },
      {
       "t": "2026-12-20T02:00",
@@ -377,21 +370,21 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 33,
-      "pop": 9
+      "pop": 6
      },
      {
       "t": "2026-12-20T04:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 33,
-      "pop": 12
+      "pop": 7
      },
      {
       "t": "2026-12-20T05:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 33,
-      "pop": 13
+      "pop": 9
      },
      {
       "t": "2026-12-20T06:00",
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 33,
       "pop": 14
+     },
+     {
+      "t": "2026-12-20T07:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 33,
+      "pop": 18
      }
     ]
    }
   },
-  "asOf": "2026-12-20T00:30:36.140Z",
-  "lastAttempt": "2026-12-20T00:30:36.140Z",
+  "asOf": "2026-12-20T01:30:15.227Z",
+  "lastAttempt": "2026-12-20T01:30:15.227Z",
   "lastError": null
  },
  "nfl": {
@@ -7602,11 +7602,14 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-20T01:15:17.093Z",
+  "at": "2026-12-20T01:30:15.227Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14048,17 +14051,17 @@
    {
     "id": "401873126",
     "start": "2026-12-20T01:20Z",
-    "state": "pre",
-    "status": "Sat 8:20 PM ET",
-    "period": 0,
-    "clock": "0:00",
+    "state": "in",
+    "status": "Q1 11:20",
+    "period": 1,
+    "clock": "11:20",
     "completed": false,
     "away": {
      "name": "Chicago Bears",
      "short": "Bears",
      "id": "3",
      "abbrev": "CHI",
-     "score": "0",
+     "score": "7",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
      "record": "11-2",
      "winner": false,
@@ -14574,8 +14577,8 @@
     }
    }
   ],
-  "asOf": "2026-12-20T01:15:17.093Z",
-  "lastAttempt": "2026-12-20T01:15:17.093Z",
+  "asOf": "2026-12-20T01:30:15.227Z",
+  "lastAttempt": "2026-12-20T01:30:15.227Z",
   "lastError": null
  },
  "alerts": {
@@ -14586,8 +14589,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-20T01:15:17.093Z",
-  "lastAttempt": "2026-12-20T01:15:17.093Z",
+  "asOf": "2026-12-20T01:30:15.227Z",
+  "lastAttempt": "2026-12-20T01:30:15.227Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14765,9 +14768,9 @@
     "id": "401874298",
     "start": "2026-12-20T00:30Z",
     "state": "in",
-    "status": "Q1 2:53",
-    "period": 1,
-    "clock": "2:53",
+    "status": "Q2 10:23",
+    "period": 2,
+    "clock": "10:23",
     "completed": false,
     "away": {
      "name": "Texas Tech Red Raiders",
@@ -14786,7 +14789,7 @@
      "short": "Miami",
      "id": "2390",
      "abbrev": "MIA",
-     "score": "0",
+     "score": "6",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
      "record": "11-2",
      "winner": false,
@@ -15126,8 +15129,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-20T01:15:17.093Z",
-  "lastAttempt": "2026-12-20T01:15:17.093Z",
+  "asOf": "2026-12-20T01:30:15.227Z",
+  "lastAttempt": "2026-12-20T01:30:15.227Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15862,7 +15865,7 @@
    17.3
   ],
   "asOf": "2026-12-19T14:15:15.163Z",
-  "lastAttempt": "2026-12-20T01:15:17.093Z",
+  "lastAttempt": "2026-12-20T01:30:15.227Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16177,6 +16180,13 @@
       "sum": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund..."
      },
      {
+      "hd": "Check out Nvidia Corp's stock price (NVDA) in real time",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oYzZvTnBzNElXWTh3SERGby1VMGVVWFZTekRWQk5WcmVwZjFWcWVBMFZyWll2NXdXQlRhZzR4Ym14dml4WmJ3?oc=5",
+      "pub": "2026-12-19T18:26:16.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Nvidia board consulted US national security officials before Huang's return",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
@@ -16287,24 +16297,15 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-18T16:26:37.000Z",
       "sum": ""
-     },
-     {
-      "hd": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
-      "pub": "2026-12-18T16:18:40.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 110,
-     "Yahoo": 10,
-     "Google News": 67,
+     "Yahoo": 8,
+     "Google News": 66,
+     "Nasdaq": 11,
      "Seeking Alpha": 24
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "TSLA": {
     "items": [
@@ -16485,14 +16486,12 @@
      }
     ],
     "fetched": {
-     "Finnhub": 152,
+     "Finnhub": 151,
      "Yahoo": 13,
      "Google News": 23,
+     "Nasdaq": 10,
      "Seeking Alpha": 8
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "SPCX": {
     "items": [
@@ -16676,60 +16675,58 @@
      "Finnhub": 159,
      "Yahoo": 14,
      "Google News": 29,
+     "Nasdaq": 1,
      "Seeking Alpha": 13
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "ANT": {
     "items": [
      {
-      "hd": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+      "hd": "Bank of America rethinks Anthropic stock ahead of 2027",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/19/better-ai-stock-for-2027-nvidia-vs-anthropic/?.tsrc=rss",
-      "pub": "2026-12-19T23:05:01.000Z",
-      "sum": "Nvidia's upside is greater, but it must have positive headlines to turn it around."
+      "url": "https://www.thestreet.com/investing/stocks/bank-of-america-rethinks-anthropic-stock-ahead-of-2027?.tsrc=rss",
+      "pub": "2026-12-20T01:03:00.000Z",
+      "sum": "Bank of America sizes up Anthropic stock, and one prediction carries most of the weight"
      },
      {
       "hd": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=24894f5fe1a31651f811b22448d9e312239c71801dadf6d9e375eeba08478b3f",
       "pub": "2026-12-19T19:36:44.000Z",
       "sum": "Key TakeawaysCoreWeave stock rose 36% in a week, with Nebius and IREN rising too, as fears that lenders would stop funding AI cloud providers eased. A report that Anthropic is seeking $17 billion of debt to buy Nvidia chips shows lenders still fund GPUs, though a lab that owns its chips doesn’t need to rent CoreWeave’s."
      },
      {
       "hd": "Anthropic just turned up the volume on its OpenAI rivalry",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/stocks/anthropic-claude-quick-write-voice-tools-openai-rivalry?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=22507bbb1db21b5fcca1b1913369a6fdce0908108038ed9a9eb00654dcfc6639",
       "pub": "2026-12-19T19:33:00.000Z",
       "sum": "Claude can now write emails and finish tasks by voice, three days after OpenAI’s Skydive launch."
      },
      {
       "hd": "China Could Win the AI Race as US Stocks Face Greater Risk in 2027",
       "src": "Yahoo Finance",
-      "url": "https://beincrypto.com/china-ai-race-us-tech-stocks-risk-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=59bb3c7434479ea54bb1573e8886bf158b80c9dd5f8d8cb98eb6cfd0f709bf00",
       "pub": "2026-12-19T18:20:49.000Z",
       "sum": "Chinese models dominate open-weight AI usage as costs plunge 84%, raising questions about Nvidia, Anthropic and OpenAI’s valuations heading into 2027."
      },
      {
       "hd": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/amazon-anthropic-stake-worth-505-billion-forward-pe?ref=yahoofinance&tlnk=yf-261219-4pc9c2f8&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=805a222b7fba0a7d69c4ceaff841637b31741ad92bd2223c62fd6e45a2bbed2d",
       "pub": "2026-12-19T17:21:41.000Z",
       "sum": "Key TakeawaysAnthropic (ANT:NASDAQ) hit a record $2. 12 trillion market value on Dec."
      },
      {
       "hd": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/19/anthropic-just-surpassed-2-trillion-in-market-value-and-is-19-billion-away-from-dethroning-elon-musks-spacex-heres-which-stock-has-the-edge/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=e879c4d0f3f52a617bb93da0140bf3bff7187e4a75a19b04fc3a292fbf2c9c9d",
       "pub": "2026-12-19T16:47:54.000Z",
       "sum": "Two newly public giants closed Dec. 18 within a dollar of each other, yet they could hardly differ more on growth, profits, and risk. They also share a hidden tie that may leave owners of both stocks less protected than they assume."
      },
      {
       "hd": "Arm Soars 24% in a Week on Anthropic’s Robotics Tie-Up and a Chip Rebound. Time to Buy?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy?ref=yahoofinance&tlnk=yf-261219-hrgc26qj&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=2e87cb7f9ad8e48838afd08bc84248f9b5febaf6e1cd1ebf3d91bda03caf1b61",
       "pub": "2026-12-19T16:08:09.000Z",
       "sum": "Key TakeawaysArm Holdings is up 24% in the past week as chip stocks rebounded on Oracle’s results and a report that Anthropic is seeking $17 billion to buy chips. Arm more than doubled a fellow chip stock’s gain, and it had news of its own: it’s co-developing Anthropic’s standard for AI agents that run robots and factory machines."
      },
@@ -16750,7 +16747,7 @@
      {
       "hd": "Why Cryptographers Want OpenAI and Anthropic to Open Frontier Models to Defenders",
       "src": "Yahoo Finance",
-      "url": "https://unchainedcrypto.com/why-cryptographers-want-openai-and-anthropic-to-open-frontier-models-to-defenders/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=4484b2ccfe1f804e91efb1d13637182b813352566b46504011046d4d29e4fc68",
       "pub": "2026-12-19T14:15:00.000Z",
       "sum": "Wei Dai, partner at 1kx, says the AI labs announced cryptanalysis guardrails that didn’t work after OpenAI banned a researcher’s account, and argues defenders need real frontier model access. From Unchained, the no-hype resource for all things crypto."
      },
@@ -16861,22 +16858,34 @@
      }
     ],
     "fetched": {
-     "Finnhub": 120,
-     "Yahoo": 13,
+     "Finnhub": 127,
+     "Yahoo": 14,
      "Google News": 52,
+     "Nasdaq": 12,
      "Seeking Alpha": 23
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    }
   },
-  "asOf": "2026-12-20T00:30:36.140Z",
-  "lastAttempt": "2026-12-20T00:30:36.140Z",
+  "asOf": "2026-12-20T01:30:15.227Z",
+  "lastAttempt": "2026-12-20T01:30:15.227Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+    "pub": "2026-12-20T01:10:18.000Z",
+    "sum": "French authorities have deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living"
+   },
+   {
+    "hd": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+    "pub": "2026-12-20T01:03:33.000Z",
+    "sum": ""
+   },
    {
     "hd": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
     "src": "The New York Times",
@@ -16889,13 +16898,6 @@
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaURKcjBpYV9tQkRZQm81VndLM0VVVHlSUUM1QUVldHJkZ1BMM2haaUxSNFIyb2JJYVRVdVVKSnZ1d3Z0VFMzZk5hMWo3Z0lmZXBKbWdwNFRQYTFkVENyMTliUkt6T0pMLXFNMk1SYjRXbXB0bFp5UXU3aUZEMF95UWVhQ1hSRDdhR19vNUZXOXdpaHg3QUlCVmNmbDdfMVQ5ZmprWjAtNUcwOEVZTVFLVmhyU19mUnM?oc=5",
     "pub": "2026-12-20T00:53:05.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-    "pub": "2026-12-19T23:20:11.000Z",
     "sum": ""
    },
    {
@@ -16955,16 +16957,9 @@
     "sum": ""
    },
    {
-    "hd": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
-    "pub": "2026-12-19T20:06:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
     "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+    "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
     "pub": "2026-12-19T20:04:12.000Z",
     "sum": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700."
    },
@@ -17104,8 +17099,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-20T01:00:17.992Z",
-  "lastAttempt": "2026-12-20T01:00:17.992Z",
+  "asOf": "2026-12-20T01:30:15.227Z",
+  "lastAttempt": "2026-12-20T01:30:15.227Z",
   "lastError": null
  }
 }
