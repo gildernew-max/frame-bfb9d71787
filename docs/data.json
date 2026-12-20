@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T04:16:42.558Z",
+ "generatedAt": "2026-12-20T04:30:17.316Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 34,
+     "temp": 33,
      "i": "sun",
      "cond": "Clear",
      "windMph": 5,
      "windDir": "WNW",
-     "observed": "2026-12-19T22:30"
+     "observed": "2026-12-19T23:30"
     },
     "today": {
      "h": 49,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T23:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 34,
-      "pop": 0
-     },
-     {
       "t": "2026-12-20T00:00",
       "i": "sun",
       "text": "Clear",
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 40,
       "pop": 0
+     },
+     {
+      "t": "2026-12-20T11:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 45,
+      "pop": 0
      }
     ]
    },
@@ -209,11 +209,11 @@
     "tz": "America/Chicago",
     "now": {
      "temp": 34,
-     "i": "partly",
-     "cond": "Partly cloudy",
-     "windMph": 4,
-     "windDir": "SW",
-     "observed": "2026-12-19T21:30"
+     "i": "cloud",
+     "cond": "Overcast",
+     "windMph": 3,
+     "windDir": "SSE",
+     "observed": "2026-12-19T22:30"
     },
     "today": {
      "h": 46,
@@ -227,9 +227,9 @@
       "d": "Sun",
       "i": "cloud",
       "text": "Overcast",
-      "h": 41,
+      "h": 42,
       "l": 30,
-      "pop": 17
+      "pop": 15
      },
      {
       "date": "2026-12-21",
@@ -265,9 +265,9 @@
       "d": "Sun",
       "i": "cloud",
       "text": "Overcast",
-      "h": 41,
+      "h": 42,
       "l": 30,
-      "pop": 17
+      "pop": 15
      },
      {
       "date": "2026-12-21",
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-19T22:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 33,
-      "pop": 0
-     },
-     {
       "t": "2026-12-19T23:00",
       "i": "cloud",
       "text": "Overcast",
@@ -335,56 +328,56 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 33,
-      "pop": 4
+      "pop": 2
      },
      {
       "t": "2026-12-20T01:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 34,
-      "pop": 5
+      "pop": 2
      },
      {
       "t": "2026-12-20T02:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 34,
-      "pop": 6
+      "pop": 5
      },
      {
       "t": "2026-12-20T03:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 34,
+      "temp": 35,
       "pop": 7
      },
      {
       "t": "2026-12-20T04:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 33,
-      "pop": 7
+      "temp": 34,
+      "pop": 10
      },
      {
       "t": "2026-12-20T05:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 33,
-      "pop": 9
+      "pop": 12
      },
      {
       "t": "2026-12-20T06:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 33,
-      "pop": 16
+      "pop": 14
      },
      {
       "t": "2026-12-20T07:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 33,
-      "pop": 17
+      "pop": 14
      },
      {
       "t": "2026-12-20T08:00",
@@ -398,13 +391,20 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 34,
-      "pop": 11
+      "pop": 12
+     },
+     {
+      "t": "2026-12-20T10:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 36,
+      "pop": 5
      }
     ]
    }
   },
-  "asOf": "2026-12-20T03:30:26.559Z",
-  "lastAttempt": "2026-12-20T03:30:26.559Z",
+  "asOf": "2026-12-20T04:30:17.316Z",
+  "lastAttempt": "2026-12-20T04:30:17.316Z",
   "lastError": null
  },
  "nfl": {
@@ -7602,8 +7602,14 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-20T04:16:42.558Z",
+  "at": "2026-12-20T04:30:17.316Z",
   "ran": [
+   "weather",
+   "alerts",
+   "nflScoreboard",
+   "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14046,16 +14052,16 @@
     "id": "401873126",
     "start": "2026-12-20T01:20Z",
     "state": "in",
-    "status": "Q4 2:53",
+    "status": "Q4 0:23",
     "period": 4,
-    "clock": "2:53",
+    "clock": "0:23",
     "completed": false,
     "away": {
      "name": "Chicago Bears",
      "short": "Bears",
      "id": "3",
      "abbrev": "CHI",
-     "score": "21",
+     "score": "28",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
      "record": "11-2",
      "winner": false,
@@ -14067,7 +14073,7 @@
      "short": "Bills",
      "id": "2",
      "abbrev": "BUF",
-     "score": "31",
+     "score": "34",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
      "record": "11-2",
      "winner": false,
@@ -14571,8 +14577,8 @@
     }
    }
   ],
-  "asOf": "2026-12-20T04:15:16.582Z",
-  "lastAttempt": "2026-12-20T04:15:16.582Z",
+  "asOf": "2026-12-20T04:30:17.316Z",
+  "lastAttempt": "2026-12-20T04:30:17.316Z",
   "lastError": null
  },
  "alerts": {
@@ -14583,8 +14589,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-20T04:15:16.582Z",
-  "lastAttempt": "2026-12-20T04:15:16.582Z",
+  "asOf": "2026-12-20T04:30:17.316Z",
+  "lastAttempt": "2026-12-20T04:30:17.316Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14762,9 +14768,9 @@
     "id": "401874298",
     "start": "2026-12-20T00:30Z",
     "state": "in",
-    "status": "Q4 1:59",
+    "status": "Q4 0:23",
     "period": 4,
-    "clock": "1:59",
+    "clock": "0:23",
     "completed": false,
     "away": {
      "name": "Texas Tech Red Raiders",
@@ -15123,8 +15129,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-20T04:15:16.582Z",
-  "lastAttempt": "2026-12-20T04:15:16.582Z",
+  "asOf": "2026-12-20T04:30:17.316Z",
+  "lastAttempt": "2026-12-20T04:30:17.316Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15859,8 +15865,8 @@
    17.3
   ],
   "asOf": "2026-12-19T14:15:15.163Z",
-  "lastAttempt": "2026-12-20T04:16:42.558Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-20T04:30:17.316Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16120,21 +16126,21 @@
      {
       "hd": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=6da815cc47f3588b0f3dd4b591d2772c68875d3a43bbff8c808a24c10ac138b1",
       "pub": "2026-12-20T02:50:01.000Z",
       "sum": "The stock is down 40% from its all-time high."
      },
      {
       "hd": "Wells Fargo resets Nvidia stock price target",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3d1c624e2a5e1f02da59dfedbe7f919293c28f5c72c9333a24767284e650c45e",
       "pub": "2026-12-20T02:47:00.000Z",
       "sum": "Here is what Wells Fargo says could happen to Nvidia shares next."
      },
      {
       "hd": "Broadcom CEO sends a strong warning to Nvidia investors",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3e0639a00d3d2ccada5ac35dd5d4179f965b5e863ee1e014b67206304666de97",
       "pub": "2026-12-20T02:03:00.000Z",
       "sum": "Broadcom’s latest results tell one story. Its CEO’s comments add another."
      },
@@ -16148,7 +16154,7 @@
      {
       "hd": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=e53b9a77a85ee34999876751bdd8e65e96cbcdba64dd28d58beaa3b617cd2613",
       "pub": "2026-12-20T01:30:04.000Z",
       "sum": "Quick Read Jim Cramer says he was caught off guard when Nvidia CEO Jensen Huang’s executive team reportedly urged the company to distance itself from the CNBC host. The episode highlights the growing tension between Nvidia’s public-facing leadership and influential..."
      },
@@ -16294,9 +16300,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 110,
+     "Finnhub": 111,
      "Yahoo": 9,
-     "Google News": 65,
+     "Google News": 66,
      "Nasdaq": 10,
      "Seeking Alpha": 24
     }
@@ -16490,6 +16496,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=cb9736e32dd4f38d76688771d828ca12d82b8825d188976b8151ee2e2a333b14",
+      "pub": "2026-12-20T03:44:31.000Z",
+      "sum": "Investing.com -- Morgan Stanley remains bullish on the space technology sector heading into 2027, identifying three companies positioned to thrive alongside SpaceX (NASDAQ:SPCX) as it reshapes the industry."
+     },
+     {
       "hd": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=2188bc53bec05b729a30601970a1ce6efe3f480968f4ac230306d68fd8c20d19",
@@ -16537,13 +16550,6 @@
       "url": "https://finnhub.io/api/news?id=824aa1138b0a3770581d266b2e744ecc3040adb30f10e8ed6d8f5c3b93501b6d",
       "pub": "2026-12-19T16:05:52.000Z",
       "sum": "Key TakeawaysElon Musk says Starlink’s gigabit Wi-Fi “will also be in commercial airliners,” and Copa Holdings now has Starlink on 30% of its fleet. At the end of September, SpaceX still had roughly 8,000 contracted aircraft to fit, more than 10 times Viasat’s backlog of about 660, and United Airlines alone was adding Starlink to about three planes a day."
-     },
-     {
-      "hd": "Musk: “Taxpayer Subsidies Are Not Needed for Starlink.” That’s Great News for SpaceX’s Subscriber Growth",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=85dd63413e8f4c5a66196fb0daf5c6f4319482f89a16dc463a2a560adc1e0fb9",
-      "pub": "2026-12-19T16:05:31.000Z",
-      "sum": "Key TakeawaysSpaceX offered on Dec. 18 to connect the roughly 400,000 locations it won under the $42."
      },
      {
       "hd": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
@@ -16666,7 +16672,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 159,
+     "Finnhub": 160,
      "Yahoo": 14,
      "Google News": 29,
      "Nasdaq": 1,
@@ -16675,6 +16681,13 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Opinion | Anthropic’s End of the Beginning",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZX1VZTFpyNjA4VDVIQXQyTUlrYkJTR2E5eTdxSThZX2oxQ1htYTBzZTVucWV0LTZiSm1pa0pzM3R2V3RQVmdkM0NSSDg3VDlzd01yRUcwa0VDN3c2Y2xLdnVfaXItN1N2WnlkWEdRbXdVSm9ocUhn?oc=5",
+      "pub": "2026-12-20T04:12:51.000Z",
+      "sum": ""
+     },
      {
       "hd": "Bank of America rethinks Anthropic stock ahead of 2027",
       "src": "Yahoo Finance",
@@ -16802,13 +16815,6 @@
       "sum": "Anthropic (ANT) tops $2 trillion as chip stocks rebound. Oracle, AMD and GE Vernova surge, while Nike, Lennar and Chipotle sink for the week."
      },
      {
-      "hd": "Opinion | Anthropic’s End of the Beginning",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZX1VZTFpyNjA4VDVIQXQyTUlrYkJTR2E5eTdxSThZX2oxQ1htYTBzZTVucWV0LTZiSm1pa0pzM3R2V3RQVmdkM0NSSDg3VDlzd01yRUcwa0VDN3c2Y2xLdnVfaXItN1N2WnlkWEdRbXdVSm9ocUhn?oc=5",
-      "pub": "2026-12-18T15:09:15.000Z",
-      "sum": ""
-     },
-     {
       "hd": "Anthropic Stock Hits Record High As $17B Chip Financing Talks Boost Optimism",
       "src": "Benzinga",
       "url": "https://finnhub.io/api/news?id=a2663086ac3929dd200bc24f658e6120f87151931ff43b23f53f188d38c324b3",
@@ -16854,18 +16860,25 @@
     "fetched": {
      "Finnhub": 127,
      "Yahoo": 15,
-     "Google News": 53,
+     "Google News": 52,
      "Nasdaq": 12,
      "Seeking Alpha": 23
     }
    }
   },
-  "asOf": "2026-12-20T03:30:26.559Z",
-  "lastAttempt": "2026-12-20T03:30:26.559Z",
+  "asOf": "2026-12-20T04:30:17.316Z",
+  "lastAttempt": "2026-12-20T04:30:17.316Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
+    "pub": "2026-12-20T02:01:59.000Z",
+    "sum": ""
+   },
    {
     "hd": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
     "src": "ABC News",
@@ -16900,6 +16913,13 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaURKcjBpYV9tQkRZQm81VndLM0VVVHlSUUM1QUVldHJkZ1BMM2haaUxSNFIyb2JJYVRVdVVKSnZ1d3Z0VFMzZk5hMWo3Z0lmZXBKbWdwNFRQYTFkVENyMTliUkt6T0pMLXFNMk1SYjRXbXB0bFp5UXU3aUZEMF95UWVhQ1hSRDdhR19vNUZXOXdpaHg3QUlCVmNmbDdfMVQ5ZmprWjAtNUcwOEVZTVFLVmhyU19mUnM?oc=5",
     "pub": "2026-12-20T00:53:05.000Z",
     "sum": ""
+   },
+   {
+    "hd": "Police officers injured as Israel anti-government protests turn violent",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-20T00:05:23.000Z",
+    "sum": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
    },
    {
     "hd": "Rare reporting from inside Sudan's Darfur region amid civil war",
@@ -16989,7 +17009,7 @@
     "hd": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-    "pub": "2026-12-19T19:21:33.000Z",
+    "pub": "2026-12-19T19:21:34.000Z",
     "sum": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence."
    },
    {
@@ -17042,13 +17062,6 @@
     "sum": "There were drone attacks on three commercial vessels in the Black Sea."
    },
    {
-    "hd": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
-    "pub": "2026-12-19T17:31:23.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -17068,13 +17081,6 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1B1Y1F4Q3dHWmg5RXU2dXJTMlZZYVA1UTlERmJsXzMwajN1WEdRZHVXM2gxcmYtdjFKOTZueFpHLXlDakdQemdtMk5kT0xYMUMyd3RNMzNwU1NZSUNPWE1LaWYwTkREdGlHZkQ0Q05OV2ZhY2oxQzVnekFIekk2RTQxNDVyWWdRT3VONGxaajRxZ2h0WVR1NFVUX0tKZzN2TXFmRVNzeVltc3VzOWRYWUowZXBQb0NMeHJadUVuaE9PTU9Q?oc=5",
     "pub": "2026-12-19T16:41:41.000Z",
     "sum": ""
-   },
-   {
-    "hd": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-    "src": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5",
-    "pub": "2026-12-19T16:17:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17093,8 +17099,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-20T03:30:26.559Z",
-  "lastAttempt": "2026-12-20T03:30:26.559Z",
+  "asOf": "2026-12-20T04:30:17.316Z",
+  "lastAttempt": "2026-12-20T04:30:17.316Z",
   "lastError": null
  }
 }
