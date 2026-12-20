@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T22:15:36.264Z",
+ "generatedAt": "2026-12-20T22:30:17.596Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,15 +10,15 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 56,
+     "temp": 51,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 6,
-     "windDir": "WSW",
-     "observed": "2026-12-20T16:30"
+     "windMph": 5,
+     "windDir": "WNW",
+     "observed": "2026-12-20T17:30"
     },
     "today": {
-     "h": 57,
+     "h": 58,
      "l": 30,
      "sunrise": "07:37",
      "sunset": "17:32"
@@ -58,7 +58,7 @@
       "d": "Sun",
       "i": "cloud",
       "text": "Overcast",
-      "h": 57,
+      "h": 58,
       "l": 30,
       "pop": 0
      },
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-20T17:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 54,
-      "pop": 0
-     },
-     {
       "t": "2026-12-20T18:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 48,
+      "temp": 49,
       "pop": 0
      },
      {
@@ -143,7 +136,7 @@
       "t": "2026-12-20T20:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 45,
+      "temp": 46,
       "pop": 0
      },
      {
@@ -155,16 +148,16 @@
      },
      {
       "t": "2026-12-20T22:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 42,
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 43,
       "pop": 0
      },
      {
       "t": "2026-12-20T23:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 41,
+      "temp": 42,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 36,
       "pop": 0
+     },
+     {
+      "t": "2026-12-21T05:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 35,
+      "pop": 0
      }
     ]
    },
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 41,
+     "temp": 37,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 7,
+     "windMph": 6,
      "windDir": "WNW",
-     "observed": "2026-12-20T15:30"
+     "observed": "2026-12-20T16:30"
     },
     "today": {
      "h": 43,
@@ -228,7 +228,7 @@
       "i": "cloud",
       "text": "Overcast",
       "h": 39,
-      "l": 31,
+      "l": 29,
       "pop": 4
      },
      {
@@ -266,7 +266,7 @@
       "i": "cloud",
       "text": "Overcast",
       "h": 39,
-      "l": 31,
+      "l": 29,
       "pop": 4
      },
      {
@@ -316,13 +316,6 @@
      }
     ],
     "hourly": [
-     {
-      "t": "2026-12-20T16:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 39,
-      "pop": 0
-     },
      {
       "t": "2026-12-20T17:00",
       "i": "sun",
@@ -374,8 +367,8 @@
      },
      {
       "t": "2026-12-21T00:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Clear",
       "temp": 31,
       "pop": 0
      },
@@ -383,28 +376,35 @@
       "t": "2026-12-21T01:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 30,
       "pop": 0
      },
      {
       "t": "2026-12-21T02:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 30,
       "pop": 0
      },
      {
       "t": "2026-12-21T03:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
+      "temp": 31,
       "pop": 0
+     },
+     {
+      "t": "2026-12-21T04:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 30,
+      "pop": 1
      }
     ]
    }
   },
-  "asOf": "2026-12-20T21:30:15.272Z",
-  "lastAttempt": "2026-12-20T21:30:15.272Z",
+  "asOf": "2026-12-20T22:30:17.596Z",
+  "lastAttempt": "2026-12-20T22:30:17.596Z",
   "lastError": null
  },
  "nfl": {
@@ -7602,10 +7602,13 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-20T22:15:36.264Z",
+  "at": "2026-12-20T22:30:17.596Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14049,9 +14052,9 @@
     "id": "401873135",
     "start": "2026-12-20T21:05Z",
     "state": "in",
-    "status": "Q2 3:08",
+    "status": "Q2 0:09",
     "period": 2,
-    "clock": "3:08",
+    "clock": "0:09",
     "completed": false,
     "away": {
      "name": "New York Jets",
@@ -14082,9 +14085,9 @@
     "id": "401873136",
     "start": "2026-12-20T21:25Z",
     "state": "in",
-    "status": "Q2 6:36",
+    "status": "Q2 2:00",
     "period": 2,
-    "clock": "6:36",
+    "clock": "2:00",
     "completed": false,
     "away": {
      "name": "Dallas Cowboys",
@@ -14103,7 +14106,7 @@
      "short": "Rams",
      "id": "14",
      "abbrev": "LAR",
-     "score": "0",
+     "score": "7",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
      "record": "7-6",
      "winner": false,
@@ -14115,9 +14118,9 @@
     "id": "401873137",
     "start": "2026-12-20T21:25Z",
     "state": "in",
-    "status": "Q2 10:12",
+    "status": "Q2 4:42",
     "period": 2,
-    "clock": "10:12",
+    "clock": "4:42",
     "completed": false,
     "away": {
      "name": "Denver Broncos",
@@ -14136,7 +14139,7 @@
      "short": "Raiders",
      "id": "13",
      "abbrev": "LV",
-     "score": "10",
+     "score": "13",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
      "record": "5-8",
      "winner": false,
@@ -14574,8 +14577,8 @@
     }
    }
   ],
-  "asOf": "2026-12-20T22:15:36.264Z",
-  "lastAttempt": "2026-12-20T22:15:36.264Z",
+  "asOf": "2026-12-20T22:30:17.596Z",
+  "lastAttempt": "2026-12-20T22:30:17.596Z",
   "lastError": null
  },
  "alerts": {
@@ -14586,8 +14589,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-20T22:15:36.264Z",
-  "lastAttempt": "2026-12-20T22:15:36.264Z",
+  "asOf": "2026-12-20T22:30:17.596Z",
+  "lastAttempt": "2026-12-20T22:30:17.596Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15862,7 +15865,7 @@
    18.9
   ],
   "asOf": "2026-12-20T19:15:14.848Z",
-  "lastAttempt": "2026-12-20T22:15:36.264Z",
+  "lastAttempt": "2026-12-20T22:30:17.596Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16121,6 +16124,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+      "pub": "2026-12-20T22:05:01.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
@@ -16287,22 +16297,17 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54R0VMT1AzVktxbU5TYmdkbU5qMEp5TGtfUXZCX0w5ZnRGRzd4VFZRWWxDeHByakVGZHAxa3Y4ekhXcU0xMWF1dFNURF8yUTRmOGllMnZJTmFhd3JDX2xnZ214UEk?oc=5",
       "pub": "2026-12-18T22:14:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFlUSkQwWlVOaTZ2NnJDbnlpV0xOd1M2YUdpZXp0UDJKTXh3MXJIdFk4SEJCbGx6M2o2UFduVHZOd2s3cjY4RG1oSzQ0SGFtd0NpajJoZ1l0OXJsTzByeVYyUFZ6TmNsM1RCRlBkaVBNVnNsNjZZdVgyLW1RZFBMU2lPczQ3YmctTnhCYU1lRUZmcnZHUk1RX1dLck5pRlRiVk5CcVRKZVlpMi1paFAwSjE0R0c?oc=5",
-      "pub": "2026-12-18T21:49:01.000Z",
-      "sum": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
      }
     ],
     "fetched": {
      "Finnhub": 0,
      "Yahoo": 7,
-     "Google News": 68,
      "Nasdaq": 11,
      "Seeking Alpha": 23
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "TSLA": {
     "items": [
@@ -16312,6 +16317,13 @@
       "url": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
       "pub": "2026-12-20T19:20:59.000Z",
       "sum": "Key TakeawaysUber trades at 15x forward earnings, well below its three-year average of 24x, after a Wall Street firm downgraded both Uber and Lyft over robotaxi competition. Scott Galloway says the market is pricing in a robotaxi disaster that isn’t coming, because Uber is putting other companies’ self-driving cars on its own app."
+     },
+     {
+      "hd": "‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet — Investors Who Ignored Him Are Up 647%",
+      "src": "Yahoo Finance",
+      "url": "https://www.barchart.com/story/news/9371755/tesla-stock-price-is-too-high-imo-elon-musk-wiped-14-billion-off-his-own-company-with-one-tweet-investors-who-ignored-him-are-up-647?.tsrc=rss",
+      "pub": "2026-12-20T15:48:37.000Z",
+      "sum": "Elon Musk once called Tesla stock too expensive, sending shares plunging 10%. Investors who ignored him saw a $1,000 investment grow to $7,468."
      },
      {
       "hd": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
@@ -16368,13 +16380,6 @@
       "url": "https://finnhub.io/api/news?id=694761c7c2acb0e6eb8208051eed5c404d58c50c020d93048c23faf2617440c9",
       "pub": "2026-12-20T09:39:44.000Z",
       "sum": "This week Tesla secured an approval from the EU for its Full Self-Driving technology, but also faced criticism from Gary Black."
-     },
-     {
-      "hd": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/anthropic-joins-the-nasdaq-100-monday-after-so-much-front-running-teslas-2020-index-debut-is-the-warning?ref=yahoofinance&tlnk=yf-261220-x5gx685f&.tsrc=rss",
-      "pub": "2026-12-20T08:01:06.000Z",
-      "sum": "Key TakeawaysAnthropic joins the Nasdaq-100 before Monday’s open. On Friday it closed at a record $155."
      },
      {
       "hd": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
@@ -16484,14 +16489,23 @@
     ],
     "fetched": {
      "Finnhub": 0,
-     "Yahoo": 13,
-     "Google News": 21,
+     "Yahoo": 14,
      "Nasdaq": 9,
      "Seeking Alpha": 9
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX Scrubs Starship’s Latest Launch",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/63bf829a-9313-390e-9f9f-0546fcea52a9/spacex-scrubs-starship%E2%80%99s.html?.tsrc=rss",
+      "pub": "2026-12-20T21:28:00.000Z",
+      "sum": "Starship’s 16th test flight could be attempted again depending on whether it can fix the problem."
+     },
      {
       "hd": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
       "src": "Yahoo Finance",
@@ -16512,20 +16526,6 @@
       "url": "https://www.tikr.com/blog/musks-spacex-share-gift-to-kids-looks-like-about-a-20-billion-philanthropic-gift-spacex-holders-cover-part-of-it?ref=yahoofinance&tlnk=yf-261220-9mv6vcxm&.tsrc=rss",
       "pub": "2026-12-20T21:04:16.000Z",
       "sum": "Key TakeawaysSpaceX shares are due in kids’ Trump Accounts before Christmas, a giveaway New York Times reporter Teddy Schleifer puts at about $20 billion. About half of that gift is new SpaceX stock, so every other SpaceX holder pays for it through dilution."
-     },
-     {
-      "hd": "SpaceX scrubs Starship Flight 16 after ground system propellant leak",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-      "pub": "2026-12-20T20:55:40.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Follow Starship’s Latest Launch",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/63bf829a-9313-390e-9f9f-0546fcea52a9/follow-starship%E2%80%99s-latest.html?.tsrc=rss",
-      "pub": "2026-12-20T17:35:00.000Z",
-      "sum": "Starship’s 16th test flight is slated for Sunday."
      },
      {
       "hd": "5-star analyst puts SpaceX stock investors on 2027 alert",
@@ -16666,15 +16666,24 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2R3dF94X0h0QzZaSmlHRnRJUC1BN0ExOUZVc3R4Q29ISG1XakJWLS03TERfRm9GekFYWFBEX2pvc1YyQXFnY21DLXg1aHB2RWl4ZlBvVWhBMjh0cnd2UWJMRGstdzQzdWRrQkNtMGkwVDc1Nk1peWcwZW0xWmRmbzFaaEZ5aUluYnNIMVg5ajZzNXfSAZgBQVVfeXFMTV9DOElTRTlfRFBYSFVhc1FSMW9wenpmeUNtZEM4TUlEX0FYNTMtZi1UZTBGT21TRVhIbmJmSFdRbzN4UHVLQjN3N25MNXc0THh6SzJ2SDZfU3VqRE5HOVZOQWtqdW9iQlNrc1A0ejdfdVVaYk5iRDRXazJ2UmVTNnpVREVDZE9oSG1FaFZiQzBWWlRvZXVDSkU?oc=5",
       "pub": "2026-12-17T21:40:31.000Z",
       "sum": ""
+     },
+     {
+      "hd": "SpaceX: A Potential $10 Billion Trump Account Giveaway Changes Little",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4978744-spacex-a-potential-10-billion-trump-account-giveaway-changes-little?source=feed_symbol_SPCX",
+      "pub": "2026-12-17T19:07:42.000Z",
+      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 0,
-     "Yahoo": 13,
-     "Google News": 29,
+     "Yahoo": 12,
      "Nasdaq": 1,
      "Seeking Alpha": 14
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "ANT": {
     "items": [
@@ -16856,15 +16865,17 @@
     ],
     "fetched": {
      "Finnhub": 0,
-     "Yahoo": 14,
-     "Google News": 51,
+     "Yahoo": 12,
      "Nasdaq": 12,
      "Seeking Alpha": 22
-    }
+    },
+    "errors": [
+     "Google News: HTTP 429 from news.google.com"
+    ]
    }
   },
-  "asOf": "2026-12-20T21:30:15.272Z",
-  "lastAttempt": "2026-12-20T21:30:15.272Z",
+  "asOf": "2026-12-20T22:30:17.596Z",
+  "lastAttempt": "2026-12-20T22:30:17.596Z",
   "lastError": null
  },
  "worldNews": {
@@ -17081,10 +17092,6 @@
    }
   ],
   "feeds": [
-   "Google News",
-   "AP",
-   "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17095,9 +17102,14 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-20T22:00:16.277Z",
-  "lastAttempt": "2026-12-20T22:00:16.277Z",
+  "feedErrors": [
+   "Google News: HTTP 503 from news.google.com",
+   "AP (Google News): HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "WSJ (Google News): HTTP 429 from news.google.com"
+  ],
+  "asOf": "2026-12-20T22:30:17.596Z",
+  "lastAttempt": "2026-12-20T22:30:17.596Z",
   "lastError": null
  }
 }
