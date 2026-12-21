@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T00:15:16.946Z",
+ "generatedAt": "2026-12-21T00:30:14.174Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 49,
+     "temp": 48,
      "i": "partly",
      "cond": "Partly cloudy",
-     "windMph": 5,
+     "windMph": 7,
      "windDir": "SW",
-     "observed": "2026-12-20T18:30"
+     "observed": "2026-12-20T19:30"
     },
     "today": {
      "h": 58,
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-20T19:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 47,
-      "pop": 0
-     },
-     {
       "t": "2026-12-20T20:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 46,
+      "temp": 47,
       "pop": 0
      },
      {
@@ -143,7 +136,7 @@
       "t": "2026-12-20T22:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 43,
+      "temp": 44,
       "pop": 0
      },
      {
@@ -171,7 +164,7 @@
       "t": "2026-12-21T02:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 38,
+      "temp": 39,
       "pop": 0
      },
      {
@@ -199,6 +192,13 @@
       "t": "2026-12-21T06:00",
       "i": "sun",
       "text": "Clear",
+      "temp": 35,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-21T07:00",
+      "i": "sun",
+      "text": "Clear",
       "temp": 34,
       "pop": 0
      }
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 34,
+     "temp": 33,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 6,
+     "windMph": 5,
      "windDir": "WNW",
-     "observed": "2026-12-20T17:30"
+     "observed": "2026-12-20T18:30"
     },
     "today": {
      "h": 43,
@@ -229,7 +229,7 @@
       "text": "Overcast",
       "h": 39,
       "l": 31,
-      "pop": 4
+      "pop": 3
      },
      {
       "date": "2026-12-22",
@@ -267,7 +267,7 @@
       "text": "Overcast",
       "h": 39,
       "l": 31,
-      "pop": 4
+      "pop": 3
      },
      {
       "date": "2026-12-22",
@@ -291,7 +291,7 @@
       "date": "2026-12-24",
       "d": "Thu",
       "i": "cloud",
-      "text": "Fog",
+      "text": "Overcast",
       "h": 20,
       "l": 16,
       "pop": 52
@@ -316,13 +316,6 @@
      }
     ],
     "hourly": [
-     {
-      "t": "2026-12-20T18:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 34,
-      "pop": 0
-     },
      {
       "t": "2026-12-20T19:00",
       "i": "sun",
@@ -376,7 +369,7 @@
       "t": "2026-12-21T02:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 32,
       "pop": 0
      },
      {
@@ -384,7 +377,7 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 31,
-      "pop": 1
+      "pop": 0
      },
      {
       "t": "2026-12-21T04:00",
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 32,
       "pop": 1
+     },
+     {
+      "t": "2026-12-21T06:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 32,
+      "pop": 1
      }
     ]
    }
   },
-  "asOf": "2026-12-20T23:30:16.191Z",
-  "lastAttempt": "2026-12-20T23:30:16.191Z",
+  "asOf": "2026-12-21T00:30:14.174Z",
+  "lastAttempt": "2026-12-21T00:30:14.174Z",
   "lastError": null
  },
  "nfl": {
@@ -7602,10 +7602,13 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-21T00:15:16.946Z",
+  "at": "2026-12-21T00:30:14.174Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13978,62 +13981,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-21T00:15:16.946Z",
-  "lastAttempt": "2026-12-21T00:15:16.946Z",
+  "asOf": "2026-12-21T00:30:14.174Z",
+  "lastAttempt": "2026-12-21T00:30:14.174Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7382.5,
-    "lastTime": 1797811515,
+    "last": 7383.5,
+    "lastTime": 1797812427,
     "settle": 7375,
     "settleDate": "2026-12-18",
     "indexClose": 7301.33,
-    "change": 7.5,
-    "changePct": 0.1016949152542373,
-    "expectedOpen": 7308.755081355933,
+    "change": 8.5,
+    "changePct": 0.1152542372881356,
+    "expectedOpen": 7309.7450922033895,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28178.5,
-    "lastTime": 1797811517,
+    "last": 28179.25,
+    "lastTime": 1797812428,
     "settle": 28130,
     "settleDate": "2026-12-18",
     "indexClose": 24888.18,
-    "change": 48.5,
-    "changePct": 0.1724137931034483,
-    "expectedOpen": 24931.09065517241,
+    "change": 49.25,
+    "changePct": 0.17507998578030573,
+    "expectedOpen": 24931.754222004976,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50048,
-    "lastTime": 1797811514,
+    "last": 50066,
+    "lastTime": 1797812415,
     "settle": 50021,
     "settleDate": "2026-12-18",
     "indexClose": 49574.63,
-    "change": 27,
-    "changePct": 0.053977329521600934,
-    "expectedOpen": 49601.389061394206,
+    "change": 45,
+    "changePct": 0.08996221586933488,
+    "expectedOpen": 49619.22843565702,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2710.4,
-    "lastTime": 1797811514,
+    "last": 2710.2,
+    "lastTime": 1797812408,
     "settle": 2709,
     "settleDate": "2026-12-18",
     "indexClose": null,
-    "change": 1.400000000000091,
-    "changePct": 0.05167958656331085,
+    "change": 1.199999999999818,
+    "changePct": 0.04429678848282828,
     "expectedOpen": null,
     "valid": true
    }
@@ -14046,72 +14049,6 @@
   "season": 2026,
   "byes": [],
   "games": [
-   {
-    "id": "401873136",
-    "start": "2026-12-20T21:25Z",
-    "state": "in",
-    "status": "Q4 2:00",
-    "period": 4,
-    "clock": "2:00",
-    "completed": false,
-    "away": {
-     "name": "Dallas Cowboys",
-     "short": "Cowboys",
-     "id": "6",
-     "abbrev": "DAL",
-     "score": "23",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-     "record": "5-8",
-     "winner": false,
-     "color": "#002a5c",
-     "rank": null
-    },
-    "home": {
-     "name": "Los Angeles Rams",
-     "short": "Rams",
-     "id": "14",
-     "abbrev": "LAR",
-     "score": "30",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-     "record": "7-6",
-     "winner": false,
-     "color": "#003594",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873137",
-    "start": "2026-12-20T21:25Z",
-    "state": "in",
-    "status": "Q4 3:17",
-    "period": 4,
-    "clock": "3:17",
-    "completed": false,
-    "away": {
-     "name": "Denver Broncos",
-     "short": "Broncos",
-     "id": "7",
-     "abbrev": "DEN",
-     "score": "24",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-     "record": "10-3",
-     "winner": false,
-     "color": "#0a2343",
-     "rank": null
-    },
-    "home": {
-     "name": "Las Vegas Raiders",
-     "short": "Raiders",
-     "id": "13",
-     "abbrev": "LV",
-     "score": "30",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-     "record": "5-8",
-     "winner": false,
-     "color": "#000000",
-     "rank": null
-    }
-   },
    {
     "id": "401873138",
     "start": "2026-12-21T01:20Z",
@@ -14573,10 +14510,76 @@
      "color": "#a40227",
      "rank": null
     }
+   },
+   {
+    "id": "401873136",
+    "start": "2026-12-20T21:25Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Dallas Cowboys",
+     "short": "Cowboys",
+     "id": "6",
+     "abbrev": "DAL",
+     "score": "23",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+     "record": "5-9",
+     "winner": false,
+     "color": "#002a5c",
+     "rank": null
+    },
+    "home": {
+     "name": "Los Angeles Rams",
+     "short": "Rams",
+     "id": "14",
+     "abbrev": "LAR",
+     "score": "30",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+     "record": "8-6",
+     "winner": true,
+     "color": "#003594",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873137",
+    "start": "2026-12-20T21:25Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Denver Broncos",
+     "short": "Broncos",
+     "id": "7",
+     "abbrev": "DEN",
+     "score": "31",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+     "record": "11-3",
+     "winner": true,
+     "color": "#0a2343",
+     "rank": null
+    },
+    "home": {
+     "name": "Las Vegas Raiders",
+     "short": "Raiders",
+     "id": "13",
+     "abbrev": "LV",
+     "score": "30",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+     "record": "5-9",
+     "winner": false,
+     "color": "#000000",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-21T00:15:16.946Z",
-  "lastAttempt": "2026-12-21T00:15:16.946Z",
+  "asOf": "2026-12-21T00:30:14.174Z",
+  "lastAttempt": "2026-12-21T00:30:14.174Z",
   "lastError": null
  },
  "alerts": {
@@ -14587,8 +14590,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-21T00:15:16.946Z",
-  "lastAttempt": "2026-12-21T00:15:16.946Z",
+  "asOf": "2026-12-21T00:30:14.174Z",
+  "lastAttempt": "2026-12-21T00:30:14.174Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15863,8 +15866,8 @@
    18.9
   ],
   "asOf": "2026-12-20T19:15:14.848Z",
-  "lastAttempt": "2026-12-21T00:15:16.946Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-21T00:30:14.174Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16302,8 +16305,8 @@
     "fetched": {
      "Finnhub": 0,
      "Yahoo": 7,
-     "Google News": 64,
-     "Nasdaq": 11,
+     "Google News": 67,
+     "Nasdaq": 12,
      "Seeking Alpha": 23
     }
    },
@@ -16487,7 +16490,7 @@
     ],
     "fetched": {
      "Finnhub": 0,
-     "Yahoo": 14,
+     "Yahoo": 13,
      "Google News": 21,
      "Nasdaq": 9,
      "Seeking Alpha": 9
@@ -16495,6 +16498,13 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Musk says SpaceX's Starship flight delay is 'prudent,' eyes Monday attempt",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html?.tsrc=rss",
+      "pub": "2026-12-20T23:44:12.000Z",
+      "sum": "SpaceX scrubbed Starship's 16th flight due to technical issues, with liftoff now targeted for Monday at the earliest."
+     },
      {
       "hd": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
       "src": "Yahoo Finance",
@@ -16564,13 +16574,6 @@
       "url": "https://seekingalpha.com/article/4979273-spacex-i-was-bullish-but-i-underestimated-the-opportunity?source=feed_symbol_SPCX",
       "pub": "2026-12-20T12:17:03.000Z",
       "sum": "The bull case for SpaceX: Starshipâs stage-two recovery and five planned launch towers could cut costs through 2027; hybrid wireless targets physical AI."
-     },
-     {
-      "hd": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
-      "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/spacex-tesla-merger-has-a-strong-likelihood-of-returning-in-2027-per-gary-black-spacex-holders-would-foot-the-bill?ref=yahoofinance&tlnk=yf-261220-vjh5fwhr&.tsrc=rss",
-      "pub": "2026-12-20T10:50:30.000Z",
-      "sum": "Key TakeawaysGary Black expects SpaceX to propose an all-stock merger with Tesla again in 2027, after talks ended on Dec. 7."
      },
      {
       "hd": "Wall Street Week Ahead",
@@ -16673,8 +16676,8 @@
     ],
     "fetched": {
      "Finnhub": 0,
-     "Yahoo": 12,
-     "Google News": 27,
+     "Yahoo": 10,
+     "Google News": 26,
      "Nasdaq": 1,
      "Seeking Alpha": 14
     }
@@ -16859,15 +16862,15 @@
     ],
     "fetched": {
      "Finnhub": 0,
-     "Yahoo": 12,
+     "Yahoo": 10,
      "Google News": 52,
      "Nasdaq": 12,
      "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-12-20T23:30:16.191Z",
-  "lastAttempt": "2026-12-20T23:30:16.191Z",
+  "asOf": "2026-12-21T00:30:14.174Z",
+  "lastAttempt": "2026-12-21T00:30:14.174Z",
   "lastError": null
  },
  "worldNews": {
@@ -16878,6 +16881,13 @@
     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
     "pub": "2026-12-20T23:39:24.000Z",
     "sum": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions."
+   },
+   {
+    "hd": "Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu",
+    "src": "DW",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTVUM2E4TGFHQ0xaSzVNZ1VJUEg1X1Fvc0x4THVlcVJSTzJjd2dPbmhUcEJmSVFYemdNdXo0M2hRYU9HQzc3ZlR4cnJHREg3TWtQRHJTbGhneTl5TjNBdU40QkhXTmVDam52NnlZSkhwR3owT0JReWlnc1BJOWlzRF9Kd0VNbG91bXlYeDlibkg5NC1jVjJub2xJUWrSAZwBQVVfeXFMTjRBMFhZRUhFMnNwRkx0SVJ1bW82VUg3cmxwZV9La0ZQU2F5NnJMQ0g5dl94V0ptOW54RnEtYWoyN1JNRkUzSTJqaFhYMy1xc2xhbDFaa1R3OFlXbUtfbnR3QkxrXzZ3NndoM2FjYXlZWHJJZGdtWEJiekpibUQ2eG1sdWh2N0paNmdaYTkxZU5Qd2NuVmRfeWVuR1ZH?oc=5",
+    "pub": "2026-12-20T22:02:51.000Z",
+    "sum": ""
    },
    {
     "hd": "Israel’s prime minister condemns anti-government protest that turned violent",
@@ -16906,6 +16916,13 @@
     "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
     "pub": "2026-12-20T19:57:48.000Z",
     "sum": "The country, which is home to some of the world's largest gas reserves, has been grappling with gas and energy shortages in recent years — particularly in winter."
+   },
+   {
+    "hd": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmhLcFQ3SThlLUVqVDlZaEcwWkpMZnRoYmF6QWprUmNMV3hLWVhsajZUUXo1dURKSjhlR0lzZXNsUUdaZWVKMXl2QUQ5MmFCUTY0Nko2SHZFck5OSC1odDhYY3Z2MUxja1lFSGl1UjlhRno5QnFTcm56OXplTGpIMWtQV0tsME9adURuRU82TzhTV1U4VTVsMExYQU50U1FqcVpXM2l4QmdtWm5NTjR4VW1R?oc=5",
+    "pub": "2026-12-20T19:01:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Hezbollah supporters hold mass protest in Beirut",
@@ -16964,6 +16981,13 @@
     "sum": ""
    },
    {
+    "hd": "FO slams 'cowardly' attack in Iran's Sistan and Baluchestan that left four Pakistanis dead",
+    "src": "Geo News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmVEaXlkN2IzdWJwRG1scmJlbTJGUUZuekpGV0czSnFPOTlRaVJXblN1VXY0YWhWRmRpQlM1WTl4VzVaaDc4aVoyeFROMkQwdVpvY2FZZm5oUzFidkRvUmFiVE9EbWFOOEZxdXduQzgzdXVJUEdMYmtjRG9DaWhkaFl6bkNESVZCb0JjN2hoUWI4Z2dGR0ZlajZWWFVjVUQ3QzQ2ajFyS3oyYWVmNlE?oc=5",
+    "pub": "2026-12-20T17:24:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
@@ -16992,6 +17016,13 @@
     "sum": "Rebels allied with former Congolese President Joseph Kabila have seized a key town in eastern Congo"
    },
    {
+    "hd": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
+    "pub": "2026-12-20T16:56:51.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
@@ -17010,13 +17041,6 @@
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTFOWlpiazRLanotcWFRdmhyUU04VkdLNXJkb3haSHdpNXJVODV1czkyNVlMSm5yZ2hzalNBQi1BWGtEVV81SHdvTDZpVmNfSmJOZHAwTGxYYnllQm1henpZc0lOWGNabTVCLTVBWGdyWVlxRUdQbGIta3kzWFotV1JFQUIycEIyTVNvLXZlajRkVXRaZlFuSG13bkdaUHBDemsyU0UxUEpVMS1PdEVIVVJjdm9zYzVCc0pMaFR0VnYtdw?oc=5",
     "pub": "2026-12-20T16:32:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
-    "src": "Dawn",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlpLZDYyRlZxcGNkaUF6WDhYQVY3LUdiNzl3QmN2NHI5eG1pVHpmZUw4elNYckVaeHBERE5rM3ZmNjZJdGVMZ1B2TkNDTnVkRm1WZk9EV1RMSkVfZEtDWDI2YzNZcFMwYWpwNThlcVdMSVBqVFAwXzVNX0hIVk1pdXFWQ1YwM3VZVklKeWhEVkZ3Q2laN1dKanJFNVZqekdVYWNLMkpHbw?oc=5",
-    "pub": "2026-12-20T16:13:31.000Z",
     "sum": ""
    },
    {
@@ -17060,27 +17084,6 @@
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbXlBbmtvZGJ3aUhjZV9BZ0tHUUdIN2d4NDFYemEtX21KUC1fT3VISXBzUzJjajBGWjVYV3NlZGRFb0VPOXNHdlhLc0FVMEZ3SWd2SXVXUlB1VGZLaFB3UDNBS2FSWWpCUE4tdi1PTnhQUy1CZFgzSDVKYXRvWjZIOU5zOUNhdFBvM1ZuZDhqNlpzc1RlY2ZEa2JuZWhwMzNZR21VNDIzMG1nZ0I2bXNwZUpHR1lIdEFETDZHbXN3VW1Rd2p5Mk55alBNTXlCeTZKYVhfdFJwSHFvVlN4RTRnX3hB?oc=5",
     "pub": "2026-12-20T15:08:02.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
-    "src": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5",
-    "pub": "2026-12-20T14:44:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
-    "pub": "2026-12-20T14:31:24.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Senate kills Pentagon bill as Dems' rebuff last-minute push",
-    "src": "Politico",
-    "url": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117",
-    "pub": "2026-12-20T14:23:59.000Z",
-    "sum": "Just four Democrats voted to advance the National Defense Authorization Act, all but ending hopes to pass the $1.15 trillion bill this year."
    }
   ],
   "feeds": [
@@ -17099,8 +17102,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-21T00:00:15.933Z",
-  "lastAttempt": "2026-12-21T00:00:15.933Z",
+  "asOf": "2026-12-21T00:30:14.174Z",
+  "lastAttempt": "2026-12-21T00:30:14.174Z",
   "lastError": null
  }
 }
