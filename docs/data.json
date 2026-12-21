@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T00:45:16.763Z",
+ "generatedAt": "2026-12-21T01:00:38.250Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7602,12 +7602,11 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-21T00:45:16.763Z",
+  "at": "2026-12-21T01:00:38.250Z",
   "ran": [
    "alerts",
    "nflScoreboard",
-   "news",
-   "world",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13980,62 +13979,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-21T00:45:16.763Z",
-  "lastAttempt": "2026-12-21T00:45:16.763Z",
+  "asOf": "2026-12-21T01:00:38.250Z",
+  "lastAttempt": "2026-12-21T01:00:38.250Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7381.5,
-    "lastTime": 1797813316,
+    "last": 7380,
+    "lastTime": 1797814255,
     "settle": 7375,
     "settleDate": "2026-12-18",
     "indexClose": 7301.33,
-    "change": 6.5,
-    "changePct": 0.08813559322033898,
-    "expectedOpen": 7307.765070508474,
+    "change": 5,
+    "changePct": 0.06779661016949153,
+    "expectedOpen": 7306.280054237288,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28163,
-    "lastTime": 1797813312,
+    "last": 28121.25,
+    "lastTime": 1797814249,
     "settle": 28130,
     "settleDate": "2026-12-18",
     "indexClose": 24888.18,
-    "change": 33,
-    "changePct": 0.1173124777817277,
-    "expectedOpen": 24917.376940632777,
+    "change": -8.75,
+    "changePct": -0.03110558123000355,
+    "expectedOpen": 24880.43838695343,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50077,
-    "lastTime": 1797813307,
+    "last": 50088,
+    "lastTime": 1797814228,
     "settle": 50021,
     "settleDate": "2026-12-18",
     "indexClose": 49574.63,
-    "change": 56,
-    "changePct": 0.11195297974850563,
-    "expectedOpen": 49630.1302754843,
+    "change": 67,
+    "changePct": 0.1339437436276764,
+    "expectedOpen": 49641.032115311566,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2710.3,
-    "lastTime": 1797813317,
+    "last": 2710.1,
+    "lastTime": 1797814216,
     "settle": 2709,
     "settleDate": "2026-12-18",
     "indexClose": null,
-    "change": 1.300000000000182,
-    "changePct": 0.04798818752307796,
+    "change": 1.099999999999909,
+    "changePct": 0.04060538944259539,
     "expectedOpen": null,
     "valid": true
    }
@@ -14577,8 +14576,8 @@
     }
    }
   ],
-  "asOf": "2026-12-21T00:45:16.763Z",
-  "lastAttempt": "2026-12-21T00:45:16.763Z",
+  "asOf": "2026-12-21T01:00:38.250Z",
+  "lastAttempt": "2026-12-21T01:00:38.250Z",
   "lastError": null
  },
  "alerts": {
@@ -14590,8 +14589,8 @@
   },
   "items": [],
   "asOf": "2026-12-21T00:45:16.763Z",
-  "lastAttempt": "2026-12-21T00:45:16.763Z",
-  "lastError": null
+  "lastAttempt": "2026-12-21T01:00:38.250Z",
+  "lastError": "NWS: This operation was aborted"
  },
  "cfbScoreboard": {
   "provider": "ESPN",
@@ -15865,7 +15864,7 @@
    18.9
   ],
   "asOf": "2026-12-20T19:15:14.848Z",
-  "lastAttempt": "2026-12-21T00:45:16.763Z",
+  "lastAttempt": "2026-12-21T01:00:38.250Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16873,11 +16872,25 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Romania accuses Russia of attacking its ships, shoots down drone",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+    "pub": "2026-12-21T00:31:33.000Z",
+    "sum": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships."
+   },
+   {
     "hd": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
     "pub": "2026-12-20T23:39:24.000Z",
     "sum": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions."
+   },
+   {
+    "hd": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
+    "pub": "2026-12-20T23:01:14.000Z",
+    "sum": ""
    },
    {
     "hd": "Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu",
@@ -17048,13 +17061,6 @@
     "sum": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week."
    },
    {
-    "hd": "Two killed in vehicle explosion near Iran's capital",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
-    "pub": "2026-12-20T16:08:03.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Israel’s Eisenkot condemns violence at anti-government protests",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
@@ -17074,20 +17080,11 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1RDR3F6Y0lBSzV4U3B6TDV4X0NaeFc4TDluMGMyODN6WlRjZW1PeVlQM2UyQU9wX25WbHVXTVR6dVp0U01HT0lxeW5sdzJuQ2NWWWNSMHVKOG1qNjZ3OGJuWWlpNVg5czRzWEZpXzRSY0Z5OWlJOURKa3BJSGdxdndFZDViYWxyTW9SdFFfVkRWUzBXR3V5M2VfU1VCOVQzRzd2cW1tb0hFSWtmVXR6bUVyRm0?oc=5",
     "pub": "2026-12-20T15:11:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Footage From Belgian Repair Facility Reveals Battle Damage to Ukrainian F-16s Fighting Russian Drones",
-    "src": "UNITED24 Media",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbXlBbmtvZGJ3aUhjZV9BZ0tHUUdIN2d4NDFYemEtX21KUC1fT3VISXBzUzJjajBGWjVYV3NlZGRFb0VPOXNHdlhLc0FVMEZ3SWd2SXVXUlB1VGZLaFB3UDNBS2FSWWpCUE4tdi1PTnhQUy1CZFgzSDVKYXRvWjZIOU5zOUNhdFBvM1ZuZDhqNlpzc1RlY2ZEa2JuZWhwMzNZR21VNDIzMG1nZ0I2bXNwZUpHR1lIdEFETDZHbXN3VW1Rd2p5Mk55alBNTXlCeTZKYVhfdFJwSHFvVlN4RTRnX3hB?oc=5",
-    "pub": "2026-12-20T15:08:02.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
-   "Google News",
    "AP",
    "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17098,9 +17095,12 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-21T00:30:14.174Z",
-  "lastAttempt": "2026-12-21T00:30:14.174Z",
+  "feedErrors": [
+   "Google News: HTTP 429 from news.google.com",
+   "WSJ (Google News): HTTP 429 from news.google.com"
+  ],
+  "asOf": "2026-12-21T01:00:38.250Z",
+  "lastAttempt": "2026-12-21T01:00:38.250Z",
   "lastError": null
  }
 }
