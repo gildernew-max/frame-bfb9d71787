@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T00:30:14.174Z",
+ "generatedAt": "2026-12-21T00:45:16.763Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -473,6 +473,13 @@
   "kind": "ai",
   "items": [
    {
+    "hd": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+    "src": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
+    "pub": "2026-12-20T23:12:56.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Why 2027 Won’t End the Software Stock Slump",
     "src": "The Information",
     "url": "https://www.theinformation.com/articles/2027-end-software-stock-slump",
@@ -620,13 +627,6 @@
     "sum": ""
    },
    {
-    "hd": "Only one-third of English schools have meaningful AI policies",
-    "src": "Financial Times",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkZWNmR3SUdqMTdNZnlpWndOQktONjVFUTBua3k1STRUR2NMazI3Y1k2Vm1GV2Y2Q2t0NUozSl81UEJMTVhnNlZlb3lkVHRpdUlDSUhfYTVYUmZfeEo4dWJaTXVFd2o4Vms4UDJHVGJxTmMybXlVYS1MYl9NZGhnSHlIcXQ?oc=5",
-    "pub": "2026-12-20T05:00:30.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNW0wYWdHUDlrd3NnV0RqaEdMa2tzM3RkcDhIYXhxVUxLbXRjbmJ1YkFBQ3JWYXJEQ1loclpoR3ZzUHN4M3B6X1NTX3RsQS1zMHJKclFYZjIzdzNRQ3FTS1RBLU9CaElZT0NicVA4S0RlVXd3TzQ4ckV3c1N0OTQzRWhvNVZQcm5jYU5hUTZ0N3Q5UEhmM2VqTnhueC1qTkFEQ2hQOGNrdw?oc=5",
@@ -699,8 +699,8 @@
   "feedErrors": [
    "VentureBeat: HTTP 429 from venturebeat.com"
   ],
-  "asOf": "2026-12-20T23:45:15.168Z",
-  "lastAttempt": "2026-12-20T23:45:15.168Z",
+  "asOf": "2026-12-21T00:45:16.763Z",
+  "lastAttempt": "2026-12-21T00:45:16.763Z",
   "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
   "lastError": null
  },
@@ -7602,13 +7602,12 @@
   "closeFetchedFor": "2026-12-18"
  },
  "lastRun": {
-  "at": "2026-12-21T00:30:14.174Z",
+  "at": "2026-12-21T00:45:16.763Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "stockNews",
-   "worldNews",
+   "news",
+   "world",
    "futures",
    "usTempGrid"
   ]
@@ -13981,62 +13980,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-21T00:30:14.174Z",
-  "lastAttempt": "2026-12-21T00:30:14.174Z",
+  "asOf": "2026-12-21T00:45:16.763Z",
+  "lastAttempt": "2026-12-21T00:45:16.763Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7383.5,
-    "lastTime": 1797812427,
+    "last": 7381.5,
+    "lastTime": 1797813316,
     "settle": 7375,
     "settleDate": "2026-12-18",
     "indexClose": 7301.33,
-    "change": 8.5,
-    "changePct": 0.1152542372881356,
-    "expectedOpen": 7309.7450922033895,
+    "change": 6.5,
+    "changePct": 0.08813559322033898,
+    "expectedOpen": 7307.765070508474,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28179.25,
-    "lastTime": 1797812428,
+    "last": 28163,
+    "lastTime": 1797813312,
     "settle": 28130,
     "settleDate": "2026-12-18",
     "indexClose": 24888.18,
-    "change": 49.25,
-    "changePct": 0.17507998578030573,
-    "expectedOpen": 24931.754222004976,
+    "change": 33,
+    "changePct": 0.1173124777817277,
+    "expectedOpen": 24917.376940632777,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50066,
-    "lastTime": 1797812415,
+    "last": 50077,
+    "lastTime": 1797813307,
     "settle": 50021,
     "settleDate": "2026-12-18",
     "indexClose": 49574.63,
-    "change": 45,
-    "changePct": 0.08996221586933488,
-    "expectedOpen": 49619.22843565702,
+    "change": 56,
+    "changePct": 0.11195297974850563,
+    "expectedOpen": 49630.1302754843,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2710.2,
-    "lastTime": 1797812408,
+    "last": 2710.3,
+    "lastTime": 1797813317,
     "settle": 2709,
     "settleDate": "2026-12-18",
     "indexClose": null,
-    "change": 1.199999999999818,
-    "changePct": 0.04429678848282828,
+    "change": 1.300000000000182,
+    "changePct": 0.04798818752307796,
     "expectedOpen": null,
     "valid": true
    }
@@ -14578,8 +14577,8 @@
     }
    }
   ],
-  "asOf": "2026-12-21T00:30:14.174Z",
-  "lastAttempt": "2026-12-21T00:30:14.174Z",
+  "asOf": "2026-12-21T00:45:16.763Z",
+  "lastAttempt": "2026-12-21T00:45:16.763Z",
   "lastError": null
  },
  "alerts": {
@@ -14590,8 +14589,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-21T00:30:14.174Z",
-  "lastAttempt": "2026-12-21T00:30:14.174Z",
+  "asOf": "2026-12-21T00:45:16.763Z",
+  "lastAttempt": "2026-12-21T00:45:16.763Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15866,32 +15865,30 @@
    18.9
   ],
   "asOf": "2026-12-20T19:15:14.848Z",
-  "lastAttempt": "2026-12-21T00:30:14.174Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-21T00:45:16.763Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
    {
+    "src": "Fox News",
+    "hd": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+    "pub": "2026-12-20T23:02:03.000Z"
+   },
+   {
+    "src": "Reuters",
+    "hd": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+    "pub": "2026-12-20T23:01:14.000Z"
+   },
+   {
     "src": "BBC News",
     "hd": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "pub": "2026-12-20T22:19:15.000Z"
-   },
-   {
-    "src": "Kyiv Post",
-    "hd": "Smuggling Balloons Carrying 3,000 Cigarette Packs Strike Ryanair Plane in Lithuania",
-    "pub": "2026-12-20T22:16:03.000Z"
-   },
-   {
-    "src": "AP News",
-    "hd": "Israel’s prime minister condemns anti-government protest that turned violent",
-    "pub": "2026-12-20T20:57:00.000Z"
    }
   ],
-  "feedErrors": [
-   "Reuters: HTTP 429 from news.google.com"
-  ],
-  "asOf": "2026-12-20T23:45:15.168Z",
-  "lastAttempt": "2026-12-20T23:45:15.168Z",
+  "feedErrors": [],
+  "asOf": "2026-12-21T00:45:16.763Z",
+  "lastAttempt": "2026-12-21T00:45:16.763Z",
   "lastError": null
  },
  "movers": {
