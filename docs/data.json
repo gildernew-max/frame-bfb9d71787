@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T10:45:19.257Z",
+ "generatedAt": "2026-12-23T11:00:19.986Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -465,8 +465,8 @@
     "season": "2026"
    }
   ],
-  "asOf": "2026-12-22T11:00:19.616Z",
-  "lastAttempt": "2026-12-22T11:00:19.616Z",
+  "asOf": "2026-12-23T11:00:19.986Z",
+  "lastAttempt": "2026-12-23T11:00:19.986Z",
   "lastError": null
  },
  "news": {
@@ -7642,12 +7642,12 @@
   "closeFetchedFor": "2026-12-22"
  },
  "lastRun": {
-  "at": "2026-12-23T10:45:19.257Z",
+  "at": "2026-12-23T11:00:19.986Z",
   "ran": [
-   "weather",
    "alerts",
-   "stockNews",
-   "worldNews",
+   "nfl",
+   "nflScoreboard",
+   "rates",
    "extended",
    "futures",
    "usTempGrid"
@@ -7661,16 +7661,16 @@
     "id": "DGS10",
     "name": "10-Year Treasury",
     "latest": {
+     "date": "2026-12-21",
+     "v": 5.02
+    },
+    "prior": {
      "date": "2026-12-18",
      "v": 4.98
     },
-    "prior": {
-     "date": "2026-12-17",
-     "v": 4.99
-    },
     "yearAgo": {
-     "date": "2025-12-18",
-     "v": 4.12
+     "date": "2025-12-19",
+     "v": 4.16
     },
     "history5y": [
      [
@@ -8716,6 +8716,10 @@
      [
       "2026-12-18",
       4.98
+     ],
+     [
+      "2026-12-21",
+      5.02
      ]
     ],
     "history10y": [
@@ -10806,6 +10810,10 @@
      [
       "2026-12-18",
       4.98
+     ],
+     [
+      "2026-12-21",
+      5.02
      ]
     ]
    },
@@ -10813,16 +10821,16 @@
     "id": "DGS7",
     "name": "7-Year Treasury",
     "latest": {
+     "date": "2026-12-21",
+     "v": 4.93
+    },
+    "prior": {
      "date": "2026-12-18",
      "v": 4.88
     },
-    "prior": {
-     "date": "2026-12-17",
-     "v": 4.89
-    },
     "yearAgo": {
-     "date": "2025-12-18",
-     "v": 3.87
+     "date": "2025-12-19",
+     "v": 3.91
     },
     "history5y": [
      [
@@ -11868,6 +11876,10 @@
      [
       "2026-12-18",
       4.88
+     ],
+     [
+      "2026-12-21",
+      4.93
      ]
     ],
     "history10y": [
@@ -13958,6 +13970,10 @@
      [
       "2026-12-18",
       4.88
+     ],
+     [
+      "2026-12-21",
+      4.93
      ]
     ]
    },
@@ -13965,15 +13981,15 @@
     "id": "DFF",
     "name": "Fed funds (effective)",
     "latest": {
-     "date": "2026-12-18",
+     "date": "2026-12-21",
      "v": 4.14
     },
     "prior": {
-     "date": "2026-12-17",
+     "date": "2026-12-20",
      "v": 4.14
     },
     "yearAgo": {
-     "date": "2025-12-18",
+     "date": "2025-12-21",
      "v": 3.64
     }
    },
@@ -13994,68 +14010,68 @@
     }
    }
   },
-  "asOf": "2026-12-22T11:00:19.616Z",
-  "lastAttempt": "2026-12-22T11:00:19.616Z",
+  "asOf": "2026-12-23T11:00:19.986Z",
+  "lastAttempt": "2026-12-23T11:00:19.986Z",
   "lastError": null
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-23T10:45:19.257Z",
-  "lastAttempt": "2026-12-23T10:45:19.257Z",
+  "asOf": "2026-12-23T11:00:19.986Z",
+  "lastAttempt": "2026-12-23T11:00:19.986Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7391.5,
-    "lastTime": 1798022123,
-    "settle": 7386,
+    "last": 7394,
+    "lastTime": 1798023019,
+    "settle": 7386.25,
     "settleDate": "2026-12-22",
     "indexClose": 7318.07,
-    "change": 5.5,
-    "changePct": 0.07446520444083402,
-    "expectedOpen": 7323.519415786623,
+    "change": 7.75,
+    "changePct": 0.10492469114909461,
+    "expectedOpen": 7325.748462345574,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 27824.5,
-    "lastTime": 1798022129,
+    "last": 27846,
+    "lastTime": 1798023019,
     "settle": 27822.75,
     "settleDate": "2026-12-22",
     "indexClose": 24745.98,
-    "change": 1.75,
-    "changePct": 0.006289816786622457,
-    "expectedOpen": 24747.536476804056,
+    "change": 23.25,
+    "changePct": 0.08356470873655551,
+    "expectedOpen": 24766.658906111006,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50340,
-    "lastTime": 1798022121,
+    "last": 50341,
+    "lastTime": 1798023006,
     "settle": 50188,
     "settleDate": "2026-12-22",
     "indexClose": 49781.23,
-    "change": 152,
-    "changePct": 0.3028612417310911,
-    "expectedOpen": 49931.99805132701,
+    "change": 153,
+    "changePct": 0.3048537499003746,
+    "expectedOpen": 49932.98994640153,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2702.7,
-    "lastTime": 1798022122,
+    "last": 2703.3,
+    "lastTime": 1798023010,
     "settle": 2697.5,
     "settleDate": "2026-12-22",
     "indexClose": null,
-    "change": 5.199999999999818,
-    "changePct": 0.19277108433734264,
+    "change": 5.800000000000182,
+    "changePct": 0.21501390176089646,
     "expectedOpen": null,
     "valid": true
    }
@@ -14064,61 +14080,28 @@
  },
  "nflScoreboard": {
   "provider": "ESPN",
-  "week": 15,
+  "week": 16,
   "season": 2026,
   "byes": [],
   "games": [
    {
-    "id": "401873124",
-    "start": "2026-12-18T01:15Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873140",
+    "start": "2026-12-25T01:15Z",
+    "state": "pre",
+    "status": "Thu 8:15 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
-     "name": "San Francisco 49ers",
-     "short": "49ers",
-     "id": "25",
-     "abbrev": "SF",
-     "score": "31",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-     "record": "13-1",
-     "winner": true,
-     "color": "#aa0000",
-     "rank": null
-    },
-    "home": {
-     "name": "Los Angeles Chargers",
-     "short": "Chargers",
-     "id": "24",
-     "abbrev": "LAC",
-     "score": "21",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-     "record": "2-12",
+     "name": "Houston Texans",
+     "short": "Texans",
+     "id": "34",
+     "abbrev": "HOU",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+     "record": "5-9",
      "winner": false,
-     "color": "#0080c6",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873125",
-    "start": "2026-12-19T22:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Seattle Seahawks",
-     "short": "Seahawks",
-     "id": "26",
-     "abbrev": "SEA",
-     "score": "25",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-     "record": "9-5",
-     "winner": true,
-     "color": "#002a5c",
+     "color": "#021018",
      "rank": null
     },
     "home": {
@@ -14126,7 +14109,7 @@
      "short": "Eagles",
      "id": "21",
      "abbrev": "PHI",
-     "score": "17",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
      "record": "4-10",
      "winner": false,
@@ -14135,118 +14118,118 @@
     }
    },
    {
-    "id": "401873126",
-    "start": "2026-12-20T01:20Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873141",
+    "start": "2026-12-25T18:00Z",
+    "state": "pre",
+    "status": "Fri 1:00 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
+     "name": "Green Bay Packers",
+     "short": "Packers",
+     "id": "9",
+     "abbrev": "GB",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+     "record": "8-6",
+     "winner": false,
+     "color": "#204e32",
+     "rank": null
+    },
+    "home": {
      "name": "Chicago Bears",
      "short": "Bears",
      "id": "3",
      "abbrev": "CHI",
-     "score": "28",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
      "record": "11-3",
      "winner": false,
      "color": "#0b1c3a",
      "rank": null
-    },
-    "home": {
+    }
+   },
+   {
+    "id": "401873142",
+    "start": "2026-12-25T21:30Z",
+    "state": "pre",
+    "status": "Fri 4:30 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
      "name": "Buffalo Bills",
      "short": "Bills",
      "id": "2",
      "abbrev": "BUF",
-     "score": "34",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
      "record": "12-2",
-     "winner": true,
+     "winner": false,
      "color": "#00338d",
      "rank": null
+    },
+    "home": {
+     "name": "Denver Broncos",
+     "short": "Broncos",
+     "id": "7",
+     "abbrev": "DEN",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+     "record": "11-3",
+     "winner": false,
+     "color": "#0a2343",
+     "rank": null
     }
    },
    {
-    "id": "401873127",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873143",
+    "start": "2026-12-26T01:15Z",
+    "state": "pre",
+    "status": "Fri 8:15 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
-     "name": "Atlanta Falcons",
-     "short": "Falcons",
-     "id": "1",
-     "abbrev": "ATL",
-     "score": "22",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-     "record": "4-10",
-     "winner": true,
-     "color": "#a71930",
+     "name": "Los Angeles Rams",
+     "short": "Rams",
+     "id": "14",
+     "abbrev": "LAR",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+     "record": "8-6",
+     "winner": false,
+     "color": "#003594",
      "rank": null
     },
     "home": {
-     "name": "Washington Commanders",
-     "short": "Commanders",
-     "id": "28",
-     "abbrev": "WSH",
-     "score": "21",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-     "record": "6-7-1",
+     "name": "Seattle Seahawks",
+     "short": "Seahawks",
+     "id": "26",
+     "abbrev": "SEA",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+     "record": "9-5",
      "winner": false,
-     "color": "#5a1414",
+     "color": "#002a5c",
      "rank": null
     }
    },
    {
-    "id": "401873128",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final/OT",
-    "period": 5,
+    "id": "401873145",
+    "start": "2026-12-26T21:30Z",
+    "state": "pre",
+    "status": "Sat 4:30 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Baltimore Ravens",
-     "short": "Ravens",
-     "id": "33",
-     "abbrev": "BAL",
-     "score": "13",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-     "record": "4-9-1",
-     "winner": false,
-     "color": "#29126f",
-     "rank": null
-    },
-    "home": {
-     "name": "Pittsburgh Steelers",
-     "short": "Steelers",
-     "id": "23",
-     "abbrev": "PIT",
-     "score": "13",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-     "record": "8-5-1",
-     "winner": false,
-     "color": "#000000",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873129",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
      "name": "Cincinnati Bengals",
      "short": "Bengals",
      "id": "4",
      "abbrev": "CIN",
-     "score": "20",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
      "record": "9-5",
      "winner": false,
@@ -14254,300 +14237,36 @@
      "rank": null
     },
     "home": {
-     "name": "Carolina Panthers",
-     "short": "Panthers",
-     "id": "29",
-     "abbrev": "CAR",
-     "score": "45",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-     "record": "8-6",
-     "winner": true,
-     "color": "#0085ca",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873130",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Cleveland Browns",
-     "short": "Browns",
-     "id": "5",
-     "abbrev": "CLE",
-     "score": "13",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-     "record": "8-6",
-     "winner": false,
-     "color": "#472a08",
-     "rank": null
-    },
-    "home": {
-     "name": "New York Giants",
-     "short": "Giants",
-     "id": "19",
-     "abbrev": "NYG",
-     "score": "21",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-     "record": "8-5-1",
-     "winner": true,
-     "color": "#003c7f",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873131",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
      "name": "Indianapolis Colts",
      "short": "Colts",
      "id": "11",
      "abbrev": "IND",
-     "score": "14",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
      "record": "4-10",
      "winner": false,
      "color": "#003b75",
      "rank": null
-    },
-    "home": {
-     "name": "Tennessee Titans",
-     "short": "Titans",
-     "id": "10",
-     "abbrev": "TEN",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-     "record": "3-11",
-     "winner": true,
-     "color": "#4495d2",
-     "rank": null
     }
    },
    {
-    "id": "401873132",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873147",
+    "start": "2026-12-27T01:00Z",
+    "state": "pre",
+    "status": "Sat 8:00 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
     "away": {
-     "name": "Jacksonville Jaguars",
-     "short": "Jaguars",
-     "id": "30",
-     "abbrev": "JAX",
-     "score": "16",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-     "record": "10-4",
-     "winner": true,
-     "color": "#007487",
-     "rank": null
-    },
-    "home": {
-     "name": "Houston Texans",
-     "short": "Texans",
-     "id": "34",
-     "abbrev": "HOU",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-     "record": "5-9",
+     "name": "Washington Commanders",
+     "short": "Commanders",
+     "id": "28",
+     "abbrev": "WSH",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+     "record": "6-7-1",
      "winner": false,
-     "color": "#021018",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873133",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Miami Dolphins",
-     "short": "Dolphins",
-     "id": "15",
-     "abbrev": "MIA",
-     "score": "7",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-     "record": "1-13",
-     "winner": false,
-     "color": "#008e97",
-     "rank": null
-    },
-    "home": {
-     "name": "Green Bay Packers",
-     "short": "Packers",
-     "id": "9",
-     "abbrev": "GB",
-     "score": "28",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-     "record": "8-6",
-     "winner": true,
-     "color": "#204e32",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873134",
-    "start": "2026-12-20T18:00Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "New Orleans Saints",
-     "short": "Saints",
-     "id": "18",
-     "abbrev": "NO",
-     "score": "32",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-     "record": "4-10",
-     "winner": true,
-     "color": "#d3bc8d",
-     "rank": null
-    },
-    "home": {
-     "name": "Tampa Bay Buccaneers",
-     "short": "Buccaneers",
-     "id": "27",
-     "abbrev": "TB",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-     "record": "5-9",
-     "winner": false,
-     "color": "#bd1c36",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873135",
-    "start": "2026-12-20T21:05Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "New York Jets",
-     "short": "Jets",
-     "id": "20",
-     "abbrev": "NYJ",
-     "score": "35",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-     "record": "5-9",
-     "winner": true,
-     "color": "#115740",
-     "rank": null
-    },
-    "home": {
-     "name": "Arizona Cardinals",
-     "short": "Cardinals",
-     "id": "22",
-     "abbrev": "ARI",
-     "score": "14",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-     "record": "4-10",
-     "winner": false,
-     "color": "#a40227",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873136",
-    "start": "2026-12-20T21:25Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Dallas Cowboys",
-     "short": "Cowboys",
-     "id": "6",
-     "abbrev": "DAL",
-     "score": "23",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-     "record": "5-9",
-     "winner": false,
-     "color": "#002a5c",
-     "rank": null
-    },
-    "home": {
-     "name": "Los Angeles Rams",
-     "short": "Rams",
-     "id": "14",
-     "abbrev": "LAR",
-     "score": "30",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-     "record": "8-6",
-     "winner": true,
-     "color": "#003594",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873137",
-    "start": "2026-12-20T21:25Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Denver Broncos",
-     "short": "Broncos",
-     "id": "7",
-     "abbrev": "DEN",
-     "score": "31",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-     "record": "11-3",
-     "winner": true,
-     "color": "#0a2343",
-     "rank": null
-    },
-    "home": {
-     "name": "Las Vegas Raiders",
-     "short": "Raiders",
-     "id": "13",
-     "abbrev": "LV",
-     "score": "30",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-     "record": "5-9",
-     "winner": false,
-     "color": "#000000",
-     "rank": null
-    }
-   },
-   {
-    "id": "401873138",
-    "start": "2026-12-21T01:20Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
-    "clock": "0:00",
-    "completed": true,
-    "away": {
-     "name": "Detroit Lions",
-     "short": "Lions",
-     "id": "8",
-     "abbrev": "DET",
-     "score": "27",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-     "record": "11-3",
-     "winner": true,
-     "color": "#0076b6",
+     "color": "#5a1414",
      "rank": null
     },
     "home": {
@@ -14555,7 +14274,7 @@
      "short": "Vikings",
      "id": "16",
      "abbrev": "MIN",
-     "score": "24",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
      "record": "10-4",
      "winner": false,
@@ -14564,23 +14283,254 @@
     }
    },
    {
-    "id": "401873139",
-    "start": "2026-12-22T01:15Z",
-    "state": "post",
-    "status": "Final",
-    "period": 4,
+    "id": "401873144",
+    "start": "2026-12-27T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
     "clock": "0:00",
-    "completed": true,
+    "completed": false,
+    "away": {
+     "name": "Carolina Panthers",
+     "short": "Panthers",
+     "id": "29",
+     "abbrev": "CAR",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+     "record": "8-6",
+     "winner": false,
+     "color": "#0085ca",
+     "rank": null
+    },
+    "home": {
+     "name": "Pittsburgh Steelers",
+     "short": "Steelers",
+     "id": "23",
+     "abbrev": "PIT",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+     "record": "8-5-1",
+     "winner": false,
+     "color": "#000000",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873146",
+    "start": "2026-12-27T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Tampa Bay Buccaneers",
+     "short": "Buccaneers",
+     "id": "27",
+     "abbrev": "TB",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+     "record": "5-9",
+     "winner": false,
+     "color": "#bd1c36",
+     "rank": null
+    },
+    "home": {
+     "name": "Atlanta Falcons",
+     "short": "Falcons",
+     "id": "1",
+     "abbrev": "ATL",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+     "record": "4-10",
+     "winner": false,
+     "color": "#a71930",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873148",
+    "start": "2026-12-27T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Arizona Cardinals",
+     "short": "Cardinals",
+     "id": "22",
+     "abbrev": "ARI",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+     "record": "4-10",
+     "winner": false,
+     "color": "#a40227",
+     "rank": null
+    },
+    "home": {
+     "name": "New Orleans Saints",
+     "short": "Saints",
+     "id": "18",
+     "abbrev": "NO",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+     "record": "4-10",
+     "winner": false,
+     "color": "#d3bc8d",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873149",
+    "start": "2026-12-27T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Cleveland Browns",
+     "short": "Browns",
+     "id": "5",
+     "abbrev": "CLE",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+     "record": "8-6",
+     "winner": false,
+     "color": "#472a08",
+     "rank": null
+    },
+    "home": {
+     "name": "Baltimore Ravens",
+     "short": "Ravens",
+     "id": "33",
+     "abbrev": "BAL",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+     "record": "4-9-1",
+     "winner": false,
+     "color": "#29126f",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873150",
+    "start": "2026-12-27T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Los Angeles Chargers",
+     "short": "Chargers",
+     "id": "24",
+     "abbrev": "LAC",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+     "record": "2-12",
+     "winner": false,
+     "color": "#0080c6",
+     "rank": null
+    },
+    "home": {
+     "name": "Miami Dolphins",
+     "short": "Dolphins",
+     "id": "15",
+     "abbrev": "MIA",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+     "record": "1-13",
+     "winner": false,
+     "color": "#008e97",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873151",
+    "start": "2026-12-27T18:00Z",
+    "state": "pre",
+    "status": "Sun 1:00 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
     "away": {
      "name": "New England Patriots",
      "short": "Patriots",
      "id": "17",
      "abbrev": "NE",
-     "score": "23",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
      "record": "8-6",
-     "winner": true,
+     "winner": false,
      "color": "#002a5c",
+     "rank": null
+    },
+    "home": {
+     "name": "New York Jets",
+     "short": "Jets",
+     "id": "20",
+     "abbrev": "NYJ",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+     "record": "5-9",
+     "winner": false,
+     "color": "#115740",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873152",
+    "start": "2026-12-27T21:05Z",
+    "state": "pre",
+    "status": "Sun 4:05 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Tennessee Titans",
+     "short": "Titans",
+     "id": "10",
+     "abbrev": "TEN",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+     "record": "3-11",
+     "winner": false,
+     "color": "#4495d2",
+     "rank": null
+    },
+    "home": {
+     "name": "Las Vegas Raiders",
+     "short": "Raiders",
+     "id": "13",
+     "abbrev": "LV",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+     "record": "5-9",
+     "winner": false,
+     "color": "#000000",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873153",
+    "start": "2026-12-27T21:25Z",
+    "state": "pre",
+    "status": "Sun 4:25 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "San Francisco 49ers",
+     "short": "49ers",
+     "id": "25",
+     "abbrev": "SF",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+     "record": "13-1",
+     "winner": false,
+     "color": "#aa0000",
      "rank": null
     },
     "home": {
@@ -14588,17 +14538,83 @@
      "short": "Chiefs",
      "id": "12",
      "abbrev": "KC",
-     "score": "20",
+     "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
      "record": "9-5",
      "winner": false,
      "color": "#e31837",
      "rank": null
     }
+   },
+   {
+    "id": "401873154",
+    "start": "2026-12-28T01:20Z",
+    "state": "pre",
+    "status": "Sun 8:20 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "Jacksonville Jaguars",
+     "short": "Jaguars",
+     "id": "30",
+     "abbrev": "JAX",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+     "record": "10-4",
+     "winner": false,
+     "color": "#007487",
+     "rank": null
+    },
+    "home": {
+     "name": "Dallas Cowboys",
+     "short": "Cowboys",
+     "id": "6",
+     "abbrev": "DAL",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+     "record": "5-9",
+     "winner": false,
+     "color": "#002a5c",
+     "rank": null
+    }
+   },
+   {
+    "id": "401873155",
+    "start": "2026-12-29T01:15Z",
+    "state": "pre",
+    "status": "Mon 8:15 PM ET",
+    "period": 0,
+    "clock": "0:00",
+    "completed": false,
+    "away": {
+     "name": "New York Giants",
+     "short": "Giants",
+     "id": "19",
+     "abbrev": "NYG",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+     "record": "8-5-1",
+     "winner": false,
+     "color": "#003c7f",
+     "rank": null
+    },
+    "home": {
+     "name": "Detroit Lions",
+     "short": "Lions",
+     "id": "8",
+     "abbrev": "DET",
+     "score": "0",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+     "record": "11-3",
+     "winner": false,
+     "color": "#0076b6",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-23T05:00:16.314Z",
-  "lastAttempt": "2026-12-23T05:00:16.314Z",
+  "asOf": "2026-12-23T11:00:19.986Z",
+  "lastAttempt": "2026-12-23T11:00:19.986Z",
   "lastError": null
  },
  "alerts": {
@@ -14619,8 +14635,8 @@
     "onset": "2026-12-23T05:21:00-05:00"
    }
   ],
-  "asOf": "2026-12-23T10:45:19.257Z",
-  "lastAttempt": "2026-12-23T10:45:19.257Z",
+  "asOf": "2026-12-23T11:00:19.986Z",
+  "lastAttempt": "2026-12-23T11:00:19.986Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15895,7 +15911,7 @@
    14.3
   ],
   "asOf": "2026-12-22T22:15:16.470Z",
-  "lastAttempt": "2026-12-23T10:45:19.257Z",
+  "lastAttempt": "2026-12-23T11:00:19.986Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16106,44 +16122,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-23T10:45:19.257Z",
-  "lastAttempt": "2026-12-23T10:45:19.257Z",
+  "asOf": "2026-12-23T11:00:19.986Z",
+  "lastAttempt": "2026-12-23T11:00:19.986Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 135.89,
-    "time": 1798022713,
+    "price": 135.7,
+    "time": 1798023617,
     "ref": 134.93,
     "refTime": 1797973200,
-    "change": 0.9599999999999795,
-    "changePct": 0.7114800266804858
+    "change": 0.7699999999999818,
+    "changePct": 0.5706662713999716
    },
    "TSLA": {
     "session": "pre",
-    "price": 391,
-    "time": 1798022702,
+    "price": 390.74,
+    "time": 1798023537,
     "ref": 392.16,
     "refTime": 1797973200,
-    "change": -1.160000000000025,
-    "changePct": -0.2957976336189374
+    "change": -1.420000000000016,
+    "changePct": -0.36209710322317823
    },
    "SPCX": {
     "session": "pre",
-    "price": 153.19,
-    "time": 1798022727,
+    "price": 152.97,
+    "time": 1798023617,
     "ref": 150.35,
     "refTime": 1797973201,
-    "change": 2.8400000000000034,
-    "changePct": 1.8889258397073518
+    "change": 2.6200000000000045,
+    "changePct": 1.7426005986032622
    },
    "ANT": {
     "session": "pre",
-    "price": 141.39,
-    "time": 1798022699,
+    "price": 141.01,
+    "time": 1798023620,
     "ref": 137.85,
     "refTime": 1797973201,
-    "change": 3.539999999999992,
-    "changePct": 2.568008705114249
+    "change": 3.1599999999999966,
+    "changePct": 2.292346753717807
    }
   }
  },
