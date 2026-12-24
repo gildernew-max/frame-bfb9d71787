@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T05:15:13.203Z",
+ "generatedAt": "2026-12-24T05:30:16.113Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7606,12 +7606,12 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-24T05:15:13.203Z",
+  "at": "2026-12-24T05:30:16.113Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "nflScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13979,62 +13979,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-24T05:15:13.203Z",
-  "lastAttempt": "2026-12-24T05:15:13.203Z",
+  "asOf": "2026-12-24T05:30:16.113Z",
+  "lastAttempt": "2026-12-24T05:30:16.113Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7455,
-    "lastTime": 1798088398,
+    "last": 7454.25,
+    "lastTime": 1798089627,
     "settle": 7442.25,
     "settleDate": "2026-12-23",
     "indexClose": 7378.44,
-    "change": 12.75,
-    "changePct": 0.17131915751284893,
-    "expectedOpen": 7391.08068124559,
+    "change": 12,
+    "changePct": 0.1612415600120931,
+    "expectedOpen": 7390.337111760556,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28152.5,
-    "lastTime": 1798088374,
+    "last": 28159.25,
+    "lastTime": 1798089623,
     "settle": 28143.5,
     "settleDate": "2026-12-23",
     "indexClose": 25028.963,
-    "change": 9,
-    "changePct": 0.0319789649475012,
-    "expectedOpen": 25036.967003304497,
+    "change": 15.75,
+    "changePct": 0.0559631886581271,
+    "expectedOpen": 25042.970005782863,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50643,
-    "lastTime": 1798088711,
+    "last": 50638,
+    "lastTime": 1798089570,
     "settle": 50488,
     "settleDate": "2026-12-23",
     "indexClose": 50106.46,
-    "change": 155,
-    "changePct": 0.3070036444303597,
-    "expectedOpen": 50260.288658295045,
+    "change": 150,
+    "changePct": 0.29710030106163837,
+    "expectedOpen": 50255.32644351133,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2714.1,
-    "lastTime": 1798088294,
+    "last": 2713.4,
+    "lastTime": 1798089600,
     "settle": 2709.300048828125,
     "settleDate": "2026-12-23",
     "indexClose": null,
-    "change": 4.799951171874909,
-    "changePct": 0.1771657286150742,
+    "change": 4.099951171875091,
+    "changePct": 0.1513287970318561,
     "expectedOpen": null,
     "valid": true
    }
@@ -14576,8 +14576,8 @@
     }
    }
   ],
-  "asOf": "2026-12-23T23:15:15.588Z",
-  "lastAttempt": "2026-12-23T23:15:15.588Z",
+  "asOf": "2026-12-24T05:30:16.113Z",
+  "lastAttempt": "2026-12-24T05:30:16.113Z",
   "lastError": null
  },
  "alerts": {
@@ -14588,8 +14588,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-24T05:15:13.203Z",
-  "lastAttempt": "2026-12-24T05:15:13.203Z",
+  "asOf": "2026-12-24T05:30:16.113Z",
+  "lastAttempt": "2026-12-24T05:30:16.113Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15864,7 +15864,7 @@
    14.3
   ],
   "asOf": "2026-12-22T22:15:16.470Z",
-  "lastAttempt": "2026-12-24T05:15:13.203Z",
+  "lastAttempt": "2026-12-24T05:30:16.113Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16300,14 +16300,21 @@
     ],
     "fetched": {
      "Finnhub": 106,
-     "Yahoo": 12,
-     "Google News": 52,
+     "Yahoo": 9,
+     "Google News": 53,
      "Nasdaq": 12,
      "Seeking Alpha": 20
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html?.tsrc=rss",
+      "pub": "2026-12-24T03:30:06.000Z",
+      "sum": "Quick Read Used Tesla Cybertruck listings have climbed 21.48% in 90 days to an average asking price of $97,047, bucking a broader used-car market that has declined. The increase follows Tesla’s plan to wind down Cybertruck production to prioritize its..."
+     },
      {
       "hd": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
       "src": "Yahoo Finance",
@@ -16363,13 +16370,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjlPeExCbXRnZnI3VXdxdkZIVm9uSlFpeDQyTmh1VlMyN2hSX2dtUlQ0YnVMWGgyRXBVMDlBazd2SkxqZlpCX2J2dzRzdnl2U0R5NUdZcmZHSjdrY1VNMXJ2Z01LQl9KT0o1OEdlV1ZtR3JTYmp5VkhMczRkeXU4ckk5bjZTTXg2?oc=5",
       "pub": "2026-12-23T19:23:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Cybercab Arrives On Its Own: Tesla Begins Personal Deliveries Of Steering-Wheel-Less Vehicle In Austin",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2459d0d332268688c8dadaaab28e55c54ee316aa7c8736eb375399f8ed679caf",
-      "pub": "2026-12-23T18:39:33.000Z",
-      "sum": "“Cybercab delivering itself to its owner. Beginning of a new era,” Tesla AI chief Ashok Elluswamy said in a post on X."
      },
      {
       "hd": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
@@ -16486,7 +16486,7 @@
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 11,
+     "Yahoo": 12,
      "Google News": 13,
      "Nasdaq": 9,
      "Seeking Alpha": 13
@@ -16494,6 +16494,20 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Space Exploration Technologies (SPCX) Air Permit Debate Meets An Undervalued Narrative",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-air-042136160.html?.tsrc=rss",
+      "pub": "2026-12-24T04:21:36.000Z",
+      "sum": "The latest move in Space Exploration Technologies (SPCX) was sparked by a complex air permit story in Texas, where state regulators are weighing a \"portable\" authorization for a large gas plant. For investors, the air permit debate lands on top of a big year for Space Exploration Technologies, where a 1-month share price return of 16.2% and a 7-day gain of 5.2% suggest short term momentum is rebuilding even though the year to date share price return is still down 3.8%. Spot fresh momentum..."
+     },
+     {
+      "hd": "Should Data Center Noise Demand Require Action From SPX Technologies Stock Investors?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/data-center-noise-demand-require-042133110.html?.tsrc=rss",
+      "pub": "2026-12-24T04:21:33.000Z",
+      "sum": "Recent analysis of SpaceX's efforts to reduce noise from a Mississippi power plant supporting its AI data centers highlighted SPX Technologies as a potential supplier of noise control solutions that could address similar challenges at other facilities. The focus on noise mitigation for existing data centers points to an operating opportunity for SPX Technologies tied to regulatory pressure and community noise concerns, rather than only to new construction. We will now look at how SPX..."
+     },
      {
       "hd": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
       "src": "Yahoo Finance",
@@ -16549,20 +16563,6 @@
       "url": "https://finnhub.io/api/news?id=6fd14bc4fbcf2fb1184761d39898bbe067db9d22462cfad53cc656c63fc7eb3a",
       "pub": "2026-12-23T22:09:46.000Z",
       "sum": "Nvidia (NasdaqGS:NVDA) is reported to have received a planned US$250b chip order from SpaceX for 2027. The proposed purchase could make SpaceX Nvidia's largest single customer, with the order linked to Nvidia's projected 2027 revenue base. The scale of the SpaceX commitment arrives as Nvidia faces tighter US controls on advanced chip exports to China and related deployment oversight. The reported US$250b SpaceX chip order, and the customer concentration it creates, needs weighing against the..."
-     },
-     {
-      "hd": "Musk Said Colossus 2 Would Double “Within ~30 Days.” The Deadline Is Jan. 5, and Power Is the Catch",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7195362bb3eb613d8ea2118a5040d6f7dbefc372700034f1d715e865a13aefcb",
-      "pub": "2026-12-23T21:50:18.000Z",
-      "sum": "Key TakeawaysElon Musk said on Dec. 6 that SpaceX’s Colossus 2 would roughly double from 1,246 MW within about 30 days, so the deadline is Jan."
-     },
-     {
-      "hd": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c710a20d5057e477cc1be573134e57691981249e07ee36b32ea4e467688b0eef",
-      "pub": "2026-12-23T21:18:14.000Z",
-      "sum": "Elon Musk's company deepens its reliance on Nvidia."
      },
      {
       "hd": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
@@ -16672,10 +16672,10 @@
     ],
     "fetched": {
      "Finnhub": 169,
-     "Yahoo": 14,
+     "Yahoo": 15,
      "Google News": 36,
      "Nasdaq": 0,
-     "Seeking Alpha": 21
+     "Seeking Alpha": 20
     }
    },
    "ANT": {
@@ -16761,7 +16761,7 @@
       "hd": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmhqZHlmcXpRQVVsc1BBMnVscVp4VldXMExPbzRmYzh0RUVWekx6S2NGUEFmT0t2N2o3VURfUm5qS2V3WlBOYkozdWdyTS1vLWVhTDBXa1JheW5pOF9XaE9ndy02anN2NGxiTXJYNXRkaGJPVkE1eEQ4bndtNEo5ZkI5MGM4eEZSMU9yaw?oc=5",
-      "pub": "2026-12-23T19:36:00.000Z",
+      "pub": "2026-12-23T19:38:01.000Z",
       "sum": ""
      },
      {
@@ -16859,18 +16859,25 @@
     "fetched": {
      "Finnhub": 141,
      "Yahoo": 8,
-     "Google News": 49,
+     "Google News": 50,
      "Nasdaq": 7,
      "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-12-24T04:30:18.620Z",
-  "lastAttempt": "2026-12-24T04:30:18.620Z",
+  "asOf": "2026-12-24T05:30:16.113Z",
+  "lastAttempt": "2026-12-24T05:30:16.113Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "US and China agree to extend their trade truce for 6 months until July",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+    "pub": "2026-12-24T05:05:00.000Z",
+    "sum": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+   },
    {
     "hd": "US judge temporarily blocks Trump effort to deport Somali refugees",
     "src": "Reuters",
@@ -16907,11 +16914,18 @@
     "sum": ""
    },
    {
-    "hd": "US, China to extend trade truce for six months despite chip tensions",
+    "hd": "Afghanistan claims attacks on Pakistan after deadly air raids in Paktika",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
+    "pub": "2026-12-24T02:27:01.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
     "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-    "pub": "2026-12-24T02:29:16.000Z",
-    "sum": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJqcERuQkZQNy1XcDAzZ0ZhbzBRcjlYbEp0c05fZmQ5YUo5enB4ZFRvTUh0X2FON1IxU1FndF9qcV9YNjNsbmRkQ0lFVFBQMjdfY25iSkVHT1o0aHlPQVRxbzVrSnJzQzVtcklKamJGelRRQ003N0ZOZm80S2VldWVLSV9HaUpvUUJHQXQ0aktDSnJCQU83aTFvcFlSRXNBdXJvNVktaDN2TGFWc1VvOTZzTQ?oc=5",
+    "pub": "2026-12-24T01:35:43.000Z",
+    "sum": ""
    },
    {
     "hd": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
@@ -16933,13 +16947,6 @@
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-23T23:54:02.000Z",
     "sum": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-   },
-   {
-    "hd": "U.S. Extends Trade Truce With China to July",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1aG44RE5HRk1icC02el82aXJuRVZlZUNrWXlCakZmRWRJR0tCRXFXZXdHUU5wc2JTNHZxWmNFT3R4M19tM0NQMnU2X2QyQTV6eU5NTlNscFAyZEM3N3g0RTNEZ044dEhNYmZNVzdnZEJR?oc=5",
-    "pub": "2026-12-23T23:23:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Guinea-Bissau's transitional president pardons officers convicted of 2022 coup attempt",
@@ -16993,7 +17000,7 @@
    {
     "hd": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
     "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzI4QWJmLXlzUlhIVXBqcUtxTnRpZG9PS1oyOG9IYkJGX2trU0I0Xy01RFVLXzRKZEdxd0VkbFUyZElBcy1UMkJfc2ZIVnVjaG1VaE41Uk91azFPSWszMTZvSkRTY0NHS0pvR2ZQLTd0X1hmNWZOWWRmVDhGOGJVNzM4VUlwM1FqOUhJenpGM1hZUHZ0?oc=5",
+    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
     "pub": "2026-12-23T20:25:24.000Z",
     "sum": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
    },
@@ -17019,6 +17026,13 @@
     "sum": ""
    },
    {
+    "hd": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
+    "pub": "2026-12-23T20:00:41.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
     "src": "The Kyiv Independent",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUlRSnd5WkVDMFN1QzBQeFVOQ3FucHFmNkl1OG9CQjBIRmUyd2dqcWJ1VFRKNjNDa3ljdmZUMkJmRi1oNkNHUzBfRThCc2ZTWmJGeUh2VGlqcm5aSVBwZW9Md3h6dlJGUEYtVmVPM0UwcGViUjFFRjZ2YVhYaDBUb0x4ZW4tX0k4ZllKNGdOeGtzX2V5a3ZieERWY1RKeG9QakhValByS3hlMWpMQVdOZVJUdmVOeXZueWc?oc=5",
@@ -17037,13 +17051,6 @@
     "src": "Axios",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
     "pub": "2026-12-23T19:26:58.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
-    "pub": "2026-12-23T18:30:41.000Z",
     "sum": ""
    },
    {
@@ -17073,13 +17080,6 @@
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGZVLUhuNnVwaF9WckpfMUJuYWZ2TjhodDdyZDA0RUI2eTdjejlsSGtaSTNiX1FjN1REbW5pOEhnbDcyMHNzMEYzWW55c05NdGU3cTh3cFVJaktyajloTGFBOUZKcE5pbm15czJ2Z25WYXE5cDFvYkwtMnBwc3ZLZFpUNHpzU0MyR1ZtSlYwZnF1cVBLMGpSQ2J3M21hd1JsR19ucUVRQ2J5V1JaSnpMQVVn?oc=5",
     "pub": "2026-12-23T17:51:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire",
-    "src": "Vatican News",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lIWkstdElXOTFGUEtxdEtDXzJVZlJINmRYWlYxbkpJZ0xESjk1RDRzTmtJaTNsZjBOZWtyZnp0WHg1N0lYdWRSb19vN3BlYjlnM1pkaF9Md1ZtV1pVdHBZWmg1VDd2S2NyWjB2bWRTV1JHR0JCdVJOME5pbDMtUEpQMFhXNERWYzlCcW41bzRIemhla1h4bWZ0YzhBamRWRUdDQ0RHcHpwQmhmTlczQUVzYUo3dw?oc=5",
-    "pub": "2026-12-23T17:47:07.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17098,8 +17098,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-24T04:30:18.620Z",
-  "lastAttempt": "2026-12-24T04:30:18.620Z",
+  "asOf": "2026-12-24T05:30:16.113Z",
+  "lastAttempt": "2026-12-24T05:30:16.113Z",
   "lastError": null
  }
 }
