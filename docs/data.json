@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T07:15:14.703Z",
+ "generatedAt": "2026-12-24T07:30:10.486Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7606,12 +7606,12 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-24T07:15:14.703Z",
+  "at": "2026-12-24T07:30:10.486Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13979,62 +13979,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-24T07:15:14.703Z",
-  "lastAttempt": "2026-12-24T07:15:14.703Z",
+  "asOf": "2026-12-24T07:30:10.486Z",
+  "lastAttempt": "2026-12-24T07:30:10.486Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7453,
-    "lastTime": 1798095913,
+    "last": 7452.25,
+    "lastTime": 1798096816,
     "settle": 7442.25,
     "settleDate": "2026-12-23",
     "indexClose": 7378.44,
-    "change": 10.75,
-    "changePct": 0.1444455641775001,
-    "expectedOpen": 7389.097829285498,
+    "change": 10,
+    "changePct": 0.13436796667674428,
+    "expectedOpen": 7388.354259800463,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28137.5,
-    "lastTime": 1798095913,
+    "last": 28146.75,
+    "lastTime": 1798096812,
     "settle": 28143.5,
     "settleDate": "2026-12-23",
     "indexClose": 25028.963,
-    "change": -6,
-    "changePct": -0.0213193099650008,
-    "expectedOpen": 25023.626997797004,
+    "change": 3.25,
+    "changePct": 0.011547959564375434,
+    "expectedOpen": 25031.853334526622,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50650,
-    "lastTime": 1798095898,
+    "last": 50629,
+    "lastTime": 1798096790,
     "settle": 50488,
     "settleDate": "2026-12-23",
     "indexClose": 50106.46,
-    "change": 162,
-    "changePct": 0.3208683251465695,
-    "expectedOpen": 50267.23575899224,
+    "change": 141,
+    "changePct": 0.2792742829979401,
+    "expectedOpen": 50246.39445690065,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2714.8,
-    "lastTime": 1798095887,
+    "last": 2714.4,
+    "lastTime": 1798096674,
     "settle": 2709.300048828125,
     "settleDate": "2026-12-23",
     "indexClose": null,
-    "change": 5.499951171875182,
-    "changePct": 0.20300266019830912,
+    "change": 5.099951171875091,
+    "changePct": 0.18823869929360587,
     "expectedOpen": null,
     "valid": true
    }
@@ -14588,8 +14588,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-24T07:15:14.703Z",
-  "lastAttempt": "2026-12-24T07:15:14.703Z",
+  "asOf": "2026-12-24T07:30:10.486Z",
+  "lastAttempt": "2026-12-24T07:30:10.486Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15128,8 +15128,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-24T01:15:15.900Z",
-  "lastAttempt": "2026-12-24T01:15:15.900Z",
+  "asOf": "2026-12-24T07:30:10.486Z",
+  "lastAttempt": "2026-12-24T07:30:10.486Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15864,7 +15864,7 @@
    14.3
   ],
   "asOf": "2026-12-22T22:15:16.470Z",
-  "lastAttempt": "2026-12-24T07:15:14.703Z",
+  "lastAttempt": "2026-12-24T07:30:10.486Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16123,6 +16123,34 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
+      "src": "Yahoo Finance",
+      "url": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "pub": "2026-12-24T06:42:44.000Z",
+      "sum": "Nvidia's credit downgrade could raise borrowing costs for OpenAI, CoreWeave, and other AI customers that rely on its support."
+     },
+     {
+      "hd": "Nvidia beats investor challenge over Trump chip licensing deals",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+      "pub": "2026-12-24T06:28:21.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-trail-report-061715703.html?.tsrc=rss",
+      "pub": "2026-12-24T06:17:15.000Z",
+      "sum": "Chinese companies have reportedly signed deals worth $512.1 million since 2023 to buy Nvidia Corp. (NASDAQ:NVDA) chips banned for unlicensed sale to China, and disclosed many of them in public filings. Filings Show 23 Deals A CBS News analysis used artificial intelligence to review 9 million pages of Chinese and Taiwanese stock exchange filings and found 23 contracts signed between 2023 and August 2026. At least $177.5 million of the hardware reached Chinese customers, with chips ranging from Nv"
+     },
+     {
+      "hd": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
+      "pub": "2026-12-24T06:09:58.000Z",
+      "sum": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads. The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models. Enterprise and data center customers now have a new way to deploy AI models on AMD hardware without changing existing AI architectures. GPT-Ada support for AMD hardware is only part of the story, since investors still need to weigh broader AI..."
+     },
+     {
       "hd": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=eb58bb7914e8ea9b79231b59956bbb8387acf03d8af71e8f4e9885f0bcb23788",
@@ -16156,27 +16184,6 @@
       "url": "https://finnhub.io/api/news?id=b4c78776b099e7e99ee9b09994a4afd2fb1cbdc24a31030bc15b91306bfdf401",
       "pub": "2026-12-24T02:11:11.000Z",
       "sum": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as reasons for his bearish stance."
-     },
-     {
-      "hd": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9",
-      "pub": "2026-12-24T00:31:33.000Z",
-      "sum": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?"
-     },
-     {
-      "hd": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae",
-      "pub": "2026-12-24T00:03:19.000Z",
-      "sum": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview."
-     },
-     {
-      "hd": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f96c582627b705fe463c2c306737890be8b0ba18844bec655ba0ac51ea05bf83",
-      "pub": "2026-12-23T23:55:38.000Z",
-      "sum": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts."
      },
      {
       "hd": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
@@ -16289,18 +16296,11 @@
       "url": "https://finnhub.io/api/news?id=09aa157dcc5d5e3e61a47927855bf06bb1a5131680d5f2bee97ce3f2d60cd95a",
       "pub": "2026-12-23T11:30:05.000Z",
       "sum": "CNBC's MacKenzie Sigalos reports on how Nvidia's credit downgrade may impact OpenAI."
-     },
-     {
-      "hd": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
-      "pub": "2026-12-23T11:28:22.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 105,
-     "Yahoo": 8,
+     "Yahoo": 9,
      "Google News": 51,
      "Nasdaq": 11,
      "Seeking Alpha": 20
@@ -16486,7 +16486,7 @@
     ],
     "fetched": {
      "Finnhub": 145,
-     "Yahoo": 12,
+     "Yahoo": 11,
      "Google News": 13,
      "Nasdaq": 9,
      "Seeking Alpha": 13
@@ -16494,6 +16494,13 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "pub": "2026-12-24T06:16:12.000Z",
+      "sum": "On Wednesday, Space Exploration Technologies Corp. (NASDAQ:SPCX) said it deliberately slowed Starlink connections in Ukraine over suspected unauthorized drone use. SpaceX Admits Restricting Starlink Speeds in Ukraine In a blog post, SpaceX said it restricted Starlink speeds in Ukraine in October after discovering that connections provided under a U.S. Air Force contract were being used to operate drones, which the agreement did not permit. The company said it set the default speed limit for Star"
+     },
      {
       "hd": "The SpaceX moonshot | FT Film",
       "src": "Financial Times",
@@ -16521,13 +16528,6 @@
       "url": "https://finnhub.io/api/news?id=5f9eb042a9604872890383cfaacecac1eb47f3386726a3dacacfb091a1ca8af2",
       "pub": "2026-12-24T02:56:36.000Z",
       "sum": "SPCX was the only stock among the six with ‘extremely bullish’ retail sentiment, while VOYG recorded ‘extremely high’ message volume and LUNR remained the sole ‘bearish’ stock."
-     },
-     {
-      "hd": "SpaceX Admits Restricting Starlink In Ukraine Over Unauthorized Drone Use, Drawing Congressional Backlash: ‘Made the Case for That Legislation’",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=0d105f63ead5082aa4c9ee2e487db592f167aca094f4b2d033899bf4ce423bba",
-      "pub": "2026-12-24T02:13:54.000Z",
-      "sum": "On Wednesday, Space Exploration Technologies Corp. (NASDAQ:SPCX) said it deliberately slowed Starlink connections in Ukraine over suspected unauthorized drone use. SpaceX Admits Restricting Starlink Speeds in Ukraine In a blog post, SpaceX said it restricted Starlink speeds in Ukraine in October after discovering that connections provided under a U.S. Air Force contract were being used to operate drones, which the agreement did not permit. The company said it set the default speed limit for Star"
      },
      {
       "hd": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
@@ -16572,6 +16572,13 @@
       "sum": ""
      },
      {
+      "hd": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=6fd14bc4fbcf2fb1184761d39898bbe067db9d22462cfad53cc656c63fc7eb3a",
+      "pub": "2026-12-23T22:09:46.000Z",
+      "sum": "Nvidia (NasdaqGS:NVDA) is reported to have received a planned US$250b chip order from SpaceX for 2027. The proposed purchase could make SpaceX Nvidia's largest single customer, with the order linked to Nvidia's projected 2027 revenue base. The scale of the SpaceX commitment arrives as Nvidia faces tighter US controls on advanced chip exports to China and related deployment oversight. The reported US$250b SpaceX chip order, and the customer concentration it creates, needs weighing against the..."
+     },
+     {
       "hd": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
       "src": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHlzSjVtR0EtU1c2TWJyN3pxeElXTU50T0ZsdUFxNEowZnY5ckttaEtMNC16NmowY09sWVJKV2lLLVh1M1dTVGVzRVB0RGFVamNoS20xMi0wbzYyUVZVdVhNVjhYM2RucUJsendGenA5LV9HblRKYkJiSmEtT2ZGTk9JT1hWZ3h6RjExcFhIZw?oc=5",
@@ -16611,13 +16618,6 @@
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
       "pub": "2026-12-23T18:02:20.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw?oc=5",
-      "pub": "2026-12-23T17:56:08.000Z",
       "sum": ""
      },
      {
@@ -16672,14 +16672,28 @@
     ],
     "fetched": {
      "Finnhub": 169,
-     "Yahoo": 15,
-     "Google News": 37,
+     "Yahoo": 14,
+     "Google News": 36,
      "Nasdaq": 0,
      "Seeking Alpha": 19
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ibm-panw-and-anthropic--enterprise-rivals-2027-tech-trades-strategist-is-watching/cNdkmsCRa78?.tsrc=rss",
+      "pub": "2026-12-24T07:02:08.000Z",
+      "sum": "Strategist David Nelson sees IBM, Palo Alto Networks and Anthropic benefiting from quantum computing, AI security and regulation."
+     },
+     {
+      "hd": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-47-600-064129909.html?.tsrc=rss",
+      "pub": "2026-12-24T06:41:29.000Z",
+      "sum": "Investing.com -- Bitcoin held near $47,600 during Thursday’s Asian session after retreating from a rally above $49,000 earlier in the week, as Anthropic’s research into quantum-resistant cryptography helped ease concerns over blockchain security, while a fresh push by U.S. lawmakers put pressure on traditional financial institutions to prepare for similar threats."
+     },
      {
       "hd": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
       "src": "Yahoo Finance",
@@ -16742,20 +16756,6 @@
       "url": "https://finnhub.io/api/news?id=c52da3398662ef5204459f386ba707fea3b2e3d1b5962966b215e103eb1dc879",
       "pub": "2026-12-23T20:19:02.000Z",
       "sum": "Anthropic shares rose 5.23% to $145.06 on Wednesday morning, bouncing after an 11% two-day slide that followed the company's Nasdaq-100 debut."
-     },
-     {
-      "hd": "What Morgan Stanley Sees in Anthropic (ANT)",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e6c90a4401c89dd597d511837ee8dfa057d1360fcaf818ea77951fa0d11d0e60",
-      "pub": "2026-12-23T20:15:43.000Z",
-      "sum": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Anthropic (NASDAQ:ANT) ranked 10th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced"
-     },
-     {
-      "hd": "Anthropic Turns One of Bitcoin's Biggest Fears on Its Head",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7f5ec0ab4b80518920dfb019e12bab6ca925705caaa49bc7324d5964ae28d9f7",
-      "pub": "2026-12-23T20:04:04.000Z",
-      "sum": "A long-standing cryptocurrency threat may have an unlikely solution."
      },
      {
       "hd": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager",
@@ -16858,39 +16858,60 @@
     ],
     "fetched": {
      "Finnhub": 140,
-     "Yahoo": 7,
+     "Yahoo": 9,
      "Google News": 49,
      "Nasdaq": 7,
      "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-12-24T06:30:13.973Z",
-  "lastAttempt": "2026-12-24T06:30:13.973Z",
+  "asOf": "2026-12-24T07:30:10.486Z",
+  "lastAttempt": "2026-12-24T07:30:10.486Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
-    "hd": "US judge temporarily blocks Trump effort to deport Somali refugees",
+    "hd": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
     "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-    "pub": "2026-12-24T05:25:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+    "pub": "2026-12-24T07:14:38.000Z",
     "sum": ""
    },
    {
     "hd": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-24T05:21:40.000Z",
+    "pub": "2026-12-24T07:09:37.000Z",
     "sum": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+   },
+   {
+    "hd": "U.S. Extends Trade Truce With China to July",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1aG44RE5HRk1icC02el82aXJuRVZlZUNrWXlCakZmRWRJR0tCRXFXZXdHUU5wc2JTNHZxWmNFT3R4M19tM0NQMnU2X2QyQTV6eU5NTlNscFAyZEM3N3g0RTNEZ044dEhNYmZNVzdnZEJR?oc=5",
+    "pub": "2026-12-24T07:08:00.000Z",
+    "sum": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
    },
    {
     "hd": "US, China agree to extend trade truce for six months despite chip tensions",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-    "pub": "2026-12-24T05:15:12.000Z",
+    "pub": "2026-12-24T06:36:16.000Z",
     "sum": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+   },
+   {
+    "hd": "Two dead in Ukrainian drone strikes on Russia, governors say",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
+    "pub": "2026-12-24T06:18:05.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "US judge temporarily blocks Trump effort to deport Somali refugees",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+    "pub": "2026-12-24T05:25:09.000Z",
+    "sum": ""
    },
    {
     "hd": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -16907,13 +16928,6 @@
     "sum": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway."
    },
    {
-    "hd": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
-    "pub": "2026-12-24T02:43:35.000Z",
-    "sum": ""
-   },
-   {
     "hd": "South Korean students march on parliament for democracy over judge impeachment",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5",
@@ -16925,13 +16939,6 @@
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
     "pub": "2026-12-24T02:27:01.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJqcERuQkZQNy1XcDAzZ0ZhbzBRcjlYbEp0c05fZmQ5YUo5enB4ZFRvTUh0X2FON1IxU1FndF9qcV9YNjNsbmRkQ0lFVFBQMjdfY25iSkVHT1o0aHlPQVRxbzVrSnJzQzVtcklKamJGelRRQ003N0ZOZm80S2VldWVLSV9HaUpvUUJHQXQ0aktDSnJCQU83aTFvcFlSRXNBdXJvNVktaDN2TGFWc1VvOTZzTQ?oc=5",
-    "pub": "2026-12-24T01:35:43.000Z",
     "sum": ""
    },
    {
@@ -16954,13 +16961,6 @@
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-23T23:54:02.000Z",
     "sum": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-   },
-   {
-    "hd": "U.S. Extends Trade Truce With China to July",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1aG44RE5HRk1icC02el82aXJuRVZlZUNrWXlCakZmRWRJR0tCRXFXZXdHUU5wc2JTNHZxWmNFT3R4M19tM0NQMnU2X2QyQTV6eU5NTlNscFAyZEM3N3g0RTNEZ044dEhNYmZNVzdnZEJR?oc=5",
-    "pub": "2026-12-23T23:23:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Guinea-Bissau's transitional president pardons officers convicted of 2022 coup attempt",
@@ -17005,6 +17005,13 @@
     "sum": ""
    },
    {
+    "hd": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
+    "pub": "2026-12-23T21:30:41.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Eisenkot lands in Israel following US trip; said to agree on Iran ‘red lines’ with Trump",
     "src": "The Times of Israel",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0lhandNaDZjcEJFZDIwNEVZdTF6ZzRIZEZfTVBNUGNQdnMyVWdXd0d3NmxPZE1CcVd1S0NjUTVudmJNZGdRMkJTN1l2ckhRZG1OWk41QmlGNzU1NlNOZTgyYV8zQmVJanE1eU1CTU1sRkE1U0RjLUtFSW1oRG4zd2I5WWNKQ0pUdG1IbnF2VGVfWUdTS1VUUnZfdWhBbHJDTkJ6bU41a0RUTGVPQi1vbk5iSnlEbkXSAbwBQVVfeXFMUGR2a25JYVc3WEhiUlZSVk5RNktETzhZUmhKNVJxZ240R2hiZUpjMmlWbm1PUENNT2RSOVpBZDdzSXhpaVd2bVk2V0JHMWRuam12aWtuSjc3NkZkY0Iwc1dFWG1yZjBJYVcyc3pFakRoblh4eGg1MW5TQ1FIV0VvYy0yZ1RHLTNLZjZfN1EybXJWQUdOX3JfZlNFbDRvZ05DSXZWY0ZucHlzTVRRQ09KMWFYcy15c1lJOEl0WHo?oc=5",
@@ -17012,16 +17019,9 @@
     "sum": ""
    },
    {
-    "hd": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
-    "pub": "2026-12-23T20:45:18.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzI4QWJmLXlzUlhIVXBqcUtxTnRpZG9PS1oyOG9IYkJGX2trU0I0Xy01RFVLXzRKZEdxd0VkbFUyZElBcy1UMkJfc2ZIVnVjaG1VaE41Uk91azFPSWszMTZvSkRTY0NHS0pvR2ZQLTd0X1hmNWZOWWRmVDhGOGJVNzM4VUlwM1FqOUhJenpGM1hZUHZ0?oc=5",
     "pub": "2026-12-23T20:25:24.000Z",
     "sum": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
    },
@@ -17031,6 +17031,13 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHlzSjVtR0EtU1c2TWJyN3pxeElXTU50T0ZsdUFxNEowZnY5ckttaEtMNC16NmowY09sWVJKV2lLLVh1M1dTVGVzRVB0RGFVamNoS20xMi0wbzYyUVZVdVhNVjhYM2RucUJsendGenA5LV9HblRKYkJiSmEtT2ZGTk9JT1hWZ3h6RjExcFhIZw?oc=5",
     "pub": "2026-12-23T20:18:00.000Z",
     "sum": "Elon Musk's company insisted it found “extensive” unauthorized drone use by Kyiv."
+   },
+   {
+    "hd": "Drones Attack Sites in Russian Rostov-on-Don, Causing Power Supply Problems",
+    "src": "Мілітарний",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdk9FUGhiWmJrUldlZzQwc2NSVTM5R1QzcXp6eFpLM0kwbVZ3Y1hYaWtnZkotOS0zNVplY2tNN3I4U09rM0k5VFkwU0l3bW55TjVoMTgtdDJWN2RmWlAydllnQmM1QXMwRDBERFVheFNMNndPNkc5bFZjUXdyTEY0em1ZaXVOZWU3VDRkNVhkdnR6amNNaEI3TWxrSkl4UVR5NXBFSUFYemdmQQ?oc=5",
+    "pub": "2026-12-23T20:17:32.000Z",
+    "sum": ""
    },
    {
     "hd": "El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?",
@@ -17073,13 +17080,6 @@
     "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
     "pub": "2026-12-23T18:13:21.000Z",
     "sum": "Brazilian police said they are making searches in 15 addresses in eight states to dismantle an alleged network plotting attacks in capital Brasilia ahead of the Jan. 5 inauguration of President Luiz In&aacute;cio Lula da Silva"
-   },
-   {
-    "hd": "French government moves presidential election up 1 week after candidates complain",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820",
-    "pub": "2026-12-23T18:13:16.000Z",
-    "sum": "France’s government has decided to move next year’s presidential election dates forward by a week"
    }
   ],
   "feeds": [
@@ -17098,8 +17098,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-24T06:30:13.973Z",
-  "lastAttempt": "2026-12-24T06:30:13.973Z",
+  "asOf": "2026-12-24T07:30:10.486Z",
+  "lastAttempt": "2026-12-24T07:30:10.486Z",
   "lastError": null
  }
 }
