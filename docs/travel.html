@@ -12,16 +12,19 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0b0c0e;col
 header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:2px solid var(--line);padding-bottom:18px}
 h1{font-size:84px;line-height:1;margin:0;font-weight:400;letter-spacing:-2px}
 h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-top:16px}
-.rule{display:inline-block;border:2px solid var(--gold);color:var(--gold);font-size:40px;padding:4px 20px;border-radius:10px;margin-left:26px}
+.rule{display:inline-block;border:2px solid var(--gold);color:var(--gold);font-size:36px;padding:4px 14px;border-radius:10px;margin-left:18px}
+header>div:first-child{min-width:0;overflow:visible}
+h1 span{white-space:nowrap}
 .checked-big{text-align:center;font-size:76px;color:var(--ink);white-space:nowrap}
 .checked-sub{text-align:center;font-size:38px;color:var(--muted);margin-top:10px}
 .head-right{text-align:right}
 .now{font-size:42px;color:var(--muted)}
 .sample{display:inline-block;background:var(--amber);color:#111;font-size:44px;font-weight:700;letter-spacing:.08em;padding:6px 24px;border-radius:10px;margin-top:14px}
 #board{min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:84px 1fr 1fr;gap:18px 40px}
-.win-head{align-self:end;border-bottom:3px solid var(--gold);padding-bottom:8px}
+.win-head{align-self:end;border-bottom:3px solid var(--gold);padding-bottom:8px;white-space:nowrap;overflow:visible;min-width:0}
 .win-head b{font-size:58px;font-weight:400;color:var(--gold)}
-.win-head span{font-size:40px;color:var(--muted);margin-left:26px}
+.win-head span{font-size:36px;color:var(--muted);margin-left:16px}
+.win-rule{display:inline-block;border:2px solid var(--gold);color:var(--gold);font-size:36px;padding:3px 10px;border-radius:8px;margin-left:14px;vertical-align:middle}
 .card{min-width:0;min-height:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 36px 14px;display:flex;flex-direction:column}
 .card-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px}
 .route{font-size:56px;font-weight:400}
@@ -53,7 +56,7 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 <body>
 <div id="stage">
   <header>
-    <div><h1>Travel <span>ATL → Seoul · Tokyo &nbsp;·&nbsp; Round trip · Economy <b class="rule">≤1 stop · ≤22h each way</b></span></h1></div>
+    <div><h1>Travel <span>ATL → Seoul · Tokyo &nbsp;·&nbsp; Round trip · Economy <b class="rule">≤1 stop</b></span></h1></div>
     <div><div class="checked-big" id="checked">Prices checked …</div><div class="checked-sub" id="checked-sub"></div></div>
     <div class="head-right"><div class="now" id="clock"></div><div class="sample" id="sample" style="display:none">SAMPLE FARES</div></div>
   </header>
@@ -64,7 +67,7 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 (function(){
 var stage=document.getElementById('stage'),DATA=null,tickStyle=null;
 var NAMED=['Korean Air','Delta'];
-var MAX_STOPS=1,MAX_MIN=22*60;
+var MAX_STOPS=1,DEFAULT_MAX_HOURS=22;
 function $(id){return document.getElementById(id)}
 function fit(){var w=window.innerWidth||document.documentElement.clientWidth||3840,h=window.innerHeight||document.documentElement.clientHeight||2160,s=Math.min(w/3840,h/2160),tx=Math.floor((w-3840*s)/2),ty=Math.floor((h-2160*s)/2);stage.style.left=tx+'px';stage.style.top=ty+'px';stage.style.webkitTransformOrigin='0 0';stage.style.transformOrigin='0 0';stage.style.webkitTransform='scale('+s+')';stage.style.transform='scale('+s+')';}
 window.onresize=fit;fit();
@@ -87,12 +90,20 @@ function clock(){$('clock').textContent=etParts(new Date())+' ET';}
 clock();setInterval(clock,30000);
 
 function durMin(s){var m=/(\d+)\s*h(?:\s*(\d+)\s*m)?/i.exec(s||'');if(!m){var m2=/^\s*(\d+)\s*m\s*$/i.exec(s||'');return m2?+m2[1]:null;}return (+m[1])*60+(m[2]?+m[2]:0);}
-function qualifies(f){
+function maxHours(win){
+  return win&&typeof win.max_duration_each_way_hours==='number'&&win.max_duration_each_way_hours>0?win.max_duration_each_way_hours:DEFAULT_MAX_HOURS;
+}
+function ruleLabel(win){
+  var h=maxHours(win);
+  return '≤'+h+'h each way';
+}
+function qualifies(f,win){
   if(!f||typeof f.price_usd!=='number')return false;
   if(typeof f.stops!=='number'||f.stops>MAX_STOPS)return false;
   var a=durMin(f.out_duration),b=durMin(f.ret_duration);
-  if(a!==null&&a>MAX_MIN)return false;
-  if(b!==null&&b>MAX_MIN)return false;
+  var maxMin=maxHours(win)*60;
+  if(a!==null&&a>maxMin)return false;
+  if(b!==null&&b>maxMin)return false;
   return true;
 }
 function stopsText(f){if(!f.stops)return 'Nonstop';return f.stops+(f.stops===1?' stop':' stops');}
@@ -113,26 +124,26 @@ var FLAGS={
 function flagHtml(routeId){if(routeId==='seoul')return '<span class="flags">'+FLAGS.us+FLAGS.kr+'</span>';if(routeId==='tokyo')return '<span class="flags">'+FLAGS.us+FLAGS.jp+'</span>';return '';}
 /* Three display rows: Korean Air, Delta, cheapest other airline. */
 function pickRows(win,route){
-  var all=rowsFor(win,route),res=[],i,j;
+  var all=rowsFor(win.id,route),res=[],i,j;
   for(i=0;i<NAMED.length;i++){
     var best=null;
-    for(j=0;j<all.length;j++){if(isNamed(all[j].airline,NAMED[i])&&qualifies(all[j])&&(!best||all[j].price_usd<best.price_usd))best=all[j];}
+    for(j=0;j<all.length;j++){if(isNamed(all[j].airline,NAMED[i])&&qualifies(all[j],win)&&(!best||all[j].price_usd<best.price_usd))best=all[j];}
     res.push({label:NAMED[i],kind:'named',fare:best});
   }
   var other=null;
   for(j=0;j<all.length;j++){
     var f=all[j];
     if(isNamed(f.airline,NAMED[0])||isNamed(f.airline,NAMED[1]))continue;
-    if(qualifies(f)&&(!other||f.price_usd<other.price_usd))other=f;
+    if(qualifies(f,win)&&(!other||f.price_usd<other.price_usd))other=f;
   }
   res.push({label:other?other.airline:'Other airline',kind:'other',fare:other});
   return res;
 }
-function fareRow(r,isBest){
+function fareRow(r,isBest,win){
   var kind=r.kind==='other'?'Cheapest other airline':'';
   var head='<div class="airline">'+esc(r.label)+(kind?'<small>'+kind+'</small>':'')+'</div>';
   var f=r.fare;
-  if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤22h</div><div></div></div>';
+  if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤'+maxHours(win)+'h</div><div></div></div>';
   var st=stopsText(f)+(f.note?' · '+esc(f.note):'');
   var d1='<b>'+esc(st)+'</b>'+(f.airport?' · '+esc(f.airport):'')+'<br>'+fmtD(f.out_date)+(f.out_depart?' '+esc(f.out_depart):'')+' → '+fmtD(f.ret_date);
   var d2='Travel time: out <b>'+esc(f.out_duration||'—')+'</b> · back <b>'+esc(f.ret_duration||'—')+'</b>';
@@ -142,23 +153,24 @@ function fareRow(r,isBest){
 function render(){
   var i,j,k,best=null,cards=[],list=[];
   for(i=0;i<DATA.routes.length;i++)for(j=0;j<DATA.windows.length;j++){
-    var pr=pickRows(DATA.windows[j].id,DATA.routes[i].id);
+    var pr=pickRows(DATA.windows[j],DATA.routes[i].id);
     cards.push({route:DATA.routes[i],win:DATA.windows[j],rows:pr});
     for(k=0;k<pr.length;k++)if(pr[k].fare&&(!best||pr[k].fare.price_usd<best.price_usd))best=pr[k].fare;
   }
   var h='',bestUsed=false;
-  for(j=0;j<DATA.windows.length;j++){var w=DATA.windows[j];h+='<div class="win-head"><b>'+esc(w.label)+'</b><span>'+esc(w.sub||'')+'</span></div>';}
+  for(j=0;j<DATA.windows.length;j++){var w=DATA.windows[j];h+='<div class="win-head"><b>'+esc(w.label)+'</b><span>'+esc(w.sub||'')+'</span><em class="win-rule">'+esc(ruleLabel(w))+'</em></div>';}
   for(i=0;i<cards.length;i++){
     var c=cards[i],r=c.route,body='';
     for(k=0;k<c.rows.length;k++){
       var rr=c.rows[k],b=false;
       if(!bestUsed&&rr.fare&&rr.fare===best){b=true;bestUsed=true;}
-      body+=fareRow(rr,b);
+      body+=fareRow(rr,b,c.win);
       if(rr.fare)list.push({t:esc(r.label)+' · '+esc(c.win.label)+' · '+esc(rr.fare.airline)+' · '+esc(stopsText(rr.fare)),p:rr.fare.price_usd,b:b,c:rr.fare});
     }
     h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+'</small>'+flagHtml(r.id)+'</div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';
   }
   $('board').innerHTML=h;
+  document.querySelector('.rule').textContent='≤1 stop';
   var t='';
   for(i=0;i<list.length;i++){
     var it=list[i],ar='';

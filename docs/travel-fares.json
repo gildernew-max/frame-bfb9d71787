@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "note": "Live fares, round trip, 1 adult, economy. Only fares with at most 1 stop and 22 hours or less each way.",
+  "note": "Live fares, round trip, 1 adult, economy. Only fares with at most 1 stop and, each way, 18 hours or less for spring break and 22 hours or less for late May - early June.",
   "schema_version": 2,
   "currency": "USD",
   "cabin": "economy",
@@ -9,7 +9,11 @@
   "rules": {
     "max_stops": 1,
     "max_duration_each_way_hours": 22,
-    "label": "≤1 stop · ≤22h each way"
+    "label": "≤1 stop · ≤22h each way",
+    "by_window": {
+      "spring_break": 18,
+      "june": 22
+    }
   },
   "checked_at": "2026-12-24T09:55:00-05:00",
   "windows": [
@@ -18,14 +22,18 @@
       "label": "Marist spring break",
       "sub": "Mar 6 – 14, 2027 · school off Mon Mar 8 – Fri Mar 12",
       "start": "2027-03-06",
-      "end": "2027-03-14"
+      "end": "2027-03-14",
+      "max_duration_each_way_hours": 18,
+      "rule_label": "≤1 stop · ≤18h each way"
     },
     {
       "id": "june",
       "label": "Late May – early June",
       "sub": "Leave any day May 23 – Jun 6 · about 2 weeks",
       "start": "2027-05-23",
-      "end": "2027-06-20"
+      "end": "2027-06-20",
+      "max_duration_each_way_hours": 22,
+      "rule_label": "≤1 stop · ≤22h each way"
     }
   ],
   "routes": [
@@ -93,7 +101,7 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "ICN",
-      "note": "No fare ≤1 stop, ≤22h"
+      "note": "No fare ≤1 stop, ≤18h"
     },
     {
       "route": "tokyo",
@@ -108,7 +116,7 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤22h"
+      "note": "No fare ≤1 stop, ≤18h"
     },
     {
       "route": "tokyo",
@@ -123,7 +131,7 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤22h"
+      "note": "No fare ≤1 stop, ≤18h"
     },
     {
       "route": "tokyo",
@@ -138,7 +146,7 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤22h"
+      "note": "No fare ≤1 stop, ≤18h"
     },
     {
       "route": "seoul",
