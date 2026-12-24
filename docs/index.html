@@ -4971,7 +4971,7 @@ if(KOREAN_WATCH_SANDBOXED){
 $('snow-tile').addEventListener('click',function(e){
   e.preventDefault();
   e.stopPropagation();
-  location.href='snowfall.html?back='+encodeURIComponent(location.href)+'&v='+new Date().getTime();
+  location.href='http://192.168.68.84:8123/local/daybreak-snowfall.html?back='+encodeURIComponent(location.href)+'&v='+new Date().getTime();
 });
 // Private Home board, served by Home Assistant. Cache-bust because /local/ is cached.
 $('home-tile').addEventListener('click',function(e){
