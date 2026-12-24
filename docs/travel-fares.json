@@ -1,0 +1,235 @@
+{
+  "sample": true,
+  "note": "SAMPLE fares for the mockup only. Not real prices.",
+  "schema_version": 2,
+  "currency": "USD",
+  "cabin": "economy",
+  "trip": "round_trip",
+  "origin": "ATL",
+  "rules": {
+    "max_stops": 1,
+    "max_duration_each_way_hours": 22,
+    "label": "≤1 stop · ≤22h each way"
+  },
+  "checked_at": "2026-12-24T09:50:00-05:00",
+  "previous_checked_at": "2026-12-23T21:50:00-05:00",
+  "windows": [
+    {
+      "id": "spring_break",
+      "label": "Marist spring break",
+      "sub": "Mar 6 – 14, 2027 · school off Mon Mar 8 – Fri Mar 12",
+      "start": "2027-03-06",
+      "end": "2027-03-14"
+    },
+    {
+      "id": "june",
+      "label": "First two weeks of June",
+      "sub": "Jun 1 – 14, 2027",
+      "start": "2027-06-01",
+      "end": "2027-06-14"
+    }
+  ],
+  "routes": [
+    {
+      "id": "seoul",
+      "label": "Seoul",
+      "airports": [
+        "ICN"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "label": "Tokyo",
+      "airports": [
+        "HND",
+        "NRT"
+      ]
+    }
+  ],
+  "airlines": [
+    "Korean Air",
+    "Delta"
+  ],
+  "fares": [
+    {
+      "route": "seoul",
+      "window": "spring_break",
+      "airline": "Korean Air",
+      "price_usd": 1486,
+      "prev_price_usd": 1542,
+      "stops": 0,
+      "out_date": "2027-03-06",
+      "ret_date": "2027-03-14",
+      "out_depart": "10:40 AM",
+      "out_duration": "15h 50m",
+      "ret_duration": "14h 20m",
+      "airport": "ICN",
+      "note": ""
+    },
+    {
+      "route": "seoul",
+      "window": "spring_break",
+      "airline": "Delta",
+      "price_usd": 1560,
+      "prev_price_usd": 1510,
+      "stops": 0,
+      "out_date": "2027-03-06",
+      "ret_date": "2027-03-13",
+      "out_depart": "11:55 AM",
+      "out_duration": "16h 05m",
+      "ret_duration": "14h 35m",
+      "airport": "ICN",
+      "note": ""
+    },
+    {
+      "route": "seoul",
+      "window": "spring_break",
+      "airline": "Air Canada",
+      "price_usd": 1178,
+      "prev_price_usd": 1120,
+      "stops": 1,
+      "out_date": "2027-03-05",
+      "ret_date": "2027-03-14",
+      "out_depart": "7:15 AM",
+      "out_duration": "19h 40m",
+      "ret_duration": "18h 10m",
+      "airport": "ICN",
+      "note": "via YYZ"
+    },
+    {
+      "route": "tokyo",
+      "window": "spring_break",
+      "airline": "Korean Air",
+      "price_usd": null,
+      "prev_price_usd": null,
+      "stops": null,
+      "out_date": null,
+      "ret_date": null,
+      "out_depart": null,
+      "out_duration": null,
+      "ret_duration": null,
+      "airport": null,
+      "note": ""
+    },
+    {
+      "route": "tokyo",
+      "window": "spring_break",
+      "airline": "Delta",
+      "price_usd": 1612,
+      "prev_price_usd": 1612,
+      "stops": 0,
+      "out_date": "2027-03-06",
+      "ret_date": "2027-03-13",
+      "out_depart": "12:30 PM",
+      "out_duration": "14h 25m",
+      "ret_duration": "13h 10m",
+      "airport": "HND",
+      "note": ""
+    },
+    {
+      "route": "tokyo",
+      "window": "spring_break",
+      "airline": "United",
+      "price_usd": 1295,
+      "prev_price_usd": 1340,
+      "stops": 1,
+      "out_date": "2027-03-06",
+      "ret_date": "2027-03-14",
+      "out_depart": "6:05 AM",
+      "out_duration": "18h 55m",
+      "ret_duration": "17h 30m",
+      "airport": "NRT",
+      "note": "via SFO"
+    },
+    {
+      "route": "seoul",
+      "window": "june",
+      "airline": "Korean Air",
+      "price_usd": 1198,
+      "prev_price_usd": 1255,
+      "stops": 0,
+      "out_date": "2027-06-02",
+      "ret_date": "2027-06-14",
+      "out_depart": "10:40 AM",
+      "out_duration": "15h 50m",
+      "ret_duration": "14h 20m",
+      "airport": "ICN",
+      "note": ""
+    },
+    {
+      "route": "seoul",
+      "window": "june",
+      "airline": "Delta",
+      "price_usd": 1245,
+      "prev_price_usd": 1260,
+      "stops": 0,
+      "out_date": "2027-06-01",
+      "ret_date": "2027-06-13",
+      "out_depart": "11:55 AM",
+      "out_duration": "16h 05m",
+      "ret_duration": "14h 35m",
+      "airport": "ICN",
+      "note": ""
+    },
+    {
+      "route": "seoul",
+      "window": "june",
+      "airline": "EVA Air",
+      "price_usd": 948,
+      "prev_price_usd": 975,
+      "stops": 1,
+      "out_date": "2027-06-01",
+      "ret_date": "2027-06-13",
+      "out_depart": "12:50 AM",
+      "out_duration": "21h 15m",
+      "ret_duration": "20h 05m",
+      "airport": "ICN",
+      "note": "via TPE"
+    },
+    {
+      "route": "tokyo",
+      "window": "june",
+      "airline": "Korean Air",
+      "price_usd": 1320,
+      "prev_price_usd": 1305,
+      "stops": 1,
+      "out_date": "2027-06-01",
+      "ret_date": "2027-06-14",
+      "out_depart": "11:20 AM",
+      "out_duration": "19h 30m",
+      "ret_duration": "18h 45m",
+      "airport": "NRT",
+      "note": "via ICN"
+    },
+    {
+      "route": "tokyo",
+      "window": "june",
+      "airline": "Delta",
+      "price_usd": 1274,
+      "prev_price_usd": 1220,
+      "stops": 0,
+      "out_date": "2027-06-01",
+      "ret_date": "2027-06-12",
+      "out_depart": "12:30 PM",
+      "out_duration": "14h 25m",
+      "ret_duration": "13h 10m",
+      "airport": "HND",
+      "note": ""
+    },
+    {
+      "route": "tokyo",
+      "window": "june",
+      "airline": "ANA",
+      "price_usd": 1274,
+      "prev_price_usd": 1310,
+      "stops": 0,
+      "out_date": "2027-06-03",
+      "ret_date": "2027-06-14",
+      "out_depart": "1:05 PM",
+      "out_duration": "14h 10m",
+      "ret_duration": "13h 00m",
+      "airport": "HND",
+      "note": ""
+    }
+  ]
+}

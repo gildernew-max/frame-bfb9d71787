@@ -937,6 +937,11 @@
           <path d="M3 11.2 12 4l9 7.2"/><path d="M6 10.2V20h12V10.2"/><path d="M10 20v-6h4v6"/>
         </svg><span>Utility Room</span><span class="adm-ok"><b>OK</b>Open</span>
       </button>
+      <button type="button" class="adm-tile" id="travel-tile" aria-label="Open Travel fares" title="Travel">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2.5 13.5 21 6.5l-3 7-6.5 2.2-2.8 4.3-1.6-.6.8-3.8-4.6-1.5z"/>
+        </svg><span>Travel</span><span class="adm-ok"><b>OK</b>Open</span>
+      </button>
     </div>
   </footer>
 
@@ -4938,7 +4943,7 @@ renderSlotChrome();
 });
 // Remote (D-pad) navigation over the cards that open an overlay. Quote tiles are tracked by
 // grid slot, not symbol, because rotateSpotlight rebuilds the grid every 15 s.
-var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','adm-tile','kw-tile','lights-tile','home-tile'];
+var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','adm-tile','kw-tile','lights-tile','home-tile','travel-tile'];
 // Family boards, served by Home Assistant on the home LAN (templates/scoreboard.html).
 // HA serves /local with Cache-Control max-age=31d — bust the cache at click time so the TV always loads the latest board.
 var SCOREBOARD_BACK=encodeURIComponent(location.href);
@@ -4955,6 +4960,12 @@ $('kw-tile').addEventListener('click',function(e){
   location.href=KOREAN_WATCH_URL+'&v='+new Date().getTime();
 });
 // Private Home board, served by Home Assistant. Cache-bust because /local/ is cached.
+// Travel fares tab (docs/travel.html, reads docs/travel-fares.json).
+$('travel-tile').addEventListener('click',function(e){
+  e.preventDefault();
+  e.stopPropagation();
+  location.href='travel.html?back='+encodeURIComponent(location.href)+'&v='+new Date().getTime();
+});
 $('home-tile').addEventListener('click',function(e){
   e.preventDefault();
   e.stopPropagation();
