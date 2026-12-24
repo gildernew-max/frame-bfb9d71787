@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the Mexico fares (Guadalajara GDL; San Miguel via QRO or BJX) in docs/travel-fares.json.
+"""Refresh the Mexico fares (Guadalajara GDL; San Miguel via Queretaro QRO only; Dave 12:13 PM ET Dec 24: no BJX) in docs/travel-fares.json.
 
 Source: Google Flights search pages fetched with curl (results are embedded in the page data).
 Date windows match the Seoul fares:
@@ -209,6 +209,8 @@ def row(route, win, slot, c, prev, today, retcache):
     rd_ = ret_duration(c['dest'], c['rd'], r, retcache)
     price = r['price']
     prevp = old.get('price_usd') if isinstance(old.get('price_usd'), (int, float)) else None
+    if old.get('airport') and old.get('airport') != c['dest']:
+        prevp = None  # airport changed (e.g. San Miguel moved from BJX to QRO): not comparable
     low, lowat = old.get('low_price_usd'), old.get('low_seen_at')
     if low is None or price < low:
         low, lowat = price, today
@@ -236,8 +238,8 @@ def main():
     new = []
     report = []
     for win in ('spring_break', 'june'):
-        res = {dst: collect(dst, win, None) for dst in ('GDL', 'QRO', 'BJX')}
-        for route, dests in (('guadalajara', ['GDL']), ('sanmiguel', ['QRO', 'BJX'])):
+        res = {dst: collect(dst, win, None) for dst in ('GDL', 'QRO')}
+        for route, dests in (('guadalajara', ['GDL']), ('sanmiguel', ['QRO'])):
             for slot in ('Delta', 'Aeromexico', 'other'):
                 prev = old.get((route, win, slot))
                 if any(res[x] is None for x in dests):
