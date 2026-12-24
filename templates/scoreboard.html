@@ -181,7 +181,7 @@
   .offers-sub,.admit-sub{margin-top:8px;font-size:var(--t2);font-weight:400;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .offers-table{flex:1;min-height:0;display:flex;flex-direction:column;border:1px solid var(--hair);border-radius:8px;background:var(--panel);overflow:hidden}
   .offers-scale{flex:none;position:relative;height:60px;margin:0 300px 0 1148px;color:var(--muted);font-size:39px;font-weight:500;letter-spacing:.08em}
-  .offers-scale .ceil-label{position:absolute;top:8px;transform:translateX(-50%);white-space:nowrap;color:#E0A09A}
+  .offer-track .ceil-label{position:absolute;top:-183px;transform:translateX(-50%);white-space:nowrap;color:#E0A09A;font-size:39px;font-weight:500;letter-spacing:.08em;z-index:3}
   .offers-rows{flex:1;min-height:0;display:flex;flex-direction:column}
   .offer-row{flex:1;min-height:0;display:grid;grid-template-columns:1100px minmax(0,1fr) 340px;gap:24px;align-items:center;padding:0 24px;border-top:1px solid rgba(255,255,255,.04)}
   .offer-row:first-child{border-top:0}
@@ -2707,11 +2707,11 @@
           '<div class="offer-school-name">'+esc(x.school)+(x.program?'<span class="offer-program"> \u2014 '+esc(x.program)+'</span>':'')+'</div>'+
           (x.aid_label?'<div class="offer-aid">'+esc(x.aid_label)+'</div>':'')+
         '</div>'+(x.terms_confirmed===false?'<span class="offer-confirm">confirm terms</span>':'')+'</div>'+
-        '<div class="offer-metric"><div class="offer-track'+(x.under?'':' warn')+'"><span class="fill" style="width:'+pct.toFixed(2)+'%"></span><span class="ceil" style="left:'+ceilPct.toFixed(2)+'%"></span></div><span class="offer-net">'+esc(fmtOfferK(x.net))+'</span></div>'+
+        '<div class="offer-metric"><div class="offer-track'+(x.under?'':' warn')+'"><span class="fill" style="width:'+pct.toFixed(2)+'%"></span><span class="ceil" style="left:'+ceilPct.toFixed(2)+'%"></span>'+(i===0?'<span class="ceil-label" style="left:'+ceilPct.toFixed(2)+'%">'+esc(fmtOfferK(data.ceiling))+'</span>':'')+'</div><span class="offer-net">'+esc(fmtOfferK(x.net))+'</span></div>'+
         '<div class="offer-delta">'+esc(offerDeltaText(x.delta))+'</div></div>';
     }
     return '<div class="offers-head"><div class="eyebrow">College Application Board</div><h2>'+esc(data.title)+'</h2></div>'+
-      '<div class="offers-table"><div class="offers-scale"><span class="ceil-label" style="left:'+ceilPct.toFixed(2)+'%">'+esc(fmtOfferK(data.ceiling))+'</span></div><div class="offers-rows">'+rows+'</div>'+
+      '<div class="offers-table"><div class="offers-scale"></div><div class="offers-rows">'+rows+'</div>'+
       (data.basis?'<div class="offer-note">'+esc(data.basis)+'</div>':'')+'</div>';
   }
   function admitDaysHtml(data){
