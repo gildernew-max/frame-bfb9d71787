@@ -8,7 +8,7 @@
 :root{--bg:#101114;--ink:#F0EDE6;--muted:#aaa69e;--gold:#C9A86A;--amber:#E8B15A;--line:rgba(240,237,230,.16);--panel:#17191d;--orange:#F08A3C}
 *{box-sizing:border-box}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0b0c0e;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-#stage{position:absolute;left:0;top:0;width:3840px;height:2160px;-webkit-transform-origin:0 0;transform-origin:0 0;transform-origin:0 0;background:var(--bg);padding:40px 100px 24px;display:grid;grid-template-rows:170px 120px minmax(0,1fr) 56px 104px;gap:20px}
+#stage{position:absolute;left:0;top:0;width:3840px;height:2160px;-webkit-transform-origin:0 0;transform-origin:0 0;transform-origin:0 0;background:var(--bg);padding:40px 100px 24px;display:grid;grid-template-rows:170px 120px minmax(0,1fr) 176px 56px 104px;gap:20px}
 header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:2px solid var(--line);padding-bottom:16px}
 h1{font-size:84px;line-height:1;margin:0;font-weight:400;letter-spacing:-2px}
 h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-top:14px;white-space:nowrap}
@@ -27,7 +27,7 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 #board{min-height:0;display:grid;grid-template-columns:1180px minmax(0,1fr) 1180px;gap:28px}
 .col{min-height:0;display:grid;gap:28px}
 .col.left{grid-template-rows:minmax(0,1fr) 560px}
-.col.mid{grid-template-rows:580px minmax(0,1fr)}
+.col.mid{grid-template-rows:540px minmax(0,1fr)}
 .col.right{grid-template-rows:minmax(0,1fr) 470px}
 .card{min-width:0;min-height:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 40px;overflow:hidden;display:flex;flex-direction:column}
 .card h2{margin:0 0 16px;font-size:40px;white-space:nowrap;font-weight:400;color:var(--gold);letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:baseline;justify-content:space-between}
@@ -68,12 +68,12 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 .al-chip img{height:42px}
 .tag{display:inline-block;border:2px solid var(--gold);color:var(--gold);font-size:30px;padding:2px 14px;border-radius:8px;margin-left:16px;vertical-align:middle}
 /* listings */
-.legend{font-size:30px;color:var(--muted);margin:-6px 0 16px}
+.legend{font-size:30px;color:var(--muted);margin:-6px 0 10px}
 .legend .hs{color:var(--orange)}
 .lst{flex:1;display:grid;gap:20px;min-height:0}
 .lst.two-up{grid-template-rows:1fr 1fr}
-.lst.aj{gap:14px}
-.lst.aj .li{padding:12px 30px}
+.lst.aj{gap:12px}
+.lst.aj .li{padding:8px 30px}
 .lst.aj .name{font-size:42px}
 .lst.aj .price{font-size:48px}
 .lst.aj .specs,.lst.aj .fit{margin-top:4px}
@@ -86,12 +86,12 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 .li .specs{font-size:36px;color:var(--ink);margin-top:8px}
 .li .fit{font-size:32px;color:var(--muted);margin-top:8px;line-height:1.25}
 .li .fit b{color:var(--ink);font-weight:400}
-.li .url{font-size:24px;color:#7f8a99;margin-top:auto;padding-top:6px;padding-bottom:2px;word-break:break-all;line-height:1.25}
+.li .url{font-size:24px;color:#7f8a99;margin-top:auto;padding-top:4px;padding-bottom:2px;white-space:nowrap;overflow:hidden;line-height:1.3}
 .li .url a{color:#9fb3cc;text-decoration:none}
 .badge{display:inline-block;font-size:26px;padding:2px 14px;border-radius:8px;margin-bottom:8px;align-self:flex-start}
 .badge.warn{background:rgba(232,177,90,.18);color:var(--amber);border:1px solid var(--amber)}
-.nomatch{font-size:42px;line-height:1.2}
-.near{font-size:30px;color:var(--muted);margin-top:8px;line-height:1.3}
+.nomatch{font-size:38px;line-height:1.15}
+.near{font-size:28px;color:var(--muted);margin-top:4px;line-height:1.25}
 .near b{color:var(--ink);font-weight:400}
 .hs{color:var(--orange);font-size:52px;line-height:1}
 /* events */
@@ -112,6 +112,60 @@ footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center
 .adm-ok{display:none;align-items:center;gap:8px;margin-left:4px;padding-left:12px;border-left:1px solid rgba(201,168,106,.45);font-size:24px;color:var(--muted)}
 .adm-ok b{color:var(--gold)}.nav-on .adm-tile.nav-focus{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.14);box-shadow:0 0 0 6px rgba(201,168,106,.9),0 0 24px rgba(201,168,106,.5)}
 .nav-on .adm-tile.nav-focus .adm-ok{display:flex}
+
+/* cost of living strip */
+.colc{min-height:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 40px;display:grid;grid-template-columns:640px repeat(5,minmax(0,1fr));gap:22px;align-items:stretch;overflow:hidden}
+.colc .ttl{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.colc .ttl b{font-size:40px;font-weight:400;color:var(--gold);letter-spacing:.04em;text-transform:uppercase}
+.colc .ttl span{font-size:26px;color:var(--muted);line-height:1.2}
+.colc .ci{background:#1e2126;border-radius:14px;padding:10px 24px;display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto auto;column-gap:16px;align-items:center;min-width:0}
+.colc .ci svg{grid-row:1/3;width:60px;height:60px;color:var(--gold)}
+.colc .ci .cn{font-size:28px;color:var(--muted);white-space:nowrap}
+.colc .ci .cv{font-size:36px;white-space:nowrap;overflow:hidden}
+.colc .ci .cp{grid-column:2;font-size:30px;white-space:nowrap}
+.colc .cheap{color:#8fd19e}.colc .dear{color:#e29a91}
+/* listing focus */
+.li{cursor:pointer;position:relative}
+.li.li-focus{box-shadow:0 0 0 6px rgba(201,168,106,.9),0 0 24px rgba(201,168,106,.5);border-color:var(--gold)}
+.li .more{display:inline-block;margin-left:14px;font-size:24px;white-space:nowrap;color:var(--gold);background:rgba(16,17,20,.8);padding:2px 12px;border-radius:8px}
+.li.li-focus .more{background:var(--gold);color:#111}
+/* detail overlay */
+.ov{position:absolute;left:0;top:0;width:3840px;height:2160px;background:rgba(6,7,9,.86);display:none;z-index:50}
+.ov.on{display:block}
+.ovp{position:absolute;left:140px;top:90px;width:3560px;height:1980px;background:var(--panel);border:2px solid rgba(201,168,106,.5);border-radius:28px;padding:50px 70px 40px;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:30px;overflow:hidden}
+.ovh{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;border-bottom:2px solid var(--line);padding-bottom:22px}
+.ovh .ot{font-size:76px;line-height:1}
+.ovh .ot small{display:block;font-size:36px;color:var(--muted);margin-top:14px}
+.ovh .op{font-size:84px;color:var(--gold);white-space:nowrap;line-height:1}
+.ovh .op small{font-size:44px;color:var(--muted);margin-left:20px}
+.ovb{min-height:0;display:grid;grid-template-columns:1180px minmax(0,1fr) 1300px;gap:40px}
+.ovph{display:grid;grid-template-rows:minmax(0,1.6fr) minmax(0,1fr);gap:20px;min-height:0}
+.ovph .big{min-height:0;border-radius:16px;overflow:hidden;background:#1e2126}
+.ovph .big img{width:100%;height:100%;object-fit:cover;display:block}
+.ovph .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:20px;min-height:0}
+.ovph .thumbs div{min-height:0;border-radius:14px;overflow:hidden;background:#1e2126}
+.ovph .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.ovd{min-height:0;display:flex;flex-direction:column;gap:22px;overflow:hidden}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:16px 30px}
+.kv div{background:#1e2126;border-radius:12px;padding:14px 24px;min-width:0}
+.kv span{display:block;font-size:28px;color:var(--muted)}
+.kv b{display:block;font-size:36px;font-weight:400;line-height:1.2}
+.kv b .hs{font-size:44px}
+.odesc{font-size:34px;line-height:1.32;color:var(--ink);overflow:hidden}
+.odesc b{display:block;font-size:30px;color:var(--gold);font-weight:400;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.odesc i{color:var(--muted);font-size:28px}
+.ovm{min-height:0;display:flex;flex-direction:column;gap:12px}
+.ovm .mw{flex:1;min-height:0;border-radius:16px;overflow:hidden;border:3px solid transparent;position:relative;cursor:pointer}
+.ovm .mw img{width:100%;height:100%;object-fit:contain;display:block;background:#e6e4df}
+.ovm.mfocus .mw{border-color:var(--gold);box-shadow:0 0 0 6px rgba(201,168,106,.6)}
+.ovm .mh{font-size:28px;color:var(--muted)}
+.ovm.mfocus .mh{color:var(--gold)}
+.ovf{display:flex;justify-content:space-between;gap:40px;font-size:30px;color:var(--muted);border-top:2px solid var(--line);padding-top:18px}
+.ovf .ou{color:#9fb3cc;word-break:break-all}
+.mbig{position:absolute;left:0;top:0;width:3840px;height:2160px;background:rgba(6,7,9,.94);display:none;z-index:60;align-items:center;justify-content:center}
+.mbig.on{display:flex}
+.mbig img{max-width:3400px;max-height:1960px;border-radius:20px}
+.mbig .mx{position:absolute;bottom:40px;left:0;right:0;text-align:center;font-size:34px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -125,7 +179,7 @@ footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center
     <button class="city-tab" id="tab-ajijic" data-i="0">Ajijic</button>
     <button class="city-tab" id="tab-sma" data-i="1">San Miguel de Allende</button>
     <button class="city-tab" id="tab-cdmx" data-i="2">Ciudad de México</button>
-    <div class="hint">◀ ▶ switch city · ▼ bottom tabs</div>
+    <div class="hint">◀ ▶ switch city · ▼ listings, then bottom tabs</div>
   </div>
   <main id="board">
     <div class="col left">
@@ -138,7 +192,7 @@ footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center
     <div class="col mid">
       <div class="two">
         <div class="card"><h2>Peso <small>USD → MXN</small></h2><div class="big" id="fx"></div><div class="sub" id="fx100"></div><div class="note" id="fxnote"></div></div>
-        <div class="card"><h2>Nonstop from Atlanta <small style="white-space:nowrap">round trip</small></h2><div class="fare-route" id="fare-route"></div><div class="big" id="fare" style="margin-top:14px"></div><div class="sub fare-air" id="fare-air"></div><div class="note" id="fare-note"></div></div>
+        <div class="card"><h2 style="font-size:30px">Nonstop from Atlanta <small style="white-space:nowrap;font-size:24px">round trip</small></h2><div class="fare-route" id="fare-route"></div><div class="big" id="fare" style="margin-top:14px"></div><div class="sub fare-air" id="fare-air"></div><div class="note" id="fare-note"></div></div>
       </div>
       <div class="card"><h2>Homes for sale <small id="lst-sub">US$300K–700K</small></h2>
         <div class="legend"><span class="hs">&#9832;</span> = listing mentions a private thermal spa, thermal pool or geothermal water</div>
@@ -150,8 +204,20 @@ footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center
       <div class="card"><h2>Phrase of the day <small id="ph-region"></small></h2><div class="ph-es" id="ph-es"></div><div class="ph-mean" id="ph-mean"></div><div class="ph-ex"><span id="ph-ex"></span><small id="ph-tr"></small></div></div>
     </div>
   </main>
+
+  <section class="colc" id="colc" aria-label="Cost of living"></section>
   <footer class="credits"><span>Photos: Wikimedia Commons, CC BY-SA 4.0 · Ajijic malecón © SimonVelazquez · “Good Morning San Miguel” © Paola Lopez · Ángel de la Independencia © Carlos Valenzuela</span><span>Weather Open-Meteo · FX open.er-api.com · fares Google Flights · listings Chapala MLS / NOCNOK</span></footer>
   <div class="nav-bar"><nav class="daybreak-nav" id="daybreak-nav" aria-label="Daybreak screens"></nav></div>
+<div class="ov" id="ov" role="dialog" aria-label="Listing details"><div class="ovp">
+  <div class="ovh"><div class="ot" id="ov-title"></div><div class="op" id="ov-price"></div></div>
+  <div class="ovb">
+    <div class="ovph"><div class="big"><img id="ov-p0" alt=""></div><div class="thumbs"><div id="ov-t1"><img id="ov-p1" alt=""></div><div id="ov-t2"><img id="ov-p2" alt=""></div></div></div>
+    <div class="ovd"><div class="kv" id="ov-kv"></div><div class="odesc" id="ov-desc"></div></div>
+    <div class="ovm" id="ov-map"><div class="mw"><img id="ov-mapimg" alt="Map"></div><div class="mh">OK on the map to enlarge · legend on the map</div></div>
+  </div>
+  <div class="ovf"><span class="ou" id="ov-url"></span><span>◀ ▶ next listing · OK on map enlarges · Back / OK closes</span></div>
+</div></div>
+<div class="mbig" id="mbig"><img id="mbig-img" alt="Map enlarged"><div class="mx">Back / OK to return to the listing</div></div>
 </div>
 <script>
 (function(){
@@ -172,9 +238,9 @@ var nav=document.getElementById('daybreak-nav'),i,t,a,bar=false,previous=null;
 for(i=0;i<DAYBREAK_TABS.length;i++){t=DAYBREAK_TABS[i];nav.innerHTML+='<a class="adm-tile'+(t.active?' nav-active':'')+'" id="'+t.id+'" href="'+t.url+'" aria-label="Open '+t.label+'"'+(t.active?' aria-current="page"':'')+'>'+icon(t.icon)+'<span>'+t.label+'</span><span class="adm-ok"><b>OK</b>Open</span></a>'}
 function focusTab(n){var a=nav.querySelectorAll('.adm-tile'),i;if(!a.length)return;for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(n<0)n=a.length-1;if(n>=a.length)n=0;a[n].classList.add('nav-focus');a[n].focus()}
 function enter(){var a=nav.querySelectorAll('.adm-tile'),n=0;for(n=0;n<a.length;n++)if(a[n].classList.contains('nav-active'))break;previous=document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('fx')?document.activeElement:null;bar=true;document.body.classList.add('nav-on');focusTab(n<a.length?n:0)}
-function leave(){var a=nav.querySelectorAll('.adm-tile'),i;bar=false;document.body.classList.remove('nav-on');for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(previous&&previous.focus)previous.focus();previous=null}
+window.mxNavEnter=enter;function leave(){var a=nav.querySelectorAll('.adm-tile'),i;bar=false;document.body.classList.remove('nav-on');for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(previous&&previous.focus)previous.focus();previous=null}
 for(i=0;i<DAYBREAK_TABS.length;i++){(function(tab,link){link.addEventListener('click',function(){link.href=target(tab)})})(DAYBREAK_TABS[i],document.getElementById(DAYBREAK_TABS[i].id))}
-window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n;if(bar){if(k===37||k===39){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement)+(k===37?-1:1);focusTab(n);e.preventDefault();e.stopImmediatePropagation();return}if(k===38||k===40){leave();e.preventDefault();e.stopImmediatePropagation();return}if(k===13){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement);if(n>=0)location.href=target(DAYBREAK_TABS[n]);e.preventDefault();e.stopImmediatePropagation();return}return}if(k===40){enter();e.preventDefault();e.stopImmediatePropagation()}} ,true);
+window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n;if(document.body.className.indexOf('mx-hold')>=0)return;if(k===40&&!bar&&document.querySelectorAll('#lst .li').length&&document.body.className.indexOf('mx-passed')<0)return;if(bar){if(k===37||k===39){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement)+(k===37?-1:1);focusTab(n);e.preventDefault();e.stopImmediatePropagation();return}if(k===38||k===40){leave();e.preventDefault();e.stopImmediatePropagation();return}if(k===13){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement);if(n>=0)location.href=target(DAYBREAK_TABS[n]);e.preventDefault();e.stopImmediatePropagation();return}return}if(k===40){enter();e.preventDefault();e.stopImmediatePropagation()}} ,true);
 })();
 </script>
 <script>
@@ -185,7 +251,7 @@ var DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 var C=[
  {id:'ajijic',city:'Ajijic',region:'Lake Chapala, Jalisco · near Guadalajara',photo:'mexico-img/ajijic-malecon.jpg',photoName:'Ajijic malecón at sunset',tzOff:-6,
   now:[60.1,'Clear',57.5,61],fc:[['Thu 24',3,71,49,0],['Fri 25',0,69,47,0],['Sat 26',45,72,55,0],['Sun 27',0,73,52,0],['Mon 28',1,72,51,0]],
-  fare:['ATL \u2192 GDL','$764','Delta','delta','nonstop · departs 9:40 AM'],faresnap:true,
+  fare:['ATL \u2192 GDL','$669','Delta','delta','nonstop · departs 9:50 AM'],faresnap:true,
   lstNote:'Checked Raquet Club plus West Ajijic, Villa Nova, Las Salvias, La Floresta, Ajijic Centro and San Juan Cosalá (Chapala MLS, 474 listings).',
   lst:[
    {name:'Raquet Club Surprise',usd:565000,mxn:11262268,specs:'3 bed · 4.5 bath · 414 m\u00B2 · private pool',fit:'Toño Palafox #14, Raquet Club · community: \u201Chuge thermo pool\u201D for members',url:'chapalamls.net/en/properties/residential/raquet-club-surprise-13001',thermal:false},
@@ -196,7 +262,7 @@ var C=[
   ph:['Jalisco · tapatío','\u00A1Qué padre!','How cool! / Great!', '\u201C\u00A1Qué padre est\u00E1 el malecón al atardecer!\u201D','\u201CHow lovely the malecón is at sunset!\u201D']},
  {id:'sma',city:'San Miguel de Allende',region:'Guanajuato · near Querétaro',photo:'mexico-img/sma-morning.jpg',photoName:'Parroquia de San Miguel Arcángel',tzOff:-6,
   now:[60.8,'Clear',57.4,59],fc:[['Thu 24',3,70,43,4],['Fri 25',1,67,38,2],['Sat 26',1,73,45,0],['Sun 27',1,67,43,0],['Mon 28',0,72,40,2]],
-  fare:['ATL \u2192 BJX','$713','Aeroméxico','aeromexico','nonstop · departs 3:55 PM'],faresnap:true,
+  fare:['ATL \u2192 QRO','$652','Delta','delta','nonstop · departs 1:25 PM'],faresnap:true,
   lst:[
    {name:'Casa in Centro',usd:443983,mxn:8850000,specs:'3 bed · 2 bath · 206 m\u00B2',fit:'<b>Within 1 mi of the Parroquia</b> (about 0.3 mi) · Zona Centro · \u201Csolo camina dos cuadras y estas en la parroquia\u201D',url:'inmuebles.nocnok.com/propiedad/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro-id-nn-dw1000102',thermal:false},
    {name:'Casa on Calle El Chorro',usd:451508,mxn:9000000,specs:'3 bed · 4 bath · 215 m\u00B2',fit:'<b>Within 1 mi of the Parroquia</b> (about 0.4 mi) · Centro · \u201Ca diez minutos caminando\u2026 a la Parroquia\u201D',url:'inmuebles.nocnok.com/propiedad/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro-id-nn-rn1000151',thermal:false}
@@ -206,7 +272,7 @@ var C=[
   ph:['Bajío','\u00BFMande?','Pardon? (polite \u201Cwhat did you say?\u201D)','\u201C\u00BFMande? No le escuch\u00E9 bien.\u201D','\u201CPardon? I didn\u2019t hear you well.\u201D']},
  {id:'cdmx',city:'Ciudad de México',region:'Zona Rosa · Colonia Juárez',photo:'mexico-img/cdmx-angel2.jpg',photoName:'Ángel de la Independencia',tzOff:-6,
   now:[65.3,'Partly cloudy',63.3,46],fc:[['Thu 24',3,74,52,27],['Fri 25',51,68,48,32],['Sat 26',3,75,49,2],['Sun 27',1,69,50,0],['Mon 28',3,70,44,8]],
-  fare:['ATL \u2192 MEX','$756','Delta','delta','nonstop · departs 9:50 AM'],faresnap:true,
+  fare:['ATL \u2192 MEX','$677','Delta','delta','nonstop · departs 12:35 PM'],faresnap:true,
   lst:[
    {name:'Departamento in Juárez',usd:368230,mxn:7340000,specs:'2 bed · 2 bath · 73 m\u00B2 · 1 parking',fit:'Col. Juárez · <b>\u201Cen conocida zona rosa\u201D</b>, steps from the Ángel',url:'inmuebles.nocnok.com/propiedad/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez-id-nn-hhe252',thermal:false},
    {name:'Departamento in Zona Rosa',usd:403848,mxn:8050000,specs:'2 bed · 2 bath · 135 m\u00B2 · 2 parking',fit:'Col. Juárez · <b>\u201Cen la vibrante Zona Rosa\u201D</b>',url:'inmuebles.nocnok.com/propiedad/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez-id-nn-si1000346',thermal:false}
@@ -218,12 +284,13 @@ var C=[
 var cur=0,tabs=document.getElementById('switch').getElementsByClassName('city-tab');
 function $(id){return document.getElementById(id)}
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function shortUrl(u){var m=/chapalamls\.net\/en\/properties\/residential\/(.*)-(\d+)$/.exec(u);if(m)return 'chapalamls.net \u00b7 '+m[1].replace(/-/g,' ')+' \u00b7 CAR'+m[2];m=/nocnok\.com\/.*-(nn-[a-z0-9]+)$/.exec(u);if(m)return 'inmuebles.nocnok.com \u00b7 '+m[1].toUpperCase();return u}
 function comma(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
 function usd(n){return '$'+comma(n)}
 function pad(n){return (n<10?'0':'')+n}
 function localTime(off){var d=new Date(),u=d.getTime()+d.getTimezoneOffset()*60000+off*3600000,l=new Date(u),h=l.getHours(),ap=h>=12?'PM':'AM',h12=h%12||12;return DOW[l.getDay()]+' '+h12+':'+pad(l.getMinutes())+' '+ap}
 function render(){
-  var c=C[cur],i,h='';
+  var c=C[cur],i,h='';liSel=-1;document.body.className=document.body.className.replace(/ ?mx-passed/g,'');
   for(i=0;i<tabs.length;i++){tabs[i].className='city-tab'+(i===cur?' on':'')}
   $('photo').src=c.photo;$('photo-name').textContent=c.photoName;$('city').textContent=c.city;$('region').textContent=c.region;
   var w=WX[c.now[1]==='Clear'?0:(c.now[1]==='Partly cloudy'?2:3)];
@@ -238,20 +305,20 @@ function render(){
   $('fare-route').innerHTML=c.fare[0]+'<span class="tag">NONSTOP</span>';
   $('fare').innerHTML=c.fare[1]+'<small>USD</small>';
   $('fare-air').innerHTML=(c.fare[3]?'<span class="al-chip"><img src="logos/'+c.fare[3]+'.svg?v=1" alt="'+esc(c.fare[2])+'" onerror="this.parentNode.style.display=\'none\';this.parentNode.nextSibling.style.display=\'inline\'"></span><span class="al-name" style="display:none">'+esc(c.fare[2])+' · </span>':'<span>'+esc(c.fare[2])+' · </span>')+'<span>'+esc(c.fare[4])+'</span>';
-  $('fare-note').textContent=c.fareNote||('Google Flights · Thu Jan 28 \u2013 Thu Feb 4, 2027 · economy'+(c.id==='sma'?' · QRO alternative $762':''));
+  $('fare-note').textContent=c.fareNote||('Marist spring break · Mar 6\u201314 · round trip, economy · Google Flights, checked Dec 24'+(c.id==='cdmx'?' 12:09 PM ET':' 12:06 PM ET'));
   h='';
   if(c.id==='ajijic'){
-    h+='<div><div class="nomatch">No in-budget listing with a built-in thermal spa right now.</div><div class="near">Near miss: <b>Termal Vista Villas</b> (Raquet Club, MXN 7,900,000 \u2248 $396K, \u201Cthermal water pool and jacuzzi\u201D), just went off market.</div></div>';
+    h+='<div><div class="nomatch">No in-budget listing with a built-in thermal spa right now.</div><div class="near">Near miss: <b>Termal Vista Villas</b> (Raquet Club, \u2248 $396K, \u201Cthermal water pool and jacuzzi\u201D), just went off market.</div></div>';
     h+='<div class="lst two-up aj" style="flex:1">';
   }
   for(i=0;i<c.lst.length;i++){var L=c.lst[i];
-    h+='<div class="li">'+(c.id==='ajijic'&&i===0?'<span class="badge warn">No private thermal spa \u00B7 Raquet Club fallback</span>':'')+
-      '<div class="top"><div class="name">'+(L.thermal?'<span class="hs">\u2668</span> ':'')+esc(L.name)+'</div><div class="price">'+usd(L.usd)+'<small>MX$'+comma(L.mxn)+'</small></div></div>'+
-      '<div class="specs">'+L.specs+'</div><div class="fit">'+L.fit+'</div><div class="url"><a href="https://'+esc(L.url)+'">'+esc(L.url)+'</a></div></div>';
+    h+='<div class="li">'+''+
+      '<div class="top"><div class="name">'+(c.id==='ajijic'&&i===0?'<span class="badge warn">No private thermal spa \u00B7 Raquet Club fallback</span>':'')+(L.thermal?'<span class="hs">\u2668</span> ':'')+esc(L.name)+'</div><div class="price">'+usd(L.usd)+'<small>MX$'+comma(L.mxn)+'</small></div></div>'+
+      '<div class="specs">'+L.specs+'</div><div class="fit">'+L.fit+'</div><div class="url"><a href="https://'+esc(L.url)+'">'+esc(shortUrl(L.url))+'</a></div></div>';
   }
   if(c.id==='ajijic')h+='</div>';
   $('lst').className=c.id==='ajijic'?'lst':'lst two-up';
-  $('lst').innerHTML=h;
+  $('lst').innerHTML=h;bindLis();renderCol();
   h='';for(i=0;i<c.ev.length;i++){h+='<div class="when">'+c.ev[i][0]+'</div><div class="what">'+c.ev[i][1]+'<small>'+c.ev[i][2]+'</small></div>'}
   $('ev').innerHTML=h;$('ev-src').textContent=c.evSrc;
   $('ph-region').textContent=c.ph[0];$('ph-es').textContent=c.ph[1];$('ph-mean').textContent=c.ph[2];$('ph-ex').textContent=c.ph[3];$('ph-tr').textContent=c.ph[4];
@@ -293,15 +360,17 @@ var FXLIVE='';
 function loadFares(){
   getJSON('travel-fares.json?v='+new Date().getTime(),function(d){
     if(!d||!d.fares)return;
-    var map={ajijic:['gdl','guadalajara'],sma:['bjx','qro','leon','sanmiguel','san_miguel'],cdmx:['mex','mexico','cdmx']},i,j,c,f,best;
+    var map={ajijic:['gdl','guadalajara'],sma:['qro','sanmiguel','san_miguel'],cdmx:['mex','mexico','cdmx']},i,j,c,f,best;
     for(i=0;i<C.length;i++){c=C[i];best=null;
       for(j=0;j<d.fares.length;j++){f=d.fares[j];
         if(!f||typeof f.price_usd!=='number'||f.stops!==0)continue;
+        if(f.window&&f.window!=='spring_break')continue;
         if(map[c.id].indexOf(String(f.route||'').toLowerCase())<0)continue;
+        if(c.id==='sma'&&f.airport&&String(f.airport).toUpperCase()!=='QRO')continue;
         if(!best||f.price_usd<best.price_usd)best=f;}
       if(best){var al=best.airline||'';var key=al.toLowerCase().indexOf('aerom')>=0?'aeromexico':(al.toLowerCase().indexOf('delta')>=0?'delta':'');
-        c.fare=[c.fare[0],'$'+comma(best.price_usd),al,key,'nonstop'+(best.out_depart?' · departs '+best.out_depart:'')];
-        c.fareNote='Travel fares · '+(best.out_date?dl(best.out_date):'')+(best.ret_date?' – '+dl(best.ret_date):'')+' · round trip, economy';
+        c.fare=['ATL \u2192 '+(best.airport||c.fare[0].split('\u2192 ')[1]),'$'+comma(best.price_usd),al,key,'nonstop'+(best.out_depart?' · departs '+best.out_depart:'')];
+        c.fareNote='Marist spring break · Mar 6\u201314 · round trip, economy';
         c.faresnap=false;}
     }
     render();
@@ -309,8 +378,94 @@ function loadFares(){
 }
 function refreshAll(){var i;for(i=0;i<C.length;i++)loadWx(i);loadFx();loadFares();}
 
+
+/* ---- cost of living (Numbeo) + listing details ---- */
+var COL={
+ ajijic:{city:'Ajijic',items:[['Rent','&#127968;','1BR $826 · 3BR $1,263',58],['Restaurants','&#127860;','meal for two $30',50],['Groceries','&#128722;','15-item basket $28',36],['Utilities','&#128161;','basic, monthly $64',75],['Transport','&#128652;','monthly pass $54',43]]},
+ sma:{city:'San Miguel de Allende',items:[['Rent','&#127968;','1BR $985 · 3BR $2,303',37],['Restaurants','&#127860;','meal for two $40',37],['Groceries','&#128722;','15-item basket $29',34],['Utilities','&#128161;','basic, monthly $62',75],['Transport','&#128652;','monthly pass $18',81]]},
+ cdmx:{city:'Mexico City',items:[['Rent','&#127968;','1BR $1,040 · 3BR $2,338',35],['Restaurants','&#127860;','meal for two $46',42],['Groceries','&#128722;','15-item basket $30',31],['Utilities','&#128161;','basic, monthly $60',76],['Transport','&#128652;','monthly pass $20',79]]}
+};
+var COLICON={
+ 'Rent':'<path d="M3 11.2 12 4l9 7.2M6 10.2V20h12V10.2M10 20v-6h4v6"/>',
+ 'Restaurants':'<path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 6 0 1.5.8 2.5 2 2.5V21"/>',
+ 'Groceries':'<path d="M3 4h2l2.4 11h10.2L20 7H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',
+ 'Utilities':'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',
+ 'Transport':'<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 10h14M8 21l1.5-3M16 21l-1.5-3"/><circle cx="8.5" cy="14" r=".8"/><circle cx="15.5" cy="14" r=".8"/>'
+};
+function renderCol(){
+  var c=C[cur],d=COL[c.id],h='<div class="ttl"><b>Cost of living</b><span>'+esc(d.city)+' vs Atlanta, GA (Sandy Springs proxy)<br>Numbeo, pulled Dec 24, 2026</span></div>',i,it;
+  for(i=0;i<d.items.length;i++){it=d.items[i];
+    h+='<div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+COLICON[it[0]]+'</svg><div><div class="cn">'+it[0]+'</div><div class="cv">'+it[2]+'</div></div><div class="cp '+(it[3]>=0?'cheap':'dear')+'">'+(it[3]>=0?'▼ ':'▲ ')+Math.abs(it[3])+'% '+(it[3]>=0?'cheaper':'pricier')+'</div></div>';
+  }
+  $('colc').innerHTML=h;
+}
+var DET={
+ car13001:{id:'CAR13001',addr:'Toño Palafox #14, Raquet Club, San Juan Cosalá',beds:'3',baths:'4.5',built:'414 m²',lot:'800 m²',year:'Built 2000 · remodeled 2025',hoa:'MXN 15,700 quarterly',spa:'No private thermal spa · community thermo pool',photos:3,
+  desc:'High above Lake Chapala: 3 bed, 4.5 bath. Enter a walled garden and flow up to a grand covered terrace with a view to the private pool, to dine outside year round. Main-floor bedroom and bath off the terrace; split-level guest room; top floor is a private retreat with bedroom, sitting room and a huge mirador. Large 2-car garage, two cisterns (aljibes), separate laundry, staff bath, and a surprise room that could be an office or studio. Solar heated, low-maintenance gardens. Raquet Club members enjoy a huge thermo pool, pickleball and a friendly community.',src:'Chapala MLS description'},
+ car13080:{id:'CAR13080',addr:'Jack Kramer #3, Raquet Club',beds:'3',baths:'3.5',built:'275 m²',lot:'650 m²',year:'Built 2018 · remodeled 2025',hoa:'MXN 3,760 monthly',spa:'No private thermal spa · community Olympic-size thermal pool',photos:3,
+  desc:'A rare find, perched on a hillside in Raquet Club with spectacular lake and mountain views. Recently remodeled, 3 bedrooms and 3.5 bathrooms, including a furnished private casita. Open-concept main house with gourmet kitchen, fireplace and covered terrace; upstairs covered terrace; primary suite with walk-in closet. The casita has a bedroom, kitchenette, full bath, fireplace and covered terrace. Outdoor spaces include a cantera terrace, landscaping with irrigation, a mirador carved into the hillside and a fire pit. One-car garage and a private hydronic elevator. Community amenities include pickleball, tennis, an Olympic-size thermal water pool, gym and walking tracks.',src:'Chapala MLS description'},
+ dw1000102:{id:'NN-DW1000102',addr:'Calle Calvario, Centro, San Miguel de Allende',beds:'3',baths:'2',built:'206 m²',lot:'136 m²',year:'Not listed',hoa:'Not listed',spa:'No thermal spa mentioned',photos:3,
+  desc:'Beautiful three-bedroom house with living room, dining room, integral kitchen, garage with electric door, terrace and garden patio. Privileged location in the heart of San Miguel de Allende (Centro): it is only a two-block walk to the Parroquia, with the calm of the area and all the conveniences of the center close by. A beautiful house with a view over the whole city. One of the best central areas, very quiet, popular with foreign residents, and with high appreciation. Features: cistern, fireplace, security system, laundry room, TV room, balcony, garage.',src:'NOCNOK description, translated from Spanish'},
+ rn1000151:{id:'NN-RN1000151',addr:'Calle Jesús Nazareno, Centro, San Miguel de Allende',beds:'3',baths:'4',built:'215 m²',lot:'215 m²',year:'Not listed',hoa:'Not listed',spa:'No thermal spa mentioned',photos:2,
+  desc:'Ground floor: patio with fountain, living room, dining room, kitchen and full bathroom. First level: large bedroom with fireplace, full bathroom with dressing room; second, smaller bedroom with full bathroom. Second level: large bedroom with sitting area, fireplace, terrace with panoramic view, and a large full bathroom. Located a ten-minute walk along Calle El Chorro to the Parroquia, on a quiet street. Features: cistern, fireplace, balcony, patio.',src:'NOCNOK description, translated from Spanish'},
+ hhe252:{id:'NN-HHE252',addr:'Col. Juárez, Cuauhtémoc, Mexico City',beds:'2',baths:'2',built:'73 m² + 2.4 m² balcony',lot:'n/a (condo)',year:'Presale',hoa:'Not listed',spa:'No thermal spa mentioned',photos:3,
+  desc:'Investment opportunity, presale: a 73.77 m² apartment with a 2.40 m² balcony and one parking space, in the heart of Mexico City, Col. Juárez, steps from Reforma in the well-known Zona Rosa. 11-story building; amenities include pool, jacuzzi, sauna, gym, firepit, juice bar, multipurpose room, coworking, cinema, rooftop and playroom. Two minutes from Reforma 222 and steps from the Ángel de la Independencia, surrounded by museums, banks and businesses. Price does not include closing costs. Subject to availability.',src:'NOCNOK description, translated from Spanish'},
+ si1000346:{id:'NN-SI1000346',addr:'Col. Juárez (Zona Rosa), Cuauhtémoc, Mexico City',beds:'2',baths:'2',built:'135 m²',lot:'n/a (condo)',year:'Recent construction',hoa:'Not listed',spa:'No thermal spa mentioned',photos:3,
+  desc:'In the heart of Mexico City, in Colonia Juárez, this apartment has a strategic location in the vibrant Zona Rosa, surrounded by schools, hospitals, public transport and shopping centers. 135 m² of construction with 2 bedrooms, 2 full bathrooms and covered parking for 2 cars. Amenities include an integral kitchen, laundry room, accessibility for people with disabilities, CCTV security, elevator, event hall, terrace and roof garden. Recent construction, free of mortgage liens; pets allowed.',src:'NOCNOK description, translated from Spanish'}
+};
+function lkey(L){var m=/(1[0-9]{4})$/.exec(L.url);if(/chapalamls/.test(L.url)&&m)return 'car'+m[1];m=/(nn-[a-z0-9]+)$/.exec(L.url);return m?m[1].replace('nn-',''):''}
+var liSel=-1,ovOpen=false,ovIdx=0,mapBig=false,ovMapFocus=false;
+function lis(){return $('lst').querySelectorAll('.li')}
+function hold(){var b=document.body.className.replace(/ ?mx-hold/g,'');document.body.className=b+((liSel>=0||ovOpen)?' mx-hold':'')}
+function paintSel(){hold();var a=lis(),i;for(i=0;i<a.length;i++){if(i===liSel)a[i].className=a[i].className.replace(/ li-focus/g,'')+' li-focus';else a[i].className=a[i].className.replace(/ li-focus/g,'')}}
+function openOv(i){ovIdx=i;ovOpen=true;ovMapFocus=false;mapBig=false;fillOv();$('ov').className='ov on';$('mbig').className='mbig'}
+function closeOv(){ovOpen=false;mapBig=false;$('ov').className='ov';$('mbig').className='mbig';paintSel()}
+function fillOv(){
+  var c=C[cur],L=c.lst[ovIdx],D=DET[lkey(L)]||{},k=lkey(L),n=D.photos||0,j;
+  $('ov-title').innerHTML=esc(L.name)+'<small>'+esc(D.addr||'')+' · '+(ovIdx+1)+' of '+c.lst.length+'</small>';
+  $('ov-price').innerHTML=usd(L.usd)+'<small>MX$'+comma(L.mxn)+'</small>';
+  $('ov-p0').src='mexico-img/lst-'+k+'-1.jpg';
+  for(j=1;j<3;j++){var t=$('ov-t'+j);if(j<n){t.style.display='block';$('ov-p'+j).src='mexico-img/lst-'+k+'-'+(j+1)+'.jpg'}else{t.style.display='none'}}
+  $('ov-t1').parentNode.style.gridTemplateColumns=n>=3?'1fr 1fr':'1fr';
+  var spaYes=/^No/.test(D.spa||'No')?false:true;
+  var rows=[['Price',usd(L.usd)+' · MX$'+comma(L.mxn)],['Bedrooms',D.beds],['Bathrooms',D.baths],['Built',D.built],['Lot',D.lot],['Year',D.year],['HOA / fees',D.hoa],['Listing ID',D.id]];
+  var h='';for(j=0;j<rows.length;j++)h+='<div><span>'+rows[j][0]+'</span><b>'+esc(rows[j][1]||'Not listed')+'</b></div>';
+  h+='<div style="grid-column:1/3"><span>Thermal spa</span><b>'+(spaYes?'<span class="hs">&#9832;</span> ':'')+esc(D.spa||'Not listed')+'</b></div>';
+  $('ov-kv').innerHTML=h;
+  $('ov-desc').innerHTML='<b>Listing description</b>'+esc(D.desc||'')+' <i>('+esc(D.src||'')+')</i>';
+  $('ov-mapimg').src='mexico-img/map-'+k+'.jpg';
+  $('mbig-img').src='mexico-img/map-'+k+'-big.jpg';
+  $('ov-url').textContent='https://'+L.url;
+  $('ov-map').className='ovm';
+  setTimeout(fitDesc,30);
+}
+function fitDesc(){var d=$('ov-desc'),s=34;d.style.fontSize=s+'px';while(d.scrollHeight>d.clientHeight+2&&s>24){s-=1;d.style.fontSize=s+'px'}}
+function bindLis(){var a=lis(),i;for(i=0;i<a.length;i++){(function(n,el){el.onclick=function(){liSel=n;paintSel();openOv(n)};var u=el.querySelector('.url');if(u)u.innerHTML+=' <span class="more">OK · details</span>'})(i,a[i])}$('ov-map').onclick=function(){mapBig=true;$('mbig').className='mbig on'};$('mbig').onclick=function(){mapBig=false;$('mbig').className='mbig'}}
+window.addEventListener('keydown',function(e){
+  var k=e.keyCode||e.which,back=(k===27||k===10009||k===461),ok=(k===13),n=lis().length;
+  function stop(){e.preventDefault();e.stopImmediatePropagation()}
+  if(mapBig){if(back||ok){mapBig=false;$('mbig').className='mbig'}stop();return}
+  if(ovOpen){
+    if(back){closeOv();stop();return}
+    if(ok){if(ovMapFocus){mapBig=true;$('mbig').className='mbig on'}else{closeOv()}stop();return}
+    if(k===38||k===40){ovMapFocus=!ovMapFocus;$('ov-map').className='ovm'+(ovMapFocus?' mfocus':'');stop();return}
+    if(k===37||k===39){if(n>1){ovIdx=(ovIdx+(k===39?1:n-1))%n;liSel=ovIdx;ovMapFocus=false;fillOv()}stop();return}
+    stop();return;
+  }
+  if(document.body.className.indexOf('nav-on')>=0){if(back&&liSel>=0){}return}
+  if(k===40&&liSel<0&&n>0){liSel=0;paintSel();stop();return}
+  if(liSel>=0){
+    if(k===40){if(liSel<n-1){liSel++;paintSel();stop();return}liSel=-1;paintSel();document.body.className+=' mx-passed';if(window.mxNavEnter)window.mxNavEnter();stop();return}
+    if(k===38){if(liSel>0)liSel--;else liSel=-1;paintSel();stop();return}
+    if(ok){openOv(liSel);stop();return}
+    if(back){liSel=-1;paintSel();stop();return}
+    if(k===37||k===39){liSel=-1;paintSel();return}
+  }
+},true);
+
 clock();render();refreshAll();setInterval(refreshAll,30*60*1000);setInterval(function(){clock();$('wx-local').textContent=localTime(C[cur].tzOff)},30000);
 })();
 </script>
+
 </body>
 </html>
