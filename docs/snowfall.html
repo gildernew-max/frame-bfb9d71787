@@ -7,7 +7,7 @@
 <style>
 :root{--bg:#101114;--ink:#F0EDE6;--muted:#aaa69e;--gold:#C9A86A;--amber:#E8B15A;--line:rgba(240,237,230,.16);--panel:#17191d;--ice:#9ee7f4}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0b0c0e;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-#stage{position:absolute;left:0;top:0;width:3840px;height:2160px;-webkit-transform-origin:0 0;transform-origin:0 0;background:var(--bg);padding:64px 100px 38px;display:grid;grid-template-rows:120px 1fr 40px;gap:20px}
+#stage{position:absolute;left:0;top:0;width:3840px;height:2160px;-webkit-transform-origin:0 0;transform-origin:0 0;background:var(--bg);padding:64px 100px 38px;display:grid;grid-template-rows:120px minmax(0,1fr) 104px;gap:20px}
 header{display:flex;align-items:end;justify-content:space-between;border-bottom:2px solid var(--line);padding-bottom:18px}h1{font-size:78px;line-height:1;margin:0;font-weight:400;letter-spacing:-2px}h1 span{color:var(--gold);font-size:42px;letter-spacing:0;margin-left:28px}.now{font-size:38px;color:var(--muted)}
 #board{min-height:0;display:grid;grid-template-columns:1.5fr 1.1fr 1.15fr;grid-template-rows:.56fr 1.22fr 1.24fr 1.54fr;grid-template-areas:"current current alerts" "current current closest" "hourly hourly depth" "forecast forecast depth";gap:20px}
 .panel{min-width:0;min-height:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 26px;overflow:hidden}
@@ -77,8 +77,16 @@ header{display:flex;align-items:end;justify-content:space-between;border-bottom:
 .depth-labels span:last-child{text-align:right}
 .depth-none{font-size:36px;margin-top:7px}
 .depth-none i{background:#14161a;border:1px solid #f0ede6;border-radius:0}
-.hint{position:absolute;right:100px;bottom:34px;color:var(--muted);font-size:23px}
-.credit{font-size:22px;color:var(--muted);display:flex;align-items:center}
+.nav-bar{min-width:0;display:flex;align-items:center;gap:24px;border-top:2px solid var(--line)}
+.hint{flex:none;color:var(--muted);font-size:23px;white-space:nowrap}
+.credit{flex:none;font-size:22px;color:var(--muted);display:flex;align-items:center;white-space:nowrap}
+.daybreak-nav{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:18px;overflow:visible}
+.adm-tile{height:82px;padding:0 24px 0 20px;display:flex;align-items:center;gap:12px;border-radius:32px;border:1px solid rgba(201,168,106,.35);background:transparent;color:var(--muted);cursor:pointer;font:500 38px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.adm-tile svg{width:42px;height:42px;flex:none;color:var(--gold)}
+.adm-tile:focus{outline:none}.adm-tile.nav-active{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.14)}
+.adm-ok{display:none;align-items:center;gap:8px;margin-left:4px;padding-left:12px;border-left:1px solid rgba(201,168,106,.45);font-size:24px;color:var(--muted)}
+.adm-ok b{color:var(--gold)}.nav-on .adm-tile.nav-focus{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.14);box-shadow:0 0 0 6px rgba(201,168,106,.9),0 0 24px rgba(201,168,106,.5)}
+.nav-on .adm-tile.nav-focus .adm-ok{display:flex}
 .overlay{position:absolute;left:0;top:0;width:3840px;height:2160px;background:rgba(5,6,8,.96);z-index:5;display:none;flex-direction:column;align-items:center;padding:58px 70px 46px}
 .overlay.open{display:flex}
 .overlay h2{font-size:64px;font-weight:400;color:var(--gold);margin:0 0 16px;flex-shrink:0}
@@ -111,9 +119,35 @@ header{display:flex;align-items:end;justify-content:space-between;border-bottom:
     <section class="panel closest"><h2>CLOSEST SNOW ON THE GROUND</h2><div id="closest">Loading closest snow…</div></section>
     <section class="panel depth"><h2>SNOW DEPTH US</h2><div class="sub">Snow depth on the ground · NOAA NOHRSC</div><div class="map-card" tabindex="0" role="button" aria-label="Enlarge Snow Depth US map" data-map="depth"><div class="map-wrap"><canvas id="depth-map"></canvas><img class="radar-source" id="depth-source" alt="NOAA NOHRSC snow depth"><div class="map-fallback">Map unavailable</div></div></div><div class="legend depth-legend" id="depth-legend"><div class="legend-title">Snow depth (inches)</div><div class="depth-bar"><i style="background:rgb(171,193,191)"></i><i style="background:rgb(102,193,196)"></i><i style="background:rgb(99,169,203)"></i><i style="background:rgb(80,121,200)"></i><i style="background:rgb(60,63,194)"></i><i style="background:rgb(87,32,195)"></i><i style="background:rgb(125,1,187)"></i><i style="background:rgb(180,4,177)"></i><i style="background:rgb(169,19,119)"></i><i style="background:rgb(153,43,80)"></i><i style="background:rgb(139,69,69)"></i></div><div class="depth-labels"><span>0.4</span><span>2</span><span>4</span><span>10</span><span>20</span><span>39</span><span>59</span><span>98</span><span>197+</span></div><div class="depth-none"><i></i>Dark = no snow</div></div></section>
   </main>
-  <div class="hint">◀▶▲▼ Move · OK Full screen · Back</div><footer class="credit">NWS · WPC · NOAA NOHRSC · OpenStreetMap</footer>
+  <div class="nav-bar"><footer class="credit">NWS · WPC · NOAA NOHRSC · OpenStreetMap</footer><nav class="daybreak-nav" id="daybreak-nav" aria-label="Daybreak screens"></nav><div class="hint">◀▶▲▼ Move · OK Full screen · Back</div></div>
 <div class="overlay" id="overlay"><button type="button" id="overlay-close">Back</button><h2 id="overlay-title">Map</h2><div class="overlay-legend" id="overlay-legend"></div><canvas id="overlay-canvas"></canvas><img id="overlay-img" alt="Full screen map"><div class="overlay-fallback" id="overlay-fallback">Map unavailable</div></div>
 </div>
+<script>
+(function(){
+var DAYBREAK_TABS=[
+ {id:'nav-home',label:'Home',url:'https://gildernew-max.github.io/frame-bfb9d71787/',back:false,active:false,icon:'grid'},
+ {id:'nav-adm',label:'Admissions',url:'http://192.168.68.84:8123/local/daybreak-scoreboard.html?f=coco-admissions.json',back:true,active:false,icon:'cap'},
+ {id:'nav-snow',label:'Snowfall',url:'http://192.168.68.84:8123/local/daybreak-snowfall.html',back:true,active:true,icon:'snow'},
+ {id:'nav-travel',label:'Travel',url:'https://gildernew-max.github.io/frame-bfb9d71787/travel.html',back:true,active:false,icon:'plane'},
+ {id:'nav-lights',label:'Lights',url:'http://192.168.68.84:8123/local/daybreak-lights.html',back:false,active:false,icon:'bulb'},
+ {id:'nav-utility',label:'Utility Room',url:'http://192.168.68.84:8123/local/daybreak-home.html',back:false,active:false,icon:'house'}
+];
+function icon(n){var p={grid:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',cap:'<path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.6c0 1.6 2.5 3.1 5.5 3.1s5.5-1.5 5.5-3.1v-4.6"/><path d="M21.5 9.2v5.6"/>',snow:'<path d="M12 2v20M4.93 6l14.14 12M4.93 18 19.07 6M5 12h14"/><path d="m12 2-1.5 2M12 2l1.5 2M12 22l-1.5-2M12 22l1.5 2"/>',plane:'<path d="M2.5 13.5 21 6.5l-3 7-6.5 2.2-2.8 4.3-1.6-.6.8-3.8-4.6-1.5z"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',house:'<path d="M3 11.2 12 4l9 7.2M6 10.2V20h12V10.2M10 20v-6h4v6"/>'};return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+p[n]+'</svg>'}
+function target(t){return t.url+(t.url.indexOf('?')>=0?'&':'?')+'v='+new Date().getTime()+(t.back?'&back='+encodeURIComponent(location.href):'')}
+var nav=document.getElementById('daybreak-nav'),i,t,a,bar=false,previous=null;
+for(i=0;i<DAYBREAK_TABS.length;i++){t=DAYBREAK_TABS[i];nav.innerHTML+='<a class="adm-tile'+(t.active?' nav-active':'')+'" id="'+t.id+'" href="'+t.url+'" aria-label="Open '+t.label+'"'+(t.active?' aria-current="page"':'')+'>'+icon(t.icon)+'<span>'+t.label+'</span><span class="adm-ok"><b>OK</b>Open</span></a>'}
+function visible(el){return !!el&&el.getBoundingClientRect().width>0&&el.getBoundingClientRect().height>0}
+function contentFocus(){var el=document.querySelector('.map-card.focused')||document.querySelector('.fx.focus');if(!el&&document.activeElement&&document.activeElement.classList&&(document.activeElement.classList.contains('map-card')||document.activeElement.classList.contains('fx')))el=document.activeElement;return el}
+function contentItems(){var a=document.querySelectorAll('.map-card'),i,o=[];if(!a.length)a=document.querySelectorAll('.fx');for(i=0;i<a.length;i++)if(visible(a[i]))o.push(a[i]);return o}
+function below(el){var r,i,b,a=contentItems();if(!el)return false;r=el.getBoundingClientRect();for(i=0;i<a.length;i++){b=a[i].getBoundingClientRect();if(a[i]!==el&&b.top>r.bottom-20)return true}return false}
+function tabs(){return nav.querySelectorAll('.adm-tile')}
+function focusTab(n){var a=tabs(),i;if(!a.length)return;for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');n=Math.max(0,Math.min(n,a.length-1));a[n].classList.add('nav-focus');a[n].focus()}
+function enter(){var a=tabs(),n=0;previous=contentFocus();for(n=0;n<a.length;n++)if(a[n].classList.contains('nav-active'))break;bar=true;document.body.classList.add('nav-on');focusTab(n<a.length?n:0)}
+function leave(){var i,a=tabs();bar=false;document.body.classList.remove('nav-on');for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(previous&&previous.focus)previous.focus();previous=null}
+for(i=0;i<DAYBREAK_TABS.length;i++){(function(tab,link){link.addEventListener('click',function(){link.href=target(tab)})})(DAYBREAK_TABS[i],document.getElementById(DAYBREAK_TABS[i].id))}
+window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n;if(document.getElementById('overlay').className.indexOf('open')>=0)return;if(bar){if(k===37||k===39){a=tabs();n=Array.prototype.indexOf.call(a,document.activeElement)+(k===37?-1:1);if(n<0)n=a.length-1;if(n>=a.length)n=0;focusTab(n);e.preventDefault();e.stopImmediatePropagation();return}if(k===38||k===40){leave();e.preventDefault();e.stopImmediatePropagation();return}if(k===13){a=tabs();n=Array.prototype.indexOf.call(a,document.activeElement);if(n>=0)location.href=target(DAYBREAK_TABS[n]);e.preventDefault();e.stopImmediatePropagation();return}return}if(k===40&&!below(contentFocus())){enter();e.preventDefault();e.stopImmediatePropagation()}} ,true);
+})();
+</script>
 <script>
 (function(){
 var stage=document.getElementById('stage'),states=null,atlStates=null,cards=[],current=0,ATL_LAT=33.75,ATL_LON=-84.39;

@@ -711,6 +711,14 @@
   .d-pop-body .kw-genres-pop .kw-g svg{width:96px;height:96px}
   .d-pop-body .kw-genres-pop .kw-g span{font-size:32px;font-weight:600;letter-spacing:.04em;color:rgba(245,241,232,.75);
     max-width:none;overflow:visible;text-overflow:clip;white-space:nowrap}
+  .nav-bar{flex:none;height:104px;margin:0 -64px -24px;border-top:1px solid var(--line);display:flex;align-items:center;background:rgba(12,13,16,.84)}
+  .daybreak-nav{width:100%;display:flex;align-items:center;justify-content:center;gap:18px;overflow:visible}
+  .adm-tile{height:82px;padding:0 24px 0 20px;display:flex;align-items:center;gap:12px;border-radius:32px;border:1px solid rgba(232,177,90,.35);background:transparent;color:var(--dim);cursor:pointer;font:500 38px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+  .adm-tile svg{width:42px;height:42px;flex:none;color:var(--amber)}.adm-tile:focus{outline:none}
+  .adm-tile.nav-active{color:var(--ink);border-color:var(--amber);background:rgba(232,177,90,.14)}
+  .adm-ok{display:none;align-items:center;gap:8px;margin-left:4px;padding-left:12px;border-left:1px solid rgba(232,177,90,.45);font-size:24px;color:var(--dim)}.adm-ok b{color:var(--amber)}
+  .nav-on .adm-tile.nav-focus{color:var(--ink);border-color:var(--amber);background:rgba(232,177,90,.14);box-shadow:0 0 0 6px rgba(232,177,90,.9),0 0 24px rgba(232,177,90,.5)}
+  .nav-on .adm-tile.nav-focus .adm-ok{display:flex}
 </style>
 </head>
 <body>
@@ -745,6 +753,7 @@
   <div id="admit-days" hidden></div>
   <div class="also" id="also" hidden></div>
   <div class="foot"><div class="hints" id="hints"></div><div class="ticker" id="ticker" aria-label="Deadlines, decisions and rankings"><div class="ticker-track" id="ticker-track"></div></div><div id="foot-r"><div class="t25-ind" id="t25-ind" hidden></div></div></div>
+  <div class="nav-bar"><nav class="daybreak-nav" id="daybreak-nav" aria-label="Daybreak screens"></nav></div>
 </div>
 <script>
 (function(){
@@ -5754,6 +5763,30 @@
       };
     }catch(err){}
   }
+})();
+</script>
+<script>
+(function(){
+var DAYBREAK_TABS=[
+ {id:'nav-home',label:'Home',url:'https://gildernew-max.github.io/frame-bfb9d71787/',back:false,active:false,icon:'grid'},
+ {id:'nav-adm',label:'Admissions',url:'http://192.168.68.84:8123/local/daybreak-scoreboard.html?f=coco-admissions.json',back:true,active:true,icon:'cap'},
+ {id:'nav-snow',label:'Snowfall',url:'http://192.168.68.84:8123/local/daybreak-snowfall.html',back:true,active:false,icon:'snow'},
+ {id:'nav-travel',label:'Travel',url:'https://gildernew-max.github.io/frame-bfb9d71787/travel.html',back:true,active:false,icon:'plane'},
+ {id:'nav-lights',label:'Lights',url:'http://192.168.68.84:8123/local/daybreak-lights.html',back:false,active:false,icon:'bulb'},
+ {id:'nav-utility',label:'Utility Room',url:'http://192.168.68.84:8123/local/daybreak-home.html',back:false,active:false,icon:'house'}
+];
+function icon(n){var p={grid:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',cap:'<path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.6c0 1.6 2.5 3.1 5.5 3.1s5.5-1.5 5.5-3.1v-4.6"/><path d="M21.5 9.2v5.6"/>',snow:'<path d="M12 2v20M4.93 6l14.14 12M4.93 18 19.07 6M5 12h14"/><path d="m12 2-1.5 2M12 2l1.5 2M12 22l-1.5-2M12 22l1.5 2"/>',plane:'<path d="M2.5 13.5 21 6.5l-3 7-6.5 2.2-2.8 4.3-1.6-.6.8-3.8-4.6-1.5z"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',house:'<path d="M3 11.2 12 4l9 7.2M6 10.2V20h12V10.2M10 20v-6h4v6"/>'};return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+p[n]+'</svg>'}
+function target(t){return t.url+(t.url.indexOf('?')>=0?'&':'?')+'v='+new Date().getTime()+(t.back?'&back='+encodeURIComponent(location.href):'')}
+var nav=document.getElementById('daybreak-nav'),i,t,a,bar=false,previous=null;
+for(i=0;i<DAYBREAK_TABS.length;i++){t=DAYBREAK_TABS[i];nav.innerHTML+='<a class="adm-tile'+(t.active?' nav-active':'')+'" id="'+t.id+'" href="'+t.url+'" aria-label="Open '+t.label+'"'+(t.active?' aria-current="page"':'')+'>'+icon(t.icon)+'<span>'+t.label+'</span><span class="adm-ok"><b>OK</b>Open</span></a>'}
+function focusTab(n){var a=nav.querySelectorAll('.adm-tile'),i;if(!a.length)return;for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(n<0)n=a.length-1;if(n>=a.length)n=0;a[n].classList.add('nav-focus');a[n].focus()}
+function curView(){var st=document.getElementById('stage');return st?(st.getAttribute('data-view')||'board'):'board'}
+function contentFocus(){var v=curView();if(v==='admitDays')return document.querySelector('#admit-days .admit-group.focus')||null;if(v==='detail')return document.querySelector('#detail .d-card-focus')||null;if(v==='kw')return document.querySelector('.kw-card.focus')||null;if(v==='board')return document.querySelector('#cols .card.focus')||null;return null}
+function below(el){if(curView()==='board'&&document.querySelector('.roi-chip.focus'))return true;var a=document.querySelectorAll('#cols .card, #admit-days .admit-group, #detail .d-card, #detail .d-update-btn, .kw-card');var vv=curView(),sel=vv==='admitDays'?'#admit-days .admit-group':vv==='detail'?'#detail .d-card, #detail .d-update-btn':vv==='kw'?'.kw-card':'#cols .card';a=document.querySelectorAll(sel);var r,b,i;if(!el)return false;r=el.getBoundingClientRect();for(i=0;i<a.length;i++){b=a[i].getBoundingClientRect();if(a[i]!==el&&b.top>r.bottom-20&&b.width>0&&b.height>0&&b.left<r.right-20&&b.right>r.left+20)return true}return false}
+function enter(){var a=nav.querySelectorAll('.adm-tile'),n=0;previous=contentFocus();for(n=0;n<a.length;n++)if(a[n].classList.contains('nav-active'))break;bar=true;document.body.classList.add('nav-on');focusTab(n<a.length?n:0)}
+function leave(){var a=nav.querySelectorAll('.adm-tile'),i;bar=false;document.body.classList.remove('nav-on');for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(previous&&previous.focus)previous.focus();previous=null}
+for(i=0;i<DAYBREAK_TABS.length;i++){(function(tab,link){link.addEventListener('click',function(){link.href=target(tab)})})(DAYBREAK_TABS[i],document.getElementById(DAYBREAK_TABS[i].id))}
+window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n;var pop=document.getElementById('d-pop');if(pop&&!pop.hidden)return;var st=document.getElementById('stage');if(st&&st.hidden)return;if(bar){if(k===37||k===39){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement)+(k===37?-1:1);focusTab(n);e.preventDefault();e.stopImmediatePropagation();return}if(k===38||k===40){leave();e.preventDefault();e.stopImmediatePropagation();return}if(k===13){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement);if(n>=0)location.href=target(DAYBREAK_TABS[n]);e.preventDefault();e.stopImmediatePropagation();return}return}if(k===40&&!below(contentFocus())){enter();e.preventDefault();e.stopImmediatePropagation()}} ,true);
 })();
 </script>
 </body>
