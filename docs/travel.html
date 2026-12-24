@@ -31,15 +31,20 @@ h1 span{white-space:nowrap}
 .route small{font-size:38px;color:var(--muted);margin-left:18px}
 .flags{display:inline-flex;align-items:center;gap:12px;margin-left:12px;vertical-align:middle;white-space:nowrap}
 .flags svg{display:block;width:66px;height:44px;flex:none}
-.fare{flex:1;display:grid;grid-template-columns:470px 1fr 400px;align-items:center;border-top:1px solid var(--line);padding:6px 22px;border-radius:14px}
+.fare{flex:1;display:grid;grid-template-columns:470px 1fr 580px;align-items:center;border-top:1px solid var(--line);padding:4px 22px;border-radius:14px}
 .airline{font-size:50px}
 .airline small{display:block;font-size:36px;color:var(--muted);margin-top:2px}
 .price{font-size:80px;line-height:1}
 .detail{font-size:36px;color:var(--muted);margin-top:6px;line-height:1.2;white-space:nowrap}
 .detail b{color:var(--ink);font-weight:400}
-.chg{text-align:right;font-size:50px}
+.chg{text-align:right;font-size:46px}
 .chg small{display:block;font-size:36px;color:var(--muted);margin-top:4px}
 .chg.down{color:var(--down)}.chg.up{color:var(--up)}.chg.flat{color:var(--muted)}
+.buy{font-size:36px;line-height:1.08;color:var(--muted);margin-top:10px;white-space:normal}
+.buy-status{white-space:nowrap}
+.buy-status.down{color:var(--down)}.buy-status.amber{color:var(--amber)}.buy-status.up{color:var(--up)}
+.buy-dot{font-size:36px}
+.low-seen{display:block;color:var(--muted);font-size:36px;line-height:1.08;margin-top:6px;white-space:nowrap}
 .fare.best{background:rgba(201,168,106,.14);border:3px solid var(--gold);padding:3px 19px}
 .fare.best .price{color:var(--gold)}
 .badge{display:inline-block;background:var(--gold);color:#111;font-size:36px;font-weight:700;letter-spacing:.06em;padding:3px 14px;border-radius:8px;margin-left:18px;vertical-align:middle}
@@ -77,6 +82,34 @@ var DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 function pd(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]):null;}
 function fmtD(s){var d=pd(s);return d?DOW[d.getDay()]+' '+MON[d.getMonth()]+' '+d.getDate():'';}
 function money(n){return '$'+String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
+function buyDate(s){var d=pd(s);return d?MON[d.getMonth()]+' '+d.getDate():'';}
+function todayYmd(){
+  var d=new Date(),o={},i,ps;
+  try{
+    var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+    if(f.formatToParts){ps=f.formatToParts(d);for(i=0;i<ps.length;i++)o[ps[i].type]=ps[i].value;return o.year+'-'+o.month+'-'+o.day;}
+  }catch(e){}
+  return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+}
+function buyEntry(route,win){
+  var es=DATA&&DATA.buy_windows&&DATA.buy_windows.entries,i;
+  if(!es)return null;
+  for(i=0;i<es.length;i++)if(es[i]&&es[i].route===route&&es[i].window===win)return es[i];
+  return null;
+}
+function fareMetaHtml(f,route,win){
+  var e=buyEntry(route,win),low='',status='',cls='',today;
+  if(e&&e.best_buy_start&&e.best_buy_end){
+    today=todayYmd();
+    if(today<e.best_buy_start){status='opens '+buyDate(e.best_buy_start);cls='amber';}
+    else if(today>e.best_buy_end){status='window passed';cls='up';}
+    else{status='buy now';cls='down';}
+  }
+  if(f&&typeof f.low_price_usd==='number'){
+    low='Lowest seen '+money(f.low_price_usd)+(f.low_seen_at?' on '+buyDate(f.low_seen_at):'');
+  }else low='Lowest seen: none yet';
+  return (e&&e.best_buy_start&&e.best_buy_end?'<div class="buy">Best time to buy: '+buyDate(e.best_buy_start)+' – '+buyDate(e.best_buy_end)+' · <span class="buy-status '+cls+'"><span class="buy-dot">•</span> '+status+'</span></div>':'')+'<span class="low-seen">'+esc(low)+'</span>';
+}
 /* Always show Eastern time, whatever the TV clock is set to. */
 function etParts(d){
   try{
@@ -107,12 +140,13 @@ function qualifies(f,win){
   return true;
 }
 function stopsText(f){if(!f.stops)return 'Nonstop';return f.stops+(f.stops===1?' stop':' stops');}
-function chgHtml(f){
-  if(typeof f.prev_price_usd!=='number')return '<div class="chg flat">—<small>no earlier check</small></div>';
+function chgHtml(f,meta){
+  if(!f)return '<div class="chg flat">'+meta+'</div>';
+  if(typeof f.prev_price_usd!=='number')return '<div class="chg flat">—<small>no earlier check</small>'+meta+'</div>';
   var d=f.price_usd-f.prev_price_usd;
-  if(d===0)return '<div class="chg flat">▬ $0<small>no change</small></div>';
-  if(d<0)return '<div class="chg down">▼ '+money(-d)+'<small>since last check</small></div>';
-  return '<div class="chg up">▲ '+money(d)+'<small>since last check</small></div>';
+  if(d===0)return '<div class="chg flat">▬ $0<small>no change</small>'+meta+'</div>';
+  if(d<0)return '<div class="chg down">▼ '+money(-d)+'<small>since last check</small>'+meta+'</div>';
+  return '<div class="chg up">▲ '+money(d)+'<small>since last check</small>'+meta+'</div>';
 }
 function rowsFor(win,route){var out=[],i;for(i=0;i<DATA.fares.length;i++){var x=DATA.fares[i];if(x.window===win&&x.route===route)out.push(x);}return out;}
 function isNamed(a,n){return String(a||'').toLowerCase()===n.toLowerCase();}
@@ -126,29 +160,32 @@ function flagHtml(routeId){if(routeId==='seoul')return '<span class="flags">'+FL
 function pickRows(win,route){
   var all=rowsFor(win.id,route),res=[],i,j;
   for(i=0;i<NAMED.length;i++){
-    var best=null;
+    var best=null,source=null;
+    for(j=0;j<all.length;j++)if(isNamed(all[j].airline,NAMED[i])){source=all[j];break;}
     for(j=0;j<all.length;j++){if(isNamed(all[j].airline,NAMED[i])&&qualifies(all[j],win)&&(!best||all[j].price_usd<best.price_usd))best=all[j];}
-    res.push({label:NAMED[i],kind:'named',fare:best});
+    res.push({label:NAMED[i],kind:'named',fare:best,source:source});
   }
-  var other=null;
+  var other=null,otherSource=null;
   for(j=0;j<all.length;j++){
     var f=all[j];
     if(isNamed(f.airline,NAMED[0])||isNamed(f.airline,NAMED[1]))continue;
+    if(!otherSource)otherSource=f;
     if(qualifies(f,win)&&(!other||f.price_usd<other.price_usd))other=f;
   }
-  res.push({label:other?other.airline:'Other airline',kind:'other',fare:other});
+  res.push({label:other?other.airline:'Other airline',kind:'other',fare:other,source:otherSource});
   return res;
 }
-function fareRow(r,isBest,win){
+function fareRow(r,isBest,route,win){
   var kind=r.kind==='other'?'Cheapest other airline':'';
   var head='<div class="airline">'+esc(r.label)+(kind?'<small>'+kind+'</small>':'')+'</div>';
   var f=r.fare;
-  if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤'+maxHours(win)+'h</div><div></div></div>';
+  var meta=fareMetaHtml(f||r.source,route,win);
+  if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤'+maxHours(win)+'h</div>'+chgHtml(null,meta)+'</div>';
   var st=stopsText(f)+(f.note?' · '+esc(f.note):'');
   var d1='<b>'+esc(st)+'</b>'+(f.airport?' · '+esc(f.airport):'')+'<br>'+fmtD(f.out_date)+(f.out_depart?' '+esc(f.out_depart):'')+' → '+fmtD(f.ret_date);
   var d2='Travel time: out <b>'+esc(f.out_duration||'—')+'</b> · back <b>'+esc(f.ret_duration||'—')+'</b>';
   return '<div class="fare'+(isBest?' best':'')+'">'+head.replace('</div>',(isBest?'<span class="badge">BEST DEAL</span>':'')+'</div>')+
-    '<div><div class="price">'+money(f.price_usd)+'</div><div class="detail">'+d1+'<br>'+d2+'</div></div>'+chgHtml(f)+'</div>';
+    '<div><div class="price">'+money(f.price_usd)+'</div><div class="detail">'+d1+'<br>'+d2+'</div></div>'+chgHtml(f,meta)+'</div>';
 }
 function render(){
   var i,j,k,best=null,cards=[],list=[];
@@ -164,7 +201,7 @@ function render(){
     for(k=0;k<c.rows.length;k++){
       var rr=c.rows[k],b=false;
       if(!bestUsed&&rr.fare&&rr.fare===best){b=true;bestUsed=true;}
-      body+=fareRow(rr,b,c.win);
+      body+=fareRow(rr,b,r.id,c.win.id);
       if(rr.fare)list.push({t:esc(r.label)+' · '+esc(c.win.label)+' · '+esc(rr.fare.airline)+' · '+esc(stopsText(rr.fare)),p:rr.fare.price_usd,b:b,c:rr.fare});
     }
     h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+'</small>'+flagHtml(r.id)+'</div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';

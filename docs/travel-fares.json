@@ -71,7 +71,9 @@
       "out_duration": "15h 50m",
       "ret_duration": "13h 32m",
       "airport": "ICN",
-      "note": ""
+      "note": "",
+      "low_price_usd": 1444,
+      "low_seen_at": "2026-12-24"
     },
     {
       "route": "seoul",
@@ -86,7 +88,9 @@
       "out_duration": "15h 55m",
       "ret_duration": "13h 30m",
       "airport": "ICN",
-      "note": ""
+      "note": "",
+      "low_price_usd": 1445.19,
+      "low_seen_at": "2026-12-24"
     },
     {
       "route": "seoul",
@@ -101,7 +105,9 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "ICN",
-      "note": "No fare ≤1 stop, ≤18h"
+      "note": "No fare ≤1 stop, ≤18h",
+      "low_price_usd": null,
+      "low_seen_at": null
     },
     {
       "route": "tokyo",
@@ -116,7 +122,9 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤18h"
+      "note": "No fare ≤1 stop, ≤18h",
+      "low_price_usd": null,
+      "low_seen_at": null
     },
     {
       "route": "tokyo",
@@ -131,7 +139,9 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤18h"
+      "note": "No fare ≤1 stop, ≤18h",
+      "low_price_usd": null,
+      "low_seen_at": null
     },
     {
       "route": "tokyo",
@@ -146,7 +156,9 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤18h"
+      "note": "No fare ≤1 stop, ≤18h",
+      "low_price_usd": null,
+      "low_seen_at": null
     },
     {
       "route": "seoul",
@@ -161,7 +173,9 @@
       "out_duration": "19h 25m",
       "ret_duration": "13h 50m",
       "airport": "ICN",
-      "note": "via EWR · home on Korean Air"
+      "note": "via EWR · home on Korean Air",
+      "low_price_usd": 1911,
+      "low_seen_at": "2026-12-24"
     },
     {
       "route": "seoul",
@@ -176,7 +190,9 @@
       "out_duration": "18h 55m",
       "ret_duration": "13h 50m",
       "airport": "ICN",
-      "note": "via IAD"
+      "note": "via IAD",
+      "low_price_usd": 2010.59,
+      "low_seen_at": "2026-12-24"
     },
     {
       "route": "seoul",
@@ -191,7 +207,9 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "ICN",
-      "note": "No fare ≤1 stop, ≤22h"
+      "note": "No fare ≤1 stop, ≤22h",
+      "low_price_usd": null,
+      "low_seen_at": null
     },
     {
       "route": "tokyo",
@@ -206,7 +224,9 @@
       "out_duration": "",
       "ret_duration": "",
       "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤22h"
+      "note": "No fare ≤1 stop, ≤22h",
+      "low_price_usd": null,
+      "low_seen_at": null
     },
     {
       "route": "tokyo",
@@ -221,7 +241,9 @@
       "out_duration": "19h 35m",
       "ret_duration": "18h 11m",
       "airport": "NRT",
-      "note": "via SEA · home via ICN"
+      "note": "via SEA · home via ICN",
+      "low_price_usd": 2576.59,
+      "low_seen_at": "2026-12-24"
     },
     {
       "route": "tokyo",
@@ -236,7 +258,147 @@
       "out_duration": "18h 0m",
       "ret_duration": "18h 59m",
       "airport": "NRT",
-      "note": "via SEA both ways"
+      "note": "via SEA both ways",
+      "low_price_usd": 2325.19,
+      "low_seen_at": "2026-12-24"
     }
-  ]
+  ],
+  "buy_windows": {
+    "basis": "Google Flights 2026 international low-price range, 50-133 days before departure",
+    "sources": [
+      "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+      "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+      "https://www.kayak.com/news/when-are-flights-cheapest/",
+      "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
+      "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html"
+    ],
+    "entries": [
+      {
+        "route": "seoul",
+        "window": "spring_break",
+        "anchor_depart": "2027-03-06",
+        "best_buy_start": "2026-10-24",
+        "best_buy_end": "2027-01-15",
+        "days_before": {
+          "start": 133,
+          "end": 50,
+          "lowest_avg": 89
+        },
+        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+        "anchor_note": "Departure Sat Mar 6, 2027",
+        "sources": [
+          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+          "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
+          "https://www.kayak.com/news/when-are-flights-cheapest/"
+        ]
+      },
+      {
+        "route": "tokyo",
+        "window": "spring_break",
+        "anchor_depart": "2027-03-06",
+        "best_buy_start": "2026-10-24",
+        "best_buy_end": "2027-01-15",
+        "days_before": {
+          "start": 133,
+          "end": 50,
+          "lowest_avg": 89
+        },
+        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+        "anchor_note": "Departure Sat Mar 6, 2027",
+        "sources": [
+          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+          "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html",
+          "https://www.kayak.com/news/when-are-flights-cheapest/"
+        ]
+      },
+      {
+        "route": "seoul",
+        "window": "june",
+        "anchor_depart": "2027-05-23",
+        "best_buy_start": "2027-01-10",
+        "best_buy_end": "2027-04-03",
+        "days_before": {
+          "start": 133,
+          "end": 50,
+          "lowest_avg": 89
+        },
+        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+        "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
+        "sources": [
+          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+          "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
+          "https://www.kayak.com/news/when-are-flights-cheapest/"
+        ]
+      },
+      {
+        "route": "tokyo",
+        "window": "june",
+        "anchor_depart": "2027-05-23",
+        "best_buy_start": "2027-01-10",
+        "best_buy_end": "2027-04-03",
+        "days_before": {
+          "start": 133,
+          "end": 50,
+          "lowest_avg": 89
+        },
+        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+        "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
+        "sources": [
+          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+          "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html",
+          "https://www.kayak.com/news/when-are-flights-cheapest/"
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "name": "CheapAir international airfare study, Asia",
+        "window_days_before": "about 30 to 213 (1 to 7 months)",
+        "best_days_before": 120,
+        "url": "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+        "dates": {
+          "spring_break": [
+            "2026-08-05",
+            "2027-02-04"
+          ],
+          "june": [
+            "2026-10-22",
+            "2027-04-23"
+          ]
+        },
+        "note": "CheapAir lists June as Asia's most expensive travel month and advises booking early for high-demand seasons."
+      },
+      {
+        "name": "Google Flights 2026, spring break (trips in March or April, all routes)",
+        "window_days_before": "29 to 64",
+        "best_days_before": 50,
+        "url": "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+        "dates": {
+          "spring_break": [
+            "2027-01-01",
+            "2027-02-05"
+          ]
+        },
+        "note": "Not specific to international or Asia; mostly reflects domestic spring-break trips."
+      },
+      {
+        "name": "KAYAK 2027 booking study, international (all destinations)",
+        "window_days_before": "7 to 14",
+        "url": "https://www.kayak.com/news/when-are-flights-cheapest/",
+        "note": "Outlier; KAYAK itself says to proceed with caution and that demand matters more. Not used."
+      }
+    ]
+  },
+  "low_tracking": {
+    "fields": [
+      "low_price_usd",
+      "low_seen_at"
+    ],
+    "rule": "On each refresh, for each row (match route+window+airline): if price_usd is a number and (low_price_usd is null or price_usd < low_price_usd), set low_price_usd=price_usd and low_seen_at=refresh date (YYYY-MM-DD, ET). Otherwise keep the previous low_price_usd/low_seen_at. If a row has no fare, carry its previous low forward.",
+    "seeded_from": "2026-12-24T09:55:00-05:00"
+  }
 }
