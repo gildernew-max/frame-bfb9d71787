@@ -28,7 +28,7 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 .col{min-height:0;display:grid;gap:28px}
 .col.left{grid-template-rows:minmax(0,1fr) 560px}
 .col.mid{grid-template-rows:540px minmax(0,1fr)}
-.col.right{grid-template-rows:minmax(0,1fr) 470px}
+.col.right{grid-template-rows:minmax(0,1fr) 560px}
 .card{min-width:0;min-height:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 40px;overflow:hidden;display:flex;flex-direction:column}
 .card h2{margin:0 0 16px;font-size:40px;white-space:nowrap;font-weight:400;color:var(--gold);letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:baseline;justify-content:space-between}
 .card h2 small{font-size:30px;color:var(--muted);text-transform:none;letter-spacing:0}
@@ -98,6 +98,19 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 .ev{display:grid;grid-template-columns:250px minmax(0,1fr);gap:10px 24px;font-size:38px;align-items:baseline}
 .ev .when{color:var(--gold);white-space:nowrap}
 .ev .what small{display:block;font-size:30px;color:var(--muted);margin-top:2px}
+/* expat facts + k-food */
+.xf{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:30px}
+.xf-main{min-width:0;display:flex;flex-direction:column}
+.xf-topic{font-size:26px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.xf-text{font-size:38px;line-height:1.22;margin-top:8px;color:var(--ink)}
+.xf-src{font-size:24px;color:var(--muted);margin-top:auto;padding-top:8px}
+.kf{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;min-width:0}
+.kf h3{margin:0 0 6px;font-size:28px;font-weight:400;color:var(--gold);letter-spacing:.06em}
+.kf .kr{display:flex;align-items:baseline;gap:12px;font-size:28px;line-height:1.2;margin-top:4px}
+.kf .kr b{font-size:44px;font-weight:400;color:var(--ink);min-width:56px}
+.kf .kr span{color:var(--muted)}
+.kf .kn{font-size:24px;color:var(--ink);margin-top:8px;line-height:1.25}
+.kf .ks{font-size:22px;color:var(--muted);margin-top:auto;padding-top:6px;line-height:1.2}
 /* phrase */
 .ph-es{font-size:72px;color:var(--gold);line-height:1.05}
 .ph-mean{font-size:42px;margin-top:14px}
@@ -201,7 +214,7 @@ footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center
     </div>
     <div class="col right">
       <div class="card"><h2>This week <small>local events</small></h2><div class="ev" id="ev"></div><div class="note" id="ev-src"></div></div>
-      <div class="card"><h2>Phrase of the day <small id="ph-region"></small></h2><div class="ph-es" id="ph-es"></div><div class="ph-mean" id="ph-mean"></div><div class="ph-ex"><span id="ph-ex"></span><small id="ph-tr"></small></div></div>
+      <div class="card"><h2>Expat facts <small id="xf-day"></small></h2><div class="xf"><div class="xf-main"><div class="xf-text" id="xf-text"></div><div class="xf-src" id="xf-src"></div></div><div class="kf" id="kf"></div></div></div>
     </div>
   </main>
 
@@ -289,6 +302,17 @@ function comma(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'
 function usd(n){return '$'+comma(n)}
 function pad(n){return (n<10?'0':'')+n}
 function localTime(off){var d=new Date(),u=d.getTime()+d.getTimezoneOffset()*60000+off*3600000,l=new Date(u),h=l.getHours(),ap=h>=12?'PM':'AM',h12=h%12||12;return DOW[l.getDay()]+' '+h12+':'+pad(l.getMinutes())+' '+ap}
+
+/* ---- expat facts (daily rotation) + K-food index ---- */
+var XF={"ajijic": [["Lake Chapala and Ajijic host the largest concentration of American and Canadian retirees in Mexico.", "Moveinmexico, Lake Chapala guide 2026"], ["Ajijic sits at about 5,050 ft, so it is seldom unpleasantly hot or humid.", "Wikipedia, Ajijic"], ["The Lake Chapala Society has one of the biggest English-language libraries in Latin America, with over 22,000 books.", "Lake Chapala Society"], ["Lake Chapala is inland, outside the restricted coastal zone, so foreigners can own property here directly, without a bank trust.", "Moveinmexico, Lake Chapala guide 2026"], ["Guadalajara, about 45 minutes north, has several internationally accredited private hospitals with English-speaking specialists.", "Moveinmexico, Lake Chapala guide 2026"], ["The Wednesday street market (tianguis) in Ajijic is a social anchor for produce, crafts and food.", "Moveinmexico, Lake Chapala guide 2026"], ["Tap water is municipal, but most households buy 5-gallon jugs (garrafones) for drinking.", "Moveinmexico, Lake Chapala guide 2026"], ["Ajijic, once spelled Axixic, means \u201cplace where water bubbles up\u201d in Classical Nahuatl.", "Wikipedia, Ajijic"], ["Ajijic has drawn foreign artists and writers since the 1890s.", "Wikipedia, Ajijic"], ["The Guadalajara Reporter, the local English-language paper, has published continuously since the 1960s.", "Moveinmexico, Lake Chapala guide 2026"], ["In the rainy season, June to October, rain usually falls in the evening or at night.", "Wikipedia, Ajijic"], ["Most retirees start on temporary residency, which lets them keep a US-plated car under a temporary import permit.", "Moveinmexico, Lake Chapala guide 2026"], ["Ajijic had 11,439 residents in the 2020 census, with an estimated 4,000\u20135,000 foreign residents at peak season.", "Wikipedia; Moveinmexico"], ["Fiber internet from Telmex, Totalplay or izzi typically runs about US$30\u201380 a month.", "Moveinmexico, Lake Chapala guide 2026"]], "sma": [["San Miguel and the nearby sanctuary at Atotonilco became a UNESCO World Heritage Site in 2008.", "Wikipedia, San Miguel de Allende"], ["The town sits at about 6,200 ft, and newcomers can feel the altitude for the first week or two.", "Wikipedia; Moveinmexico"], ["The Biblioteca P\u00fablica, founded in 1954 with help from foreign residents, is a bilingual library and cultural center.", "Wikipedia, San Miguel de Allende"], ["San Miguel is inland, so Americans can buy property directly in their own name, without a fideicomiso.", "Moveinmexico, San Miguel guide 2026"], ["Centro is fully walkable, but the steep hills and cobblestones are hard on knees.", "Moveinmexico, San Miguel guide 2026"], ["Three private hospitals serve expats: Hospital de la Fe, Hospital MAC and Hospital Joya.", "Moveinmexico, San Miguel guide 2026"], ["After World War II, US veterans studying on the G.I. Bill came to San Miguel\u2019s art schools, and many later returned to retire.", "Wikipedia, San Miguel de Allende"], ["In 2020 the municipality had 4,312 foreign-born residents, the highest share of any municipality in Guanajuato.", "Wikipedia, San Miguel de Allende"], ["A notario p\u00fablico is required for every real estate transfer in Mexico.", "Moveinmexico, San Miguel guide 2026"], ["Closing costs on a purchase typically run 7\u201310% of the price, including notary, registration and the property transfer tax.", "Moveinmexico, San Miguel guide 2026"], ["Winter mornings can drop to 40\u201350\u00b0F, and few homes have central heating, so residents use space heaters and fireplaces.", "Moveinmexico, San Miguel guide 2026"], ["If your Mexican bank balance tops US$10,000 at any point in the year, you must file an FBAR with the US Treasury.", "Moveinmexico, San Miguel guide 2026"], ["The Biblioteca runs free Spanish classes for newcomers.", "Moveinmexico, San Miguel guide 2026"], ["The US State Department rates Guanajuato state \u201cReconsider Travel\u201d but specifically exempts San Miguel itself.", "Moveinmexico, San Miguel guide 2026"]], "cdmx": [["Peque\u00f1o Se\u00fal, Mexico City\u2019s Korean neighborhood, sits in Zona Rosa in Colonia Ju\u00e1rez.", "Wikipedia (es), Peque\u00f1o Se\u00fal"], ["Korean migration to Mexico began in 1905, when 1,033 Korean workers arrived in Yucat\u00e1n to work on henequen plantations.", "Wikipedia (es), Peque\u00f1o Se\u00fal"], ["Zona Rosa drew Korean businesses after the 1985 earthquake, thanks to its central location and lower housing costs.", "Wikipedia (es), Peque\u00f1o Se\u00fal"], ["An estimated 5,000 Korean nationals live in Zona Rosa, around Hamburgo, Praga, Berna and Biarritz streets.", "Wikipedia (es), Peque\u00f1o Se\u00fal"], ["Shop signs in Peque\u00f1o Se\u00fal show Korean Hangul alongside Spanish.", "Wikipedia (es), Peque\u00f1o Se\u00fal"], ["The Korean Saturday school, Escuela Coreana en M\u00e9xico, is on Liverpool street in Zona Rosa.", "Wikipedia (es), Peque\u00f1o Se\u00fal"], ["Mexico City sits at about 7,350 ft, so newcomers may notice the altitude at first.", "Wikipedia, Mexico City"], ["Zona Rosa was once nicknamed \u201cLa Zona Americana,\u201d as presidents promoted it for foreign investment and residents.", "Wikipedia, Zona Rosa"], ["Zona Rosa is bounded by Paseo de la Reforma, Insurgentes, Chapultepec Avenue and Varsovia, and most of its streets are named after European cities.", "Wikipedia, Zona Rosa"], ["UNAM\u2019s foreign-language center (CELE) has a campus on Mil\u00e1n street in Zona Rosa.", "Wikipedia, Zona Rosa"], ["The historic center of Mexico City and Xochimilco were declared a UNESCO World Heritage Site in 1987.", "Wikipedia, Mexico City"], ["G\u00e9nova street, a pedestrian mall lined with caf\u00e9s, leads from Metro Insurgentes into Zona Rosa.", "Wikipedia, Zona Rosa"], ["Nearby Roma is the neighborhood most often recommended for expats, with one-bedrooms in Roma Norte around US$1,200\u20132,000 a month.", "MyMexicoMove, expat neighborhood guide"], ["Condesa, next to Roma, is anchored by Parque M\u00e9xico and Parque Espa\u00f1a.", "MyMexicoMove, expat neighborhood guide"]]};
+var KF={"ajijic": {"r": "0", "g": "0", "note": "Nearest: Yam Yam (Korean restaurant), Guadalajara, ~26 mi \u00b7 Dalkom Korean Deli ~27 mi", "src": "OpenStreetMap + web check \u00b7 straight-line distance \u00b7 as of Dec 24, 2026"}, "sma": {"r": "0", "g": "0", "note": "Nearest: Dokkebi Gul (Korean food), central Quer\u00e9taro, ~32 mi", "src": "OpenStreetMap + web check (VSD) \u00b7 straight-line \u00b7 as of Dec 24, 2026"}, "cdmx": {"r": "22", "g": "14", "note": "Top spots: Young Bin Kwan, Biwon, Goguinara \u00b7 groceries: M Mart, Good People, OK Mart", "src": "OpenStreetMap + press lists (Exc\u00e9lsior, Diario CDMX) \u00b7 as of Dec 24, 2026"}};
+function renderXf(c){
+  var list=XF[c.id],now=new Date(),day=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000),f=list[day%list.length],k=KF[c.id];
+  $('xf-text').textContent=f[0];
+  $('xf-src').textContent='Source: '+f[1]+' · fact '+(day%list.length+1)+' of '+list.length+' · new fact daily';
+  $('xf-day').textContent='daily · for US expats';
+  $('kf').innerHTML='<h3>K-FOOD INDEX</h3><div class="kr"><b>'+k.r+'</b><span>Korean restaurants</span></div><div class="kr"><b>'+k.g+'</b><span>Korean / Asian groceries</span></div><div class="kn">within 10 mi of the center<br>'+k.note+'</div><div class="ks">'+k.src+'</div>';
+}
 function render(){
   var c=C[cur],i,h='';liSel=-1;document.body.className=document.body.className.replace(/ ?mx-passed/g,'');
   for(i=0;i<tabs.length;i++){tabs[i].className='city-tab'+(i===cur?' on':'')}
@@ -321,7 +345,7 @@ function render(){
   $('lst').innerHTML=h;bindLis();renderCol();
   h='';for(i=0;i<c.ev.length;i++){h+='<div class="when">'+c.ev[i][0]+'</div><div class="what">'+c.ev[i][1]+'<small>'+c.ev[i][2]+'</small></div>'}
   $('ev').innerHTML=h;$('ev-src').textContent=c.evSrc;
-  $('ph-region').textContent=c.ph[0];$('ph-es').textContent=c.ph[1];$('ph-mean').textContent=c.ph[2];$('ph-ex').textContent=c.ph[3];$('ph-tr').textContent=c.ph[4];
+  renderXf(c);
 }
 function show(n){if(n<0)n=C.length-1;if(n>=C.length)n=0;cur=n;render()}
 for(var k=0;k<tabs.length;k++){(function(b){b.addEventListener('click',function(){show(parseInt(b.getAttribute('data-i'),10))})})(tabs[k])}
