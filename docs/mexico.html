@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mexico · Daybreak</title>
+<style>
+:root{--bg:#101114;--ink:#F0EDE6;--muted:#aaa69e;--gold:#C9A86A;--amber:#E8B15A;--line:rgba(240,237,230,.16);--panel:#17191d;--orange:#F08A3C}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0b0c0e;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+#stage{position:absolute;left:0;top:0;width:3840px;height:2160px;-webkit-transform-origin:0 0;transform-origin:0 0;transform-origin:0 0;background:var(--bg);padding:40px 100px 24px;display:grid;grid-template-rows:170px 120px minmax(0,1fr) 56px 104px;gap:20px}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:2px solid var(--line);padding-bottom:16px}
+h1{font-size:84px;line-height:1;margin:0;font-weight:400;letter-spacing:-2px}
+h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-top:14px;white-space:nowrap}
+.checked-big{text-align:center;font-size:64px;white-space:nowrap}
+.checked-sub{text-align:center;font-size:36px;color:var(--muted);margin-top:8px}
+.head-right{text-align:right}
+.now{font-size:42px;color:var(--muted)}
+.mock{font-size:32px;color:var(--muted);margin-top:12px}
+/* city switch */
+.switch{display:flex;align-items:center;gap:22px}
+.city-tab{height:96px;padding:0 48px;border-radius:48px;border:2px solid rgba(201,168,106,.4);background:transparent;color:var(--muted);font:500 46px/1 Arial,Helvetica,sans-serif;cursor:pointer;white-space:nowrap}
+.city-tab.on{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.16)}
+.city-tab.focus{box-shadow:0 0 0 6px rgba(201,168,106,.55)}
+.switch .hint{margin-left:auto;color:var(--muted);font-size:34px}
+/* board */
+#board{min-height:0;display:grid;grid-template-columns:1180px minmax(0,1fr) 1180px;gap:28px}
+.col{min-height:0;display:grid;gap:28px}
+.col.left{grid-template-rows:minmax(0,1fr) 560px}
+.col.mid{grid-template-rows:580px minmax(0,1fr)}
+.col.right{grid-template-rows:minmax(0,1fr) 470px}
+.card{min-width:0;min-height:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 40px;overflow:hidden;display:flex;flex-direction:column}
+.card h2{margin:0 0 16px;font-size:40px;white-space:nowrap;font-weight:400;color:var(--gold);letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:baseline;justify-content:space-between}
+.card h2 small{font-size:30px;color:var(--muted);text-transform:none;letter-spacing:0}
+/* hero */
+.hero{padding:0;position:relative}
+.hero img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:120px 40px 30px;background:linear-gradient(to bottom,rgba(16,17,20,0),rgba(16,17,20,.92))}
+.hero .city{font-size:84px;line-height:1}
+.hero .region{font-size:40px;color:var(--gold);margin-top:12px}
+.hero .photo-name{position:absolute;right:26px;top:22px;font-size:26px;color:#fff;background:rgba(0,0,0,.45);padding:4px 14px;border-radius:8px}
+/* weather */
+.wx-now{display:flex;align-items:center;gap:36px;margin-bottom:18px}
+.wx-temp{font-size:120px;line-height:1}
+.wx-desc{font-size:46px}
+.wx-desc small{display:block;font-size:34px;color:var(--muted);margin-top:8px}
+.wx-time{margin-left:auto;text-align:right;font-size:56px;white-space:nowrap}
+.wx-time small{display:block;font-size:32px;color:var(--muted);margin-top:6px}
+.fc{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;min-height:0}
+.fc .d{background:#1e2126;border-radius:14px;padding:14px 8px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.fc .dn{font-size:34px;color:var(--muted)}
+.fc .ic{font-size:56px;line-height:1.1}
+.fc .hl{font-size:40px}
+.fc .hl span{color:var(--muted)}
+.fc .pp{font-size:28px;color:#8fb8dc}
+/* fx + fare */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;min-height:0}
+.big{font-size:104px;line-height:1}
+.big small{font-size:44px;color:var(--muted);margin-left:12px}
+.sub{font-size:40px;margin-top:18px}
+.sub b{color:var(--gold);font-weight:400}
+.note{font-size:30px;color:var(--muted);margin-top:14px;line-height:1.25}
+.fare-route{font-size:52px}
+.al-chip{display:inline-flex;align-items:center;justify-content:center;flex:none;height:62px;padding:7px 10px;border-radius:10px;background:rgba(244,241,234,.94);margin-right:16px;vertical-align:middle}
+.al-chip img{display:block;height:46px;max-width:220px;object-fit:contain}
+.fare-air{display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-size:36px}
+.al-chip{height:60px}
+.al-chip img{height:42px}
+.tag{display:inline-block;border:2px solid var(--gold);color:var(--gold);font-size:30px;padding:2px 14px;border-radius:8px;margin-left:16px;vertical-align:middle}
+/* listings */
+.legend{font-size:30px;color:var(--muted);margin:-6px 0 16px}
+.legend .hs{color:var(--orange)}
+.lst{flex:1;display:grid;gap:20px;min-height:0}
+.lst.two-up{grid-template-rows:1fr 1fr}
+.lst.aj{gap:14px}
+.lst.aj .li{padding:12px 30px}
+.lst.aj .name{font-size:42px}
+.lst.aj .price{font-size:48px}
+.lst.aj .specs,.lst.aj .fit{margin-top:4px}
+.lst.aj .badge{margin-bottom:4px}
+.li{background:#1e2126;border:1px solid var(--line);border-radius:14px;padding:16px 30px;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.li .top{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.li .name{font-size:46px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li .price{font-size:54px;color:var(--gold);white-space:nowrap}
+.li .price small{font-size:34px;color:var(--muted);margin-left:14px}
+.li .specs{font-size:36px;color:var(--ink);margin-top:8px}
+.li .fit{font-size:32px;color:var(--muted);margin-top:8px;line-height:1.25}
+.li .fit b{color:var(--ink);font-weight:400}
+.li .url{font-size:24px;color:#7f8a99;margin-top:auto;padding-top:6px;padding-bottom:2px;word-break:break-all;line-height:1.25}
+.li .url a{color:#9fb3cc;text-decoration:none}
+.badge{display:inline-block;font-size:26px;padding:2px 14px;border-radius:8px;margin-bottom:8px;align-self:flex-start}
+.badge.warn{background:rgba(232,177,90,.18);color:var(--amber);border:1px solid var(--amber)}
+.nomatch{font-size:42px;line-height:1.2}
+.near{font-size:30px;color:var(--muted);margin-top:8px;line-height:1.3}
+.near b{color:var(--ink);font-weight:400}
+.hs{color:var(--orange);font-size:52px;line-height:1}
+/* events */
+.ev{display:grid;grid-template-columns:250px minmax(0,1fr);gap:10px 24px;font-size:38px;align-items:baseline}
+.ev .when{color:var(--gold);white-space:nowrap}
+.ev .what small{display:block;font-size:30px;color:var(--muted);margin-top:2px}
+/* phrase */
+.ph-es{font-size:72px;color:var(--gold);line-height:1.05}
+.ph-mean{font-size:42px;margin-top:14px}
+.ph-ex{font-size:38px;color:var(--ink);margin-top:16px;font-style:italic}
+.ph-ex small{display:block;font-style:normal;color:var(--muted);font-size:32px;margin-top:6px}
+footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center;justify-content:space-between;gap:30px;white-space:nowrap;overflow:hidden}
+.nav-bar{min-width:0;display:flex;align-items:center;border-top:2px solid var(--line)}
+.daybreak-nav{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:18px;overflow:visible}
+.adm-tile{height:82px;padding:0 24px 0 20px;display:flex;align-items:center;gap:12px;border-radius:32px;border:1px solid rgba(201,168,106,.35);background:transparent;color:var(--muted);cursor:pointer;font:500 38px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.adm-tile svg{width:42px;height:42px;flex:none;color:var(--gold)}
+.adm-tile:focus{outline:none}.adm-tile.nav-active{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.14)}
+.adm-ok{display:none;align-items:center;gap:8px;margin-left:4px;padding-left:12px;border-left:1px solid rgba(201,168,106,.45);font-size:24px;color:var(--muted)}
+.adm-ok b{color:var(--gold)}.nav-on .adm-tile.nav-focus{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.14);box-shadow:0 0 0 6px rgba(201,168,106,.9),0 0 24px rgba(201,168,106,.5)}
+.nav-on .adm-tile.nav-focus .adm-ok{display:flex}
+</style>
+</head>
+<body>
+<div id="stage">
+  <header>
+    <div><h1>Mexico <span>Ajijic · San Miguel de Allende · Ciudad de México</span></h1></div>
+    <div><div class="checked-big">Living in Mexico</div><div class="checked-sub">Weather, peso, flights, homes, events</div></div>
+    <div class="head-right"><div class="now" id="clock"></div><div class="mock" id="updated"></div></div>
+  </header>
+  <div class="switch" id="switch" role="tablist" aria-label="City">
+    <button class="city-tab" id="tab-ajijic" data-i="0">Ajijic</button>
+    <button class="city-tab" id="tab-sma" data-i="1">San Miguel de Allende</button>
+    <button class="city-tab" id="tab-cdmx" data-i="2">Ciudad de México</button>
+    <div class="hint">◀ ▶ switch city · ▼ bottom tabs</div>
+  </div>
+  <main id="board">
+    <div class="col left">
+      <div class="card hero"><img id="photo" alt=""><div class="photo-name" id="photo-name"></div><div class="cap"><div class="city" id="city"></div><div class="region" id="region"></div></div></div>
+      <div class="card"><h2>Weather <small>Open-Meteo</small></h2>
+        <div class="wx-now"><div class="wx-temp" id="wx-temp"></div><div class="wx-desc"><span id="wx-desc"></span><small id="wx-feels"></small></div><div class="wx-time"><span id="wx-local"></span><small>local time</small></div></div>
+        <div class="fc" id="fc"></div>
+      </div>
+    </div>
+    <div class="col mid">
+      <div class="two">
+        <div class="card"><h2>Peso <small>USD → MXN</small></h2><div class="big" id="fx"></div><div class="sub" id="fx100"></div><div class="note" id="fxnote"></div></div>
+        <div class="card"><h2>Nonstop from Atlanta <small style="white-space:nowrap">round trip</small></h2><div class="fare-route" id="fare-route"></div><div class="big" id="fare" style="margin-top:14px"></div><div class="sub fare-air" id="fare-air"></div><div class="note" id="fare-note"></div></div>
+      </div>
+      <div class="card"><h2>Homes for sale <small id="lst-sub">US$300K–700K</small></h2>
+        <div class="legend"><span class="hs">&#9832;</span> = listing mentions a private thermal spa, thermal pool or geothermal water</div>
+        <div id="lst" class="lst"></div>
+      </div>
+    </div>
+    <div class="col right">
+      <div class="card"><h2>This week <small>local events</small></h2><div class="ev" id="ev"></div><div class="note" id="ev-src"></div></div>
+      <div class="card"><h2>Phrase of the day <small id="ph-region"></small></h2><div class="ph-es" id="ph-es"></div><div class="ph-mean" id="ph-mean"></div><div class="ph-ex"><span id="ph-ex"></span><small id="ph-tr"></small></div></div>
+    </div>
+  </main>
+  <footer class="credits"><span>Photos: Wikimedia Commons, CC BY-SA 4.0 · Ajijic malecón © SimonVelazquez · “Good Morning San Miguel” © Paola Lopez · Ángel de la Independencia © Carlos Valenzuela</span><span>Weather Open-Meteo · FX open.er-api.com · fares Google Flights · listings Chapala MLS / NOCNOK</span></footer>
+  <div class="nav-bar"><nav class="daybreak-nav" id="daybreak-nav" aria-label="Daybreak screens"></nav></div>
+</div>
+<script>
+(function(){
+var DAYBREAK_TABS=[
+ {id:'nav-home',label:'Home',url:'https://gildernew-max.github.io/frame-bfb9d71787/',back:false,active:false,icon:'grid'},
+ {id:'nav-adm',label:'Admissions',url:'http://192.168.68.84:8123/local/daybreak-scoreboard.html?f=coco-admissions.json',back:true,active:false,icon:'cap'},
+ {id:'nav-deliv',label:'Deliveries',url:'http://192.168.68.84:8123/local/daybreak-deliveries.html',back:true,active:false,icon:'box'},
+ {id:'nav-snow',label:'Snowfall',url:'http://192.168.68.84:8123/local/daybreak-snowfall.html',back:true,active:false,icon:'snow'},
+ {id:'nav-travel',label:'Travel',url:'https://gildernew-max.github.io/frame-bfb9d71787/travel.html',back:true,active:false,icon:'plane'},
+ {id:'nav-mexico',label:'Mexico',url:'mexico.html',back:false,active:true,icon:'pin'},
+ {id:'nav-lights',label:'Lights',url:'http://192.168.68.84:8123/local/daybreak-lights.html',back:false,active:false,icon:'bulb'},
+ {id:'nav-utility',label:'Utility Room',url:'http://192.168.68.84:8123/local/daybreak-home.html',back:false,active:false,icon:'house'}
+];
+function icon(n){var p={grid:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',cap:'<path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.6c0 1.6 2.5 3.1 5.5 3.1s5.5-1.5 5.5-3.1v-4.6"/><path d="M21.5 9.2v5.6"/>',box:'<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/><path d="m7.5 5.2 9 4.5"/>',snow:'<path d="M12 2v20M4.93 6l14.14 12M4.93 18 19.07 6M5 12h14"/><path d="m12 2-1.5 2M12 2l1.5 2M12 22l-1.5-2M12 22l1.5 2"/>',plane:'<path d="M2.5 13.5 21 6.5l-3 7-6.5 2.2-2.8 4.3-1.6-.6.8-3.8-4.6-1.5z"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',house:'<path d="M3 11.2 12 4l9 7.2M6 10.2V20h12V10.2M10 20v-6h4v6"/>',pin:'<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>'};return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+p[n]+'</svg>'}
+function target(t){return t.url+(t.url.indexOf('?')>=0?'&':'?')+'v='+new Date().getTime()+(t.back?'&back='+encodeURIComponent(location.href):'')}
+var nav=document.getElementById('daybreak-nav'),i,t,a,bar=false,previous=null;
+for(i=0;i<DAYBREAK_TABS.length;i++){t=DAYBREAK_TABS[i];nav.innerHTML+='<a class="adm-tile'+(t.active?' nav-active':'')+'" id="'+t.id+'" href="'+t.url+'" aria-label="Open '+t.label+'"'+(t.active?' aria-current="page"':'')+'>'+icon(t.icon)+'<span>'+t.label+'</span><span class="adm-ok"><b>OK</b>Open</span></a>'}
+function focusTab(n){var a=nav.querySelectorAll('.adm-tile'),i;if(!a.length)return;for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(n<0)n=a.length-1;if(n>=a.length)n=0;a[n].classList.add('nav-focus');a[n].focus()}
+function enter(){var a=nav.querySelectorAll('.adm-tile'),n=0;for(n=0;n<a.length;n++)if(a[n].classList.contains('nav-active'))break;previous=document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('fx')?document.activeElement:null;bar=true;document.body.classList.add('nav-on');focusTab(n<a.length?n:0)}
+function leave(){var a=nav.querySelectorAll('.adm-tile'),i;bar=false;document.body.classList.remove('nav-on');for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(previous&&previous.focus)previous.focus();previous=null}
+for(i=0;i<DAYBREAK_TABS.length;i++){(function(tab,link){link.addEventListener('click',function(){link.href=target(tab)})})(DAYBREAK_TABS[i],document.getElementById(DAYBREAK_TABS[i].id))}
+window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n;if(bar){if(k===37||k===39){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement)+(k===37?-1:1);focusTab(n);e.preventDefault();e.stopImmediatePropagation();return}if(k===38||k===40){leave();e.preventDefault();e.stopImmediatePropagation();return}if(k===13){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement);if(n>=0)location.href=target(DAYBREAK_TABS[n]);e.preventDefault();e.stopImmediatePropagation();return}return}if(k===40){enter();e.preventDefault();e.stopImmediatePropagation()}} ,true);
+})();
+</script>
+<script>
+(function(){
+var RATE=19.933218;
+var WX={0:['Clear','\u2600\uFE0E'],1:['Mostly clear','\u2600\uFE0E'],2:['Partly cloudy','\u2601\uFE0E'],3:['Overcast','\u2601\uFE0E'],45:['Fog',''],48:['Fog',''],51:['Light drizzle','\u2602\uFE0E'],53:['Drizzle','\u2602\uFE0E'],61:['Light rain','\u2602\uFE0E'],63:['Rain','\u2602\uFE0E'],80:['Showers','\u2602\uFE0E']};
+var DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var C=[
+ {id:'ajijic',city:'Ajijic',region:'Lake Chapala, Jalisco · near Guadalajara',photo:'mexico-img/ajijic-malecon.jpg',photoName:'Ajijic malecón at sunset',tzOff:-6,
+  now:[60.1,'Clear',57.5,61],fc:[['Thu 24',3,71,49,0],['Fri 25',0,69,47,0],['Sat 26',45,72,55,0],['Sun 27',0,73,52,0],['Mon 28',1,72,51,0]],
+  fare:['ATL \u2192 GDL','$764','Delta','delta','nonstop · departs 9:40 AM'],faresnap:true,
+  lstNote:'Checked Raquet Club plus West Ajijic, Villa Nova, Las Salvias, La Floresta, Ajijic Centro and San Juan Cosalá (Chapala MLS, 474 listings).',
+  lst:[
+   {name:'Raquet Club Surprise',usd:565000,mxn:11262268,specs:'3 bed · 4.5 bath · 414 m\u00B2 · private pool',fit:'Toño Palafox #14, Raquet Club · community: \u201Chuge thermo pool\u201D for members',url:'chapalamls.net/en/properties/residential/raquet-club-surprise-13001',thermal:false},
+   {name:'Casa Del Cielo',usd:635000,mxn:12657593,specs:'3 bed · 3.5 bath · 275 m\u00B2 · furnished casita',fit:'Jack Kramer #3, Raquet Club · community: \u201COlympic size thermal water pool\u201D',url:'chapalamls.net/en/properties/residential/casa-del-cielo-13080',thermal:false}
+  ],
+  ev:[['Thu Dec 24','Christmas Posadas, final night','Processions in the plaza, Dec 17\u201324'],['Fri Jan 1','New Year\u2019s Parade','Costumes, floats and music']],
+  evSrc:'Source: Hotel Casa Blanca Ajijic events calendar',
+  ph:['Jalisco · tapatío','\u00A1Qué padre!','How cool! / Great!', '\u201C\u00A1Qué padre est\u00E1 el malecón al atardecer!\u201D','\u201CHow lovely the malecón is at sunset!\u201D']},
+ {id:'sma',city:'San Miguel de Allende',region:'Guanajuato · near Querétaro',photo:'mexico-img/sma-morning.jpg',photoName:'Parroquia de San Miguel Arcángel',tzOff:-6,
+  now:[60.8,'Clear',57.4,59],fc:[['Thu 24',3,70,43,4],['Fri 25',1,67,38,2],['Sat 26',1,73,45,0],['Sun 27',1,67,43,0],['Mon 28',0,72,40,2]],
+  fare:['ATL \u2192 BJX','$713','Aeroméxico','aeromexico','nonstop · departs 3:55 PM'],faresnap:true,
+  lst:[
+   {name:'Casa in Centro',usd:443983,mxn:8850000,specs:'3 bed · 2 bath · 206 m\u00B2',fit:'<b>Within 1 mi of the Parroquia</b> (about 0.3 mi) · Zona Centro · \u201Csolo camina dos cuadras y estas en la parroquia\u201D',url:'inmuebles.nocnok.com/propiedad/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro-id-nn-dw1000102',thermal:false},
+   {name:'Casa on Calle El Chorro',usd:451508,mxn:9000000,specs:'3 bed · 4 bath · 215 m\u00B2',fit:'<b>Within 1 mi of the Parroquia</b> (about 0.4 mi) · Centro · \u201Ca diez minutos caminando\u2026 a la Parroquia\u201D',url:'inmuebles.nocnok.com/propiedad/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro-id-nn-rn1000151',thermal:false}
+  ],
+  ev:[['Sat Dec 26','TOSMA farmers\u2019 market, 9 AM\u20132 PM','Ancha San Antonio 123'],['Sat Dec 26','Ballet Folclórico Mazatl, 7 PM','Jardín Principal · Winter Festival'],['Sun Dec 27','Choral concert, 7 PM','Jardín Principal · Capella Sanmiguelense']],
+  evSrc:'Source: CDR San Miguel weekend guide',
+  ph:['Bajío','\u00BFMande?','Pardon? (polite \u201Cwhat did you say?\u201D)','\u201C\u00BFMande? No le escuch\u00E9 bien.\u201D','\u201CPardon? I didn\u2019t hear you well.\u201D']},
+ {id:'cdmx',city:'Ciudad de México',region:'Zona Rosa · Colonia Juárez',photo:'mexico-img/cdmx-angel2.jpg',photoName:'Ángel de la Independencia',tzOff:-6,
+  now:[65.3,'Partly cloudy',63.3,46],fc:[['Thu 24',3,74,52,27],['Fri 25',51,68,48,32],['Sat 26',3,75,49,2],['Sun 27',1,69,50,0],['Mon 28',3,70,44,8]],
+  fare:['ATL \u2192 MEX','$756','Delta','delta','nonstop · departs 9:50 AM'],faresnap:true,
+  lst:[
+   {name:'Departamento in Juárez',usd:368230,mxn:7340000,specs:'2 bed · 2 bath · 73 m\u00B2 · 1 parking',fit:'Col. Juárez · <b>\u201Cen conocida zona rosa\u201D</b>, steps from the Ángel',url:'inmuebles.nocnok.com/propiedad/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez-id-nn-hhe252',thermal:false},
+   {name:'Departamento in Zona Rosa',usd:403848,mxn:8050000,specs:'2 bed · 2 bath · 135 m\u00B2 · 2 parking',fit:'Col. Juárez · <b>\u201Cen la vibrante Zona Rosa\u201D</b>',url:'inmuebles.nocnok.com/propiedad/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez-id-nn-si1000346',thermal:false}
+  ],
+  ev:[['Fri Dec 25','Orquesta Failde de Cuba, free','Zócalo · Luces de Invierno'],['Sat Dec 26','Ely Guerra & La Texana, free','Zócalo'],['Sun Dec 27','Ciclotón de diciembre, free','Starts at Auditorio Nacional']],
+  evSrc:'Source: Planomato CDMX December agenda',
+  ph:['Chilango · Mexico City','\u00BFQu\u00E9 onda?','What\u2019s up?','\u201C\u00BFQu\u00E9 onda, güey? \u00BFVamos por unos tacos?\u201D','\u201CWhat\u2019s up? Shall we go get tacos?\u201D']}
+];
+var cur=0,tabs=document.getElementById('switch').getElementsByClassName('city-tab');
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function comma(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function usd(n){return '$'+comma(n)}
+function pad(n){return (n<10?'0':'')+n}
+function localTime(off){var d=new Date(),u=d.getTime()+d.getTimezoneOffset()*60000+off*3600000,l=new Date(u),h=l.getHours(),ap=h>=12?'PM':'AM',h12=h%12||12;return DOW[l.getDay()]+' '+h12+':'+pad(l.getMinutes())+' '+ap}
+function render(){
+  var c=C[cur],i,h='';
+  for(i=0;i<tabs.length;i++){tabs[i].className='city-tab'+(i===cur?' on':'')}
+  $('photo').src=c.photo;$('photo-name').textContent=c.photoName;$('city').textContent=c.city;$('region').textContent=c.region;
+  var w=WX[c.now[1]==='Clear'?0:(c.now[1]==='Partly cloudy'?2:3)];
+  $('wx-temp').textContent=Math.round(c.now[0])+'\u00B0F';$('wx-desc').textContent=c.now[1];
+  $('wx-feels').textContent='Feels like '+Math.round(c.now[2])+'\u00B0 \u00B7 humidity '+c.now[3]+'%';
+  $('wx-local').textContent=localTime(c.tzOff);
+  for(i=0;i<c.fc.length;i++){var f=c.fc[i],ww=WX[f[1]]||['',''];h+='<div class="d"><div class="dn">'+f[0]+'</div><div class="ic">'+ww[1]+'</div><div class="dn">'+ww[0]+'</div><div class="hl">'+f[2]+'\u00B0 <span>/ '+f[3]+'\u00B0</span></div><div class="pp">'+f[4]+'% rain</div></div>'}
+  $('fc').innerHTML=h;
+  $('fx').innerHTML=RATE.toFixed(2)+'<small>MXN</small>';
+  $('fx100').innerHTML='$100 buys <b>MX$'+comma(RATE*100)+'</b>';
+  $('fxnote').textContent='open.er-api.com · '+(FXLIVE?'updated '+FXLIVE.replace(/ \d\d:\d\d:\d\d [+-]\d{4}$/,''):'updated Dec 23, 7:02 PM ET');
+  $('fare-route').innerHTML=c.fare[0]+'<span class="tag">NONSTOP</span>';
+  $('fare').innerHTML=c.fare[1]+'<small>USD</small>';
+  $('fare-air').innerHTML=(c.fare[3]?'<span class="al-chip"><img src="logos/'+c.fare[3]+'.svg?v=1" alt="'+esc(c.fare[2])+'" onerror="this.parentNode.style.display=\'none\';this.parentNode.nextSibling.style.display=\'inline\'"></span><span class="al-name" style="display:none">'+esc(c.fare[2])+' · </span>':'<span>'+esc(c.fare[2])+' · </span>')+'<span>'+esc(c.fare[4])+'</span>';
+  $('fare-note').textContent=c.fareNote||('Google Flights · Thu Jan 28 \u2013 Thu Feb 4, 2027 · economy'+(c.id==='sma'?' · QRO alternative $762':''));
+  h='';
+  if(c.id==='ajijic'){
+    h+='<div><div class="nomatch">No in-budget listing with a built-in thermal spa right now.</div><div class="near">Near miss: <b>Termal Vista Villas</b> (Raquet Club, MXN 7,900,000 \u2248 $396K, \u201Cthermal water pool and jacuzzi\u201D), just went off market.</div></div>';
+    h+='<div class="lst two-up aj" style="flex:1">';
+  }
+  for(i=0;i<c.lst.length;i++){var L=c.lst[i];
+    h+='<div class="li">'+(c.id==='ajijic'&&i===0?'<span class="badge warn">No private thermal spa \u00B7 Raquet Club fallback</span>':'')+
+      '<div class="top"><div class="name">'+(L.thermal?'<span class="hs">\u2668</span> ':'')+esc(L.name)+'</div><div class="price">'+usd(L.usd)+'<small>MX$'+comma(L.mxn)+'</small></div></div>'+
+      '<div class="specs">'+L.specs+'</div><div class="fit">'+L.fit+'</div><div class="url"><a href="https://'+esc(L.url)+'">'+esc(L.url)+'</a></div></div>';
+  }
+  if(c.id==='ajijic')h+='</div>';
+  $('lst').className=c.id==='ajijic'?'lst':'lst two-up';
+  $('lst').innerHTML=h;
+  h='';for(i=0;i<c.ev.length;i++){h+='<div class="when">'+c.ev[i][0]+'</div><div class="what">'+c.ev[i][1]+'<small>'+c.ev[i][2]+'</small></div>'}
+  $('ev').innerHTML=h;$('ev-src').textContent=c.evSrc;
+  $('ph-region').textContent=c.ph[0];$('ph-es').textContent=c.ph[1];$('ph-mean').textContent=c.ph[2];$('ph-ex').textContent=c.ph[3];$('ph-tr').textContent=c.ph[4];
+}
+function show(n){if(n<0)n=C.length-1;if(n>=C.length)n=0;cur=n;render()}
+for(var k=0;k<tabs.length;k++){(function(b){b.addEventListener('click',function(){show(parseInt(b.getAttribute('data-i'),10))})})(tabs[k])}
+window.addEventListener('keydown',function(e){var kc=e.keyCode||e.which;if(document.body.className.indexOf('nav-on')>=0)return;if(kc===37){show(cur-1);e.preventDefault()}else if(kc===39){show(cur+1);e.preventDefault()}},false);
+function clock(){var d=new Date(),h=d.getHours(),ap=h>=12?'PM':'AM';$('clock').textContent=DOW[d.getDay()]+' Dec '+d.getDate()+', '+(h%12||12)+':'+pad(d.getMinutes())+' '+ap+' ET';
+  for(var j=0;j<3;j++){} $('wx-local')&&render&&0;}
+var stage=$('stage');
+function viewportSize(){var vv=window.visualViewport,de=document.documentElement,ws=[],hs=[];function add(w,h){if(w>0&&h>0){ws.push(w);hs.push(h);}}if(vv)add(vv.width*(vv.scale||1),vv.height*(vv.scale||1));if(de)add(de.clientWidth,de.clientHeight);add(window.innerWidth,window.innerHeight);if(!ws.length)add(screen.width,screen.height);return {w:Math.min.apply(null,ws),h:Math.min.apply(null,hs)};}
+function fit(){var vp=viewportSize(),w=vp.w||3840,hh=vp.h||2160,s=Math.min(w/3840,hh/2160),tx=Math.floor((w-3840*s)/2),ty=Math.floor((hh-2160*s)/2);stage.style.left=tx+'px';stage.style.top=ty+'px';stage.style.webkitTransformOrigin='0 0';stage.style.transformOrigin='0 0';stage.style.webkitTransform='scale('+s+')';stage.style.transform='scale('+s+')';}
+window.onresize=fit;fit();
+var q=location.search+location.hash,m=/city=(ajijic|sma|cdmx)/.exec(q);
+if(m){cur=m[1]==='sma'?1:m[1]==='cdmx'?2:0}
+
+function getJSON(url,cb){var x=new XMLHttpRequest();x.open('GET',url,true);x.onreadystatechange=function(){if(x.readyState!==4)return;if((x.status>=200&&x.status<300)||(x.status===0&&x.responseText)){try{cb(JSON.parse(x.responseText))}catch(e){}}};try{x.send()}catch(e){}}
+var LL=[[20.2997,-103.2622],[20.9144,-100.7452],[19.4326,-99.1332]];
+var MONS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function dl(ymd){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(ymd),d=new Date(+m[1],+m[2]-1,+m[3]);return DOW[d.getDay()]+' '+m[3]}
+function wxName(code){var w=WX[code];return w?w[0]:''}
+function loadWx(i){
+  getJSON('https://api.open-meteo.com/v1/forecast?latitude='+LL[i][0]+'&longitude='+LL[i][1]+'&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=5&temperature_unit=fahrenheit',function(d){
+    var c=C[i],k;
+    if(!d||!d.current||!d.daily)return;
+    c.now=[d.current.temperature_2m,wxName(d.current.weather_code)||c.now[1],d.current.apparent_temperature,d.current.relative_humidity_2m];
+    var fc=[];for(k=0;k<d.daily.time.length&&k<5;k++)fc.push([dl(d.daily.time[k]),d.daily.weather_code[k],Math.round(d.daily.temperature_2m_max[k]),Math.round(d.daily.temperature_2m_min[k]),d.daily.precipitation_probability_max[k]||0]);
+    if(fc.length)c.fc=fc;
+    c.live=true;render();
+  });
+}
+function loadFx(){
+  getJSON('https://open.er-api.com/v6/latest/USD',function(d){
+    if(!d||!d.rates||typeof d.rates.MXN!=='number')return;
+    RATE=d.rates.MXN;FXLIVE=d.time_last_update_utc||'';render();
+  });
+}
+var FXLIVE='';
+function loadFares(){
+  getJSON('travel-fares.json?v='+new Date().getTime(),function(d){
+    if(!d||!d.fares)return;
+    var map={ajijic:['gdl','guadalajara'],sma:['bjx','qro','leon','sanmiguel','san_miguel'],cdmx:['mex','mexico','cdmx']},i,j,c,f,best;
+    for(i=0;i<C.length;i++){c=C[i];best=null;
+      for(j=0;j<d.fares.length;j++){f=d.fares[j];
+        if(!f||typeof f.price_usd!=='number'||f.stops!==0)continue;
+        if(map[c.id].indexOf(String(f.route||'').toLowerCase())<0)continue;
+        if(!best||f.price_usd<best.price_usd)best=f;}
+      if(best){var al=best.airline||'';var key=al.toLowerCase().indexOf('aerom')>=0?'aeromexico':(al.toLowerCase().indexOf('delta')>=0?'delta':'');
+        c.fare=[c.fare[0],'$'+comma(best.price_usd),al,key,'nonstop'+(best.out_depart?' · departs '+best.out_depart:'')];
+        c.fareNote='Travel fares · '+(best.out_date?dl(best.out_date):'')+(best.ret_date?' – '+dl(best.ret_date):'')+' · round trip, economy';
+        c.faresnap=false;}
+    }
+    render();
+  });
+}
+function refreshAll(){var i;for(i=0;i<C.length;i++)loadWx(i);loadFx();loadFares();}
+
+clock();render();refreshAll();setInterval(refreshAll,30*60*1000);setInterval(function(){clock();$('wx-local').textContent=localTime(C[cur].tzOff)},30000);
+})();
+</script>
+</body>
+</html>

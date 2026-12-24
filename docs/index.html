@@ -1080,6 +1080,7 @@ var DAYBREAK_TABS=[
   {id:'deliv-tile',label:'Deliveries',url:'http://192.168.68.84:8123/local/daybreak-deliveries.html',back:true,active:false,icon:'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/><path d="m7.5 5.2 9 4.5"/></svg>'},
   {id:'snow-tile',label:'Snowfall',url:'http://192.168.68.84:8123/local/daybreak-snowfall.html',back:true,active:false,icon:'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.93 6l14.14 12M4.93 18 19.07 6M5 12h14"/><path d="m12 2-1.5 2M12 2l1.5 2M12 22l-1.5-2M12 22l1.5-2"/></svg>'},
   {id:'travel-tile',label:'Travel',url:'https://gildernew-max.github.io/frame-bfb9d71787/travel.html',back:true,active:false,icon:'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 13.5 21 6.5l-3 7-6.5 2.2-2.8 4.3-1.6-.6.8-3.8-4.6-1.5z"/></svg>'},
+  {id:'mexico-tile',label:'Mexico',url:'https://gildernew-max.github.io/frame-bfb9d71787/mexico.html',back:true,active:false,icon:'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>'},
   {id:'lights-tile',label:'Lights',url:'http://192.168.68.84:8123/local/daybreak-lights.html',back:false,active:false,icon:'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg>'},
   {id:'home-tile',label:'Utility Room',url:'http://192.168.68.84:8123/local/daybreak-home.html',back:false,active:false,icon:'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.2 12 4l9 7.2M6 10.2V20h12V10.2M10 20v-6h4v6"/></svg>'}
 ];
@@ -4897,7 +4898,7 @@ renderSlotChrome();
 });
 // Remote (D-pad) navigation over the cards that open an overlay. Quote tiles are tracked by
 // grid slot, not symbol, because rotateSpotlight rebuilds the grid every 15 s.
-var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','home-tab','adm-tile','deliv-tile','snow-tile','travel-tile','lights-tile','home-tile'];
+var NAV_IDS=['clock-card','weather-card','nfl-card','spotlight','news-card','home-tab','adm-tile','deliv-tile','snow-tile','travel-tile','mexico-tile','lights-tile','home-tile'];
 $('nature-prev').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();natureStep(-1);});
 $('nature-next').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();natureStep(1);});
 $('nature-pin').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();natureTogglePin();});
