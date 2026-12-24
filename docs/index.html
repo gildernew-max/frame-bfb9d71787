@@ -274,6 +274,14 @@
   .spot-dot::before{content:"";position:absolute;left:-7px;top:-7px;right:-7px;bottom:-7px;border-radius:50%;background:inherit;opacity:.18}
   .chart-top{position:absolute;top:6px;right:3px;color:var(--hint);font-size:30px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
   .spot-folio{position:absolute;right:39px;bottom:19px;font-size:30px;letter-spacing:.12em;color:var(--hint);font-weight:500}
+  .logo-chip{display:inline-flex;align-items:center;justify-content:center;background:rgba(244,241,234,.92);border-radius:9px;flex:none;vertical-align:middle}
+  .logo-chip img{display:block;object-fit:contain}
+  .quote-card .symbol{display:inline-flex;align-items:center;gap:12px}
+  .logo-chip.ql{height:44px;min-width:44px;padding:5px 7px}
+  .logo-chip.ql img{height:30px;max-width:84px}
+  .spot-name{display:flex;align-items:center;gap:18px}
+  .logo-chip.sl{height:66px;padding:8px 12px}
+  .logo-chip.sl img{height:48px;max-width:170px}
   #market-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,223px);
     gap:18px;margin-top:22px;transition:opacity .5s ease,transform .5s ease}
   #market-grid.is-changing{opacity:.25;transform:translateY(6px)}
@@ -441,10 +449,17 @@
     text-transform:uppercase;color:var(--hint)}
   .feature-index{color:var(--gold)}
   #list{display:grid;grid-template-rows:repeat(5,minmax(0,1fr));height:565px}
-  .news-li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;
+  .news-li{display:grid;grid-template-columns:56px 118px minmax(0,1fr);gap:12px;
     padding:13px 2px 13px 0;border-bottom:1px solid var(--hair);align-items:center;
     font-size:44px;font-weight:300;line-height:1.2;color:var(--muted);
     transition:color .65s ease}
+  .business-feature .src{display:flex;align-items:center;gap:16px}
+  .logo-chip.nl,.src-ini.nl{height:50px;width:118px;padding:6px 10px}
+  .logo-chip.nl img{height:36px;max-width:98px}
+  .logo-chip.fl{height:46px;padding:6px 10px}
+  .logo-chip.fl img{height:32px;max-width:170px}
+  .src-ini{display:inline-flex;align-items:center;justify-content:center;border:2px solid rgba(201,168,106,.55);border-radius:9px;color:var(--gold);font-size:24px;font-weight:600;letter-spacing:.06em;flex:none}
+  .src-ini.fl{height:46px;min-width:60px;padding:0 10px}
   .news-li:last-child{border-bottom:0}
   .news-li i{font-size:30px;color:var(--hint);letter-spacing:.08em;font-style:normal;align-self:start;margin-top:7px}
   .news-li span{white-space:pre-line;overflow:hidden;max-height:calc(2 * 1.2em)}
@@ -1259,14 +1274,20 @@ function priceChart(sr,id){
     '<span class="spot-dot" style="left:100%;top:'+yPct+'%;background:'+color+'"></span>'+months+'</div>'+labels+'</div>';
 }
 function quoteKey(q){return q.key||(q.s==='Composite'?'NASDAQ':q.s==='DJIA'?'DOW':q.s);}
+var LOGO_FILE={NVDA:'nvidia',TSLA:'tesla',SPCX:'spacex',ANT:'anthropic',DJIA:'dowjones',DOW:'dowjones',SPX:'sp-global',NASDAQ:'nasdaq',Composite:'nasdaq'};
+function mktLogo(q,cls){
+  var k=LOGO_FILE[q.key]||LOGO_FILE[q.s];
+  if(!k)return '';
+  return '<span class="logo-chip '+cls+'"><img src="logos/'+k+'.svg?v=1" alt="" onerror="this.parentNode.style.display=\'none\'"></span>';
+}
 function quoteCard(q){
   const key=quoteKey(q);
   const attrs=`class="quote-card${q.upcoming?' upcoming':''}" data-symbol="${esc(key)}" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="stock-overlay" aria-label="${esc(q.n||key)}"`;
-  if(q.pending)return `<div ${attrs}><div class="quote-top"><span class="symbol">${q.s}</span><span class="name">${q.n}</span></div><div class="quote-value">—</div><div class="quote-bottom"><span class="hint">${q.hint}</span></div></div>`;
-  if(q.upcoming)return `<div ${attrs}><div class="quote-top"><span class="symbol">ANT</span><span class="upcoming-pill">Upcoming</span></div><div class="quote-value">Anthropic</div><div class="ipo-note">${q.note}</div></div>`;
+  if(q.pending)return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo(q,'ql')}${q.s}</span><span class="name">${q.n}</span></div><div class="quote-value">—</div><div class="quote-bottom"><span class="hint">${q.hint}</span></div></div>`;
+  if(q.upcoming)return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo({s:'ANT'},'ql')}ANT</span><span class="upcoming-pill">Upcoming</span></div><div class="quote-value">Anthropic</div><div class="ipo-note">${q.note}</div></div>`;
   const fut=q.hintHtml?`<div class="quote-futures">${q.hintHtml}</div>`:'';
   const hint=fut?(q.ptsHtml||''):`<span class="hint">${q.hint||'Sample close'}</span>`;
-  return `<div ${attrs}><div class="quote-top"><span class="symbol">${q.s==='Composite'?'NASDAQ':q.s}</span><span class="name">${q.s==='Composite'?'Composite':q.n}</span></div><div class="quote-value">${fmtPrice(q)}</div>${fut}<div class="quote-bottom">${changePill(q)}${hint}</div></div>`;
+  return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo(q,'ql')}${q.s==='Composite'?'NASDAQ':q.s}</span><span class="name">${q.s==='Composite'?'':q.n}</span></div><div class="quote-value">${fmtPrice(q)}</div>${fut}<div class="quote-bottom">${changePill(q)}${hint}</div></div>`;
 }
 const spotSymbols=['NVDA','TSLA','SPCX']; let spotIndex=0;
 let gridExclude='NVDA';
@@ -1279,7 +1300,7 @@ function renderMarkets(){
   $('spotlight').setAttribute('aria-haspopup','dialog');
   $('spotlight').setAttribute('aria-controls','stock-overlay');
   $('spotlight').setAttribute('aria-label',`Open ${(s.n||s.s)} details`);
-  $('spot-inner').innerHTML=`<div class="spot-copy"><div class="spot-eyebrow">Equity spotlight</div><div class="spot-name">${s.n}</div><div class="spot-symbol">NASDAQ / ${s.s}</div><div class="spot-price">${fmtPrice(s)}</div><div class="spot-price-row">${changePill(s)}</div><div class="spot-caption">${s.hint||'Sample close'}</div></div><div class="spot-graphic"><span class="chart-top">${s.series?s.series.label:(s.chartLabel||'Illustrative trend')}</span>${s.series?priceChart(s.series,s.s):areaChart(s.sp,s.ch>=0,s.s)}</div>`;
+  $('spot-inner').innerHTML=`<div class="spot-copy"><div class="spot-eyebrow">Equity spotlight</div><div class="spot-name">${mktLogo(s,'sl')}${s.n}</div><div class="spot-symbol">NASDAQ / ${s.s}</div><div class="spot-price">${fmtPrice(s)}</div><div class="spot-price-row">${changePill(s)}</div><div class="spot-caption">${s.hint||'Sample close'}</div></div><div class="spot-graphic"><span class="chart-top">${s.series?s.series.label:(s.chartLabel||'Illustrative trend')}</span>${s.series?priceChart(s.series,s.s):areaChart(s.sp,s.ch>=0,s.s)}</div>`;
   $('spot-folio').textContent=`SPOTLIGHT 0${spotIndex+1} / 0${spotSymbols.length}  ·  15s`;
   $('market-grid').innerHTML=q.filter(x=>x!==s).map(quoteCard).join('');
   if(navShown)navApply();
@@ -1335,11 +1356,21 @@ function scheduleHeadlineClamp(){
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(clampHeadlineEls).catch(function(){});
   });
 }
+var SRC_LOGO={'axios':'axios','bloomberg':'bloomberg','business insider':'business-insider','cnbc':'cnbc','mit tech review':'mit-tech-review','mit technology review':'mit-tech-review','reuters':'reuters','techcrunch':'techcrunch','the information':'the-information','the verge':'the-verge','wsj':'wsj','the wall street journal':'wsj','wired':'wired','ap':'ap','ap news':'ap','associated press':'ap','bbc':'bbc','bbc news':'bbc','npr':'npr','the new york times':'nyt','new york times':'nyt','the washington post':'washy','washington post':'washy'};
+var SRC_LOGO_HA={nyt:1,npr:1,washy:1};
+function srcLogo(src,cls){
+  var name=String(src||'').trim();
+  if(!name)return '';
+  var k=SRC_LOGO[name.toLowerCase()];
+  if(k)return '<span class="logo-chip '+cls+'"><img src="logos/'+k+'.svg?v=1" alt="" onerror="this.parentNode.style.display=\'none\'"></span>';
+  var ini=name.replace(/^The\s+/i,'').split(/\s+/).map(function(w){return w.charAt(0);}).join('').slice(0,3).toUpperCase();
+  return '<span class="src-ini '+cls+'">'+esc(ini)+'</span>';
+}
 function renderNewsList(k){
   // The list never repeats the lead: it starts at the next story and wraps (max 5 rows).
   const n=DATA.news.length, rest=[];
   for(let j=1;j<n&&rest.length<5;j++)rest.push((k+j)%n);
-  $('list').innerHTML=rest.map(i=>`<div class="news-li" data-k="${i}"><i>0${i+1}</i><span data-full="${esc(DATA.news[i].hd)}">${esc(DATA.news[i].hd)}</span></div>`).join('');
+  $('list').innerHTML=rest.map(i=>`<div class="news-li" data-k="${i}"><i>0${i+1}</i>${srcLogo(DATA.news[i].src,'nl')}<span data-full="${esc(DATA.news[i].hd)}">${esc(DATA.news[i].hd)}</span></div>`).join('');
   scheduleHeadlineClamp();
 }
 function newsAgo(iso){
@@ -1366,7 +1397,7 @@ function renderNews(items){
 }
 function showNews(k,instant=false){
   const apply=()=>{
-    $('f-src').textContent=newsSrcLabel(DATA.news[k]);
+    $('f-src').innerHTML=srcLogo(DATA.news[k].src,'fl')+'<span>'+esc(newsSrcLabel(DATA.news[k]))+'</span>';
     $('f-hd').setAttribute('data-full',DATA.news[k].hd||'');
     $('f-hd').textContent=DATA.news[k].hd;
     $('f-count').textContent=`0${k+1} / ${String(DATA.news.length).padStart(2,'0')}`;
