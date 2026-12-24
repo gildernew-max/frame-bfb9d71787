@@ -156,10 +156,10 @@
 
   .whats-next{flex:none;display:flex;align-items:center;gap:12px;min-width:0;padding:8px 14px;border:1px solid rgba(201,168,106,.22);border-radius:7px;background:rgba(201,168,106,.045)}
   .whats-next[hidden]{display:none!important}
-  .whats-next-item{flex:1;min-width:0;display:flex;align-items:center;gap:8px;font-size:var(--t1);line-height:1.25;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .whats-next-item .dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--kind,var(--gold))}
-  .whats-next-item .when{color:var(--ink);font-weight:500}
-  .whats-next-item .label{min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .whats-next-item{flex:1;min-width:0;display:flex;align-items:flex-start;gap:8px;font-size:28px;line-height:1.15;color:var(--muted);white-space:normal;overflow:visible;text-overflow:clip}
+  .whats-next-item .dot{flex:none;width:9px;height:9px;margin-top:.38em;border-radius:50%;background:var(--kind,var(--gold))}
+  .whats-next-item .when{color:var(--ink);font-weight:500;white-space:nowrap}
+  .whats-next-item .label{flex:1;min-width:0;overflow:visible;text-overflow:clip;overflow-wrap:break-word;word-break:normal;white-space:normal}
 
   .foot{flex:none;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:8px;border-top:1px solid var(--hair)}
   .hints{display:flex;align-items:center;font-size:var(--t1);color:var(--dim);letter-spacing:.06em;text-transform:uppercase;font-weight:400}
@@ -180,43 +180,43 @@
   .offers-head h2,.admit-head h2{margin:4px 0 0;font:300 var(--t4)/1.05 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.03em}
   .offers-sub,.admit-sub{margin-top:8px;font-size:var(--t2);font-weight:400;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .offers-table{flex:1;min-height:0;display:flex;flex-direction:column;border:1px solid var(--hair);border-radius:8px;background:var(--panel);overflow:hidden}
-  .offers-scale{flex:none;position:relative;height:30px;margin:0 300px 0 760px;color:var(--muted);font-size:var(--t1);font-weight:500;letter-spacing:.08em}
+  .offers-scale{flex:none;position:relative;height:46px;margin:0 300px 0 1148px;color:var(--muted);font-size:30px;font-weight:500;letter-spacing:.08em}
   .offers-scale .ceil-label{position:absolute;top:8px;transform:translateX(-50%);white-space:nowrap;color:#E0A09A}
   .offers-rows{flex:1;min-height:0;display:flex;flex-direction:column}
-  .offer-row{flex:1;min-height:0;display:grid;grid-template-columns:720px minmax(0,1fr) 280px;gap:24px;align-items:center;padding:0 24px;border-top:1px solid rgba(255,255,255,.04)}
+  .offer-row{flex:1;min-height:0;display:grid;grid-template-columns:1100px minmax(0,1fr) 340px;gap:24px;align-items:center;padding:0 24px;border-top:1px solid rgba(255,255,255,.04)}
   .offer-row:first-child{border-top:0}
   .offer-school{min-width:0;display:flex;align-items:flex-start;gap:12px}
-  .offer-dot{flex:none;width:12px;height:12px;margin-top:13px;border-radius:50%;background:var(--tc)}
+  .offer-dot{flex:none;width:14px;height:14px;margin-top:16px;border-radius:50%;background:var(--tc)}
   .offer-school-copy{min-width:0;display:flex;flex-direction:column;gap:4px}
-  .offer-school-name{font:400 var(--t3)/1.12 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .offer-program{font-size:var(--t1);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .offer-aid{font-size:var(--t1);line-height:1.25;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .offer-confirm{align-self:flex-start;margin-left:8px;padding:4px 9px;border:1px solid rgba(226,154,145,.5);border-radius:5px;color:#E6B1A9;background:rgba(226,154,145,.08);font-size:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+  .offer-school-name{font:400 44px/1.08 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.015em;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+  .offer-program{font-size:30px;color:var(--muted);white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+  .offer-aid{font-size:30px;line-height:1.18;color:var(--dim);white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
+  .offer-confirm{align-self:flex-start;margin-left:8px;padding:5px 10px;border:1px solid rgba(226,154,145,.5);border-radius:5px;color:#E6B1A9;background:rgba(226,154,145,.08);font-size:24px;line-height:1.1;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
   .offer-metric{position:relative;display:flex;align-items:center;gap:16px;min-width:0;height:100%}
   .offer-track{position:relative;flex:1;min-width:0;height:18px;border-radius:9px;background:rgba(255,255,255,.08);overflow:visible}
   .offer-track .fill{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:rgba(143,191,154,.82)}
   .offer-track.warn .fill{background:rgba(226,154,145,.82)}
   .offer-track .ceil{position:absolute;top:-22px;bottom:-22px;width:0;border-left:3px solid rgba(226,154,145,.9);z-index:2}
   .offer-track .ceil::after{content:"";position:absolute;left:-2px;bottom:-18px;width:3px;height:8px;background:rgba(226,154,145,.9)}
-  .offer-net{flex:none;font:600 var(--t2)/1 Inter,"SF Pro Display",system-ui,sans-serif;white-space:nowrap}
-  .offer-delta{font-size:var(--t2);line-height:1.25;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .offer-net{flex:none;font:600 36px/1.1 Inter,"SF Pro Display",system-ui,sans-serif;white-space:nowrap}
+  .offer-delta{font-size:36px;line-height:1.1;color:var(--muted);white-space:nowrap;overflow:visible;text-overflow:clip}
   .offer-track.warn + .offer-net{color:#F0D1CC}
-  .offer-note{flex:none;margin:0;padding:10px 24px;border-top:1px solid var(--hair);font-size:var(--t1);line-height:1.35;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .admit-list{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:12px 18px}
+  .offer-note{flex:none;margin:0;padding:10px 24px;border-top:1px solid var(--hair);font-size:28px;line-height:1.2;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .admit-list{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto);align-content:space-between;gap:12px 18px}
   .admit-group{min-width:0;min-height:0;padding:14px 18px;border:1px solid var(--hair);border-radius:8px;background:var(--panel);overflow:hidden}
-  .admit-school{margin:0 0 8px;padding-bottom:6px;border-bottom:2px solid var(--accent,var(--gold));font-size:var(--t3);font-weight:500;line-height:1.1;color:var(--accent,var(--gold));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .admit-event{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(520px,.9fr);gap:14px;align-items:start;padding:10px 0;border-top:1px solid rgba(255,255,255,.05)}
+  .admit-school{margin:0 0 8px;padding-bottom:8px;border-bottom:2px solid var(--accent,var(--gold));font-size:40px;font-weight:500;line-height:1.05;color:var(--accent,var(--gold));white-space:nowrap;overflow:visible;text-overflow:clip}
+  .admit-event{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(470px,.9fr) minmax(560px,.9fr);gap:12px;align-items:start;padding:8px 0;border-top:1px solid rgba(255,255,255,.05)}
   .admit-event:first-of-type{border-top:0}
   .admit-event>div:first-child{min-width:0}
-  .admit-name{font-size:var(--t3);line-height:1.2;font-weight:500;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;max-height:2.4em}
-  .admit-dates{min-width:0;overflow:hidden;font-size:var(--t3);line-height:1.2;color:var(--ink);white-space:normal;overflow-wrap:normal;word-break:normal}
+  .admit-name{font-size:44px;line-height:1.1;font-weight:500;display:block;overflow:visible;max-height:none}
+  .admit-dates{min-width:0;overflow:visible;font-size:44px;line-height:1.15;color:var(--ink);white-space:normal;overflow-wrap:normal;word-break:normal}
   .admit-date-unit{white-space:nowrap}
-  .admit-format{display:inline-block;margin-top:6px;padding:4px 10px;border:1px solid rgba(201,168,106,.35);border-radius:5px;color:var(--gold);font-size:var(--t1);line-height:1.15;white-space:nowrap}
-  .admit-links{min-width:0;font-size:var(--t1);line-height:1.3;color:var(--muted);overflow:visible;overflow-wrap:break-word;word-break:normal}
-  .admit-links b{color:var(--dim);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-right:5px}
-  .admit-url{display:block;white-space:normal;overflow-wrap:break-word;word-break:normal}
-  .admit-event-note{grid-column:1 / -1;margin:0;color:var(--dim);font-size:var(--t1);line-height:1.3;white-space:normal;overflow-wrap:break-word}
-  .admit-foot{flex:none;padding-top:8px;border-top:1px solid var(--hair);font-size:var(--t1);line-height:1.35;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .admit-format{display:inline-block;margin-top:8px;padding:5px 12px;border:1px solid rgba(201,168,106,.35);border-radius:5px;color:var(--gold);font-size:30px;line-height:1.15;white-space:nowrap}
+  .admit-links{min-width:0;font-size:30px;line-height:1.2;color:var(--muted);overflow:visible;overflow-wrap:normal;word-break:normal}
+  .admit-links b{color:var(--dim);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+  .admit-url{display:block;white-space:nowrap;overflow:visible}
+  .admit-event-note{grid-column:1 / -1;margin:0;color:var(--dim);font-size:30px;line-height:1.2;white-space:normal;overflow:visible;overflow-wrap:break-word}
+  .admit-foot{flex:none;padding-top:8px;border-top:1px solid var(--hair);font-size:28px;line-height:1.25;color:var(--muted);white-space:normal;overflow:visible}
 
   /* Astral fit is deliberately compact so the existing scattergram card remains in the fit ladder. */
   .astral-body{display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -423,17 +423,17 @@
   .d-pop-body .sg-pop-top{display:flex;gap:48px;align-items:flex-start}
   .d-pop-body .sg-pop-top .sg-svg{flex:none;width:2000px;height:auto;display:block}
   .d-pop-body .sg-pop-side{flex:1;min-width:0}
-  .d-pop-body .sg-legend{font-size:44px;gap:6px 32px;margin:0 0 18px;color:var(--pop-ink);min-width:0}
+  .d-pop-body .sg-legend{font-size:46px;gap:6px 32px;margin:0 0 18px;color:var(--pop-ink);min-width:0}
   .d-pop-body .sg-coco-note{font-size:40px;line-height:1.35;margin-top:10px;color:var(--pop-ink)}
-  .d-pop-body .sg-facts{font-size:44px;line-height:1.3;margin-top:14px;color:var(--pop-ink)}
+  .d-pop-body .sg-facts{font-size:46px;line-height:1.3;margin-top:14px;color:var(--pop-ink)}
   .d-pop-body .sg-foot{font-size:34px;margin-top:14px;color:rgba(245,241,232,.6)}
-  .d-pop-body .sg-table{font-size:46px;margin-top:28px;max-width:2000px;color:var(--pop-ink)}
+  .d-pop-body .sg-table{font-size:48px;margin-top:28px;max-width:2000px;color:var(--pop-ink)}
   .d-pop-body .sg-table th,.d-pop-body .sg-table td{padding:6px 14px;color:var(--pop-ink)}
   .d-pop-body .sg-key b,.d-pop-body .sg-table td b{color:var(--pop-ink)}
   .d-pop-body .sg-table thead th{color:rgba(245,241,232,.65)}
   .sg-table tr.sg-coco th,.sg-table tr.sg-coco td{background:rgba(230,184,76,.2);box-shadow:inset 0 0 0 2px rgba(230,184,76,.7)}
   .sg-coco-tag{margin-left:.4em;color:#E6B84C;font-weight:700;letter-spacing:.04em}
-  .d-pop-body .sg-rows{width:100%;border-collapse:separate;border-spacing:0;margin-top:36px;font-size:40px;color:var(--pop-ink)}
+  .d-pop-body .sg-rows{width:100%;border-collapse:separate;border-spacing:0;margin-top:36px;font-size:42px;color:var(--pop-ink)}
   .d-pop-body .sg-rows th,.d-pop-body .sg-rows td{padding:10px 14px;border-bottom:1px solid var(--rule);text-align:center;font-weight:400;color:var(--pop-ink);white-space:nowrap}
   .d-pop-body .sg-rows thead th{position:-webkit-sticky;position:sticky;top:0;z-index:1;background:#0E1014;color:rgba(245,241,232,.7);font-weight:700;letter-spacing:.04em;padding-top:14px;padding-bottom:14px;white-space:normal;box-shadow:0 2px 0 #0E1014,0 3px 0 rgba(255,255,255,.12)}
   .d-pop-body .sg-rows tbody th{text-align:left}
@@ -1534,7 +1534,7 @@
     if(!sg)return '';
     if(!sg.hasData)return '<p class="prose sg-nodata">'+esc(sg.note||(sgIsUsNews(sg)?'U.S. News: not enough national data':'Scoir: not enough Marist data'))+'</p>'+sgFootHtml(sg);
     var view=sg.table?sgFilteredView(sg):sg, h;
-    h='<div class="sg-pop-top">'+sgPlotSvg(view, 2000, 900, 42, 9)+'<div class="sg-pop-side">'+
+    h='<div class="sg-pop-top">'+sgPlotSvg(view, 2000, 900, 44, 9)+'<div class="sg-pop-side">'+
       sgNoteHtml(view)+sgLegendHtml(view)+sgAvgLine(sgDashedAvgLabel(view,true),view.avg)+sgAvgLine('School-wide:',view.pub)+sgFootHtml(view)+'</div></div>';
     if(view.table){
       h+=sgTableHtml(view.table, view);
@@ -2645,6 +2645,7 @@
     s=s.replace(/^https?:\/\//i,'').replace(/^www\./i,'');
     return s.replace(/\/$/,'');
   }
+  function admitDomain(url){return stripUrl(url).split(/[\/?#]/)[0];}
   function admitUrlHtml(url){return esc(url).replace(/\//g,'/<wbr>');}
   function fmtOfferK(n){
     var a=Math.abs(n), s, dec;
@@ -2667,10 +2668,15 @@
     for(i=0;i<list.length&&shown<4;i++){
       n=daysUntil(list[i].date);
       if(n<0)continue;
-      h+='<div class="whats-next-item" style="--kind:'+colors[list[i].kind]+'"><i class="dot"></i><span class="when">'+esc(n===0?'today':'in '+daysText(n))+'</span><span>&middot;</span><span class="label">'+esc(list[i].label)+'</span></div>';
+      h+='<div class="whats-next-item" style="--kind:'+colors[list[i].kind]+'"><i class="dot"></i><span class="when">'+esc(n===0?'today':'in '+daysText(n))+'</span><span>&middot;</span><span class="label">'+esc(whatsNextLabel(list[i].label))+'</span></div>';
       shown++;
     }
     return h;
+  }
+  function whatsNextLabel(v){
+    var s=str(v);
+    if(s.length>62)s=s.replace(/\s+\([^)]*\)\s*$/,'');
+    return s.replace(/\s{2,}/g,' ').replace(/\s+$/,'');
   }
   function fmtAdmitDate(v){
     var m=/^(\d{4}-\d{2}-\d{2})(?:\/(\d{4}-\d{2}-\d{2}))?$/.exec(v), a, b;
@@ -2714,7 +2720,7 @@
       s=data.schools[i]; accent=resolveSchoolAccent(findSchoolById(s.id)||{id:s.id,school:s.school});
       h+='<section class="admit-group" style="--accent:'+accent+'"><h3 class="admit-school">'+esc(s.school)+'</h3>';
       for(j=0;j<s.events.length;j++){
-        e=s.events[j]; dates=fmtAdmitDates(e.dates); reg=stripUrl(e.registration_url); src=stripUrl(e.source_url);
+        e=s.events[j]; dates=fmtAdmitDates(e.dates); reg=admitDomain(e.registration_url); src=admitDomain(e.source_url);
         h+='<div class="admit-event"><div><div class="admit-name">'+esc(e.name)+'</div><span class="admit-format">'+esc(admitFormat(e.in_person))+'</span></div>'+
           '<div class="admit-dates">'+dates+'</div>'+
           '<div class="admit-links"><span class="admit-url"><b>Register</b>'+admitUrlHtml(reg)+'</span>'+
