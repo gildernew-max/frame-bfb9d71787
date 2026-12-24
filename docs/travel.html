@@ -33,6 +33,10 @@ h1 span{white-space:nowrap}
 .flags svg{display:block;width:66px;height:44px;flex:none}
 .fare{flex:1;display:grid;grid-template-columns:455px minmax(0,1fr) 540px;align-items:center;border-top:1px solid var(--line);padding:4px 22px;border-radius:14px}
 .airline{font-size:50px}
+.al-line{display:flex;align-items:center;gap:16px;min-width:0}
+.al-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.al-chip{display:inline-flex;align-items:center;justify-content:center;flex:none;height:62px;padding:7px 10px;border-radius:10px;background:rgba(244,241,234,.94)}
+.al-chip img{display:block;height:46px;max-width:150px;object-fit:contain}
 .airline small{display:block;font-size:36px;color:var(--muted);margin-top:2px}
 .price{font-size:80px;line-height:1}
 .detail{font-size:36px;color:var(--muted);margin-top:6px;line-height:1.2;white-space:nowrap}
@@ -207,9 +211,15 @@ function pickRows(win,route){
   res.push({label:other?other.airline:'Other airline',kind:'other',fare:other,source:otherSource});
   return res;
 }
+var AIRLINE_LOGO={'korean air':'korean-air','korean':'korean-air','delta':'delta','delta air lines':'delta','alaska':'alaska','alaska airlines':'alaska'};
+function airlineLogo(name){
+  var k=AIRLINE_LOGO[String(name||'').trim().toLowerCase()];
+  if(!k)return '';
+  return '<span class="al-chip"><img src="logos/'+k+'.svg?v=1" alt="" onerror="this.parentNode.style.display=\'none\'"></span>';
+}
 function fareRow(r,isBest,route,win){
   var kind=r.kind==='other'?'Cheapest other airline':'';
-  var head='<div class="airline">'+esc(r.label)+(kind?'<small>'+kind+'</small>':'')+'</div>';
+  var head='<div class="airline"><span class="al-line">'+airlineLogo(r.label)+'<span class="al-name">'+esc(r.label)+'</span></span>'+(kind?'<small>'+kind+'</small>':'')+'</div>';
   var f=r.fare;
   var meta=fareMetaHtml(f||r.source,route,win);
   if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤'+maxHours(win)+'h</div>'+chgHtml(null,meta)+'</div>';
