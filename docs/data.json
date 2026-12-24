@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T02:15:16.439Z",
+ "generatedAt": "2026-12-24T02:30:14.617Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7606,12 +7606,11 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-24T02:15:16.439Z",
+  "at": "2026-12-24T02:30:14.617Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13979,62 +13978,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-24T02:15:16.439Z",
-  "lastAttempt": "2026-12-24T02:15:16.439Z",
+  "asOf": "2026-12-24T02:30:14.617Z",
+  "lastAttempt": "2026-12-24T02:30:14.617Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7445.75,
-    "lastTime": 1798077912,
+    "last": 7447,
+    "lastTime": 1798078955,
     "settle": 7442.25,
     "settleDate": "2026-12-23",
     "indexClose": 7378.44,
-    "change": 3.5,
-    "changePct": 0.04702878833686049,
-    "expectedOpen": 7381.909990930162,
+    "change": 4.75,
+    "changePct": 0.06382478417145353,
+    "expectedOpen": 7383.149273405221,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28112.5,
-    "lastTime": 1798077912,
-    "settle": 28142.5,
+    "last": 28122.75,
+    "lastTime": 1798078956,
+    "settle": 28143.5,
     "settleDate": "2026-12-23",
     "indexClose": 25028.963,
-    "change": -30,
-    "changePct": -0.10660033756773563,
-    "expectedOpen": 25002.282040952297,
+    "change": -20.75,
+    "changePct": -0.07372928029562777,
+    "expectedOpen": 25010.50932571464,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50570,
-    "lastTime": 1798077905,
-    "settle": 50489,
+    "last": 50582,
+    "lastTime": 1798078943,
+    "settle": 50488,
     "settleDate": "2026-12-23",
     "indexClose": 50106.46,
-    "change": 81,
-    "changePct": 0.16043098496702252,
-    "expectedOpen": 50186.84628731011,
+    "change": 94,
+    "changePct": 0.18618285533196008,
+    "expectedOpen": 50199.74963793377,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2711.9,
-    "lastTime": 1798077907,
-    "settle": 2709.39990234375,
+    "last": 2712.3,
+    "lastTime": 1798078944,
+    "settle": 2709.300048828125,
     "settleDate": "2026-12-23",
     "indexClose": null,
-    "change": 2.500097656250091,
-    "changePct": 0.09227495926634517,
+    "change": 2.999951171875182,
+    "changePct": 0.11072790454393468,
     "expectedOpen": null,
     "valid": true
    }
@@ -14598,8 +14597,8 @@
     "onset": "2026-12-23T20:39:00-05:00"
    }
   ],
-  "asOf": "2026-12-24T02:15:16.439Z",
-  "lastAttempt": "2026-12-24T02:15:16.439Z",
+  "asOf": "2026-12-24T02:30:14.617Z",
+  "lastAttempt": "2026-12-24T02:30:14.617Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15874,7 +15873,7 @@
    14.3
   ],
   "asOf": "2026-12-22T22:15:16.470Z",
-  "lastAttempt": "2026-12-24T02:15:16.439Z",
+  "lastAttempt": "2026-12-24T02:30:14.617Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16133,6 +16132,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss",
+      "pub": "2026-12-24T02:11:11.000Z",
+      "sum": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as reasons for his bearish stance."
+     },
+     {
       "hd": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9",
@@ -16182,13 +16188,6 @@
       "sum": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp. (NYSE:COHR) ranked 7th on this list. Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time"
      },
      {
-      "hd": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c5d42abd893778f460e6c2603fcddd7a151d41250dacfddec6580744751bb3e8",
-      "pub": "2026-12-23T22:14:19.000Z",
-      "sum": "Key TakeawaysApplied Digital shares jumped 8% today after Altimeter Capital’s Brad Gerstner said he’s buying Nvidia again, along with the AI cloud that rents Applied Digital’s Polaris Forge 1 campus. That tenant carries a heavy interest bill, so a big investor backing it helps Applied Digital too."
-     },
-     {
       "hd": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
@@ -16200,6 +16199,13 @@
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
       "pub": "2026-12-23T21:02:55.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided.",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5",
+      "pub": "2026-12-23T20:14:00.000Z",
       "sum": ""
      },
      {
@@ -16299,22 +16305,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
       "pub": "2026-12-23T11:28:22.000Z",
       "sum": ""
-     },
-     {
-      "hd": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-      "src": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTlfSkRIVWdwNWtPQWtqOHhKN21wbVRkWFNiZGo2cUsxRUwwaHI5c0hNZkJjRzRBUFV4V1JkNk82eXJhYzVMUGU2TDE2a2E1c3lwN1I5c0VGS0s3bExxWDAwcDNRbXZFLTMyZ3NfXzZLM0JtUENfZ3o3RkRacmVLWG11ZFI?oc=5",
-      "pub": "2026-12-23T11:00:02.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 104,
-     "Yahoo": 12,
-     "Google News": 54,
-     "Nasdaq": 12,
+     "Yahoo": 11,
+     "Google News": 52,
      "Seeking Alpha": 20
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "TSLA": {
     "items": [
@@ -16438,10 +16439,10 @@
       "sum": "Tesla’s Model Y reclaimed Europe’s top sales spot in November and led rankings as registrations surged and Berlin production ramped up."
      },
      {
-      "hd": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+      "hd": "Watch Another Fatal Tesla Crash Points To Autopilot Danger Around Semis",
       "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
-      "pub": "2026-12-22T19:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzUyZjV4TDk1MUd6VElITkNkSVQ4Z241V1VPRVBWblc0Vl84d2JaTkUtNE5nanNXQjBJaDBsNnpWMmdTbmQ0dy1PYU55bkVSWDF2WjY5UWJpc3lUZlRnNno1N0RqRHZRc3RlUWtidHd1Wkhna1AwMTFVRk1zZVdlVEl4SXR6ZHQwWlFrQXFmaDNPdlNjUWNHa3JtYTg0RWZFQ3RudFhFNXdOdw?oc=5",
+      "pub": "2026-12-22T21:01:56.000Z",
       "sum": ""
      },
      {
@@ -16457,6 +16458,13 @@
       "url": "https://finnhub.io/api/news?id=8e4eb9fc3b3a0596d36d2c76a674ad7b4782d46fce21fc2cabbab40cf93ccc5a",
       "pub": "2026-12-22T16:02:38.000Z",
       "sum": "Slate Auto has entered production for their EV pickup truck that looks to make a big splash with a low price."
+     },
+     {
+      "hd": "This fatal Tesla crash sounds eerily familiar.",
+      "src": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT0hIVGNOTVYwbV9XNEE3NExMZ3F0Z3MxY0x6VU8yTHlEV1ZZVmxDMUprYTh5Z1BIS3RVVEJaeE15VzFjNHBJYTlSRnMxWUFtQkVzUVVjT0NBb1UtNU1Nc3VVMzNfbmZqcnN6ekZWb2FxUktuN3VCWEZXaVFVNnpyTHozWmlWeU5EajdvYmljTFJjanB0ZXRsYg?oc=5",
+      "pub": "2026-12-22T14:55:42.000Z",
+      "sum": ""
      },
      {
       "hd": "Elon Musk Predicts Al And Robotics Companies 'Will Be Bigger Than the U.S. Economy' And Says Tesla Shares 'Will Be Worth A Lot'",
@@ -16485,27 +16493,27 @@
       "url": "https://seekingalpha.com/article/4979481-lets-see-how-much-tesla-is-really-worth-after-the-failed-spacex-merger?source=feed_symbol_TSLA",
       "pub": "2026-12-21T18:38:54.000Z",
       "sum": "The bear case on Tesla, Inc.: net profit fell to $3.5 billion, and a $170 billion baseline sum-of-parts value sits below its roughly $1.5 trillion market cap."
-     },
-     {
-      "hd": "America's Chinese Car Ban Could Cost Tesla More Than BYD",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979461-americas-chinese-car-ban-could-cost-tesla-more-than-byd?source=feed_symbol_TSLA",
-      "pub": "2026-12-21T17:11:15.000Z",
-      "sum": "The bear case on Tesla: China exposure and falling earnings estimates challenge its 181.3x expected 2027 earnings multiple amid U.S."
      }
     ],
     "fetched": {
      "Finnhub": 146,
      "Yahoo": 12,
-     "Nasdaq": 9,
+     "Google News": 13,
      "Seeking Alpha": 13
     },
     "errors": [
-     "Google News: HTTP 429 from news.google.com"
+     "Nasdaq: This operation was aborted"
     ]
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss",
+      "pub": "2026-12-24T02:13:02.000Z",
+      "sum": "The biggest payoff from reusing Starship may ultimately come from how often SpaceX can fly it."
+     },
      {
       "hd": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
       "src": "Yahoo Finance",
@@ -16575,13 +16583,6 @@
       "url": "https://finnhub.io/api/news?id=89dba12a17be406c996ac0280c7010826fd64e5ecafe74294307230324c73244",
       "pub": "2026-12-23T20:36:09.000Z",
       "sum": "Dan Ives Lifts SpaceX Stock Target to $250 on Starship Breakthrough"
-     },
-     {
-      "hd": "SpaceX (SPCX) Could Miss Musk’s AI Target and Still Beat Estimates",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=28f848397a1393d18366f82c2d9470c2a6549df3af1e8286b2ec368228fc48e6",
-      "pub": "2026-12-23T20:27:00.000Z",
-      "sum": "SpaceX (SPCX) could fall short of Elon Musk’s artificial intelligence (AI) capacity target for 2027 and still beat Wall Street’s revenue estimates. Musk has set a goal of adding 10 gigawatts (GW) of AI computing capacity next year, according to SpaceX’s Q3 2026 earnings call, but I am skeptical the company can deliver that much so quickly. What interests me is how far the aerospace and AI company could fall short and still beat Wall Street’s sales estimates. The key is how soon the company start"
      },
      {
       "hd": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
@@ -16686,9 +16687,11 @@
      "Finnhub": 168,
      "Yahoo": 15,
      "Google News": 36,
-     "Nasdaq": 0,
      "Seeking Alpha": 21
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "ANT": {
     "items": [
@@ -16869,16 +16872,18 @@
      }
     ],
     "fetched": {
-     "Finnhub": 143,
+     "Finnhub": 142,
      "Yahoo": 10,
-     "Google News": 46,
-     "Nasdaq": 7,
+     "Google News": 50,
      "Seeking Alpha": 22
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    }
   },
-  "asOf": "2026-12-24T01:30:16.164Z",
-  "lastAttempt": "2026-12-24T01:30:16.164Z",
+  "asOf": "2026-12-24T02:30:14.617Z",
+  "lastAttempt": "2026-12-24T02:30:14.617Z",
   "lastError": null
  },
  "worldNews": {
@@ -16998,7 +17003,7 @@
    {
     "hd": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzI4QWJmLXlzUlhIVXBqcUtxTnRpZG9PS1oyOG9IYkJGX2trU0I0Xy01RFVLXzRKZEdxd0VkbFUyZElBcy1UMkJfc2ZIVnVjaG1VaE41Uk91azFPSWszMTZvSkRTY0NHS0pvR2ZQLTd0X1hmNWZOWWRmVDhGOGJVNzM4VUlwM1FqOUhJenpGM1hZUHZ0?oc=5",
     "pub": "2026-12-23T20:25:24.000Z",
     "sum": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
    },
@@ -17110,8 +17115,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-24T02:00:14.219Z",
-  "lastAttempt": "2026-12-24T02:00:14.219Z",
+  "asOf": "2026-12-24T02:30:14.617Z",
+  "lastAttempt": "2026-12-24T02:30:14.617Z",
   "lastError": null
  }
 }
