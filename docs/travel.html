@@ -26,6 +26,8 @@ h1 span{display:block;color:var(--gold);font-size:42px;letter-spacing:0;margin-t
 .card-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px}
 .route{font-size:56px;font-weight:400}
 .route small{font-size:38px;color:var(--muted);margin-left:18px}
+.flags{display:inline-flex;align-items:center;gap:12px;margin-left:12px;vertical-align:middle;white-space:nowrap}
+.flags svg{display:block;width:66px;height:44px;flex:none}
 .fare{flex:1;display:grid;grid-template-columns:470px 1fr 400px;align-items:center;border-top:1px solid var(--line);padding:6px 22px;border-radius:14px}
 .airline{font-size:50px}
 .airline small{display:block;font-size:36px;color:var(--muted);margin-top:2px}
@@ -103,6 +105,12 @@ function chgHtml(f){
 }
 function rowsFor(win,route){var out=[],i;for(i=0;i<DATA.fares.length;i++){var x=DATA.fares[i];if(x.window===win&&x.route===route)out.push(x);}return out;}
 function isNamed(a,n){return String(a||'').toLowerCase()===n.toLowerCase();}
+var FLAGS={
+  us:"<svg viewBox='0 0 30 20' role='img' aria-label='United States'><rect width='30' height='20' fill='#fff'/><path fill='#B22234' d='M0 0h30v1.538H0zM0 3.077h30v1.538H0zM0 6.154h30v1.538H0zM0 9.231h30v1.538H0zM0 12.308h30v1.538H0zM0 15.385h30v1.538H0zM0 18.462h30V20H0z'/><rect width='12' height='10.77' fill='#3C3B6E'/><g fill='#fff'><circle cx='1.6' cy='1.5' r='.45'/><circle cx='4.1' cy='1.5' r='.45'/><circle cx='6.6' cy='1.5' r='.45'/><circle cx='9.1' cy='1.5' r='.45'/><circle cx='2.85' cy='3.25' r='.45'/><circle cx='5.35' cy='3.25' r='.45'/><circle cx='7.85' cy='3.25' r='.45'/><circle cx='10.35' cy='3.25' r='.45'/><circle cx='1.6' cy='5' r='.45'/><circle cx='4.1' cy='5' r='.45'/><circle cx='6.6' cy='5' r='.45'/><circle cx='9.1' cy='5' r='.45'/><circle cx='2.85' cy='6.75' r='.45'/><circle cx='5.35' cy='6.75' r='.45'/><circle cx='7.85' cy='6.75' r='.45'/><circle cx='10.35' cy='6.75' r='.45'/><circle cx='1.6' cy='8.5' r='.45'/><circle cx='4.1' cy='8.5' r='.45'/><circle cx='6.6' cy='8.5' r='.45'/><circle cx='9.1' cy='8.5' r='.45'/></g><rect x='.2' y='.2' width='29.6' height='19.6' fill='none' stroke='rgba(240,237,230,.35)' stroke-width='.4'/></svg>",
+  kr:"<svg viewBox='0 0 30 20' role='img' aria-label='South Korea'><rect width='30' height='20' fill='#fff'/><path fill='#CD2E3A' d='M15 5a5 5 0 1 0 0 10 2.5 2.5 0 1 1 0-5 2.5 2.5 0 1 0 0-5z'/><path fill='#0047A0' d='M15 5a5 5 0 0 1 0 10 2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 1 0-5z'/><g stroke='#111' stroke-width='1.1' stroke-linecap='round'><g transform='translate(5.3 4) rotate(-32)'><path d='M0 0h3M4 0h3M8 0h3'/><path d='M0 2h3M4 2h3M8 2h3'/><path d='M0 4h3M4 4h3M8 4h3'/></g><g transform='translate(23.5 4) rotate(32)'><path d='M0 0h1.2M1.8 0h1.2M4 0h1.2M5.8 0h1.2M8 0h1.2M9.8 0h1.2'/><path d='M0 2h3M4 2h3M8 2h3'/><path d='M0 4h1.2M1.8 4h1.2M4 4h1.2M5.8 4h1.2M8 4h1.2M9.8 4h1.2'/></g><g transform='translate(5.3 16) rotate(32)'><path d='M0 0h3M4 0h3M8 0h3'/><path d='M0 2h1.2M1.8 2h1.2M4 2h1.2M5.8 2h1.2M8 2h1.2M9.8 2h1.2'/><path d='M0 4h3M4 4h3M8 4h3'/></g><g transform='translate(23.5 16) rotate(-32)'><path d='M0 0h1.2M1.8 0h1.2M4 0h1.2M5.8 0h1.2M8 0h1.2M9.8 0h1.2'/><path d='M0 2h1.2M1.8 2h1.2M4 2h1.2M5.8 2h1.2M8 2h1.2M9.8 2h1.2'/><path d='M0 4h1.2M1.8 4h1.2M4 4h1.2M5.8 4h1.2M8 4h1.2M9.8 4h1.2'/></g></g><rect x='.2' y='.2' width='29.6' height='19.6' fill='none' stroke='rgba(240,237,230,.35)' stroke-width='.4'/></svg>",
+  jp:"<svg viewBox='0 0 30 20' role='img' aria-label='Japan'><rect width='30' height='20' fill='#fff'/><circle cx='15' cy='10' r='6' fill='#BC002D'/><rect x='.2' y='.2' width='29.6' height='19.6' fill='none' stroke='rgba(240,237,230,.35)' stroke-width='.4'/></svg>"
+};
+function flagHtml(routeId){if(routeId==='seoul')return '<span class="flags">'+FLAGS.us+FLAGS.kr+'</span>';if(routeId==='tokyo')return '<span class="flags">'+FLAGS.us+FLAGS.jp+'</span>';return '';}
 /* Three display rows: Korean Air, Delta, cheapest other airline. */
 function pickRows(win,route){
   var all=rowsFor(win,route),res=[],i,j;
@@ -148,7 +156,7 @@ function render(){
       body+=fareRow(rr,b);
       if(rr.fare)list.push({t:esc(r.label)+' · '+esc(c.win.label)+' · '+esc(rr.fare.airline)+' · '+esc(stopsText(rr.fare)),p:rr.fare.price_usd,b:b,c:rr.fare});
     }
-    h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+'</small></div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';
+    h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+'</small>'+flagHtml(r.id)+'</div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';
   }
   $('board').innerHTML=h;
   var t='';
