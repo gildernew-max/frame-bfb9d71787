@@ -31,7 +31,7 @@ h1 span{white-space:nowrap}
 .route small{font-size:38px;color:var(--muted);margin-left:18px}
 .flags{display:inline-flex;align-items:center;gap:12px;margin-left:12px;vertical-align:middle;white-space:nowrap}
 .flags svg{display:block;width:66px;height:44px;flex:none}
-.fare{flex:1;display:grid;grid-template-columns:470px 1fr 580px;align-items:center;border-top:1px solid var(--line);padding:4px 22px;border-radius:14px}
+.fare{flex:1;display:grid;grid-template-columns:455px minmax(0,1fr) 540px;align-items:center;border-top:1px solid var(--line);padding:4px 22px;border-radius:14px}
 .airline{font-size:50px}
 .airline small{display:block;font-size:36px;color:var(--muted);margin-top:2px}
 .price{font-size:80px;line-height:1}
@@ -98,7 +98,8 @@ function buyEntry(route,win){
   return null;
 }
 function fareMetaHtml(f,route,win){
-  var e=buyEntry(route,win),low='',status='',cls='',today;
+  var winId=win&&typeof win==='object'?win.id:win;
+  var e=buyEntry(route,winId),low='',status='',cls='',today;
   if(e&&e.best_buy_start&&e.best_buy_end){
     today=todayYmd();
     if(today<e.best_buy_start){status='opens '+buyDate(e.best_buy_start);cls='amber';}
@@ -182,7 +183,7 @@ function fareRow(r,isBest,route,win){
   var meta=fareMetaHtml(f||r.source,route,win);
   if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤'+maxHours(win)+'h</div>'+chgHtml(null,meta)+'</div>';
   var st=stopsText(f)+(f.note?' · '+esc(f.note):'');
-  var d1='<b>'+esc(st)+'</b>'+(f.airport?' · '+esc(f.airport):'')+'<br>'+fmtD(f.out_date)+(f.out_depart?' '+esc(f.out_depart):'')+' → '+fmtD(f.ret_date);
+  var d1='<b>'+esc(st)+'</b><br>'+fmtD(f.out_date)+(f.out_depart?' '+esc(f.out_depart):'')+' → '+fmtD(f.ret_date)+(f.airport?' · '+esc(f.airport):'');
   var d2='Travel time: out <b>'+esc(f.out_duration||'—')+'</b> · back <b>'+esc(f.ret_duration||'—')+'</b>';
   return '<div class="fare'+(isBest?' best':'')+'">'+head.replace('</div>',(isBest?'<span class="badge">BEST DEAL</span>':'')+'</div>')+
     '<div><div class="price">'+money(f.price_usd)+'</div><div class="detail">'+d1+'<br>'+d2+'</div></div>'+chgHtml(f,meta)+'</div>';
@@ -201,7 +202,7 @@ function render(){
     for(k=0;k<c.rows.length;k++){
       var rr=c.rows[k],b=false;
       if(!bestUsed&&rr.fare&&rr.fare===best){b=true;bestUsed=true;}
-      body+=fareRow(rr,b,r.id,c.win.id);
+      body+=fareRow(rr,b,r.id,c.win);
       if(rr.fare)list.push({t:esc(r.label)+' · '+esc(c.win.label)+' · '+esc(rr.fare.airline)+' · '+esc(stopsText(rr.fare)),p:rr.fare.price_usd,b:b,c:rr.fare});
     }
     h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+'</small>'+flagHtml(r.id)+'</div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';
