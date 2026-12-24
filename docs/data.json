@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T08:15:17.211Z",
+ "generatedAt": "2026-12-24T08:30:18.417Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7606,12 +7606,11 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-24T08:15:17.211Z",
+  "at": "2026-12-24T08:30:18.417Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13979,62 +13978,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-24T08:15:17.211Z",
-  "lastAttempt": "2026-12-24T08:15:17.211Z",
+  "asOf": "2026-12-24T08:30:18.417Z",
+  "lastAttempt": "2026-12-24T08:30:18.417Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7453.75,
-    "lastTime": 1798099511,
+    "last": 7452.75,
+    "lastTime": 1798100423,
     "settle": 7442.25,
     "settleDate": "2026-12-23",
     "indexClose": 7378.44,
-    "change": 11.5,
-    "changePct": 0.15452316167825592,
-    "expectedOpen": 7389.841398770533,
+    "change": 10.5,
+    "changePct": 0.14108636501058147,
+    "expectedOpen": 7388.849972790486,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28167.25,
-    "lastTime": 1798099514,
-    "settle": 28143.5,
+    "last": 28162,
+    "lastTime": 1798100423,
+    "settle": 28142.5,
     "settleDate": "2026-12-23",
     "indexClose": 25028.963,
-    "change": 23.75,
-    "changePct": 0.08438893527812816,
-    "expectedOpen": 25050.084675386857,
+    "change": 19.5,
+    "changePct": 0.06929021941902816,
+    "expectedOpen": 25046.30562338101,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50627,
-    "lastTime": 1798099514,
-    "settle": 50488,
+    "last": 50619,
+    "lastTime": 1798100357,
+    "settle": 50489,
     "settleDate": "2026-12-23",
     "indexClose": 50106.46,
-    "change": 139,
-    "changePct": 0.2753129456504516,
-    "expectedOpen": 50244.40957098716,
+    "change": 130,
+    "changePct": 0.25748182772485095,
+    "expectedOpen": 50235.47502901622,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2714.5,
-    "lastTime": 1798099514,
-    "settle": 2709.300048828125,
+    "last": 2714.3,
+    "lastTime": 1798100428,
+    "settle": 2709.39990234375,
     "settleDate": "2026-12-23",
     "indexClose": null,
-    "change": 5.199951171875,
-    "changePct": 0.19192968951977749,
+    "change": 4.900097656250182,
+    "changePct": 0.1808554599862273,
     "expectedOpen": null,
     "valid": true
    }
@@ -14588,8 +14587,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-24T08:15:17.211Z",
-  "lastAttempt": "2026-12-24T08:15:17.211Z",
+  "asOf": "2026-12-24T08:30:18.417Z",
+  "lastAttempt": "2026-12-24T08:30:18.417Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15864,7 +15863,7 @@
    14.3
   ],
   "asOf": "2026-12-22T22:15:16.470Z",
-  "lastAttempt": "2026-12-24T08:15:17.211Z",
+  "lastAttempt": "2026-12-24T08:30:18.417Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16123,9 +16122,23 @@
    "NVDA": {
     "items": [
      {
+      "hd": "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=173caefb0a80506d033960c7151a2fa771b8296a5fa912a40ed493519db282fa",
+      "pub": "2026-12-24T07:39:47.000Z",
+      "sum": "Trump said the U.S. would keep its most advanced chips at home and export them only when newer generations launch."
+     },
+     {
+      "hd": "Could Nvidia Stock Really Fall to $62 a Share?",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=91fcfafb0230713efabcf923225ad5f5c48e453f8340768d1f0b66dd237a76db",
+      "pub": "2026-12-24T07:37:01.000Z",
+      "sum": "Once upon a time, Nvidia's earnings shrank by more than half in a single year. Could it happen again?"
+     },
+     {
       "hd": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
       "src": "Yahoo Finance",
-      "url": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=ac06b71b8fbce73f7cf8694cbc2649cddddcba49e1d0c61e24aba97ebc81d75a",
       "pub": "2026-12-24T06:42:44.000Z",
       "sum": "Nvidia's credit downgrade could raise borrowing costs for OpenAI, CoreWeave, and other AI customers that rely on its support."
      },
@@ -16139,14 +16152,14 @@
      {
       "hd": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-trail-report-061715703.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=de74cc4c8edf5baaad6f94d1ac706e2c7b6f107c87ebd50a3d43a68d2efa483c",
       "pub": "2026-12-24T06:17:15.000Z",
       "sum": "Chinese companies have reportedly signed deals worth $512.1 million since 2023 to buy Nvidia Corp. (NASDAQ:NVDA) chips banned for unlicensed sale to China, and disclosed many of them in public filings. Filings Show 23 Deals A CBS News analysis used artificial intelligence to review 9 million pages of Chinese and Taiwanese stock exchange filings and found 23 contracts signed between 2023 and August 2026. At least $177.5 million of the hardware reached Chinese customers, with chips ranging from Nv"
      },
      {
       "hd": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=6f361919afc101eb87d99e4aa11a9489f820e5e0bec9511303c1554d1bf9b243",
       "pub": "2026-12-24T06:09:58.000Z",
       "sum": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads. The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models. Enterprise and data center customers now have a new way to deploy AI models on AMD hardware without changing existing AI architectures. GPT-Ada support for AMD hardware is only part of the story, since investors still need to weigh broader AI..."
      },
@@ -16170,20 +16183,6 @@
       "url": "https://finnhub.io/api/news?id=fc068309971838154b1961a6c51b9af003c6ab1f28d7850403668541194ff6ee",
       "pub": "2026-12-24T02:35:01.000Z",
       "sum": "Nvidia's business could triple to quadruple if its projection is right."
-     },
-     {
-      "hd": "Trump’s Deal With Xi Jinping Send Nvidia Stock Surging 4%? Jim Cramer Floats Another Theory Involving OpenAI",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=92123eacc154842a77d24f39a386c75d1dec03198c78925cb08f6bdb175ac668",
-      "pub": "2026-12-24T02:12:08.000Z",
-      "sum": "Nvidia Corp. (NASDAQ:NVDA) shares rose more than 4% in regular trading on Wednesday, and CNBC’s Jim Cramer wondered whether a U.S.-China deal or Anthropic PBC‘s (NASDAQ:ANT) rally was behind the move. Xi Deal and Rare Earths “Deal by president with XI ahead of legislation–rare earth metals?” he asked in a post on X. Treasury Secretary Scott Bessent announced a six-month extension of the Busan Agreement with China, pushing the trade truce to July 10, 2027. The agreement extends the existing truce"
-     },
-     {
-      "hd": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b4c78776b099e7e99ee9b09994a4afd2fb1cbdc24a31030bc15b91306bfdf401",
-      "pub": "2026-12-24T02:11:11.000Z",
-      "sum": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as reasons for his bearish stance."
      },
      {
       "hd": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
@@ -16299,15 +16298,22 @@
      }
     ],
     "fetched": {
-     "Finnhub": 105,
-     "Yahoo": 9,
-     "Google News": 51,
+     "Finnhub": 107,
+     "Yahoo": 10,
+     "Google News": 53,
      "Nasdaq": 11,
      "Seeking Alpha": 20
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla Cybercab Reaches Its Buyer",
+      "src": "Nasdaq",
+      "url": "https://www.nasdaq.com/articles/tesla-cybercab-reaches-its-buyer",
+      "pub": "2026-12-24T07:11:20.000Z",
+      "sum": "(RTTNews) - Tesla Inc. (TSLA) has delivered its fully autonomous Cybercab to a private customer. The first buyer, Matt Holm - a real estate agent and President of the Tesla Owners Club of Austin - shared a video featuring the arrival of the vehicle without a steering wheel, pedal"
+     },
      {
       "hd": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
       "src": "Yahoo Finance",
@@ -16475,20 +16481,13 @@
       "url": "https://seekingalpha.com/article/4979483-tesla-even-a-breakthrough-in-autonomy-may-not-be-enough?source=feed_symbol_TSLA",
       "pub": "2026-12-21T19:01:32.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Let's See How Much Tesla Is Really Worth After The Failed SpaceX Merger",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4979481-lets-see-how-much-tesla-is-really-worth-after-the-failed-spacex-merger?source=feed_symbol_TSLA",
-      "pub": "2026-12-21T18:38:54.000Z",
-      "sum": "The bear case on Tesla, Inc.: net profit fell to $3.5 billion, and a $170 billion baseline sum-of-parts value sits below its roughly $1.5 trillion market cap."
      }
     ],
     "fetched": {
-     "Finnhub": 145,
+     "Finnhub": 144,
      "Yahoo": 11,
      "Google News": 13,
-     "Nasdaq": 9,
+     "Nasdaq": 10,
      "Seeking Alpha": 13
     }
    },
@@ -16671,7 +16670,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 169,
+     "Finnhub": 168,
      "Yahoo": 14,
      "Google News": 36,
      "Nasdaq": 0,
@@ -16681,16 +16680,30 @@
    "ANT": {
     "items": [
      {
+      "hd": "Anthropic: A Moat That May Never Materialize",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980116-anthropic-moat-that-may-never-materialize?source=feed_symbol_ANT",
+      "pub": "2026-12-24T08:14:02.000Z",
+      "sum": "The bear case on Anthropic: compute costs were 57% of revenue through September 2026; capacity commitments add utilization risk."
+     },
+     {
+      "hd": "ANT Stock Rally Adds $3.64B In A Day To Daniela Amodei’s Wealth — Here’s How She Stacks Up Against America’s Wealthiest Women",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-daniela-amodei-net-worth-richest-women-mackenzie-scott/cNdkVn5Ra7M?.tsrc=rss",
+      "pub": "2026-12-24T08:11:29.000Z",
+      "sum": "Anthropic co-founder Daniela Amodei’s net worth stands at $37.2 billion as of early Thursday, making her the 56th richest person in the world, according to the Bloomberg Billionaires Index."
+     },
+     {
       "hd": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/ibm-panw-and-anthropic--enterprise-rivals-2027-tech-trades-strategist-is-watching/cNdkmsCRa78?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=8af03b0e3992272579e83e794fbe6082a8bc66f1f9be291d532488eaca79abcd",
       "pub": "2026-12-24T07:02:08.000Z",
       "sum": "Strategist David Nelson sees IBM, Palo Alto Networks and Anthropic benefiting from quantum computing, AI security and regulation."
      },
      {
       "hd": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-47-600-064129909.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=ec40e5b0f765918b04260e80a9b09dacbe6664a6e20487d676bd5dad2a0fa28e",
       "pub": "2026-12-24T06:41:29.000Z",
       "sum": "Investing.com -- Bitcoin held near $47,600 during Thursday’s Asian session after retreating from a rally above $49,000 earlier in the week, as Anthropic’s research into quantum-resistant cryptography helped ease concerns over blockchain security, while a fresh push by U.S. lawmakers put pressure on traditional financial institutions to prepare for similar threats."
      },
@@ -16749,13 +16762,6 @@
       "url": "https://finnhub.io/api/news?id=e5a6371e4052167d6ebccc7ab79c907443d99a1fb4b1d6e75f1e2d9a4ad3812a",
       "pub": "2026-12-23T20:37:26.000Z",
       "sum": "New AI models and computing expansion support Ives' bullish outlook. Summary:"
-     },
-     {
-      "hd": "Jefferies Backs Anthropic Stock at $165 as Michael Burry Weighs a Short",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c52da3398662ef5204459f386ba707fea3b2e3d1b5962966b215e103eb1dc879",
-      "pub": "2026-12-23T20:19:02.000Z",
-      "sum": "Anthropic shares rose 5.23% to $145.06 on Wednesday morning, bouncing after an 11% two-day slide that followed the company's Nasdaq-100 debut."
      },
      {
       "hd": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager",
@@ -16847,30 +16853,37 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdnlESHJpWjRvdlJ6MnVEOGpwT295LVQ5Y3pCU1pOd3NxVVNhdjFFeVMxdk1Ia0xObEdkU2MzRHR2ZXNleTZCTTJjV242cnVyNnFGcTk5VVZIQzc3T25LRWJZdjgzNGd6MzNjYVpWT2hPdzhEaUpYRkVUV0YyaG9Mb0hScEY?oc=5",
       "pub": "2026-12-23T10:38:42.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Strategy, Coinbase Stocks Rise Overnight as Anthropic’s Claude Puts Bitcoin’s Quantum Defense Under the Microscope",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=0ce067c987d121ccffce274b972955e87ada14dd614c202c941f483e806a0114",
-      "pub": "2026-12-23T01:00:06.000Z",
-      "sum": "Strategy and other crypto-linked stocks edged higher overnight as bitcoin rebounded, lifting sentiment across crypto-related equities."
      }
     ],
     "fetched": {
-     "Finnhub": 140,
+     "Finnhub": 141,
      "Yahoo": 9,
      "Google News": 49,
      "Nasdaq": 7,
-     "Seeking Alpha": 22
+     "Seeking Alpha": 23
     }
    }
   },
-  "asOf": "2026-12-24T07:30:10.486Z",
-  "lastAttempt": "2026-12-24T07:30:10.486Z",
+  "asOf": "2026-12-24T08:30:18.417Z",
+  "lastAttempt": "2026-12-24T08:30:18.417Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-24T07:48:00.000Z",
+    "sum": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+   },
+   {
+    "hd": "US, China agree to extend trade truce for six months despite chip tensions",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+    "pub": "2026-12-24T07:46:59.000Z",
+    "sum": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+   },
    {
     "hd": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
     "src": "Reuters",
@@ -16879,25 +16892,11 @@
     "sum": ""
    },
    {
-    "hd": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-24T07:09:37.000Z",
-    "sum": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
-   },
-   {
     "hd": "U.S. Extends Trade Truce With China to July",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHFTNnBIZlIwdGVtc1A2aElNTWdFb0plTHo1aG44RE5HRk1icC02el82aXJuRVZlZUNrWXlCakZmRWRJR0tCRXFXZXdHUU5wc2JTNHZxWmNFT3R4M19tM0NQMnU2X2QyQTV6eU5NTlNscFAyZEM3N3g0RTNEZ044dEhNYmZNVzdnZEJR?oc=5",
     "pub": "2026-12-24T07:08:00.000Z",
     "sum": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
-   },
-   {
-    "hd": "US, China agree to extend trade truce for six months despite chip tensions",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-    "pub": "2026-12-24T06:36:16.000Z",
-    "sum": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
    },
    {
     "hd": "Two dead in Ukrainian drone strikes on Russia, governors say",
@@ -16914,6 +16913,13 @@
     "sum": ""
    },
    {
+    "hd": "Japan defends 'bold' pivot to drones as navy shrinks",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLVdjT1JrU3ZjTENSSDF5OTdmcC0yOUZ5UFlwZjJfZkZOVmpfdjA5WTVqV3d5LXp3WFp6d1RlWWdVeC1Jc2xraEN5QzQ1NjZScldWSlh4dXBmdmZBUVZ2OUtCN1lCWloyVHlaWVJlVHlyUzE0ZUgtcWNJX3FIWmprNWZQNXc5UXNRRzVObWRxMEhVS2hzcGxn?oc=5",
+    "pub": "2026-12-24T03:49:19.000Z",
+    "sum": ""
+   },
+   {
     "hd": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
@@ -16926,13 +16932,6 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
     "pub": "2026-12-24T03:08:34.000Z",
     "sum": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway."
-   },
-   {
-    "hd": "South Korean students march on parliament for democracy over judge impeachment",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5",
-    "pub": "2026-12-24T02:34:52.000Z",
-    "sum": ""
    },
    {
     "hd": "Afghanistan claims attacks on Pakistan after deadly air raids in Paktika",
@@ -16961,6 +16960,20 @@
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-23T23:54:02.000Z",
     "sum": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+   },
+   {
+    "hd": "Putin’s War Could Expand NATO Again—This Time Without A New Member",
+    "src": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1d6MV9zcFhXSlVjZUpydjdhbHJJRWd5LU44R3BCMFV0elNuUGlWNFY2QmJGM1lGZmZvMWp1M2Jid2tzQmg0N0dsVThCTlJGQUswU0ZvREU5M3gwWWg5SkRUbGdwdFYyTXJSeG9UYW0yTVdjQXZOZ0JDLTRlUFhBVFBad3ZEOFFyLWQzQTFUMWdLaC1KVmRqcFktMTJXQVFzVHBHakxRektkNjVoWlJsS2ZYM2cyQXZRWHc?oc=5",
+    "pub": "2026-12-23T23:48:08.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
+    "pub": "2026-12-23T23:00:41.000Z",
+    "sum": ""
    },
    {
     "hd": "Guinea-Bissau's transitional president pardons officers convicted of 2022 coup attempt",
@@ -17005,13 +17018,6 @@
     "sum": ""
    },
    {
-    "hd": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
-    "pub": "2026-12-23T21:30:41.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Eisenkot lands in Israel following US trip; said to agree on Iran ‘red lines’ with Trump",
     "src": "The Times of Israel",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0lhandNaDZjcEJFZDIwNEVZdTF6ZzRIZEZfTVBNUGNQdnMyVWdXd0d3NmxPZE1CcVd1S0NjUTVudmJNZGdRMkJTN1l2ckhRZG1OWk41QmlGNzU1NlNOZTgyYV8zQmVJanE1eU1CTU1sRkE1U0RjLUtFSW1oRG4zd2I5WWNKQ0pUdG1IbnF2VGVfWUdTS1VUUnZfdWhBbHJDTkJ6bU41a0RUTGVPQi1vbk5iSnlEbkXSAbwBQVVfeXFMUGR2a25JYVc3WEhiUlZSVk5RNktETzhZUmhKNVJxZ240R2hiZUpjMmlWbm1PUENNT2RSOVpBZDdzSXhpaVd2bVk2V0JHMWRuam12aWtuSjc3NkZkY0Iwc1dFWG1yZjBJYVcyc3pFakRoblh4eGg1MW5TQ1FIV0VvYy0yZ1RHLTNLZjZfN1EybXJWQUdOX3JfZlNFbDRvZ05DSXZWY0ZucHlzTVRRQ09KMWFYcy15c1lJOEl0WHo?oc=5",
@@ -17021,7 +17027,7 @@
    {
     "hd": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
     "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzI4QWJmLXlzUlhIVXBqcUtxTnRpZG9PS1oyOG9IYkJGX2trU0I0Xy01RFVLXzRKZEdxd0VkbFUyZElBcy1UMkJfc2ZIVnVjaG1VaE41Uk91azFPSWszMTZvSkRTY0NHS0pvR2ZQLTd0X1hmNWZOWWRmVDhGOGJVNzM4VUlwM1FqOUhJenpGM1hZUHZ0?oc=5",
+    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
     "pub": "2026-12-23T20:25:24.000Z",
     "sum": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
    },
@@ -17073,13 +17079,6 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
     "pub": "2026-12-23T19:26:58.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
-    "pub": "2026-12-23T18:13:21.000Z",
-    "sum": "Brazilian police said they are making searches in 15 addresses in eight states to dismantle an alleged network plotting attacks in capital Brasilia ahead of the Jan. 5 inauguration of President Luiz In&aacute;cio Lula da Silva"
    }
   ],
   "feeds": [
@@ -17098,8 +17097,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-24T07:30:10.486Z",
-  "lastAttempt": "2026-12-24T07:30:10.486Z",
+  "asOf": "2026-12-24T08:30:18.417Z",
+  "lastAttempt": "2026-12-24T08:30:18.417Z",
   "lastError": null
  }
 }
