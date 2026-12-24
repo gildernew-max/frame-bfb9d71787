@@ -154,6 +154,13 @@
     max-height:calc(2 * 1.35em);overflow:hidden}
   .also .items b{font-weight:500;color:var(--ink);margin-right:6px}
 
+  .whats-next{flex:none;display:flex;align-items:center;gap:12px;min-width:0;padding:8px 14px;border:1px solid rgba(201,168,106,.22);border-radius:7px;background:rgba(201,168,106,.045)}
+  .whats-next[hidden]{display:none!important}
+  .whats-next-item{flex:1;min-width:0;display:flex;align-items:center;gap:8px;font-size:var(--t1);line-height:1.25;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .whats-next-item .dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--kind,var(--gold))}
+  .whats-next-item .when{color:var(--ink);font-weight:500}
+  .whats-next-item .label{min-width:0;overflow:hidden;text-overflow:ellipsis}
+
   .foot{flex:none;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:8px;border-top:1px solid var(--hair)}
   .hints{display:flex;align-items:center;font-size:var(--t1);color:var(--dim);letter-spacing:.06em;text-transform:uppercase;font-weight:400}
   .hints span+span::before{content:"\00b7";margin:0 14px;color:var(--hair)}
@@ -165,6 +172,57 @@
   .roi-chip[hidden]{display:none!important}
   .roi-chip.focus{box-shadow:0 0 0 2px rgba(201,168,106,.9)}
   .t25-chip.focus,.t25-back.focus{box-shadow:0 0 0 6px var(--focus-ring),0 0 28px 8px rgba(230,184,76,.35)}
+
+  /* Admissions add-ons — header chips share the ROI treatment; the two full views
+     keep their own content inside the same stage and footer rhythm. */
+  #offers,#admit-days{flex:1;min-height:0;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+  .offers-head,.admit-head{flex:none;min-width:0}
+  .offers-head h2,.admit-head h2{margin:4px 0 0;font:300 var(--t4)/1.05 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.03em}
+  .offers-sub,.admit-sub{margin-top:8px;font-size:var(--t2);font-weight:400;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .offers-table{flex:1;min-height:0;display:flex;flex-direction:column;border:1px solid var(--hair);border-radius:8px;background:var(--panel);overflow:hidden}
+  .offers-scale{flex:none;position:relative;height:30px;margin:0 300px 0 760px;color:var(--muted);font-size:var(--t1);font-weight:500;letter-spacing:.08em}
+  .offers-scale .ceil-label{position:absolute;top:8px;transform:translateX(-50%);white-space:nowrap;color:#E0A09A}
+  .offers-rows{flex:1;min-height:0;display:flex;flex-direction:column}
+  .offer-row{flex:1;min-height:0;display:grid;grid-template-columns:720px minmax(0,1fr) 280px;gap:24px;align-items:center;padding:0 24px;border-top:1px solid rgba(255,255,255,.04)}
+  .offer-row:first-child{border-top:0}
+  .offer-school{min-width:0;display:flex;align-items:flex-start;gap:12px}
+  .offer-dot{flex:none;width:12px;height:12px;margin-top:13px;border-radius:50%;background:var(--tc)}
+  .offer-school-copy{min-width:0;display:flex;flex-direction:column;gap:4px}
+  .offer-school-name{font:400 var(--t3)/1.12 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .offer-program{font-size:var(--t1);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .offer-aid{font-size:var(--t1);line-height:1.25;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .offer-confirm{align-self:flex-start;margin-left:8px;padding:4px 9px;border:1px solid rgba(226,154,145,.5);border-radius:5px;color:#E6B1A9;background:rgba(226,154,145,.08);font-size:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+  .offer-metric{position:relative;display:flex;align-items:center;gap:16px;min-width:0;height:100%}
+  .offer-track{position:relative;flex:1;min-width:0;height:18px;border-radius:9px;background:rgba(255,255,255,.08);overflow:visible}
+  .offer-track .fill{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:rgba(143,191,154,.82)}
+  .offer-track.warn .fill{background:rgba(226,154,145,.82)}
+  .offer-track .ceil{position:absolute;top:-22px;bottom:-22px;width:0;border-left:3px solid rgba(226,154,145,.9);z-index:2}
+  .offer-track .ceil::after{content:"";position:absolute;left:-2px;bottom:-18px;width:3px;height:8px;background:rgba(226,154,145,.9)}
+  .offer-net{flex:none;font:600 var(--t2)/1 Inter,"SF Pro Display",system-ui,sans-serif;white-space:nowrap}
+  .offer-delta{font-size:var(--t2);line-height:1.25;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .offer-track.warn + .offer-net{color:#F0D1CC}
+  .offer-note{flex:none;margin:0;padding:10px 24px;border-top:1px solid var(--hair);font-size:var(--t1);line-height:1.35;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .admit-list{flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:12px 18px}
+  .admit-group{min-width:0;min-height:0;padding:14px 18px;border:1px solid var(--hair);border-radius:8px;background:var(--panel);overflow:hidden}
+  .admit-school{margin:0 0 8px;padding-bottom:6px;border-bottom:2px solid var(--accent,var(--gold));font-size:var(--t3);font-weight:500;line-height:1.1;color:var(--accent,var(--gold));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .admit-event{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(520px,.9fr);gap:14px;align-items:start;padding:10px 0;border-top:1px solid rgba(255,255,255,.05)}
+  .admit-event:first-of-type{border-top:0}
+  .admit-event>div:first-child{min-width:0}
+  .admit-name{font-size:var(--t3);line-height:1.2;font-weight:500;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;max-height:2.4em}
+  .admit-dates{min-width:0;overflow:hidden;font-size:var(--t3);line-height:1.2;color:var(--ink);white-space:normal;overflow-wrap:normal;word-break:normal}
+  .admit-date-unit{white-space:nowrap}
+  .admit-format{display:inline-block;margin-top:6px;padding:4px 10px;border:1px solid rgba(201,168,106,.35);border-radius:5px;color:var(--gold);font-size:var(--t1);line-height:1.15;white-space:nowrap}
+  .admit-links{min-width:0;font-size:var(--t1);line-height:1.3;color:var(--muted);overflow:visible;overflow-wrap:break-word;word-break:normal}
+  .admit-links b{color:var(--dim);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-right:5px}
+  .admit-url{display:block;white-space:normal;overflow-wrap:break-word;word-break:normal}
+  .admit-event-note{grid-column:1 / -1;margin:0;color:var(--dim);font-size:var(--t1);line-height:1.3;white-space:normal;overflow-wrap:break-word}
+  .admit-foot{flex:none;padding-top:8px;border-top:1px solid var(--hair);font-size:var(--t1);line-height:1.35;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  /* Astral fit is deliberately compact so the existing scattergram card remains in the fit ladder. */
+  .astral-body{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .astral-line{margin:0;font-size:var(--line-size,var(--t2));line-height:1.3;color:var(--ink);overflow-wrap:break-word}
+  .astral-sources{margin:2px 0 0;font-size:var(--t1);line-height:1.3;color:var(--dim);white-space:normal;overflow-wrap:break-word;word-break:break-word}
+  .astral-sources b{color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
 
   /* Detail */
   #detail{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;--line-size:24px;--lab-size:20px;--lab-w:200px;position:relative;overflow:visible}
@@ -305,6 +363,10 @@
   .d-pop-body .line{gap:18px;grid-template-columns:minmax(160px,32%) minmax(0,1fr)}
   .d-pop-body .lab,.d-pop-body .lbl{font-size:var(--pop-lab);letter-spacing:.08em;-webkit-line-clamp:4;max-height:none;overflow:visible}
   .d-pop-body .txt{font-size:var(--pop-line);line-height:1.35;-webkit-line-clamp:unset;max-height:none;overflow:visible;display:block;color:var(--pop-ink)}
+  .d-pop-body .astral-body{gap:18px}
+  .d-pop-body .astral-line{font-size:var(--pop-line);line-height:1.4;color:var(--pop-ink)}
+  .d-pop-body .astral-sources{font-size:var(--pop-lab);line-height:1.35;color:rgba(245,241,232,.75);margin-top:4px}
+  .d-pop-body .astral-sources b{color:var(--gold)}
   /* Academics CDS / source parentheticals: ~60% of body, off-white at ~75% opacity (not tiny grey) */
   #d-pop .txt .src,#d-pop .prose .src{font-size:calc(var(--pop-line) * 0.6);color:rgba(245,241,232,.75);font-weight:400}
   .d-pop-body .prose{font-size:var(--pop-line);line-height:1.4;-webkit-line-clamp:unset;max-height:none;overflow:visible;display:block;color:var(--pop-ink)}
@@ -625,10 +687,13 @@
       <div><div class="eyebrow">Daybreak / 02</div><h1 id="title">College Application Board</h1></div>
       <button type="button" class="roi-chip" id="roi-chip" hidden>ROI</button>
       <button type="button" class="roi-chip t25-chip" id="t25-chip" hidden>Top 25</button>
+      <button type="button" class="roi-chip" id="offers-chip" hidden>Offers</button>
+      <button type="button" class="roi-chip" id="admit-chip" hidden>Admit days</button>
     </div>
     <div class="head-r"><div class="counts" id="counts"></div><div class="updated"><b>Updated</b><span id="updated"></span></div></div>
   </div>
   <div class="cols" id="cols"></div>
+  <div class="whats-next" id="whats-next" hidden></div>
   <div id="detail" hidden></div>
   <div id="d-pop" hidden>
     <div class="d-pop-backdrop" aria-hidden="true"></div>
@@ -643,6 +708,8 @@
   </div>
   <div id="roi" hidden></div>
   <div id="top25" hidden></div>
+  <div id="offers" hidden></div>
+  <div id="admit-days" hidden></div>
   <div class="also" id="also" hidden></div>
   <div class="foot"><div class="hints" id="hints"></div><div id="foot-r"><div class="t25-ind" id="t25-ind" hidden></div></div></div>
 </div>
@@ -686,7 +753,7 @@
   var DATE_RE=/^\d{4}-\d{2}-\d{2}$/;
   // cols/focus for school cards; chipFocus for ROI chip; view 'board'|'detail'|'roi'|'top25'.
   // cardFocus: index into detail .d-card nodes; popupOpen: detail section overlay.
-  var state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,t25Focus:false,view:'board',
+  var state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,offers:null,admitDays:null,chipFocus:false,t25Focus:false,offerFocus:false,admitFocus:false,view:'board',
     cardFocus:0,popupOpen:false,mode:'admissions',kwFocus:0,sgSortKey:'gpa',sgSortDir:'desc',sgSortFocus:null,sgFilter:'all',
     detailOpenBaselineMs:null};
   // Unattended board/chart rotation. A remote key holds the board so slots keep working.
@@ -2117,7 +2184,7 @@
     var bg=logo.background==='light'||logo.background==='dark'?logo.background:'dark';
     return {file:file, source_url:str(logo.source_url), format:str(logo.format), background:bg};
   }
-  
+
   var ROI_TIERS={likely:'#6FA8DC',target:'#D4A574',reach:'#B9A3D6'};
   function num(v){return typeof v==='number'&&isFinite(v)?v:null;}
   function cleanRoi(raw){
@@ -2179,6 +2246,80 @@
       var x=raw[i];
       if(!x||typeof x!=='object'||!str(x.school))continue;
       out.push({school:str(x.school), note:str(x.note)});
+    }
+    return out;
+  }
+  function cleanOffers(raw){
+    var rows=[], i, r, net, ceil, delta, under;
+    if(!raw||typeof raw!=='object'||!Array.isArray(raw.rows))return null;
+    ceil=num(raw.ceiling_per_year);
+    if(ceil==null||ceil<=0)return null;
+    for(i=0;i<raw.rows.length&&rows.length<20;i++){
+      r=raw.rows[i];
+      if(!r||typeof r!=='object'||!str(r.id)||!str(r.school))continue;
+      net=num(r.net_per_year);
+      if(net==null||net<0)continue;
+      delta=num(r.vs_ceiling); if(delta==null)delta=net-ceil;
+      under=typeof r.under_ceiling==='boolean'?r.under_ceiling:net<ceil;
+      rows.push({id:str(r.id),school:str(r.school),program:str(r.program),aid_label:str(r.aid_label),
+        net:net,delta:delta,under:under,terms_confirmed:typeof r.terms_confirmed==='boolean'?r.terms_confirmed:null});
+    }
+    if(!rows.length)return null;
+    return {title:str(raw.title)||'Offer showdown',ceiling:ceil,basis:str(raw.basis),rows:rows};
+  }
+  function cleanWhatsNext(raw){
+    var out=[], i, x, kind, sid;
+    if(!Array.isArray(raw))return [];
+    for(i=0;i<raw.length&&out.length<40;i++){
+      x=raw[i];
+      if(!x||typeof x!=='object'||!DATE_RE.test(str(x.date))||!str(x.label))continue;
+      kind=x.kind==='decision'||x.kind==='deadline'||x.kind==='aid'?x.kind:'';
+      if(!kind)continue;
+      sid=x.school_id==null?null:str(x.school_id);
+      out.push({date:str(x.date),label:str(x.label),school_id:sid,kind:kind});
+    }
+    out.sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:0;});
+    return out;
+  }
+  function cleanAdmitDates(raw){
+    var out=[], i, j, s, events, e, dates, good;
+    if(!raw||typeof raw!=='object'||!Array.isArray(raw.schools))return null;
+    for(i=0;i<raw.schools.length&&out.length<12;i++){
+      s=raw.schools[i];
+      if(!s||typeof s!=='object'||!str(s.id)||!str(s.school)||!Array.isArray(s.events))continue;
+      events=[];
+      for(j=0;j<s.events.length&&events.length<12;j++){
+        e=s.events[j]; good=true; dates=[];
+        if(typeof e!=='object'||!str(e.name)||!str(e.registration_url))continue;
+        if(e.dates==='TBA')dates='TBA';
+        else if(Array.isArray(e.dates)&&e.dates.length){
+          dates=[];
+          for(var k=0;k<e.dates.length;k++){
+            if(typeof e.dates[k]!=='string'||!/^\d{4}-\d{2}-\d{2}(?:\/\d{4}-\d{2}-\d{2})?$/.test(e.dates[k])){good=false;break;}
+            dates.push(e.dates[k]);
+          }
+        }else good=false;
+        if(!good)continue;
+        events.push({name:str(e.name),dates:dates,in_person:e.in_person===true?true:e.in_person===false?false:null,
+          registration_url:str(e.registration_url),source_url:str(e.source_url),note:str(e.note)});
+      }
+      if(events.length)out.push({id:str(s.id),school:str(s.school),events:events});
+    }
+    if(!out.length)return null;
+    return {note:str(raw.note),schools:out};
+  }
+  function cleanAstralFit(raw){
+    var out={}, i, j, x, lines, sources, id;
+    if(!raw||typeof raw!=='object'||!Array.isArray(raw.schools))return out;
+    for(i=0;i<raw.schools.length;i++){
+      x=raw.schools[i];
+      if(!x||typeof x!=='object'||!str(x.id)||!Array.isArray(x.lines))continue;
+      lines=[];
+      for(j=0;j<x.lines.length&&lines.length<2;j++)if(str(x.lines[j]))lines.push(str(x.lines[j]));
+      if(!lines.length)continue;
+      sources=[];
+      if(Array.isArray(x.sources))for(j=0;j<x.sources.length&&sources.length<6;j++)if(str(x.sources[j]))sources.push(str(x.sources[j]));
+      id=str(x.id); out[id]={lines:lines,sources:sources};
     }
     return out;
   }
@@ -2263,7 +2404,7 @@
   }
   function clean(raw){
     if(!raw||typeof raw!=='object'||raw.schema_version!==1||!Array.isArray(raw.schools))return null;
-    var out=[];
+    var out=[], astralFit=cleanAstralFit(raw.astral_fit), offers=cleanOffers(raw.offers), whatsNext=cleanWhatsNext(raw.whats_next), admitDays=cleanAdmitDates(raw.admit_days);
     for(var i=0;i<raw.schools.length;i++){
       var s=raw.schools[i];
       // A null (or missing) status is shown as 'Not confirmed'; an unrecognised status drops the row.
@@ -2276,8 +2417,9 @@
         var det=cleanDetail(s.detail);
         // Prefer school.test_submit_pct; fall back to detail.test_submit_pct (same shape).
         var tsp=cleanTestSubmitPct(s.test_submit_pct)||(det&&det.test_submit_pct)||null;
+        var sid=String(s.id!=null&&s.id!==''?s.id:'#'+i);
         out.push({
-          id:String(s.id!=null&&s.id!==''?s.id:'#'+i),
+          id:sid,
           school:str(s.school),
           program:str(s.program),
           rank:str(s.rank),
@@ -2297,10 +2439,11 @@
           lines:cleanCardLines(s.card_lines, 6),
           linesAll:cleanCardLines(s.card_lines, 0),
           test_submit_pct:tsp,
+          astral_fit:astralFit[sid]||null,
           detail:det
         });
         // School-level test_submit_pct (optional/missing policy) is enough to open detail.
-        out[out.length-1].hasDetail=detailHasContent(out[out.length-1].detail)||out[out.length-1].lines.length>0||out[out.length-1].linesAll.length>0||testSubmitPctVisible(tsp);
+        out[out.length-1].hasDetail=detailHasContent(out[out.length-1].detail)||!!out[out.length-1].astral_fit||out[out.length-1].lines.length>0||out[out.length-1].linesAll.length>0||testSubmitPctVisible(tsp);
       })();
     }
     // Admitted first within the board (and thus at the top of each tier column), then pending, denied, withdrawn.
@@ -2329,7 +2472,10 @@
       schools:out,
       roi:cleanRoi(raw.roi),
       also:cleanAlso(raw.also_active),
-      top25:cleanMaristTop25(raw.marist_top25)
+      top25:cleanMaristTop25(raw.marist_top25),
+      offers:offers,
+      whats_next:whatsNext,
+      admit_days:admitDays
     };
   }
   // Tizen Date parsing of ISO with offsets can fail; parse by hand into a UTC Date.
@@ -2494,6 +2640,92 @@
     }
     return '<div class="k">Active, not on the board</div><div class="items">'+h+'</div>';
   }
+  function stripUrl(url){
+    var s=str(url);
+    s=s.replace(/^https?:\/\//i,'').replace(/^www\./i,'');
+    return s.replace(/\/$/,'');
+  }
+  function admitUrlHtml(url){return esc(url).replace(/\//g,'/<wbr>');}
+  function fmtOfferK(n){
+    var a=Math.abs(n), s, dec;
+    if(a>=1000){
+      dec=Math.round(a/100)/10;
+      s=String(dec);
+      if(/\.0$/.test(s))s=s.slice(0,-2);
+      return (n<0?'-':'')+'$'+s+'K';
+    }
+    return (n<0?'-':'')+'$'+Math.round(a).toLocaleString('en-US');
+  }
+  function offerDeltaText(n){
+    if(n>0)return '+'+fmtOfferK(n)+' over';
+    if(n<0)return '-'+fmtOfferK(Math.abs(n))+' under';
+    return '$0 at ceiling';
+  }
+  function whatsNextHtml(list){
+    var h='', i, shown=0, n, colors={decision:'#E6B84C',deadline:'#E08F82',aid:'#8FBF9A'};
+    if(!list||!list.length)return '';
+    for(i=0;i<list.length&&shown<4;i++){
+      n=daysUntil(list[i].date);
+      if(n<0)continue;
+      h+='<div class="whats-next-item" style="--kind:'+colors[list[i].kind]+'"><i class="dot"></i><span class="when">'+esc(n===0?'today':'in '+daysText(n))+'</span><span>&middot;</span><span class="label">'+esc(list[i].label)+'</span></div>';
+      shown++;
+    }
+    return h;
+  }
+  function fmtAdmitDate(v){
+    var m=/^(\d{4}-\d{2}-\d{2})(?:\/(\d{4}-\d{2}-\d{2}))?$/.exec(v), a, b;
+    if(!m)return '';
+    a=fmtDate(m[1]);
+    if(!m[2])return a;
+    b=fmtDate(m[2]);
+    if(m[1].slice(0,7)===m[2].slice(0,7))return a.replace(/\s+\d+$/,'')+' '+m[1].slice(8)+'\u2013'+m[2].slice(8);
+    return a+' \u2013 '+b;
+  }
+  function fmtAdmitDates(dates){
+    var h='', i;
+    if(dates==='TBA')return '<span class="admit-date-unit">TBA</span>';
+    if(!Array.isArray(dates))return '';
+    for(i=0;i<dates.length;i++){if(i)h+=' \u00b7 ';h+='<span class="admit-date-unit">'+esc(fmtAdmitDate(dates[i]))+'</span>';}
+    return h;
+  }
+  function admitFormat(v){return v===true?'In person':v===false?'Virtual':'In person or virtual';}
+  function offerShowdownHtml(data){
+    var i, max=data.ceiling, rows='', x, s, accent, pct, ceilPct;
+    for(i=0;i<data.rows.length;i++)if(data.rows[i].net>max)max=data.rows[i].net;
+    max=Math.max(data.ceiling*1.08,max*1.08);
+    ceilPct=Math.min(100,data.ceiling/max*100);
+    for(i=0;i<data.rows.length;i++){
+      x=data.rows[i]; s=findSchoolById(x.id); accent=s?resolveSchoolAccent(s):'#C9A86A'; pct=Math.min(100,x.net/max*100);
+      rows+='<div class="offer-row">'+
+        '<div class="offer-school"><i class="offer-dot" style="--tc:'+accent+'"></i><div class="offer-school-copy">'+
+          '<div class="offer-school-name">'+esc(x.school)+(x.program?'<span class="offer-program"> \u2014 '+esc(x.program)+'</span>':'')+'</div>'+
+          (x.aid_label?'<div class="offer-aid">'+esc(x.aid_label)+'</div>':'')+
+        '</div>'+(x.terms_confirmed===false?'<span class="offer-confirm">confirm terms</span>':'')+'</div>'+
+        '<div class="offer-metric"><div class="offer-track'+(x.under?'':' warn')+'"><span class="fill" style="width:'+pct.toFixed(2)+'%"></span><span class="ceil" style="left:'+ceilPct.toFixed(2)+'%"></span></div><span class="offer-net">'+esc(fmtOfferK(x.net))+'</span></div>'+
+        '<div class="offer-delta">'+esc(offerDeltaText(x.delta))+'</div></div>';
+    }
+    return '<div class="offers-head"><div class="eyebrow">College Application Board</div><h2>'+esc(data.title)+'</h2></div>'+
+      '<div class="offers-table"><div class="offers-scale"><span class="ceil-label" style="left:'+ceilPct.toFixed(2)+'%">'+esc(fmtOfferK(data.ceiling))+'</span></div><div class="offers-rows">'+rows+'</div>'+
+      (data.basis?'<div class="offer-note">'+esc(data.basis)+'</div>':'')+'</div>';
+  }
+  function admitDaysHtml(data){
+    var h='', i, j, s, e, dates, reg, src, accent;
+    for(i=0;i<data.schools.length;i++){
+      s=data.schools[i]; accent=resolveSchoolAccent(findSchoolById(s.id)||{id:s.id,school:s.school});
+      h+='<section class="admit-group" style="--accent:'+accent+'"><h3 class="admit-school">'+esc(s.school)+'</h3>';
+      for(j=0;j<s.events.length;j++){
+        e=s.events[j]; dates=fmtAdmitDates(e.dates); reg=stripUrl(e.registration_url); src=stripUrl(e.source_url);
+        h+='<div class="admit-event"><div><div class="admit-name">'+esc(e.name)+'</div><span class="admit-format">'+esc(admitFormat(e.in_person))+'</span></div>'+
+          '<div class="admit-dates">'+dates+'</div>'+
+          '<div class="admit-links"><span class="admit-url"><b>Register</b>'+admitUrlHtml(reg)+'</span>'+
+            (src&&src!==reg?'<span class="admit-url"><b>Source</b>'+admitUrlHtml(src)+'</span>':'')+'</div>'+
+          (e.note?'<p class="admit-event-note">'+esc(e.note)+'</p>':'')+'</div>';
+      }
+      h+='</section>';
+    }
+    return '<div class="admit-head"><div class="eyebrow">College Application Board</div><h2>Admit days</h2></div>'+
+      '<div class="admit-list">'+h+'</div>'+(data.note?'<div class="admit-foot">'+esc(data.note)+'</div>':'');
+  }
   function countsHtml(list){
     var c={admitted:0,pending:0,denied:0};
     for(var i=0;i<list.length;i++){
@@ -2554,11 +2786,13 @@
   function paintFocus(){
     var on=document.querySelectorAll('.card.focus'), i, el, colsEl, hasCard;
     for(i=0;i<on.length;i++)on[i].classList.remove('focus');
-    var chip=$('roi-chip'), t25chip=$('t25-chip');
+    var chip=$('roi-chip'), t25chip=$('t25-chip'), offers=$('offers-chip'), admit=$('admit-chip');
     if(chip)chip.classList.toggle('focus',!!(state.chipFocus&&state.roi&&state.view==='board'));
     if(t25chip)t25chip.classList.toggle('focus',!!(state.t25Focus&&state.top25&&state.view==='board'));
+    if(offers)offers.classList.toggle('focus',!!(state.offerFocus&&state.offers&&state.view==='board'));
+    if(admit)admit.classList.toggle('focus',!!(state.admitFocus&&state.admitDays&&state.view==='board'));
     hasCard=false;
-    if(!state.chipFocus&&!state.t25Focus&&state.focus){
+    if(!state.chipFocus&&!state.t25Focus&&!state.offerFocus&&!state.admitFocus&&state.focus){
       el=document.querySelector('.card[data-c="'+state.focus.col+'"][data-i="'+state.focus.idx+'"]');
       if(el){el.classList.add('focus');hasCard=true;}
     }
@@ -2583,15 +2817,17 @@
       return;
     }
     if(state.view==='top25')h='<span><b>OK</b>Admissions</span><span><b>Back</b>Admissions</span>';
-    else if(state.view==='roi')h='<span><b>Back</b>Board</span>';
+    else if(state.view==='roi'||state.view==='offers'||state.view==='admitDays')h='<span><b>Back</b>Board</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows()&&state.sgSortFocus)h='<span><b>\u25c0\u25b6</b>Sort / Filter</span><span><b>OK</b>Choose</span><span><b>\u25bc</b>List</span><span><b>Back</b>Close</span>';
     else if(state.view==='detail'&&state.popupOpen&&sgHasRows())h='<span><b>\u25c0\u25b6</b>Cards</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span><span><b>\u25b2</b>(top) Sort</span>';
     else if(state.view==='detail'&&state.popupOpen)h='<span><b>\u25c0\u25b6</b>Cards</span><span><b>\u25b2\u25bc</b>Scroll</span><span><b>OK</b>Close</span><span><b>Back</b>Close</span>';
     else if(state.view==='detail'&&updateBtnFocused())h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Cards</span><span><b>OK</b>Update</span><span><b>Back</b>Board</span>';
     else if(state.view==='detail')h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Cards</span><span><b>OK</b>Expand</span><span><b>Back</b>Board</span>';
-    else if(state.t25Focus)h='<span><b>OK</b>Top 25</span><span><b>\u25bc</b>Schools</span>'+(state.roi?'<span><b>\u25c4</b>ROI</span>':'')+'<span><b>Back</b>Daybreak</span>';
-    else if(state.chipFocus)h='<span><b>OK</b>ROI Ladder</span><span><b>\u25bc</b>Schools</span>'+(state.top25?'<span><b>\u25ba</b>Top 25</span>':'')+'<span><b>Back</b>Daybreak</span>';
-    else h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Move</span>'+(focusedSchool()&&focusedSchool().hasDetail?'<span><b>OK</b>Details</span>':'')+(state.roi?'<span><b>\u25b2</b>ROI</span>':(state.top25?'<span><b>\u25b2</b>Top 25</span>':''))+'<span><b>Back</b>Daybreak</span>';
+    else if(state.t25Focus)h='<span><b>OK</b>Top 25</span><span><b>\u25bc</b>Schools</span><span><b>\u25c4\u25ba</b>Header</span><span><b>Back</b>Daybreak</span>';
+    else if(state.chipFocus)h='<span><b>OK</b>ROI Ladder</span><span><b>\u25bc</b>Schools</span><span><b>\u25c4\u25ba</b>Header</span><span><b>Back</b>Daybreak</span>';
+    else if(state.offerFocus)h='<span><b>OK</b>Offers</span><span><b>\u25bc</b>Schools</span><span><b>\u25c4\u25ba</b>Header</span><span><b>Back</b>Daybreak</span>';
+    else if(state.admitFocus)h='<span><b>OK</b>Admit days</span><span><b>\u25bc</b>Schools</span><span><b>\u25c4\u25ba</b>Header</span><span><b>Back</b>Daybreak</span>';
+    else h='<span><b>\u25b2\u25bc\u25c0\u25b6</b>Move</span>'+(focusedSchool()&&focusedSchool().hasDetail?'<span><b>OK</b>Details</span>':'')+(state.roi||state.top25||state.offers||state.admitDays?'<span><b>\u25b2</b>Header</span>':'')+'<span><b>Back</b>Daybreak</span>';
     $('hints').innerHTML=h;
     paintRotateInd();
     if($('stage'))$('stage').setAttribute('data-view', state.mode==='kw'?'kw':state.view);
@@ -2630,6 +2866,7 @@
     }
     $('cols').style.gridTemplateColumns='repeat('+state.cols.length+',minmax(0,1fr))';
     $('cols').innerHTML=h;
+    renderWhatsNext();
     state.focus=null;
     for(i=0;i<state.cols.length&&keepId!==null;i++)for(j=0;j<state.cols[i].items.length;j++)
       if(state.cols[i].items[j].id===keepId)state.focus={col:i,idx:j};
@@ -2768,6 +3005,8 @@
       body=dLines(enrichAcademicsWithSubmit(acad, s))+aiCounselorHtml(d);
     }else if(key==='scattergram'){
       title=esc(sgChartTitle(d.marist_scattergram)); body=sgPopupHtml(d.marist_scattergram);
+    }else if(key==='astral_fit'){
+      title='For The Astral Realm'; body=astralFitBodyHtml(s.astral_fit, null)||'<p class="prose">\u2014</p>';
     }else if(key==='internships'){
       title='Internships'; body=dLines(d.internships||[]);
     }else if(key==='alumni'){
@@ -3110,6 +3349,17 @@
     else if(m.source)body+='<p class="marist-note">'+esc(m.source)+'</p>';
     return dSec('marist','Marist classmates','<div class="marist-body">'+body+'</div>','marist');
   }
+  function astralFitBodyHtml(a, sourceLimit){
+    var h='', i, lim=sourceLimit==null?a.sources.length:Math.max(0,sourceLimit);
+    if(!a||!a.lines||!a.lines.length)return '';
+    for(i=0;i<a.lines.length;i++)h+='<p class="astral-line">'+esc(a.lines[i])+'</p>';
+    if(a.sources&&a.sources.length&&lim>0){
+      h+='<p class="astral-sources"><b>Sources</b>';
+      for(i=0;i<a.sources.length&&i<lim;i++){if(i)h+=' \u00b7 ';h+=esc(stripUrl(a.sources[i]));}
+      h+='</p>';
+    }
+    return '<div class="astral-body">'+h+'</div>';
+  }
   function trimRows(rows, limit){
     if(!rows||!rows.length)return [];
     if(rows.length<=limit)return rows.slice();
@@ -3178,6 +3428,7 @@
       secs.push(dSec('','Academics',body,'academics'));
     })();
     if(d.marist_scattergram)secs.push(dSec('sg',esc(sgChartTitle(d.marist_scattergram)),sgCardHtml(d.marist_scattergram,trim.sg!==false,trim.sgh),'scattergram'));
+    if(s.astral_fit)secs.push(dSec('astral','For The Astral Realm',astralFitBodyHtml(s.astral_fit,trim.astral),'astral_fit'));
     if(d.internships&&d.internships.length)secs.push(dSec('','Internships',dLines(trimRows(d.internships, listN)),'internships'));
     if(d.alumni&&d.alumni.length)secs.push(dSec('','Alumni',dLines(trimRows(d.alumni, listN)),'alumni'));
     if(d.marist_now&&d.marist_now.length){
@@ -3438,28 +3689,39 @@
     if(!opts.skipClosePopup)closeCardPopup();
     $('detail').style.setProperty('--accent', accent);
     // Prefer full content; if it won't fit at >=18px, shorten Status history / Facts first, then lists.
-    trim={hist:5, facts:6, list:8, why:5, marist:6};
+    trim={hist:5, facts:6, list:8, why:5, marist:6, astral:2};
     steps=[
-      {hist:5, facts:6, list:8, why:5, marist:6, sg:true, sgh:420},
-      {hist:3, facts:4, list:8, why:5, marist:6, sg:true, sgh:400},
-      {hist:2, facts:3, list:6, why:4, marist:4, sg:true, sgh:380},
-      {hist:1, facts:2, list:5, why:3, marist:3, sg:true, sgh:330},
-      {hist:0, facts:2, list:5, why:3, marist:3, sg:true, sgh:300},
-      {hist:1, facts:2, list:5, why:3, marist:3, sg:false, sgh:360},
-      {hist:0, facts:0, list:4, why:3, marist:2, sg:false, sgh:340}
+      {hist:5, facts:6, list:8, why:5, marist:6, astral:2, sg:true, sgh:420},
+      {hist:3, facts:4, list:8, why:5, marist:6, astral:1, sg:true, sgh:400},
+      {hist:2, facts:3, list:6, why:4, marist:4, astral:0, sg:true, sgh:380},
+      {hist:1, facts:2, list:5, why:3, marist:3, astral:0, sg:true, sgh:330},
+      {hist:0, facts:2, list:5, why:3, marist:3, astral:0, sg:true, sgh:300},
+      {hist:1, facts:2, list:5, why:3, astral:0, sg:false, sgh:360},
+      {hist:0, facts:0, list:4, why:3, marist:2, astral:0, sg:false, sgh:340}
     ];
-    function fitFrom(start){
-      var k;
+    var sourceFit=false, fitFound=false;
+    function fitFrom(start, sourceLimit){
+      var k, step;
+      fitFound=false;
       for(k=start;k<steps.length;k++){
-        trim=steps[k];
+        step=steps[k];
+        trim={hist:step.hist, facts:step.facts, list:step.list, why:step.why, marist:step.marist,
+          astral:sourceLimit==null?step.astral:sourceLimit, sg:step.sg, sgh:step.sgh};
         secs=buildDetailBody(s, trim);
         $('detail').innerHTML=heroHtml(s,wxBand)+(secs.length?'<div class="d-body">'+secs.join('')+'</div>':'');
         fitLogoImgsIn($('detail'));
-        if(layoutDetail())return k;
+        if(layoutDetail()){
+          fitFound=true;
+          sourceFit=sourceLimit!=null&&sourceLimit>0;
+          return k;
+        }
       }
       return steps.length-1;
     }
-    si=fitFrom(0);
+    // Keep Astral source links whenever any existing trim step fits; only use
+    // the original per-step source trimming if the source-preserving ladder fails.
+    si=fitFrom(0,2);
+    if(!sourceFit)si=fitFrom(0);
     // Soft refresh restores prior card focus; user open lands on first section card.
     if(opts.keepFocus!=null&&opts.keepFocus>=0)state.cardFocus=opts.keepFocus;
     else state.cardFocus=firstDetailCardFocus();
@@ -3468,8 +3730,10 @@
       fitLogoImgsIn($('detail'));
       // Logos/fonts can settle after the first pass; if it no longer fits, trim one step further.
       if(!layoutDetail()&&si<steps.length-1&&state.view==='detail'&&!state.popupOpen&&state.detail===s.id){
+        var nextStart=si+1, keepSources=sourceFit;
         keep=state.cardFocus;
-        si=fitFrom(si+1);
+        si=fitFrom(nextStart,keepSources?2:null);
+        if(keepSources&&!fitFound)si=fitFrom(nextStart);
         state.cardFocus=keep;
       }
       paintCardFocus();
@@ -3540,6 +3804,7 @@
       $('detail').hidden=true;
       $('detail').innerHTML='';
       $('cols').hidden=false;
+      renderWhatsNext();
       document.querySelector('.head-r').style.visibility='';
       $('title').style.display='';
       paintFocus();
@@ -3552,6 +3817,7 @@
     renderDetail(s, {skipClosePopup:wasPopup, keepFocus:keepFocus});
     $('detail').hidden=false;
     $('cols').hidden=true;
+    if($('whats-next'))$('whats-next').hidden=true;
     if($('roi'))$('roi').hidden=true;
     if($('also'))$('also').hidden=true;
     document.querySelector('.head-r').style.visibility='hidden';
@@ -3642,6 +3908,87 @@
     chip.hidden=!on;
     if(!on){state.chipFocus=false;chip.classList.remove('focus');}
     syncT25Chip();
+    syncOffersChip();
+    syncAdmitChip();
+  }
+  function syncOffersChip(){
+    var chip=$('offers-chip'), on;
+    if(!chip)return;
+    on=!!(state.offers&&state.mode==='admissions'&&state.view==='board');
+    chip.hidden=!on;
+    if(!on){state.offerFocus=false;chip.classList.remove('focus');}
+  }
+  function syncAdmitChip(){
+    var chip=$('admit-chip'), on;
+    if(!chip)return;
+    on=!!(state.admitDays&&state.mode==='admissions'&&state.view==='board');
+    chip.hidden=!on;
+    if(!on){state.admitFocus=false;chip.classList.remove('focus');}
+  }
+  function renderWhatsNext(){
+    var el=$('whats-next'), h;
+    if(!el)return;
+    h=state.data?whatsNextHtml(state.data.whats_next):'';
+    el.innerHTML=h;
+    el.hidden=!h;
+  }
+  function hideAdmissionsScreens(){
+    if($('roi')){$('roi').hidden=true;$('roi').innerHTML='';}
+    if($('offers')){$('offers').hidden=true;$('offers').innerHTML='';}
+    if($('admit-days')){$('admit-days').hidden=true;$('admit-days').innerHTML='';}
+    if($('top25')){$('top25').hidden=true;$('top25').innerHTML='';}
+  }
+  function showOffers(on){
+    var head=document.querySelector('.head');
+    if(on&&!state.offers)return;
+    if(on&&state.view==='detail')showDetail(false);
+    state.view=on?'offers':'board';
+    if(on){
+      state.chipFocus=false;state.t25Focus=false;state.admitFocus=false;state.offerFocus=true;
+      hideAdmissionsScreens();
+      $('offers').innerHTML=offerShowdownHtml(state.offers);$('offers').hidden=false;
+      $('cols').hidden=true;$('detail').hidden=true;
+      if($('also'))$('also').hidden=true;
+      if($('whats-next'))$('whats-next').hidden=true;
+      if(head)head.hidden=false;
+      document.querySelector('.head-r').style.visibility='hidden';$('title').style.display='none';
+      syncRoiChip();
+    }else{
+      $('offers').hidden=true;$('offers').innerHTML='';$('cols').hidden=false;
+      if(head)head.hidden=false;
+      document.querySelector('.head-r').style.visibility='';$('title').style.display='';
+      state.offerFocus=!!state.offers;state.chipFocus=false;state.t25Focus=false;state.admitFocus=false;
+      syncRoiChip();renderWhatsNext();
+      if($('also')&&state.data&&state.data.also&&state.data.also.length){$('also').hidden=false;$('also').innerHTML=alsoHtml(state.data.also);}
+      layoutBoard();paintFocus();
+    }
+    setHints();scheduleRotate();
+  }
+  function showAdmitDays(on){
+    var head=document.querySelector('.head');
+    if(on&&!state.admitDays)return;
+    if(on&&state.view==='detail')showDetail(false);
+    state.view=on?'admitDays':'board';
+    if(on){
+      state.chipFocus=false;state.t25Focus=false;state.offerFocus=false;state.admitFocus=true;
+      hideAdmissionsScreens();
+      $('admit-days').innerHTML=admitDaysHtml(state.admitDays);$('admit-days').hidden=false;
+      $('cols').hidden=true;$('detail').hidden=true;
+      if($('also'))$('also').hidden=true;
+      if($('whats-next'))$('whats-next').hidden=true;
+      if(head)head.hidden=false;
+      document.querySelector('.head-r').style.visibility='hidden';$('title').style.display='none';
+      syncRoiChip();
+    }else{
+      $('admit-days').hidden=true;$('admit-days').innerHTML='';$('cols').hidden=false;
+      if(head)head.hidden=false;
+      document.querySelector('.head-r').style.visibility='';$('title').style.display='';
+      state.admitFocus=!!state.admitDays;state.chipFocus=false;state.t25Focus=false;state.offerFocus=false;
+      syncRoiChip();renderWhatsNext();
+      if($('also')&&state.data&&state.data.also&&state.data.also.length){$('also').hidden=false;$('also').innerHTML=alsoHtml(state.data.also);}
+      layoutBoard();paintFocus();
+    }
+    setHints();scheduleRotate();
   }
   function showRoi(on){
     var head=document.querySelector('.head');
@@ -3656,15 +4003,19 @@
       renderRoiPage();
       $('roi').hidden=false;$('cols').hidden=true;$('detail').hidden=true;
       if($('also'))$('also').hidden=true;
+      if($('whats-next'))$('whats-next').hidden=true;
       document.querySelector('.head-r').style.visibility='hidden';
       $('title').style.display='none';
       $('roi-chip').hidden=true;
       if($('t25-chip'))$('t25-chip').hidden=true;
+      syncOffersChip();
+      syncAdmitChip();
     }else{
       $('roi').hidden=true;$('roi').innerHTML='';$('cols').hidden=false;
       document.querySelector('.head-r').style.visibility='';
       $('title').style.display='';
       syncRoiChip();
+      renderWhatsNext();
       if($('also')&&state.data&&state.data.also&&state.data.also.length){
         $('also').hidden=false;$('also').innerHTML=alsoHtml(state.data.also);
       }
@@ -3695,6 +4046,7 @@
     if(s)renderDetail(s);else{$('detail').innerHTML='';closeCardPopup();}
     $('detail').hidden=!s;
     $('cols').hidden=!!s;
+    if($('whats-next'))$('whats-next').hidden=!!s;
     if($('top25'))$('top25').hidden=true;
     var headEl=document.querySelector('.head');
     if(headEl)headEl.hidden=false;
@@ -3862,6 +4214,7 @@
       $('detail').hidden=true;
       if($('roi'))$('roi').hidden=true;
       if($('also'))$('also').hidden=true;
+      if($('whats-next'))$('whats-next').hidden=true;
       if(head)head.hidden=true;
       syncRoiChip();
       layoutTop25();
@@ -3875,6 +4228,7 @@
       $('cols').hidden=false;
       document.querySelector('.head-r').style.visibility='';
       $('title').style.display='';
+      renderWhatsNext();
       state.t25Focus=!!state.top25;
       state.chipFocus=false;
       syncRoiChip();
@@ -3890,7 +4244,7 @@
   }
 
   function render(d){
-    var wasView=state.view, wasDetail=state.detail, keepChip=state.chipFocus;
+    var wasView=state.view, wasDetail=state.detail, keepChip=state.chipFocus, keepOffer=state.offerFocus, keepAdmit=state.admitFocus;
     var wasPopup=isUiBusy(), keepCkey='', keepScroll=0, keepFocus=state.cardFocus|0;
     var kwSub, also, alsoList;
     // Capture popup/detail UI state before board rebuild tears down cards.
@@ -3904,6 +4258,8 @@
     state.data=d;
     state.roi=d.roi||null;
     state.top25=d.top25||null;
+    state.offers=d.offers||null;
+    state.admitDays=d.admit_days||null;
     if(!state.top25)stopRotate();
     kwSub=document.getElementById('kw-sub');
     if(kwSub){kwSub.hidden=true;kwSub.textContent='';}
@@ -3919,7 +4275,7 @@
       else{also.hidden=true;also.innerHTML='';}
     }
     // Keep detail+popup visible during soft restore so nothing flashes closed.
-    if(wasView==='roi'||(wasView==='detail'&&!wasPopup)){
+    if(wasView==='roi'||wasView==='offers'||wasView==='admitDays'||(wasView==='detail'&&!wasPopup)){
       $('cols').hidden=false;$('detail').hidden=true;$('roi').hidden=true;$('roi').innerHTML='';
     }else if(wasView==='detail'&&wasPopup){
       if($('roi')){$('roi').hidden=true;$('roi').innerHTML='';}
@@ -3933,6 +4289,8 @@
     if(wasView==='top25'&&state.top25)showTop25(true);
     else if((top25Pinned()&&state.top25&&wasView!=='detail'&&wasView!=='roi'))showTop25(true);
     else if(wasView==='roi'&&state.roi)showRoi(true);
+    else if(wasView==='offers'&&state.offers)showOffers(true);
+    else if(wasView==='admitDays'&&state.admitDays)showAdmitDays(true);
     else if(wasView==='detail'&&wasDetail){
       softRestoreDetail(wasDetail, {
         ckey:keepCkey,
@@ -3941,6 +4299,13 @@
         popup:wasPopup
       });
       scheduleRotate();
+    }else if(wasView==='offers'||wasView==='admitDays'){
+      state.view='board';
+      state.offerFocus=false;state.admitFocus=false;
+      if($('offers')){$('offers').hidden=true;$('offers').innerHTML='';}
+      if($('admit-days')){$('admit-days').hidden=true;$('admit-days').innerHTML='';}
+      syncRoiChip();renderWhatsNext();paintFocus();
+      scheduleRotate();
     }else{
       if(wasView==='top25'){
         if($('top25')){$('top25').hidden=true;$('top25').innerHTML='';}
@@ -3948,6 +4313,8 @@
         $('cols').hidden=false;
       }
       state.chipFocus=!!(keepChip&&state.roi);
+      state.offerFocus=!!(keepOffer&&state.offers);
+      state.admitFocus=!!(keepAdmit&&state.admitDays);
       paintFocus();
       scheduleRotate();
     }
@@ -3955,7 +4322,7 @@
   function blank(){
     // Never wipe the screen while a popup is open (failed refresh stays put).
     if(isUiBusy())return;
-    state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,chipFocus:false,t25Focus:false,view:'board',
+    state={cols:[],focus:null,detail:null,detailPage:1,detailPages:1,data:null,roi:null,top25:null,offers:null,admitDays:null,chipFocus:false,t25Focus:false,offerFocus:false,admitFocus:false,view:'board',
       cardFocus:0,popupOpen:false,mode:'admissions',kwFocus:0,sgSortKey:'gpa',sgSortDir:'desc',sgSortFocus:null,sgFilter:'all',
       detailOpenBaselineMs:null};
     closeCardPopup();
@@ -3963,6 +4330,9 @@
     $('stage').hidden=true;
     $('cols').innerHTML='';$('cols').className='cols';$('detail').innerHTML='';$('detail').hidden=true;$('cols').hidden=false;
     if($('roi')){$('roi').innerHTML='';$('roi').hidden=true;}
+    if($('offers')){$('offers').innerHTML='';$('offers').hidden=true;}
+    if($('admit-days')){$('admit-days').innerHTML='';$('admit-days').hidden=true;}
+    if($('whats-next')){$('whats-next').innerHTML='';$('whats-next').hidden=true;}
     if($('also')){$('also').innerHTML='';$('also').hidden=true;}
     if($('roi-chip')){$('roi-chip').hidden=true;$('roi-chip').classList.remove('focus');}
     if($('t25-chip')){$('t25-chip').hidden=true;$('t25-chip').classList.remove('focus');}
@@ -4413,7 +4783,12 @@
     $('counts').innerHTML='';
     if($('roi-chip')){$('roi-chip').hidden=true;$('roi-chip').classList.remove('focus');}
     if($('t25-chip')){$('t25-chip').hidden=true;$('t25-chip').classList.remove('focus');}
+    if($('offers-chip')){$('offers-chip').hidden=true;$('offers-chip').classList.remove('focus');}
+    if($('admit-chip')){$('admit-chip').hidden=true;$('admit-chip').classList.remove('focus');}
     if($('roi')){$('roi').hidden=true;$('roi').innerHTML='';}
+    if($('offers')){$('offers').hidden=true;$('offers').innerHTML='';}
+    if($('admit-days')){$('admit-days').hidden=true;$('admit-days').innerHTML='';}
+    if($('whats-next')){$('whats-next').hidden=true;$('whats-next').innerHTML='';}
     if($('also')){$('also').hidden=true;$('also').innerHTML='';}
     // Keep popup open; do not clear detail chrome that KW does not use.
     $('cols').hidden=false;
@@ -4462,7 +4837,12 @@
     $('counts').innerHTML='';
     if($('roi-chip')){$('roi-chip').hidden=true;$('roi-chip').classList.remove('focus');}
     if($('t25-chip')){$('t25-chip').hidden=true;$('t25-chip').classList.remove('focus');}
+    if($('offers-chip')){$('offers-chip').hidden=true;$('offers-chip').classList.remove('focus');}
+    if($('admit-chip')){$('admit-chip').hidden=true;$('admit-chip').classList.remove('focus');}
     if($('roi')){$('roi').hidden=true;$('roi').innerHTML='';}
+    if($('offers')){$('offers').hidden=true;$('offers').innerHTML='';}
+    if($('admit-days')){$('admit-days').hidden=true;$('admit-days').innerHTML='';}
+    if($('whats-next')){$('whats-next').hidden=true;$('whats-next').innerHTML='';}
     if($('also')){$('also').hidden=true;$('also').innerHTML='';}
     $('detail').hidden=true;$('detail').innerHTML='';
     $('cols').hidden=false;
@@ -4567,9 +4947,27 @@
     }, reloadPollMs());
   }
 
+  function headerChips(){
+    var out=[];
+    if(state.roi&&state.mode==='admissions')out.push({name:'roi',el:$('roi-chip')});
+    if(state.top25&&state.mode==='admissions')out.push({name:'top25',el:$('t25-chip')});
+    if(state.offers&&state.mode==='admissions')out.push({name:'offers',el:$('offers-chip')});
+    if(state.admitDays&&state.mode==='admissions')out.push({name:'admit',el:$('admit-chip')});
+    return out;
+  }
+  function headerFocusActive(){return !!(state.chipFocus||state.t25Focus||state.offerFocus||state.admitFocus);}
+  function setHeaderFocus(name){
+    state.chipFocus=name==='roi';state.t25Focus=name==='top25';state.offerFocus=name==='offers';state.admitFocus=name==='admit';
+  }
+  function focusedHeaderName(){
+    if(state.chipFocus)return 'roi';
+    if(state.t25Focus)return 'top25';
+    if(state.offerFocus)return 'offers';
+    if(state.admitFocus)return 'admit';
+    return '';
+  }
   function leaveHeader(){
-    state.chipFocus=false;
-    state.t25Focus=false;
+    state.chipFocus=false;state.t25Focus=false;state.offerFocus=false;state.admitFocus=false;
     if(!state.focus){
       for(var i=0;i<state.cols.length;i++)if(state.cols[i].items.length){state.focus={col:i,idx:0};break;}
     }
@@ -4577,14 +4975,15 @@
     paintFocus();
   }
   function move(dir){
-    if(state.chipFocus||state.t25Focus){
-      if(dir==='right'&&state.chipFocus&&state.top25&&state.view==='board'){
-        state.chipFocus=false;state.t25Focus=true;paintFocus();return;
+    if(headerFocusActive()){
+      var chips=headerChips(), current=focusedHeaderName(), i, next;
+      if(dir==='down'){leaveHeader();return;}
+      if(dir==='left'||dir==='right'){
+        for(i=0;i<chips.length;i++)if(chips[i].name===current)break;
+        if(i>=chips.length)i=0;
+        next=dir==='right'?i+1:i-1;
+        if(next>=0&&next<chips.length){setHeaderFocus(chips[next].name);paintFocus();}
       }
-      if(dir==='left'&&state.t25Focus&&state.roi&&state.view==='board'){
-        state.t25Focus=false;state.chipFocus=true;paintFocus();return;
-      }
-      if(dir==='down')leaveHeader();
       return;
     }
     var f=state.focus;
@@ -4592,8 +4991,12 @@
     if(dir==='up'||dir==='down'){
       var n=state.cols[f.col].items.length, to=f.idx+(dir==='down'?1:-1);
       if(to<0){
-        if(state.roi){state.chipFocus=true;state.t25Focus=false;paintFocus();}
-        else if(state.top25&&state.mode==='admissions'){state.t25Focus=true;paintFocus();}
+        if(state.roi)setHeaderFocus('roi');
+        else if(state.top25&&state.mode==='admissions')setHeaderFocus('top25');
+        else if(state.offers)setHeaderFocus('offers');
+        else if(state.admitDays)setHeaderFocus('admit');
+        else return;
+        paintFocus();
         return;
       }
       if(to>=n)return;
@@ -4770,10 +5173,12 @@
     if(isBack){
       e.preventDefault();
       if(state.view==='roi'){showRoi(false);return;}
+      if(state.view==='offers'){showOffers(false);return;}
+      if(state.view==='admitDays'){showAdmitDays(false);return;}
       if(state.view==='detail'||state.detail){showDetail(false);return;}
       location.href=backUrl();return;
     }
-    if(state.view==='roi')return;
+    if(state.view==='roi'||state.view==='offers'||state.view==='admitDays')return;
     if(state.view==='detail'){
       if(code===13||e.key==='Enter'){e.preventDefault();openFocusedCardPopup();return;}
       dir=code===37?'left':code===39?'right':code===38?'up':code===40?'down':'';
@@ -4784,6 +5189,8 @@
       e.preventDefault();
       if(state.t25Focus)showTop25(true);
       else if(state.chipFocus)showRoi(true);
+      else if(state.offerFocus)showOffers(true);
+      else if(state.admitFocus)showAdmitDays(true);
       else showDetail(true);
       return;
     }
@@ -4840,6 +5247,14 @@
     chip=e.target.closest?e.target.closest('#roi-chip'):null;
     if(chip&&state.roi&&state.view==='board'){
       e.preventDefault();state.chipFocus=true;paintFocus();showRoi(true);return;
+    }
+    chip=e.target.closest?e.target.closest('#offers-chip'):null;
+    if(chip&&state.offers&&state.view==='board'){
+      e.preventDefault();setHeaderFocus('offers');paintFocus();showOffers(true);return;
+    }
+    chip=e.target.closest?e.target.closest('#admit-chip'):null;
+    if(chip&&state.admitDays&&state.view==='board'){
+      e.preventDefault();setHeaderFocus('admit');paintFocus();showAdmitDays(true);return;
     }
     if(state.view==='detail'){
       btn=e.target.closest?e.target.closest('.d-update-btn'):null;
