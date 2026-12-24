@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T21:30:13.876Z",
+ "generatedAt": "2026-12-24T21:45:16.640Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7682,8 +7682,13 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-24T21:30:13.876Z",
+  "at": "2026-12-24T21:45:16.640Z",
   "ran": [
+   "alerts",
+   "stockNews",
+   "worldNews",
+   "extended",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -14050,8 +14055,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-24T21:27:37.358Z",
-  "lastAttempt": "2026-12-24T21:27:37.358Z",
+  "asOf": "2026-12-24T21:45:16.640Z",
+  "lastAttempt": "2026-12-24T21:45:16.640Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14608,8 +14613,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-24T21:27:37.358Z",
-  "lastAttempt": "2026-12-24T21:27:37.358Z",
+  "asOf": "2026-12-24T21:45:16.640Z",
+  "lastAttempt": "2026-12-24T21:45:16.640Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15884,7 +15889,7 @@
    14.3
   ],
   "asOf": "2026-12-22T22:15:16.470Z",
-  "lastAttempt": "2026-12-24T21:30:13.876Z",
+  "lastAttempt": "2026-12-24T21:45:16.640Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16095,44 +16100,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-24T21:27:37.358Z",
-  "lastAttempt": "2026-12-24T21:27:37.358Z",
+  "asOf": "2026-12-24T21:45:16.640Z",
+  "lastAttempt": "2026-12-24T21:45:16.640Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 140.76,
-    "time": 1798147500,
+    "price": 140.78,
+    "time": 1798148400,
     "ref": 141.83,
     "refTime": 1798135200,
-    "change": -1.0700000000000216,
-    "changePct": -0.7544243107946285
+    "change": -1.0500000000000114,
+    "changePct": -0.740322921807806
    },
    "TSLA": {
     "session": "post",
-    "price": 392.1193,
-    "time": 1798147500,
+    "price": 392.2,
+    "time": 1798148400,
     "ref": 393.52,
     "refTime": 1798135200,
-    "change": -1.400699999999972,
-    "changePct": -0.3559412482211761
+    "change": -1.3199999999999932,
+    "changePct": -0.33543403130717453
    },
    "SPCX": {
     "session": "post",
-    "price": 154.74,
-    "time": 1798147500,
+    "price": 154.7999,
+    "time": 1798148400,
     "ref": 155.15,
     "refTime": 1798135200,
-    "change": -0.4099999999999966,
-    "changePct": -0.26426039316789984
+    "change": -0.35009999999999764,
+    "changePct": -0.22565259426361434
    },
    "ANT": {
     "session": "post",
-    "price": 157.45,
-    "time": 1798147500,
+    "price": 157.68,
+    "time": 1798148400,
     "ref": 157.05,
     "refTime": 1798135201,
-    "change": 0.39999999999997726,
-    "changePct": 0.2546959567016729
+    "change": 0.6299999999999955,
+    "changePct": 0.4011461318051547
    }
   }
  },
@@ -16142,6 +16147,13 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVdVMlZQUURnVTEtR0xiOWNLU3BrdlJsUHFQY241RW82d1pfNHdSQjl0Y1preXJUZmNIWTVQOUxHNkxxT19JRGc2aThVcVlMSFlYdndaVVpKZ0RucG1NaHhQVFM1MEpuSDNYZy02QVlFcU53Z0hhM0NtRDl3eVZ1emxvV2sxQlgxYU1NQW53QTAzNFNLVWc5TXlMUzN3SXR2bXhFN0JpUkxsMVZJc2JDeFJHR0htNEpoWEF1WDdsenlPX08wODdoWlcwN1p0eWRKZjRNc252RQ?oc=5",
+      "pub": "2026-12-24T21:34:46.000Z",
+      "sum": ""
+     },
      {
       "hd": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
       "src": "Yahoo Finance",
@@ -16309,20 +16321,13 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRHJJOTBrNmV6TVpVM2RHT3R6VHp3TWpmQ0Z3dEJzVDBmN3N2VkhmQnBTVjNobmRlRnBJTGlPOTRKMXlaeHNuQUpXNXlHNVk3U0RZZERjdGVySGNTZHBVQllVNDg?oc=5",
       "pub": "2026-12-23T21:49:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-      "pub": "2026-12-23T21:02:55.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 111,
      "Yahoo": 9,
      "Google News": 51,
-     "Nasdaq": 9,
+     "Nasdaq": 8,
      "Seeking Alpha": 20
     }
    },
@@ -16692,7 +16697,7 @@
     ],
     "fetched": {
      "Finnhub": 174,
-     "Yahoo": 16,
+     "Yahoo": 15,
      "Google News": 37,
      "Nasdaq": 0,
      "Seeking Alpha": 17
@@ -16841,17 +16846,17 @@
       "sum": "The Dow Jones Industrial Average rose 0.65% to 50,106.46, while the S&P 500 gained 0.82% to 7,378.44"
      },
      {
+      "hd": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmhqZHlmcXpRQVVsc1BBMnVscVp4VldXMExPbzRmYzh0RUVWekx6S2NGUEFmT0t2N2o3VURfUm5qS2V3WlBOYkozdWdyTS1vLWVhTDBXa1JheW5pOF9XaE9ndy02anN2NGxiTXJYNXRkaGJPVkE1eEQ4bndtNEo5ZkI5MGM4eEZSMU9yaw?oc=5",
+      "pub": "2026-12-23T20:59:04.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Anthropic’s AI agents could hide misconduct from the company’s safety systems, study finds",
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUlQa2JDM3pMUUhOd3phSm9RVUcyZXMyeDNqN3prTGJXd2p5VWpCYktid3dYdWRTa2lkVWdVQUs1eDhVWGlkRzFkQXloNjJPUU4zcEFnN1lRSy01MTdBeUdmc0kzSWgybm50WXZIWlhhWjVrT09wdG0yQTVBR1I3ckgxaWdMVWJ0cDBDaWNCQnA4NE15YmR2X3dsQmNQNEluOXh1a3o4UDc4ZlA5UE5kN3VFdGJ6MWNUUlZDcVpKYXpCUG9rbTZJaWhGc2c?oc=5",
       "pub": "2026-12-23T20:05:00.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmhqZHlmcXpRQVVsc1BBMnVscVp4VldXMExPbzRmYzh0RUVWekx6S2NGUEFmT0t2N2o3VURfUm5qS2V3WlBOYkozdWdyTS1vLWVhTDBXa1JheW5pOF9XaE9ndy02anN2NGxiTXJYNXRkaGJPVkE1eEQ4bndtNEo5ZkI5MGM4eEZSMU9yaw?oc=5",
-      "pub": "2026-12-23T19:38:01.000Z",
       "sum": ""
      },
      {
@@ -16885,18 +16890,32 @@
     }
    }
   },
-  "asOf": "2026-12-24T21:15:14.690Z",
-  "lastAttempt": "2026-12-24T21:15:14.690Z",
+  "asOf": "2026-12-24T21:45:16.640Z",
+  "lastAttempt": "2026-12-24T21:45:16.640Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVFaQW1qSC1QdzhGUW1FeFJnU241ZVVlekZxWHFYU1NtQ2Nsc1ZoUzZXVk9DV2UxR2NmWTAydC1HaE9CQTJ1MVI0Z1JyRzlSazQzeVhfWF9tLXhCUTY2Z3V5a2l0TjdrdWlfT20ta0s4bHZOMG9YQkFnZ1ZLc1VFU3JrblFBdEYwOEhaVEhrSGxudklkb3JvR0ZsN0hYX2dvWXVWb3BmLTRNbHc?oc=5",
+    "pub": "2026-12-24T21:32:38.000Z",
+    "sum": ""
+   },
    {
     "hd": "In Nazareth, Christmas and a new Israeli government bring some hope",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
     "pub": "2026-12-24T21:03:51.000Z",
     "sum": "Nazareth, where Jesus is believed to have grown up, hosts a traditional Christmas market where the local Arab Christian community, along with their Muslim and Jewish neighbors, gathers with their families to enjoy the holiday spirit."
+   },
+   {
+    "hd": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-24T20:56:02.000Z",
+    "sum": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
    },
    {
     "hd": "Cuba on edge as rumors of potential US military action rattle island",
@@ -16997,6 +17016,13 @@
     "sum": ""
    },
    {
+    "hd": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+    "src": "France 24",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTdiUWFORV90bUxIVmdyY0FzR0g2QkJYZUpzcDJ4d3FaeWVJYjZEb1VQNlViazVyeEV2NlhXODdyWnJuOEstd040NEpiRl9ma0VjWUpjNlA0cFQ4dm9Ca3NNVmNoYWxZejFHaG9QQ2JpZXctSTFjdHktRUc0d056RWxyYUtsMDNtMXUyNHZiU0NoTUZ4enM4Yzg2MU9Pek9rYTZNbVRRZ21VY3lKdURxWDk2VWJEVjBncUFJaS1fRWhjZ3JtV3BLWi1sYw?oc=5",
+    "pub": "2026-12-24T15:18:33.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
@@ -17079,27 +17105,6 @@
     "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-24T12:35:23.000Z",
     "sum": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late."
-   },
-   {
-    "hd": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-    "src": "AFP",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1FHcUxwQU5qRl9QNEdsMFRlTmROdmhCSWpvNG5GVVFObGI5SGRvOWlOLU1uaGRhVjFtM2EwaHFUdUpPUEkyWXdGYUZaazJIWk9nYkNxLWo3eHpHbFJnQ1ZUbjFURHpuaWJKcV9ITVpSYnhnSklVSXRMelRIRF95S0RiRWxtQQ?oc=5",
-    "pub": "2026-12-24T12:07:41.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5",
-    "pub": "2026-12-24T12:04:56.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "U.K. expands list of military sites designated as no-drone zones",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/24/uk-expands-list-military-sites-designated-no-drone-zones/",
-    "pub": "2026-12-24T12:00:00.000Z",
-    "sum": "At 155 military facilities across Britain, military officials will have the authority to shoot down drones that enter restricted airspace."
    }
   ],
   "feeds": [
@@ -17118,8 +17123,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-24T21:15:14.690Z",
-  "lastAttempt": "2026-12-24T21:15:14.690Z",
+  "asOf": "2026-12-24T21:45:16.640Z",
+  "lastAttempt": "2026-12-24T21:45:16.640Z",
   "lastError": null
  }
 }
