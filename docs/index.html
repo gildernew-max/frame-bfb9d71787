@@ -214,6 +214,10 @@
   .nfl-main{display:flex;align-items:center;justify-content:space-between;gap:20px;min-width:0}
   .nfl-name{font:400 47px/1.08 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.022em;
     white-space:nowrap;min-width:0;overflow:hidden}
+  .nfl-name{display:flex;align-items:center;gap:16px}
+  .nfl-logo{height:62px;width:62px;object-fit:contain;flex:none}
+  .nfl-opp-logo{height:46px;width:46px;object-fit:contain;flex:none}
+  .nfl-logo,.nfl-opp-logo{background:rgba(236,233,226,.78);border-radius:50%;padding:4px}
   .nfl-record{font:300 60px/1 Inter,"SF Pro Display",system-ui,sans-serif;white-space:nowrap;
     font-feature-settings:"tnum" 1,"lnum" 1}
   .nfl-details{display:flex;align-items:center;gap:19px;min-width:0}
@@ -1156,11 +1160,23 @@ function renderSaintPaul(items){
     `<div class="mini-day"><div class="weekday">${x.d}</div>${icon(x.i)}<div class="temps">${x.h}°<span>${x.l}°</span></div></div>`
   ).join('');
 }
+var NFL_NICK={cardinals:'ari',falcons:'atl',ravens:'bal',bills:'buf',panthers:'car',bears:'chi',bengals:'cin',browns:'cle',cowboys:'dal',broncos:'den',lions:'det',packers:'gb',texans:'hou',colts:'ind',jaguars:'jax',chiefs:'kc',raiders:'lv',chargers:'lac',rams:'lar',dolphins:'mia',vikings:'min',patriots:'ne',saints:'no',giants:'nyg',jets:'nyj',eagles:'phi',steelers:'pit','49ers':'sf',seahawks:'sea',buccaneers:'tb',titans:'ten',commanders:'wsh'};
+function nflLogoCode(code,text){
+  var c=String(code||'').toLowerCase();
+  if(c==='was'||c==='wsh')c='wsh';
+  if(c==='lar'||c==='la')c='lar';
+  if(c&&/^[a-z]{2,3}$/.test(c))return c;
+  var m=/(?:^|\s)(vs|at)\s+([A-Za-z0-9]+)/.exec(String(text||''));
+  return m?(NFL_NICK[m[2].toLowerCase()]||''):'';
+}
+function nflLogo(code,cls){
+  return code?'<img class="'+cls+'" src="logos/nfl-'+code+'.png" alt="" onerror="this.style.display=\'none\'">':'';
+}
 function renderNFL(items){
   $('nfl').innerHTML=items.map(x=>`<div class="nfl-team" style="--team-color:${x.color};--team-gold:${x.gold}">
-    <div class="nfl-main"><span class="nfl-name">${x.team}</span><span class="nfl-record">${x.record}</span></div>
+    <div class="nfl-main"><span class="nfl-name">${nflLogo(String(x.code||'').toLowerCase(),'nfl-logo')}${x.team}</span><span class="nfl-record">${x.record}</span></div>
     <div class="nfl-details"><span class="nfl-rank">${x.rank}</span><span class="nfl-divider"></span><span class="nfl-streak"><b>Streak</b>${x.streak}</span></div>
-    <div class="nfl-next"><span class="game-label">Next</span><span class="game-detail">${x.next}</span></div>
+    <div class="nfl-next"><span class="game-label">Next</span>${nflLogo(nflLogoCode(x.oppCode,x.next),'nfl-opp-logo')}<span class="game-detail">${x.next}</span></div>
   </div>`).join('');
 }
 function areaChart(values,up,id){
@@ -1592,7 +1608,7 @@ function nextGame(n){
 function paintNflPanel(f){
   if(!f||!f.teams||!f.teams.length)return;
   const ao=asOf(f,30);
-  const rows=f.teams.map(t=>({team:t.team,code:t.code,color:t.color,gold:t.gold,record:t.record,rank:t.rank||'—',streak:t.streak,next:nextGame(t.next)}));
+  const rows=f.teams.map(t=>({team:t.team,code:t.code,color:t.color,gold:t.gold,record:t.record,rank:t.rank||'—',streak:t.streak,next:nextGame(t.next),oppCode:(t.next&&t.next.oppCode)||''}));
   if(changed('nfl',rows)){DATA.nfl=rows;renderNFL(rows);
     document.querySelector('.nfl-panel').setAttribute('aria-label','NFL standings for Pittsburgh Steelers, Minnesota Vikings, and Green Bay Packers');
     $('nfl').setAttribute('aria-label','NFL team records, division ranks, streaks and next games');}
