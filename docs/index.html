@@ -282,6 +282,8 @@
   .spot-name{display:flex;align-items:center;gap:18px}
   .logo-chip.sl{height:66px;padding:8px 12px}
   .logo-chip.sl img{height:48px;max-width:170px}
+  .spot-name.wordmark .logo-chip.sl{height:74px;padding:9px 14px}
+  .spot-name.wordmark .logo-chip.sl img{height:56px;max-width:340px}
   #market-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,223px);
     gap:18px;margin-top:22px;transition:opacity .5s ease,transform .5s ease}
   #market-grid.is-changing{opacity:.25;transform:translateY(6px)}
@@ -1275,6 +1277,8 @@ function priceChart(sr,id){
 }
 function quoteKey(q){return q.key||(q.s==='Composite'?'NASDAQ':q.s==='DJIA'?'DOW':q.s);}
 var LOGO_FILE={NVDA:'nvidia',TSLA:'tesla',SPCX:'spacex',ANT:'anthropic',DJIA:'dowjones',DOW:'dowjones',SPX:'sp-global',NASDAQ:'nasdaq',Composite:'nasdaq'};
+var WORDMARK={nvidia:1,spacex:1,anthropic:1,nasdaq:1,dowjones:1,'sp-global':1};
+function mktWord(q){var k=LOGO_FILE[q.key]||LOGO_FILE[q.s];return !!(k&&WORDMARK[k]);}
 function mktLogo(q,cls){
   var k=LOGO_FILE[q.key]||LOGO_FILE[q.s];
   if(!k)return '';
@@ -1283,11 +1287,11 @@ function mktLogo(q,cls){
 function quoteCard(q){
   const key=quoteKey(q);
   const attrs=`class="quote-card${q.upcoming?' upcoming':''}" data-symbol="${esc(key)}" tabindex="0" role="button" aria-haspopup="dialog" aria-controls="stock-overlay" aria-label="${esc(q.n||key)}"`;
-  if(q.pending)return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo(q,'ql')}${q.s}</span><span class="name">${q.n}</span></div><div class="quote-value">—</div><div class="quote-bottom"><span class="hint">${q.hint}</span></div></div>`;
+  if(q.pending)return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo(q,'ql')}${q.s}</span><span class="name">${mktWord(q)?'':q.n}</span></div><div class="quote-value">—</div><div class="quote-bottom"><span class="hint">${q.hint}</span></div></div>`;
   if(q.upcoming)return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo({s:'ANT'},'ql')}ANT</span><span class="upcoming-pill">Upcoming</span></div><div class="quote-value">Anthropic</div><div class="ipo-note">${q.note}</div></div>`;
   const fut=q.hintHtml?`<div class="quote-futures">${q.hintHtml}</div>`:'';
   const hint=fut?(q.ptsHtml||''):`<span class="hint">${q.hint||'Sample close'}</span>`;
-  return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo(q,'ql')}${q.s==='Composite'?'NASDAQ':q.s}</span><span class="name">${q.s==='Composite'?'':q.n}</span></div><div class="quote-value">${fmtPrice(q)}</div>${fut}<div class="quote-bottom">${changePill(q)}${hint}</div></div>`;
+  return `<div ${attrs}><div class="quote-top"><span class="symbol">${mktLogo(q,'ql')}${(q.s==='Composite'||quoteKey(q)==='NASDAQ')?'':q.s}</span><span class="name">${(q.s==='Composite'||mktWord(q))?'':q.n}</span></div><div class="quote-value">${fmtPrice(q)}</div>${fut}<div class="quote-bottom">${changePill(q)}${hint}</div></div>`;
 }
 const spotSymbols=['NVDA','TSLA','SPCX']; let spotIndex=0;
 let gridExclude='NVDA';
@@ -1300,7 +1304,7 @@ function renderMarkets(){
   $('spotlight').setAttribute('aria-haspopup','dialog');
   $('spotlight').setAttribute('aria-controls','stock-overlay');
   $('spotlight').setAttribute('aria-label',`Open ${(s.n||s.s)} details`);
-  $('spot-inner').innerHTML=`<div class="spot-copy"><div class="spot-eyebrow">Equity spotlight</div><div class="spot-name">${mktLogo(s,'sl')}${s.n}</div><div class="spot-symbol">NASDAQ / ${s.s}</div><div class="spot-price">${fmtPrice(s)}</div><div class="spot-price-row">${changePill(s)}</div><div class="spot-caption">${s.hint||'Sample close'}</div></div><div class="spot-graphic"><span class="chart-top">${s.series?s.series.label:(s.chartLabel||'Illustrative trend')}</span>${s.series?priceChart(s.series,s.s):areaChart(s.sp,s.ch>=0,s.s)}</div>`;
+  $('spot-inner').innerHTML=`<div class="spot-copy"><div class="spot-eyebrow">Equity spotlight</div><div class="spot-name${mktWord(s)?' wordmark':''}">${mktLogo(s,'sl')}${mktWord(s)?'':s.n}</div><div class="spot-symbol">NASDAQ / ${s.s}</div><div class="spot-price">${fmtPrice(s)}</div><div class="spot-price-row">${changePill(s)}</div><div class="spot-caption">${s.hint||'Sample close'}</div></div><div class="spot-graphic"><span class="chart-top">${s.series?s.series.label:(s.chartLabel||'Illustrative trend')}</span>${s.series?priceChart(s.series,s.s):areaChart(s.sp,s.ch>=0,s.s)}</div>`;
   $('spot-folio').textContent=`SPOTLIGHT 0${spotIndex+1} / 0${spotSymbols.length}  ·  15s`;
   $('market-grid').innerHTML=q.filter(x=>x!==s).map(quoteCard).join('');
   if(navShown)navApply();
@@ -1389,6 +1393,8 @@ function newsSrcSummary(items){
 }
 function newsSrcLabel(x){
   var ago=newsAgo(x&&x.pub);
+  var k=SRC_LOGO[String(x&&x.src||'').trim().toLowerCase()];
+  if(k&&k!=='cnbc')return ago;
   return (x&&x.src||'')+(ago?' \u00b7 '+ago:'');
 }
 function renderNews(items){
