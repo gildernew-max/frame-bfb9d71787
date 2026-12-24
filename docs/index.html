@@ -719,12 +719,11 @@
   .wc-card.day .wc-cue{background:var(--gold);box-shadow:0 0 18px rgba(201,168,106,.5)}
   .wc-card.night .wc-cue{background:transparent;box-shadow:inset -6px 0 0 0 #9BB6D6;opacity:.9}
   /* City landmark photo, top-right corner of each World Clock card (docs/logos/cities, credits in CREDITS.md) */
-  .wc-photo{position:absolute;top:18px;right:16px;width:124px;height:124px;object-fit:cover;border-radius:16px;
-    border:2px solid rgba(201,168,106,.5);box-shadow:0 6px 18px rgba(0,0,0,.38);pointer-events:none;background:#16171b}
-  .wc-card.night .wc-photo{border-color:rgba(155,182,214,.42);opacity:.82}
-  .wc-card .wc-photo + .wc-cue{top:122px;right:22px;width:20px;height:20px;z-index:2;
-    box-sizing:border-box;border:2px solid #101114}
-  .wc-card.night .wc-photo + .wc-cue{background:#101114}
+  .wc-scene-row{flex:1;display:flex;align-items:center;justify-content:space-around;gap:20px;min-height:0}
+  .wc-scene-row .wc-scene{flex:0 1 auto;min-width:0}
+  .wc-photo{flex:none;width:248px;height:248px;object-fit:cover;border-radius:24px;
+    border:3px solid rgba(201,168,106,.55);box-shadow:0 10px 26px rgba(0,0,0,.42);pointer-events:none;background:#16171b}
+  .wc-card.night .wc-photo{border-color:rgba(155,182,214,.45);opacity:.85}
   .wc-city{font-size:30px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);
     line-height:1.25;padding-right:36px;max-width:100%}
   .wc-time{font:300 96px/.95 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.04em;
@@ -2508,14 +2507,13 @@ function buildWorldClockCards(){
   if(!grid)return;
   grid.innerHTML=WORLD_CITIES.map(function(city){
     return '<article class="wc-card" data-id="'+city.id+'">'
-      +'<img class="wc-photo" src="logos/cities/'+city.id+'.jpg" alt="" aria-hidden="true" decoding="async" onerror="this.style.display=&quot;none&quot;">'
       +'<div class="wc-cue" aria-hidden="true"></div>'
       +'<div class="wc-city">'+esc(city.name)+'</div>'
       +'<div class="wc-time" data-tz="'+city.tz+'">'+worldTimeHtml(city.tz)+'</div>'
       +'<div class="wc-offset" data-tz="'+city.tz+'">'+worldOffsetLabel(city.tz)+'</div>'
       +'<div class="wc-now"><div class="wc-cond">Loading weather</div></div>'
       +'<div class="wc-hl"></div>'
-      +'<div class="wc-scene" aria-hidden="true"></div>'
+      +'<div class="wc-scene-row"><div class="wc-scene" aria-hidden="true"></div><img class="wc-photo" src="logos/cities/'+city.id+'.jpg" alt="" aria-hidden="true" decoding="async" onerror="this.style.display=&quot;none&quot;"></div>'
       +'<div class="wc-days"></div>'
       +'</article>';
   }).join('');
