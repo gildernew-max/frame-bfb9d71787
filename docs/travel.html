@@ -27,6 +27,8 @@ h1 span{white-space:nowrap}
 .win-rule{display:inline-block;border:2px solid var(--gold);color:var(--gold);font-size:36px;padding:3px 10px;border-radius:8px;margin-left:14px;vertical-align:middle}
 .card{min-width:0;min-height:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 36px 14px;display:flex;flex-direction:column}
 .card-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px}
+.card-head .route{white-space:nowrap}
+.card-head .route+.route{flex:none;margin-left:20px}
 .route{font-size:56px;font-weight:400}
 .route small{font-size:38px;color:var(--muted);margin-left:18px}
 .flags{display:inline-flex;align-items:center;gap:12px;margin-left:12px;vertical-align:middle;white-space:nowrap}
@@ -37,9 +39,32 @@ h1 span{white-space:nowrap}
 .al-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .al-chip{display:inline-flex;align-items:center;justify-content:center;flex:none;height:62px;padding:7px 10px;border-radius:10px;background:rgba(244,241,234,.94)}
 .al-chip img{display:block;height:46px;max-width:150px;object-fit:contain}
+.al-chip.wm{height:76px;padding:8px 14px}
+.al-chip.wm img{height:58px;max-width:300px}
+.al-chip.wm2{height:56px;padding:6px 8px}
+.al-chip.wm2 img{height:40px;max-width:160px}
+.al-plus{font-size:40px;color:var(--muted);flex:none}
+.views{display:flex;gap:14px;justify-content:flex-end;margin-bottom:12px}
+.vtab{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 26px;border-radius:31px;border:2px solid rgba(201,168,106,.4);color:var(--muted);font-size:36px;text-decoration:none;white-space:nowrap}
+.vtab.on{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.16)}
+.vtab svg{display:block;width:54px;height:36px}
+.price a{color:inherit;text-decoration:none;border-bottom:3px dotted rgba(201,168,106,.55)}
+.price .badge-price{vertical-align:middle;margin-left:22px;position:relative;top:-10px}
+.view-mexico .card{padding-top:6px;padding-bottom:4px}
+.view-mexico .card-head{margin-bottom:2px}
+.view-mexico .fare{padding-top:2px;padding-bottom:2px}
+.view-mexico .fare.best{padding-top:1px;padding-bottom:1px}
+.view-mexico .detail{margin-top:3px;line-height:1.12}
+.view-mexico .buy{margin-top:4px}
+.view-mexico .low-seen{margin-top:3px}
+.fare.best .price a{border-bottom-color:rgba(201,168,106,.9)}
 .airline small{display:block;font-size:36px;color:var(--muted);margin-top:2px}
 .price{font-size:80px;line-height:1}
 .detail{font-size:36px;color:var(--muted);margin-top:6px;line-height:1.2;white-space:nowrap}
+.fare>div{min-width:0}
+.detail{white-space:normal;overflow-wrap:normal}
+.detail .nw{white-space:nowrap}
+.airline .badge{display:block;width:-webkit-fit-content;width:fit-content;margin:8px 0 0}
 .detail b{color:var(--ink);font-weight:400}
 .chg{text-align:right;font-size:46px}
 .chg small{display:block;font-size:36px;color:var(--muted);margin-top:4px}
@@ -73,9 +98,9 @@ h1 span{white-space:nowrap}
 <body>
 <div id="stage">
   <header>
-    <div><h1>Travel <span>ATL → Seoul · Tokyo &nbsp;·&nbsp; Round trip · Economy <b class="rule">≤1 stop</b></span></h1></div>
+    <div><h1>Travel <span id="subtitle">ATL → Seoul · Tokyo &nbsp;·&nbsp; Round trip · Economy <b class="rule">≤1 stop</b></span></h1></div>
     <div><div class="checked-big" id="checked">Prices checked …</div><div class="checked-sub" id="checked-sub"></div></div>
-    <div class="head-right"><div class="now" id="clock"></div><div class="sample" id="sample" style="display:none">SAMPLE FARES</div></div>
+    <div class="head-right"><div class="views" id="views"><a class="vtab on" id="view-asia" href="travel.html?view=asia">Seoul · Tokyo</a><a class="vtab" id="view-mexico" href="travel.html?view=mexico">Mexico</a></div><div class="now" id="clock"></div><div class="sample" id="sample" style="display:none">SAMPLE FARES</div></div>
   </header>
   <main id="board"><div class="err">Loading fares…</div></main>
   <div id="ticker"><div class="tick-label" id="tick-label">FARES</div><div class="tick-wrap"><div id="tick"></div></div></div>
@@ -108,6 +133,23 @@ window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n;if(ba
 (function(){
 var stage=document.getElementById('stage'),DATA=null,tickStyle=null;
 var NAMED=['Korean Air','Delta'];
+var MX_NAMED=['Delta','Aeromexico'];
+function currentView(){var m=/[?&]view=([^&#]*)/.exec(location.search||'');if(m&&m[1]==='mexico')return 'mexico';if((location.hash||'')==='#mexico')return 'mexico';return 'asia';}
+var VIEW=currentView();
+function routeView(r){if(r&&r.view)return r.view;return (r&&(r.id==='guadalajara'||r.id==='sanmiguel'))?'mexico':'asia';}
+function viewHref(v){
+  var q=String(location.search||'').replace(/^\?/,'').split('&'),out=[],i;
+  for(i=0;i<q.length;i++)if(q[i]&&q[i].indexOf('view=')!==0&&q[i].indexOf('v=')!==0)out.push(q[i]);
+  out.push('view='+v);
+  return location.pathname+'?'+out.join('&');
+}
+function setupViews(){
+  var a=$('view-asia'),m=$('view-mexico');
+  a.href=viewHref('asia');m.href=viewHref('mexico');
+  a.className='vtab'+(VIEW==='asia'?' on':'');m.className='vtab'+(VIEW==='mexico'?' on':'');
+  $('subtitle').innerHTML=(VIEW==='mexico'?'ATL → Guadalajara · San Miguel':'ATL → Seoul · Tokyo')+' &nbsp;·&nbsp; Round trip · Economy <b class="rule">≤1 stop</b>';
+}
+setupViews();
 var MAX_STOPS=1,DEFAULT_MAX_HOURS=22;
 function $(id){return document.getElementById(id)}
 function viewportSize(){var vv=window.visualViewport,de=document.documentElement,ws=[],hs=[];function add(w,h){if(w>0&&h>0){ws.push(w);hs.push(h);}}if(vv)add(vv.width*(vv.scale||1),vv.height*(vv.scale||1));if(de)add(de.clientWidth,de.clientHeight);add(window.innerWidth,window.innerHeight);if(!ws.length)add(screen.width,screen.height);return {w:Math.min.apply(null,ws),h:Math.min.apply(null,hs)};}
@@ -146,7 +188,7 @@ function fareMetaHtml(f,route,win){
   if(f&&typeof f.low_price_usd==='number'){
     low='Lowest seen '+money(f.low_price_usd)+(f.low_seen_at?' on '+buyDate(f.low_seen_at):'');
   }else low='Lowest seen: none yet';
-  return (e&&e.best_buy_start&&e.best_buy_end?'<div class="buy">Best time to buy: '+buyDate(e.best_buy_start)+' – '+buyDate(e.best_buy_end)+' · <span class="buy-status '+cls+'"><span class="buy-dot">•</span> '+status+'</span></div>':'')+'<span class="low-seen">'+esc(low)+'</span>';
+  return (e&&e.best_buy_start&&e.best_buy_end?'<div class="buy">Best time to buy: <span class="nw">'+buyDate(e.best_buy_start)+' – '+buyDate(e.best_buy_end)+'</span> · <span class="buy-status '+cls+'"><span class="buy-dot">•</span> '+status+'</span></div>':'')+'<span class="low-seen">'+esc(low)+'</span>';
 }
 /* Always show Eastern time, whatever the TV clock is set to. */
 function etParts(d){
@@ -180,7 +222,7 @@ function qualifies(f,win){
 function stopsText(f){if(!f.stops)return 'Nonstop';return f.stops+(f.stops===1?' stop':' stops');}
 function chgHtml(f,meta){
   if(!f)return '<div class="chg flat">'+meta+'</div>';
-  if(typeof f.prev_price_usd!=='number')return '<div class="chg flat">—<small>no earlier check</small>'+meta+'</div>';
+  if(typeof f.prev_price_usd!=='number')return '<div class="chg flat">'+(VIEW==='mexico'?'':'—<small>no earlier check</small>')+meta+'</div>';
   var d=f.price_usd-f.prev_price_usd;
   if(d===0)return '<div class="chg flat">▬ $0<small>no change</small>'+meta+'</div>';
   if(d<0)return '<div class="chg down">▼ '+money(-d)+'<small>since last check</small>'+meta+'</div>';
@@ -191,53 +233,97 @@ function isNamed(a,n){return String(a||'').toLowerCase()===n.toLowerCase();}
 var FLAGS={
   us:"<svg viewBox='0 0 30 20' role='img' aria-label='United States'><rect width='30' height='20' fill='#fff'/><path fill='#B22234' d='M0 0h30v1.538H0zM0 3.077h30v1.538H0zM0 6.154h30v1.538H0zM0 9.231h30v1.538H0zM0 12.308h30v1.538H0zM0 15.385h30v1.538H0zM0 18.462h30V20H0z'/><rect width='12' height='10.77' fill='#3C3B6E'/><g fill='#fff'><circle cx='1.6' cy='1.5' r='.45'/><circle cx='4.1' cy='1.5' r='.45'/><circle cx='6.6' cy='1.5' r='.45'/><circle cx='9.1' cy='1.5' r='.45'/><circle cx='2.85' cy='3.25' r='.45'/><circle cx='5.35' cy='3.25' r='.45'/><circle cx='7.85' cy='3.25' r='.45'/><circle cx='10.35' cy='3.25' r='.45'/><circle cx='1.6' cy='5' r='.45'/><circle cx='4.1' cy='5' r='.45'/><circle cx='6.6' cy='5' r='.45'/><circle cx='9.1' cy='5' r='.45'/><circle cx='2.85' cy='6.75' r='.45'/><circle cx='5.35' cy='6.75' r='.45'/><circle cx='7.85' cy='6.75' r='.45'/><circle cx='10.35' cy='6.75' r='.45'/><circle cx='1.6' cy='8.5' r='.45'/><circle cx='4.1' cy='8.5' r='.45'/><circle cx='6.6' cy='8.5' r='.45'/><circle cx='9.1' cy='8.5' r='.45'/></g><rect x='.2' y='.2' width='29.6' height='19.6' fill='none' stroke='rgba(240,237,230,.35)' stroke-width='.4'/></svg>",
   kr:"<svg viewBox='0 0 30 20' role='img' aria-label='South Korea'><rect width='30' height='20' fill='#fff'/><path fill='#CD2E3A' d='M15 5a5 5 0 1 0 0 10 2.5 2.5 0 1 1 0-5 2.5 2.5 0 1 0 0-5z'/><path fill='#0047A0' d='M15 5a5 5 0 0 1 0 10 2.5 2.5 0 1 0 0-5 2.5 2.5 0 1 1 0-5z'/><g stroke='#111' stroke-width='1.1' stroke-linecap='round'><g transform='translate(5.3 4) rotate(-32)'><path d='M0 0h3M4 0h3M8 0h3'/><path d='M0 2h3M4 2h3M8 2h3'/><path d='M0 4h3M4 4h3M8 4h3'/></g><g transform='translate(23.5 4) rotate(32)'><path d='M0 0h1.2M1.8 0h1.2M4 0h1.2M5.8 0h1.2M8 0h1.2M9.8 0h1.2'/><path d='M0 2h3M4 2h3M8 2h3'/><path d='M0 4h1.2M1.8 4h1.2M4 4h1.2M5.8 4h1.2M8 4h1.2M9.8 4h1.2'/></g><g transform='translate(5.3 16) rotate(32)'><path d='M0 0h3M4 0h3M8 0h3'/><path d='M0 2h1.2M1.8 2h1.2M4 2h1.2M5.8 2h1.2M8 2h1.2M9.8 2h1.2'/><path d='M0 4h3M4 4h3M8 4h3'/></g><g transform='translate(23.5 16) rotate(-32)'><path d='M0 0h1.2M1.8 0h1.2M4 0h1.2M5.8 0h1.2M8 0h1.2M9.8 0h1.2'/><path d='M0 2h1.2M1.8 2h1.2M4 2h1.2M5.8 2h1.2M8 2h1.2M9.8 2h1.2'/><path d='M0 4h1.2M1.8 4h1.2M4 4h1.2M5.8 4h1.2M8 4h1.2M9.8 4h1.2'/></g></g><rect x='.2' y='.2' width='29.6' height='19.6' fill='none' stroke='rgba(240,237,230,.35)' stroke-width='.4'/></svg>",
+  mx:"<svg viewBox='0 0 30 20' role='img' aria-label='Mexico'><rect width='10' height='20' fill='#006847'/><rect x='10' width='10' height='20' fill='#fff'/><rect x='20' width='10' height='20' fill='#CE1126'/><circle cx='15' cy='10' r='2.2' fill='none' stroke='#8B5A2B' stroke-width='.7'/><rect x='.2' y='.2' width='29.6' height='19.6' fill='none' stroke='rgba(240,237,230,.35)' stroke-width='.4'/></svg>",
   jp:"<svg viewBox='0 0 30 20' role='img' aria-label='Japan'><rect width='30' height='20' fill='#fff'/><circle cx='15' cy='10' r='6' fill='#BC002D'/><rect x='.2' y='.2' width='29.6' height='19.6' fill='none' stroke='rgba(240,237,230,.35)' stroke-width='.4'/></svg>"
 };
-function flagHtml(routeId){if(routeId==='seoul')return '<span class="flags">'+FLAGS.us+FLAGS.kr+'</span>';if(routeId==='tokyo')return '<span class="flags">'+FLAGS.us+FLAGS.jp+'</span>';return '';}
+$('view-mexico').innerHTML=FLAGS.mx+'<span>Mexico</span>';
+function flagHtml(routeId){if(routeId==='seoul')return '<span class="flags">'+FLAGS.us+FLAGS.kr+'</span>';if(routeId==='tokyo')return '<span class="flags">'+FLAGS.us+FLAGS.jp+'</span>';if(routeId==='guadalajara'||routeId==='sanmiguel')return '<span class="flags">'+FLAGS.us+FLAGS.mx+'</span>';return '';}
 /* Three display rows: Korean Air, Delta, cheapest other airline. */
-function pickRows(win,route){
+function pickRows(win,route,named){
+  var N=named||NAMED;
   var all=rowsFor(win.id,route),res=[],i,j;
-  for(i=0;i<NAMED.length;i++){
+  for(i=0;i<N.length;i++){
     var best=null,source=null;
-    for(j=0;j<all.length;j++)if(isNamed(all[j].airline,NAMED[i])){source=all[j];break;}
-    for(j=0;j<all.length;j++){if(isNamed(all[j].airline,NAMED[i])&&qualifies(all[j],win)&&(!best||all[j].price_usd<best.price_usd))best=all[j];}
-    res.push({label:NAMED[i],kind:'named',fare:best,source:source});
+    for(j=0;j<all.length;j++)if(isNamed(all[j].airline,N[i])){source=all[j];break;}
+    for(j=0;j<all.length;j++){if(isNamed(all[j].airline,N[i])&&qualifies(all[j],win)&&(!best||all[j].price_usd<best.price_usd))best=all[j];}
+    res.push({label:N[i],kind:'named',fare:best,source:source});
   }
   var other=null,otherSource=null;
   for(j=0;j<all.length;j++){
     var f=all[j];
-    if(isNamed(f.airline,NAMED[0])||isNamed(f.airline,NAMED[1]))continue;
+    if(isNamed(f.airline,N[0])||isNamed(f.airline,N[1]))continue;
     if(!otherSource)otherSource=f;
     if(qualifies(f,win)&&(!other||f.price_usd<other.price_usd))other=f;
   }
   res.push({label:other?other.airline:'Other airline',kind:'other',fare:other,source:otherSource});
   return res;
 }
-var AIRLINE_LOGO={'korean air':'korean-air','korean':'korean-air','delta':'delta','delta air lines':'delta','alaska':'alaska','alaska airlines':'alaska'};
+var AIRLINE_LOGO={'korean air':'korean-air','korean':'korean-air','delta':'delta','delta air lines':'delta','alaska':'alaska','alaska airlines':'alaska','aeromexico':'aeromexico','aeroméxico':'aeromexico','volaris':'volaris','frontier':'frontier','frontier airlines':'frontier'};
+/* Logos that already contain the airline name (wordmarks): show only the logo, no text beside it. */
+var WORDMARK={'korean-air':1,'delta':1,'alaska':1,'aeromexico':1,'volaris':1,'frontier':1};
+function logoKey(name){return AIRLINE_LOGO[String(name||'').trim().toLowerCase()]||'';}
+function logoParts(label){
+  var parts=String(label||'').split(' / '),out=[],i,k;
+  for(i=0;i<parts.length;i++){k=logoKey(parts[i]);if(!k)return null;out.push({name:parts[i],key:k});}
+  return out;
+}
 function airlineLogo(name){
-  var k=AIRLINE_LOGO[String(name||'').trim().toLowerCase()];
+  var k=logoKey(name);
   if(!k)return '';
   return '<span class="al-chip"><img src="logos/'+k+'.svg?v=1" alt="" onerror="this.parentNode.style.display=\'none\'"></span>';
 }
+/* Airline cell content: wordmark logo(s) alone; otherwise logo (if any) + name. Alt text keeps the name for screen readers. */
+function airlineHtml(label){
+  var lp=logoParts(label),i,h='',multi;
+  if(lp){
+    for(i=0;i<lp.length;i++)if(!WORDMARK[lp[i].key])lp=null;
+  }
+  if(lp){
+    multi=lp.length>1;
+    for(i=0;i<lp.length;i++)h+=(i?'<span class="al-plus">+</span>':'')+'<span class="al-chip '+(multi?'wm2':'wm')+'"><img src="logos/'+lp[i].key+'.svg?v=1" alt="'+esc(lp[i].name)+'" onerror="logoFail(this)"></span>';
+    return '<span class="al-line al-wm" data-name="'+esc(label)+'">'+h+'</span>';
+  }
+  return '<span class="al-line">'+airlineLogo(label)+'<span class="al-name">'+esc(label)+'</span></span>';
+}
+/* If a wordmark image fails to load, fall back to the airline name as text. */
+function logoFail(img){
+  var line=img.parentNode.parentNode,n=line.getAttribute('data-name');
+  line.className='al-line';line.innerHTML='<span class="al-name">'+esc(n)+'</span>';
+}
+function gfDest(route,f){
+  if(f&&f.airport&&/^[A-Z]{3}$/.test(f.airport))return f.airport;
+  var rs=DATA.routes||[],i;
+  for(i=0;i<rs.length;i++)if(rs[i].id===route&&rs[i].airports&&rs[i].airports.length)return rs[i].airports[0];
+  return '';
+}
+function priceHtml(f,route){
+  var url=f.url,dest;
+  if(!url&&f.out_date&&f.ret_date){
+    dest=gfDest(route,f);
+    if(dest)url='https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q='+encodeURIComponent('Flights from ATL to '+dest+' on '+f.out_date+' returning '+f.ret_date);
+  }
+  if(!url)return money(f.price_usd);
+  return '<a href="'+esc(url)+'" target="_blank" rel="noopener" aria-label="Open in Google Flights">'+money(f.price_usd)+'</a>';
+}
 function fareRow(r,isBest,route,win){
   var kind=r.kind==='other'?'Cheapest other airline':'';
-  var head='<div class="airline"><span class="al-line">'+airlineLogo(r.label)+'<span class="al-name">'+esc(r.label)+'</span></span>'+(kind?'<small>'+kind+'</small>':'')+'</div>';
+  var head='<div class="airline">'+airlineHtml(r.label)+(kind?'<small>'+kind+'</small>':'')+'</div>';
   var f=r.fare;
   var meta=fareMetaHtml(f||r.source,route,win);
   if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤'+maxHours(win)+'h</div>'+chgHtml(null,meta)+'</div>';
   var st=stopsText(f)+(f.note?' · '+esc(f.note):'');
-  var d1='<b>'+esc(st)+'</b><br>'+fmtD(f.out_date)+(f.out_depart?' '+esc(f.out_depart):'')+' → '+fmtD(f.ret_date)+(f.airport?' · '+esc(f.airport):'');
-  var d2='Travel time: out <b>'+esc(f.out_duration||'—')+'</b> · back <b>'+esc(f.ret_duration||'—')+'</b>';
-  return '<div class="fare'+(isBest?' best':'')+'">'+head.replace('</div>',(isBest?'<span class="badge">BEST DEAL</span>':'')+'</div>')+
-    '<div><div class="price">'+money(f.price_usd)+'</div><div class="detail">'+d1+'<br>'+d2+'</div></div>'+chgHtml(f,meta)+'</div>';
+  var d1='<b>'+esc(st)+'</b><br><span class="nw">'+fmtD(f.out_date)+(f.out_depart?' '+esc(f.out_depart):'')+' → '+fmtD(f.ret_date)+'</span>'+(f.airport?' <span class="nw">· '+esc(f.airport)+'</span>':'');
+  var d2='<span class="nw">Travel time: out <b>'+esc(f.out_duration||'—')+'</b></span> <span class="nw">· back <b>'+esc(f.ret_duration||'—')+'</b></span>';
+  return '<div class="fare'+(isBest?' best':'')+'">'+head.slice(0,-6)+(isBest&&head.indexOf('al-plus')<0?'<span class="badge">BEST DEAL</span>':'')+'</div>'+
+    '<div><div class="price">'+priceHtml(f,route)+(isBest&&head.indexOf('al-plus')>=0?'<span class="badge badge-price">BEST DEAL</span>':'')+'</div><div class="detail">'+d1+'<br>'+d2+'</div></div>'+chgHtml(f,meta)+'</div>';
 }
 function render(){
   var i,j,k,best=null,cards=[],list=[];
-  for(i=0;i<DATA.routes.length;i++)for(j=0;j<DATA.windows.length;j++){
-    var pr=pickRows(DATA.windows[j],DATA.routes[i].id);
+  for(i=0;i<DATA.routes.length;i++){if(routeView(DATA.routes[i])!==VIEW)continue;for(j=0;j<DATA.windows.length;j++){
+    var pr=pickRows(DATA.windows[j],DATA.routes[i].id,VIEW==='mexico'?MX_NAMED:NAMED);
     cards.push({route:DATA.routes[i],win:DATA.windows[j],rows:pr});
     for(k=0;k<pr.length;k++)if(pr[k].fare&&(!best||pr[k].fare.price_usd<best.price_usd))best=pr[k].fare;
-  }
+  }}
   var h='',bestUsed=false;
   for(j=0;j<DATA.windows.length;j++){var w=DATA.windows[j];h+='<div class="win-head"><b>'+esc(w.label)+'</b><span>'+esc(w.sub||'')+'</span><em class="win-rule">'+esc(ruleLabel(w))+'</em></div>';}
   for(i=0;i<cards.length;i++){
@@ -248,9 +334,10 @@ function render(){
       body+=fareRow(rr,b,r.id,c.win);
       if(rr.fare)list.push({t:esc(r.label)+' · '+esc(c.win.label)+' · '+esc(rr.fare.airline)+' · '+esc(stopsText(rr.fare)),p:rr.fare.price_usd,b:b,c:rr.fare});
     }
-    h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+'</small>'+flagHtml(r.id)+'</div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';
+    h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+(r.sub?' · '+esc(r.sub):'')+'</small>'+flagHtml(r.id)+'</div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';
   }
   $('board').innerHTML=h;
+  document.body.className=VIEW==='mexico'?'view-mexico':'';
   document.querySelector('.rule').textContent='≤1 stop';
   var t='';
   for(i=0;i<list.length;i++){
@@ -264,10 +351,11 @@ function render(){
   tickStyle=document.createElement('style');
   tickStyle.appendChild(document.createTextNode('@-webkit-keyframes tickmove{from{-webkit-transform:translateX(0)}to{-webkit-transform:translateX(-'+half+'px)}}@keyframes tickmove{from{transform:translateX(0)}to{transform:translateX(-'+half+'px)}}#tick{-webkit-animation:tickmove '+(half/speed)+'s linear infinite;animation:tickmove '+(half/speed)+'s linear infinite}'));
   document.head.appendChild(tickStyle);
-  var cd=DATA.checked_at?new Date(DATA.checked_at):null;
+  var ck=(VIEW==='mexico'&&DATA.mexico_checked_at)?DATA.mexico_checked_at:DATA.checked_at;
+  var cd=ck?new Date(ck):null;
   $('checked').textContent=(cd&&!isNaN(cd.getTime()))?'Prices checked '+etParts(cd)+' ET':'Prices checked: unknown';
   var sub='';
-  if(DATA.previous_checked_at){var pv=new Date(DATA.previous_checked_at);if(!isNaN(pv.getTime()))sub='Previous check '+etParts(pv)+' ET';}
+  if(DATA.previous_checked_at&&VIEW!=='mexico'){var pv=new Date(DATA.previous_checked_at);if(!isNaN(pv.getTime()))sub='Previous check '+etParts(pv)+' ET';}
   $('checked-sub').textContent=sub;
   $('sample').style.display=DATA.sample?'inline-block':'none';
   $('tick-label').textContent=DATA.sample?'SAMPLE FARES':'FARES';
