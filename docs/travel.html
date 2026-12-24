@@ -109,8 +109,9 @@ var stage=document.getElementById('stage'),DATA=null,tickStyle=null;
 var NAMED=['Korean Air','Delta'];
 var MAX_STOPS=1,DEFAULT_MAX_HOURS=22;
 function $(id){return document.getElementById(id)}
-function fit(){var w=window.innerWidth||document.documentElement.clientWidth||3840,h=window.innerHeight||document.documentElement.clientHeight||2160,s=Math.min(w/3840,h/2160),tx=Math.floor((w-3840*s)/2),ty=Math.floor((h-2160*s)/2);stage.style.left=tx+'px';stage.style.top=ty+'px';stage.style.webkitTransformOrigin='0 0';stage.style.transformOrigin='0 0';stage.style.webkitTransform='scale('+s+')';stage.style.transform='scale('+s+')';}
-window.onresize=fit;fit();
+function viewportSize(){var vv=window.visualViewport,de=document.documentElement,ws=[],hs=[];function add(w,h){if(w>0&&h>0){ws.push(w);hs.push(h);}}if(vv)add(vv.width*(vv.scale||1),vv.height*(vv.scale||1));if(de)add(de.clientWidth,de.clientHeight);add(window.innerWidth,window.innerHeight);if(!ws.length)add(screen.width,screen.height);return {w:Math.min.apply(null,ws),h:Math.min.apply(null,hs)};}
+function fit(){var vp=viewportSize(),w=vp.w||3840,h=vp.h||2160,s=Math.min(w/3840,h/2160),tx=Math.floor((w-3840*s)/2),ty=Math.floor((h-2160*s)/2);stage.style.left=tx+'px';stage.style.top=ty+'px';stage.style.webkitTransformOrigin='0 0';stage.style.transformOrigin='0 0';stage.style.webkitTransform='scale('+s+')';stage.style.transform='scale('+s+')';}
+window.onresize=fit;fit();window.addEventListener('load',fit);if(window.visualViewport)window.visualViewport.addEventListener('resize',fit);setTimeout(fit,1500);setInterval(fit,30000);
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 var DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
