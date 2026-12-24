@@ -48,6 +48,7 @@ h1 span{white-space:nowrap}
 .vtab{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 26px;border-radius:31px;border:2px solid rgba(201,168,106,.4);color:var(--muted);font-size:36px;text-decoration:none;white-space:nowrap}
 .vtab.on{color:var(--ink);border-color:var(--gold);background:rgba(201,168,106,.16)}
 .vtab svg{display:block;width:54px;height:36px}
+.vhint{font-size:30px;color:var(--muted);margin:-4px 0 8px;white-space:nowrap}
 .price a{color:inherit;text-decoration:none;border-bottom:3px dotted rgba(201,168,106,.55)}
 .price .badge-price{vertical-align:middle;margin-left:22px;position:relative;top:-10px}
 .view-mexico .card{padding-top:6px;padding-bottom:4px}
@@ -100,7 +101,7 @@ h1 span{white-space:nowrap}
   <header>
     <div><h1>Travel <span id="subtitle">ATL → Seoul · Tokyo &nbsp;·&nbsp; Round trip · Economy <b class="rule">≤1 stop</b></span></h1></div>
     <div><div class="checked-big" id="checked">Prices checked …</div><div class="checked-sub" id="checked-sub"></div></div>
-    <div class="head-right"><div class="views" id="views"><a class="vtab on" id="view-asia" href="travel.html?view=asia">Seoul · Tokyo</a><a class="vtab" id="view-mexico" href="travel.html?view=mexico">Mexico</a></div><div class="now" id="clock"></div><div class="sample" id="sample" style="display:none">SAMPLE FARES</div></div>
+    <div class="head-right"><div class="views" id="views"><a class="vtab on" id="view-asia" href="travel.html?view=asia">Seoul · Tokyo</a><a class="vtab" id="view-mexico" href="travel.html?view=mexico">Mexico</a></div><div class="vhint" id="vhint">◀ ▶ switch Seoul · Tokyo / Mexico</div><div class="now" id="clock"></div><div class="sample" id="sample" style="display:none">SAMPLE FARES</div></div>
   </header>
   <main id="board"><div class="err">Loading fares…</div></main>
   <div id="ticker"><div class="tick-label" id="tick-label">FARES</div><div class="tick-wrap"><div id="tick"></div></div></div>
@@ -151,6 +152,19 @@ function setupViews(){
   $('subtitle').innerHTML=(VIEW==='mexico'?'ATL → Guadalajara · San Miguel':'ATL → Seoul · Tokyo')+' &nbsp;·&nbsp; Round trip · Economy <b class="rule">≤1 stop</b>';
 }
 setupViews();
+function setView(v){
+  if(v===VIEW)return;
+  VIEW=v;setupViews();
+  try{if(window.history&&history.replaceState)history.replaceState(null,'',viewHref(v));}catch(e){}
+  if(DATA)render();
+}
+window.addEventListener('keydown',function(e){
+  var k=e.keyCode||e.which;
+  if(k!==37&&k!==39)return;
+  if(document.body.className.indexOf('nav-on')>=0)return;
+  setView(k===39?'mexico':'asia');
+  e.preventDefault();
+},false);
 var MAX_STOPS=1,DEFAULT_MAX_HOURS=22;
 function $(id){return document.getElementById(id)}
 function viewportSize(){var vv=window.visualViewport,de=document.documentElement,ws=[],hs=[];function add(w,h){if(w>0&&h>0){ws.push(w);hs.push(h);}}if(vv)add(vv.width*(vv.scale||1),vv.height*(vv.scale||1));if(de)add(de.clientWidth,de.clientHeight);add(window.innerWidth,window.innerHeight);if(!ws.length)add(screen.width,screen.height);return {w:Math.min.apply(null,ws),h:Math.min.apply(null,hs)};}
@@ -338,7 +352,7 @@ function render(){
     h+='<section class="card"><div class="card-head"><div class="route">ATL → '+esc(r.label)+'<small>'+esc((r.airports||[]).join(' / '))+(r.sub?' · '+esc(r.sub):'')+'</small>'+flagHtml(r.id)+'</div><div class="route"><small>'+esc(c.win.label)+'</small></div></div>'+body+'</section>';
   }
   $('board').innerHTML=h;
-  document.body.className=VIEW==='mexico'?'view-mexico':'';
+  document.body.className=(VIEW==='mexico'?'view-mexico':'')+(document.body.className.indexOf('nav-on')>=0?' nav-on':'');
   document.querySelector('.rule').textContent='≤1 stop';
   var t='';
   for(i=0;i<list.length;i++){

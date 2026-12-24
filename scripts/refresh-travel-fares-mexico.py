@@ -216,7 +216,7 @@ def row(route, win, slot, c, prev, today, retcache):
         low, lowat = price, today
     return dict(route=route, window=win, airline=label, price_usd=price, prev_price_usd=prevp, stops=r['stops'],
                 out_date=c['od'], ret_date=c['rd'], out_depart=deptime(r['dep']), out_duration=hm(r['dur']),
-                ret_duration=hm(rd_), airport=c['dest'], note=note_for(slot, r),
+                ret_duration=hm(rd_) or (old.get('ret_duration') or '' if old.get('out_date')==c['od'] and old.get('ret_date')==c['rd'] and old.get('out_duration')==hm(r['dur']) and old.get('stops')==r['stops'] else ''), airport=c['dest'], note=note_for(slot, r),
                 low_price_usd=low, low_seen_at=lowat, url=gf_url(c['dest'], c['od'], c['rd'], slot if slot != 'other' else None))
 
 def slot_of(f):
