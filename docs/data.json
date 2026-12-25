@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T11:00:15.912Z",
+ "generatedAt": "2026-12-25T11:15:17.326Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -13,9 +13,9 @@
      "temp": 30,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 10,
-     "windDir": "WNW",
-     "observed": "2026-12-25T05:15"
+     "windMph": 8,
+     "windDir": "W",
+     "observed": "2026-12-25T06:15"
     },
     "today": {
      "h": 40,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-25T06:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 30,
-      "pop": 0
-     },
-     {
       "t": "2026-12-25T07:00",
       "i": "sun",
       "text": "Clear",
@@ -150,7 +143,7 @@
       "t": "2026-12-25T10:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 34,
+      "temp": 33,
       "pop": 0
      },
      {
@@ -164,7 +157,7 @@
       "t": "2026-12-25T12:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 38,
+      "temp": 37,
       "pop": 0
      },
      {
@@ -178,7 +171,7 @@
       "t": "2026-12-25T14:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 40,
+      "temp": 39,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 38,
       "pop": 0
+     },
+     {
+      "t": "2026-12-25T18:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 35,
+      "pop": 0
      }
     ]
    },
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 6,
+     "temp": 4,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 4,
-     "windDir": "WSW",
-     "observed": "2026-12-25T04:15"
+     "windMph": 3,
+     "windDir": "S",
+     "observed": "2026-12-25T05:15"
     },
     "today": {
      "h": 29,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-25T05:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 5,
-      "pop": 0
-     },
-     {
       "t": "2026-12-25T06:00",
       "i": "sun",
       "text": "Clear",
@@ -332,8 +325,8 @@
      },
      {
       "t": "2026-12-25T07:00",
-      "i": "sun",
-      "text": "Clear",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 3,
       "pop": 0
      },
@@ -355,14 +348,14 @@
       "t": "2026-12-25T10:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 15,
+      "temp": 14,
       "pop": 0
      },
      {
       "t": "2026-12-25T11:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 21,
+      "temp": 20,
       "pop": 1
      },
      {
@@ -374,22 +367,22 @@
      },
      {
       "t": "2026-12-25T13:00",
-      "i": "partly",
-      "text": "Partly cloudy",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 27,
       "pop": 1
      },
      {
       "t": "2026-12-25T14:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Mostly clear",
       "temp": 29,
       "pop": 0
      },
      {
       "t": "2026-12-25T15:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "partly",
+      "text": "Partly cloudy",
       "temp": 29,
       "pop": 0
      },
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 27,
       "pop": 0
+     },
+     {
+      "t": "2026-12-25T17:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 25,
+      "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-25T10:15:25.234Z",
-  "lastAttempt": "2026-12-25T10:15:25.234Z",
+  "asOf": "2026-12-25T11:15:17.326Z",
+  "lastAttempt": "2026-12-25T11:15:17.326Z",
   "lastError": null
  },
  "nfl": {
@@ -7682,11 +7682,12 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-25T11:00:15.912Z",
+  "at": "2026-12-25T11:15:17.326Z",
   "ran": [
+   "weather",
    "alerts",
-   "nfl",
-   "rates",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -14055,8 +14056,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-25T11:00:15.912Z",
-  "lastAttempt": "2026-12-25T11:00:15.912Z",
+  "asOf": "2026-12-25T11:15:17.326Z",
+  "lastAttempt": "2026-12-25T11:15:17.326Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14613,8 +14614,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-25T11:00:15.912Z",
-  "lastAttempt": "2026-12-25T11:00:15.912Z",
+  "asOf": "2026-12-25T11:15:17.326Z",
+  "lastAttempt": "2026-12-25T11:15:17.326Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15889,8 +15890,8 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-25T11:00:15.912Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-25T11:15:17.326Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16100,8 +16101,8 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-25T11:00:15.912Z",
-  "lastAttempt": "2026-12-25T11:00:15.912Z",
+  "asOf": "2026-12-25T11:15:17.326Z",
+  "lastAttempt": "2026-12-25T11:15:17.326Z",
   "items": {
    "NVDA": {
     "session": "post",
@@ -16155,6 +16156,13 @@
       "sum": "Two companies that check AI chips for flaws could be among the biggest winners as chipmakers spend more in 2027."
      },
      {
+      "hd": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv&.tsrc=rss",
+      "pub": "2026-12-25T10:20:25.000Z",
+      "sum": "Key TakeawaysI/O Fund’s Beth Kindig predicts an unprecedented supply squeeze in 2027 as Nvidia, Google and AMD build far larger AI systems. Micron is sold out of HBM for 2027, and its CEO says any extra HBM sells above its 2027 contract prices."
+     },
+     {
       "hd": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v&.tsrc=rss",
@@ -16195,13 +16203,6 @@
       "url": "https://finnhub.io/api/news?id=3f0905a8225ad24e1ee7cf84866bf4803e0f2add9de82933d08746dd0091bcbf",
       "pub": "2026-12-25T07:34:40.000Z",
       "sum": "Key TakeawaysNvidia’s George Grigorev said on the MTS podcast that Nvidia will release a flagship model of about 2 trillion parameters, 100 billion of them active, later next year. The model puts Nvidia up against Anthropic and Alphabet, two AI model makers that use its systems."
-     },
-     {
-      "hd": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=719715482358f37c4b3c04872487ca700c93946c9fb8577d74f7fe18d51f9dce",
-      "pub": "2026-12-25T06:31:02.000Z",
-      "sum": "If the investor is right about artificial intelligence, who's going to fuel the chipmaker's growth?"
      },
      {
       "hd": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight",
@@ -16325,7 +16326,7 @@
     ],
     "fetched": {
      "Finnhub": 112,
-     "Yahoo": 9,
+     "Yahoo": 10,
      "Google News": 51,
      "Nasdaq": 8,
      "Seeking Alpha": 20
@@ -16333,6 +16334,13 @@
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473&.tsrc=rss",
+      "pub": "2026-12-25T09:55:06.000Z",
+      "sum": "Key TakeawaysTesla delivered its first privately owned Cybercabs on Dec. 23, at $29,990 upfront plus $299 a month, and its purchase terms leave insurance to the owner."
+     },
      {
       "hd": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
       "src": "Yahoo Finance",
@@ -16381,13 +16389,6 @@
       "url": "https://finnhub.io/api/news?id=be6a7f8b6721767a289fb909d02e8de83752349a9c4288ad9f9200a1b1725a6f",
       "pub": "2026-12-24T17:38:34.000Z",
       "sum": "Elon Musk's robotaxi ambitions move forward despite an ongoing federal safety investigation."
-     },
-     {
-      "hd": "Elon Musk Delivers on Major Tesla Promise Before 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c9ce0086514c16d359e6583b45f721dc961231bc5102b45340cd7fb80013cc7d",
-      "pub": "2026-12-24T17:38:30.000Z",
-      "sum": "Tesla's latest breakthrough could reshape its long-term revenue model."
      },
      {
       "hd": "Tesla's Cybercab: Myth Vs. Reasonable Estimates Of The Numbers",
@@ -16511,7 +16512,7 @@
     ],
     "fetched": {
      "Finnhub": 143,
-     "Yahoo": 17,
+     "Yahoo": 16,
      "Google News": 10,
      "Nasdaq": 10,
      "Seeking Alpha": 11
@@ -16519,6 +16520,13 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
+      "pub": "2026-12-25T11:03:01.000Z",
+      "sum": "Two trillion-dollar IPOs, one choice. Here's which stock looks like the better buy."
+     },
      {
       "hd": "‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink Launch Clearance",
       "src": "Yahoo Finance",
@@ -16581,13 +16589,6 @@
       "url": "https://finnhub.io/api/news?id=d1036de2814c11a1fda5da3ca2b0fcf0c7828f3ea94bcd3959e7b6b7a0decfe8",
       "pub": "2026-12-24T18:06:23.000Z",
       "sum": "Key TakeawaysOne unnamed customer took 44% of Super Micro’s $19. 9 billion of sales in the quarter ended Sept."
-     },
-     {
-      "hd": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cc268729be0bc1fccc6840e156e6b8dacd04e6463e0792e3272672aa1f4e8449",
-      "pub": "2026-12-24T17:57:28.000Z",
-      "sum": "Jefferies believes SpaceX's progress toward adding 10 GW of computing capacity in 2027 could help re-rate power stocks and revive enthusiasm for the AI trade, according to The Fly."
      },
      {
       "hd": "Why SpaceX Is the Most Important Company for Industrials in 2027",
@@ -16706,6 +16707,13 @@
    "ANT": {
     "items": [
      {
+      "hd": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
+      "pub": "2026-12-25T11:03:01.000Z",
+      "sum": "Two trillion-dollar IPOs, one choice. Here's which stock looks like the better buy."
+     },
+     {
       "hd": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj&.tsrc=rss",
@@ -16760,13 +16768,6 @@
       "url": "https://finnhub.io/api/news?id=1b3b6b9b63b0da24e0c2787a9eec6c4c750fce6740896145cdd9d273af662c07",
       "pub": "2026-12-24T17:43:39.000Z",
       "sum": "Three mega-deals produced nearly four-fifths of a record $230 billion IPO year, yet half of the biggest names now trade below their offer prices. Which listings rewarded early believers, and which left them nursing losses?"
-     },
-     {
-      "hd": "Jefferies Doubles Down on Anthropic Stock After Breakthrough",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=08e006f28fde51ecabbb3d2d98dda4b3831c76754c00dc5db9a7a60ae0542b40",
-      "pub": "2026-12-24T17:38:50.000Z",
-      "sum": "Anthropic's newest models could change the economics of AI."
      },
      {
       "hd": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
@@ -16884,18 +16885,32 @@
     "fetched": {
      "Finnhub": 137,
      "Yahoo": 9,
-     "Google News": 50,
+     "Google News": 49,
      "Nasdaq": 7,
      "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-12-25T10:45:26.720Z",
-  "lastAttempt": "2026-12-25T10:45:26.720Z",
+  "asOf": "2026-12-25T11:15:17.326Z",
+  "lastAttempt": "2026-12-25T11:15:17.326Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "What Has Trump’s Trade War Ever Done For Us?",
+    "src": "Foreign Policy",
+    "url": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
+    "pub": "2026-12-25T11:00:04.000Z",
+    "sum": "Two years of ever-expanding tariffs haven't achieved the administration's goals."
+   },
+   {
+    "hd": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "pub": "2026-12-25T10:56:42.000Z",
+    "sum": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
+   },
    {
     "hd": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
     "src": "ABC News",
@@ -16909,6 +16924,13 @@
     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-25T09:57:25.000Z",
     "sum": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+   },
+   {
+    "hd": "Trump questions suspected Russian sabotage behind Serbia blasts",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+    "pub": "2026-12-25T09:30:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
@@ -16972,13 +16994,6 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
     "pub": "2026-12-25T01:55:00.000Z",
     "sum": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period."
-   },
-   {
-    "hd": "Trump questions suspected Russian sabotage behind Serbia blasts",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
-    "pub": "2026-12-25T01:28:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Trump signs documents imposing 100 percent tariff on anthracite coal",
@@ -17091,20 +17106,6 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHBUOGNaUDRCZXdmX0JsbkRzQTBLeEU5TDV5U0VqdXUtd3U2SUhFaXVSTllVU3NubE15S24zM0EyalhvR0lmUWtyVXVqYmVoY3FIbll4dUcwMFIyaVdqNlRvWjJsdmtOMUtFT1ZRUjlzOXhjczVOMTA5RmNGOUhFSUx2RWlPbXgtWTBhenZ4QVVXRUNadVVSbmVQR3RfZ9IBowFBVV95cUxNOHBJTkFFcHluZXpNejl5NE1sYUNLbXR0a3N1UGpvOVQxWkdvQWhjUHk2SFpfTVZ5TXIwT2xFRldWbkZqZVkzMmlQeHI1M0Q5MkpxV2xxZ3BreEZhb3N6b044N2FpR3oyYTZCOU92aUpEQkozYlNJWEpfNXBUYnZfa0ozWVl1b011N2llcnBxTmNKa2NLaUFrdy12ZnRzelNMN2Jr?oc=5",
     "pub": "2026-12-24T18:19:14.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Russian soldier returns from captivity after his funeral as The Insider finds 7 cases of troops wrongly declared dead since March",
-    "src": "https://theins.press/en",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aZUVQSmVUY29zQjJMOGlsTWdQT0VONTBZY21rc2pIQTZrUE1JNS0yWFhoRElIZEhDdE9hUkJ3bUVLdjdGUWpVQVJzYw?oc=5",
-    "pub": "2026-12-24T18:01:32.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-    "pub": "2026-12-24T17:44:40.000Z",
-    "sum": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence."
    }
   ],
   "feeds": [
@@ -17123,8 +17124,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-25T10:45:26.720Z",
-  "lastAttempt": "2026-12-25T10:45:26.720Z",
+  "asOf": "2026-12-25T11:15:17.326Z",
+  "lastAttempt": "2026-12-25T11:15:17.326Z",
   "lastError": null
  }
 }
