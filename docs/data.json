@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T05:30:18.106Z",
+ "generatedAt": "2026-12-25T05:45:17.045Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -692,16 +692,16 @@
    "The Information",
    "Wired",
    "Google News",
-   "Reuters",
-   "Bloomberg",
-   "Axios"
+   "Bloomberg"
   ],
   "feedErrors": [
-   "VentureBeat: HTTP 429 from venturebeat.com"
+   "VentureBeat: HTTP 429 from venturebeat.com",
+   "Reuters (Google News): HTTP 429 from news.google.com",
+   "Axios (Google News): HTTP 429 from news.google.com"
   ],
-  "asOf": "2026-12-25T04:45:17.342Z",
-  "lastAttempt": "2026-12-25T04:45:17.342Z",
-  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
+  "asOf": "2026-12-25T05:45:17.045Z",
+  "lastAttempt": "2026-12-25T05:45:17.045Z",
+  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Bloomberg",
   "lastError": null
  },
  "stocks": {
@@ -7682,9 +7682,13 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-25T05:30:18.106Z",
+  "at": "2026-12-25T05:45:17.045Z",
   "ran": [
    "alerts",
+   "news",
+   "stockNews",
+   "worldNews",
+   "world",
    "futures",
    "usTempGrid"
   ]
@@ -14052,8 +14056,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-25T05:30:18.106Z",
-  "lastAttempt": "2026-12-25T05:30:18.106Z",
+  "asOf": "2026-12-25T05:45:17.045Z",
+  "lastAttempt": "2026-12-25T05:45:17.045Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14610,8 +14614,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-25T05:30:18.106Z",
-  "lastAttempt": "2026-12-25T05:30:18.106Z",
+  "asOf": "2026-12-25T05:45:17.045Z",
+  "lastAttempt": "2026-12-25T05:45:17.045Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15886,8 +15890,8 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-25T05:30:18.106Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-25T05:45:17.045Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -15897,19 +15901,19 @@
     "pub": "2026-12-25T03:50:03.000Z"
    },
    {
+    "src": "Reuters",
+    "hd": "Japan agrees record $10 bln in US troop hosting payment",
+    "pub": "2026-12-25T03:49:10.000Z"
+   },
+   {
     "src": "BBC News",
     "hd": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
     "pub": "2026-12-25T03:16:22.000Z"
-   },
-   {
-    "src": "Reuters",
-    "hd": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-    "pub": "2026-12-25T02:56:53.000Z"
    }
   ],
   "feedErrors": [],
-  "asOf": "2026-12-25T04:45:17.342Z",
-  "lastAttempt": "2026-12-25T04:45:17.342Z",
+  "asOf": "2026-12-25T05:45:17.045Z",
+  "lastAttempt": "2026-12-25T05:45:17.045Z",
   "lastError": null
  },
  "movers": {
@@ -16323,7 +16327,7 @@
     "fetched": {
      "Finnhub": 111,
      "Yahoo": 6,
-     "Google News": 52,
+     "Google News": 53,
      "Nasdaq": 9,
      "Seeking Alpha": 20
     }
@@ -16509,7 +16513,7 @@
     "fetched": {
      "Finnhub": 144,
      "Yahoo": 18,
-     "Google News": 11,
+     "Google News": 10,
      "Nasdaq": 10,
      "Seeking Alpha": 12
     }
@@ -16695,7 +16699,7 @@
     "fetched": {
      "Finnhub": 176,
      "Yahoo": 17,
-     "Google News": 38,
+     "Google News": 36,
      "Nasdaq": 0,
      "Seeking Alpha": 17
     }
@@ -16879,20 +16883,27 @@
      }
     ],
     "fetched": {
-     "Finnhub": 139,
+     "Finnhub": 138,
      "Yahoo": 9,
-     "Google News": 52,
+     "Google News": 50,
      "Nasdaq": 7,
      "Seeking Alpha": 22
     }
    }
   },
-  "asOf": "2026-12-25T04:45:17.342Z",
-  "lastAttempt": "2026-12-25T04:45:17.342Z",
+  "asOf": "2026-12-25T05:45:17.045Z",
+  "lastAttempt": "2026-12-25T05:45:17.045Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+    "pub": "2026-12-25T05:01:20.000Z",
+    "sum": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying."
+   },
    {
     "hd": "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire",
     "src": "Vatican News",
@@ -17095,20 +17106,12 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG9YS3FTV3d3SFhfYkpWVGI0NTZmQS1QWGRhT09DMVdSMEM3WmhDNHBBMWJTX21SZy13T3NQY09CNmk4QUxxanpRb2RPTjVLZ0JzX3FEUWlVUUZQZVJNY1NWcjVHMVdiWTZPYllSOHJxdUdCYVY2b2RpQ0JTZ0lVdWpkRWlSN29wVVVwNjJqNEtreXI1MHJhSjN1YV8?oc=5",
     "pub": "2026-12-24T15:29:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-    "src": "France 24",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTdiUWFORV90bUxIVmdyY0FzR0g2QkJYZUpzcDJ4d3FaeWVJYjZEb1VQNlViazVyeEV2NlhXODdyWnJuOEstd040NEpiRl9ma0VjWUpjNlA0cFQ4dm9Ca3NNVmNoYWxZejFHaG9QQ2JpZXctSTFjdHktRUc0d056RWxyYUtsMDNtMXUyNHZiU0NoTUZ4enM4Yzg2MU9Pek9rYTZNbVRRZ21VY3lKdURxWDk2VWJEVjBncUFJaS1fRWhjZ3JtV3BLWi1sYw?oc=5",
-    "pub": "2026-12-24T15:18:33.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
    "Google News",
    "AP",
    "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17119,9 +17122,11 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-25T04:45:17.342Z",
-  "lastAttempt": "2026-12-25T04:45:17.342Z",
+  "feedErrors": [
+   "WSJ (Google News): HTTP 429 from news.google.com"
+  ],
+  "asOf": "2026-12-25T05:45:17.045Z",
+  "lastAttempt": "2026-12-25T05:45:17.045Z",
   "lastError": null
  }
 }
