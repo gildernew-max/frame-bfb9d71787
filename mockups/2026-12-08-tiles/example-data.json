@@ -1,0 +1,32 @@
+{
+  "note": "Fake example figures for a visual mockup. Not a live thermostat, lights, or cameras. No real names, addresses, or photos.",
+  "banner": "Mockup, example data",
+  "tiles": [
+    {"id": "adm-tile", "label": "Admissions", "icon": "open book"},
+    {"id": "kw-tile", "label": "Korean Watch", "icon": "tv with play"},
+    {"id": "t25-tile", "label": "T25", "icon": "graduation cap"},
+    {"id": "home-tile", "label": "Home", "icon": "house", "selected": true}
+  ],
+  "publicBoard": "The public board shows icon and label only. Thermostats, lights, and cameras are example figures on the private Home board.",
+  "home": {
+    "title": "Home",
+    "back": "Back to Daybreak",
+    "clock": "8:41 PM",
+    "upstairs": {"nowF": 71, "setF": 69, "status": "Heating", "focused": "plus"},
+    "downstairs": {"nowF": 68, "setF": 68, "status": "Idle"},
+    "lights": [
+      {"name": "El Gato Key Light", "on": true, "brightness": 72, "warmthK": 3200},
+      {"name": "Key Light Mini", "on": false, "brightness": 35, "warmthK": 4500},
+      {"name": "Key Light", "on": true, "brightness": 58, "warmthK": 5200}
+    ],
+    "ring": {
+      "cameras": [
+        {"name": "Front Door", "event": "Doorbell", "time": "4:12 PM"},
+        {"name": "Garage", "event": "Doorbell", "time": "3:41 PM"},
+        {"name": "Side", "event": "Motion", "time": "1:18 PM"},
+        {"name": "Basement", "event": "Motion", "time": "12:05 PM"},
+        {"name": "Backyard", "event": "Motion", "time": "11:30 AM"}
+      ]
+    }
+  }
+}
