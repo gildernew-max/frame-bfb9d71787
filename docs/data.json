@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T16:00:23.358Z",
+ "generatedAt": "2026-12-25T16:15:16.602Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,15 +10,15 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 32,
+     "temp": 36,
      "i": "sun",
      "cond": "Clear",
      "windMph": 11,
-     "windDir": "W",
-     "observed": "2026-12-25T10:15"
+     "windDir": "WNW",
+     "observed": "2026-12-25T11:15"
     },
     "today": {
-     "h": 40,
+     "h": 41,
      "l": 28,
      "sunrise": "07:40",
      "sunset": "17:35"
@@ -56,9 +56,9 @@
      {
       "date": "2026-12-25",
       "d": "Fri",
-      "i": "sun",
-      "text": "Clear",
-      "h": 40,
+      "i": "cloud",
+      "text": "Overcast",
+      "h": 41,
       "l": 28,
       "pop": 0
      },
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-25T11:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 34,
-      "pop": 0
-     },
-     {
       "t": "2026-12-25T12:00",
       "i": "sun",
       "text": "Clear",
@@ -136,14 +129,14 @@
       "t": "2026-12-25T13:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 38,
+      "temp": 39,
       "pop": 0
      },
      {
       "t": "2026-12-25T14:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 39,
+      "temp": 40,
       "pop": 0
      },
      {
@@ -190,13 +183,20 @@
      },
      {
       "t": "2026-12-25T21:00",
-      "i": "sun",
-      "text": "Clear",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 33,
       "pop": 0
      },
      {
       "t": "2026-12-25T22:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-25T23:00",
       "i": "sun",
       "text": "Clear",
       "temp": 32,
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 9,
+     "temp": 16,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 2,
+     "windMph": 5,
      "windDir": "SSW",
-     "observed": "2026-12-25T09:15"
+     "observed": "2026-12-25T10:15"
     },
     "today": {
      "h": 29,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-25T10:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 15,
-      "pop": 0
-     },
-     {
       "t": "2026-12-25T11:00",
       "i": "sun",
       "text": "Clear",
@@ -334,7 +327,7 @@
       "t": "2026-12-25T12:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 25,
+      "temp": 24,
       "pop": 0
      },
      {
@@ -346,8 +339,8 @@
      },
      {
       "t": "2026-12-25T14:00",
-      "i": "partly",
-      "text": "Partly cloudy",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 29,
       "pop": 0
      },
@@ -369,14 +362,14 @@
       "t": "2026-12-25T17:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 24,
+      "temp": 25,
       "pop": 0
      },
      {
       "t": "2026-12-25T18:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 23,
+      "temp": 24,
       "pop": 0
      },
      {
@@ -397,14 +390,21 @@
       "t": "2026-12-25T21:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 26,
+      "temp": 27,
       "pop": 1
+     },
+     {
+      "t": "2026-12-25T22:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 26,
+      "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-25T15:15:18.680Z",
-  "lastAttempt": "2026-12-25T15:15:18.680Z",
+  "asOf": "2026-12-25T16:15:16.602Z",
+  "lastAttempt": "2026-12-25T16:15:16.602Z",
   "lastError": null
  },
  "nfl": {
@@ -712,7 +712,7 @@
    "isOpen": false,
    "session": null,
    "holiday": "Christmas",
-   "checkedAt": "2026-12-25T16:00:23.358Z"
+   "checkedAt": "2026-12-25T16:15:16.602Z"
   },
   "quotes": {
    "NVDA": {
@@ -7682,9 +7682,12 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-25T16:00:23.358Z",
+  "at": "2026-12-25T16:15:16.602Z",
   "ran": [
+   "weather",
    "alerts",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
    "usTempGrid"
@@ -14611,8 +14614,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-25T16:00:23.358Z",
-  "lastAttempt": "2026-12-25T16:00:23.358Z",
+  "asOf": "2026-12-25T16:15:16.602Z",
+  "lastAttempt": "2026-12-25T16:15:16.602Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15887,8 +15890,8 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-25T16:00:23.358Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-25T16:15:16.602Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16004,8 +16007,8 @@
     "t": 1798135202
    }
   ],
-  "asOf": "2026-12-25T16:00:23.358Z",
-  "lastAttempt": "2026-12-25T16:00:23.358Z",
+  "asOf": "2026-12-25T16:15:16.602Z",
+  "lastAttempt": "2026-12-25T16:15:16.602Z",
   "lastError": null
  },
  "sectors": {
@@ -16092,8 +16095,8 @@
   ],
   "sessionTime": "2026-12-24T18:00:00.000Z",
   "sessionDate": "2026-12-24",
-  "asOf": "2026-12-25T16:00:23.358Z",
-  "lastAttempt": "2026-12-25T16:00:23.358Z",
+  "asOf": "2026-12-25T16:15:16.602Z",
+  "lastAttempt": "2026-12-25T16:15:16.602Z",
   "lastError": null
  },
  "extended": {
@@ -16146,6 +16149,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/?.tsrc=rss",
+      "pub": "2026-12-25T15:57:38.000Z",
+      "sum": "AMD has crushed Nvidia this year, yet the business with faster growth, lower multiples and far more cash sits on the losing side. Stretch the timeline back a few years and the scoreboard flips, which raises a question about which stock holds the real edge."
+     },
+     {
       "hd": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
       "src": "Yahoo Finance",
       "url": "https://www.fool.com/investing/2026/12/25/spacex-s-reported-usd250-billion-nvidia-chip-deal-has-a-hidden-risk-investors-shouldn-t-ignore/?.tsrc=rss",
@@ -16193,13 +16203,6 @@
       "url": "https://finnhub.io/api/news?id=4543dccca067130d2713e1ae8b41cbf23afcdfc032437d533d34950c0ff1e353",
       "pub": "2026-12-25T12:37:01.000Z",
       "sum": "Is AMD really worth 3 times the price of Nvidia?"
-     },
-     {
-      "hd": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c9318f938749825521ed5ff6c362af0c7da829e986477d9ac5e5130de34a2552",
-      "pub": "2026-12-25T12:17:15.000Z",
-      "sum": "Two days after warning the bill could sink chip stocks, the president promised to sign it anyway. Yet NVIDIA climbed while equipment makers slid, and one clause leaves Trump quietly in control of how much China still gets."
      },
      {
       "hd": "Jensen Huang and the dark side of the founder myth",
@@ -16888,18 +16891,32 @@
     }
    }
   },
-  "asOf": "2026-12-25T15:45:17.622Z",
-  "lastAttempt": "2026-12-25T15:45:17.622Z",
+  "asOf": "2026-12-25T16:15:16.602Z",
+  "lastAttempt": "2026-12-25T16:15:16.602Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Japan defense minister admits communication failures as army death scandal widens",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
+    "pub": "2026-12-25T15:48:26.000Z",
+    "sum": "Japan's defense minister has acknowledged failures in communication over a widening army scandal"
+   },
    {
     "hd": "Finland says it downed a suspected Russian cruise missile carrying explosives",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
     "pub": "2026-12-25T15:20:48.000Z",
     "sum": "President Alexander Stubb blamed “Russia’s war of aggression against Ukraine” for spilling over into his country but said there was no indication it was a targeted attack on Finland."
+   },
+   {
+    "hd": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+    "pub": "2026-12-25T14:57:00.000Z",
+    "sum": ""
    },
    {
     "hd": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
@@ -16958,13 +16975,6 @@
     "sum": ""
    },
    {
-    "hd": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
-    "pub": "2026-12-25T12:27:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "A 55-foot drone boat that rides almost entirely underwater, built like the ones drug smugglers use, went to sea with U.S. Marines this month to practice hauling supplies, and it can carry 5 tons up to 2,000 nautical miles with nobody aboard",
     "src": "Autonocion",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52a2tuVGpscUs3VW9TWWhYek1ha19CMDhZaFFHZ2xKU3pETUJ6VVFZdmVCaEE2eER6SlJEVHlYcm5yVmZaRHBLdENjU3RPbkJ6S09UbE9xejZjWkdjci0yOEhyMU1xbEQxcTc2cXdjOV9ISlhrNGNyQ0ZDckJnUQ?oc=5",
@@ -16976,6 +16986,13 @@
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWZPM3l6SFhFZGJFc0FoRVFjUDM4c0hvMklxa2RReVRZbUNYU3lRS0F1VVNJVUlPNWh1aVNsLUhGQVc3MEYwYmpTTzBKWFJCc2lUZGd6Y212RlF0bi05aS1YZDU1S2N5Nml1ZUJSbGhqNVJrTWVKMHdtYW5uVnNyTU5JeXF6dXVIZllHbF9Vak5NYm5RSHM1VXV6MGtDU1hMN1VYMXctS2VXdmROTWRj0gG0AUFVX3lxTE1JZnBLWmxHc3dYZTd5LUtiOFVzZk9HU3FoVTJfM2pZZmlTdzNmd0k0M2VxMTl1Z0tTQlQ5T0pUUmdJWG5BTFVDRFBPSlJyODc0cFlqSG1CXzlKZ0pSOGRDOVcxSUw4MFZ3cndFSFpyR1NQMXdjT21VNjhUa2FvazNSQzNVR0h3b0IwUmVkdVNsZnpYZDRhUzEtSmo1c2J5c2FJaUotX3ltWGpRQXRWc3JIZjUyZg?oc=5",
     "pub": "2026-12-25T11:34:52.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Lithuanian MPs call Trump envoy's ultimatum over deal with Russia blackmail",
+    "src": "Українська правда",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SS15Vkc3RW5LS1hLU3FLcWQ4NExtUkNUUEZSQUpyeHZrc3Z6VWVBakxKcGtENHU1elc1SlcxeTg4bnl1U3k4VndMcVo1eEo1X2RFZjhRM2ZaOHZtbWFRS1pOVFrSAXBBVV95cUxQdnRnbHdzTldrQ2RBVXZFanphSkJ3LThaR0h3UkptTTZrZ3lXOU5XSzhLSWlfellUWS1iM2ZyTENIUERoekJWWW91Nk9zWVhtSk5IM2JJTjhna18xN3ljcVJhc1NqNG5kRTQ4aXV5Q1JX?oc=5",
+    "pub": "2026-12-25T11:25:00.000Z",
     "sum": ""
    },
    {
@@ -17089,20 +17106,6 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
     "pub": "2026-12-25T00:38:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5",
-    "pub": "2026-12-25T00:02:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-    "src": "PBS",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5",
-    "pub": "2026-12-24T23:50:41.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17121,8 +17124,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-25T15:45:17.622Z",
-  "lastAttempt": "2026-12-25T15:45:17.622Z",
+  "asOf": "2026-12-25T16:15:16.602Z",
+  "lastAttempt": "2026-12-25T16:15:16.602Z",
   "lastError": null
  }
 }
