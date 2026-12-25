@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T23:00:15.948Z",
+ "generatedAt": "2026-12-25T23:15:17.499Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 40,
+     "temp": 37,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 4,
-     "windDir": "WSW",
-     "observed": "2026-12-25T17:15"
+     "windMph": 5,
+     "windDir": "SW",
+     "observed": "2026-12-25T18:15"
     },
     "today": {
      "h": 44,
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-25T18:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 37,
-      "pop": 0
-     },
-     {
       "t": "2026-12-25T19:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 35,
+      "temp": 36,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 32,
       "pop": 0
+     },
+     {
+      "t": "2026-12-26T06:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 32,
+      "pop": 0
      }
     ]
    },
@@ -208,15 +208,15 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 26,
+     "temp": 24,
      "i": "cloud",
      "cond": "Overcast",
      "windMph": 5,
-     "windDir": "SSE",
-     "observed": "2026-12-25T16:15"
+     "windDir": "SE",
+     "observed": "2026-12-25T17:15"
     },
     "today": {
-     "h": 28,
+     "h": 29,
      "l": 4,
      "sunrise": "07:49",
      "sunset": "16:35"
@@ -256,7 +256,7 @@
       "d": "Fri",
       "i": "cloud",
       "text": "Fog",
-      "h": 28,
+      "h": 29,
       "l": 4,
       "pop": 1
      },
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-25T17:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 25,
-      "pop": 0
-     },
-     {
       "t": "2026-12-25T18:00",
       "i": "cloud",
       "text": "Overcast",
@@ -353,8 +346,8 @@
      },
      {
       "t": "2026-12-25T22:00",
-      "i": "sun",
-      "text": "Mostly clear",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 26,
       "pop": 0
      },
@@ -374,37 +367,44 @@
      },
      {
       "t": "2026-12-26T01:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 21,
+      "i": "partly",
+      "text": "Partly cloudy",
+      "temp": 20,
       "pop": 0
      },
      {
       "t": "2026-12-26T02:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 19,
+      "temp": 18,
       "pop": 0
      },
      {
       "t": "2026-12-26T03:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 18,
+      "temp": 17,
       "pop": 0
      },
      {
       "t": "2026-12-26T04:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 17,
+      "temp": 16,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-26T05:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 15,
       "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-25T22:15:14.794Z",
-  "lastAttempt": "2026-12-25T22:15:14.794Z",
+  "asOf": "2026-12-25T23:15:17.499Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "lastError": null
  },
  "nfl": {
@@ -712,7 +712,7 @@
    "isOpen": false,
    "session": null,
    "holiday": "Christmas",
-   "checkedAt": "2026-12-25T23:00:15.948Z"
+   "checkedAt": "2026-12-25T23:15:17.499Z"
   },
   "quotes": {
    "NVDA": {
@@ -7682,11 +7682,14 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-25T23:00:15.948Z",
+  "at": "2026-12-25T23:15:17.499Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "extended",
    "usTempGrid"
   ]
@@ -14075,9 +14078,9 @@
     "id": "401873142",
     "start": "2026-12-25T21:30Z",
     "state": "in",
-    "status": "Q2 0:47",
+    "status": "Halftime",
     "period": 2,
-    "clock": "0:47",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "Buffalo Bills",
@@ -14600,8 +14603,8 @@
     }
    }
   ],
-  "asOf": "2026-12-25T23:00:15.948Z",
-  "lastAttempt": "2026-12-25T23:00:15.948Z",
+  "asOf": "2026-12-25T23:15:17.499Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "lastError": null
  },
  "alerts": {
@@ -14612,8 +14615,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-25T23:00:15.948Z",
-  "lastAttempt": "2026-12-25T23:00:15.948Z",
+  "asOf": "2026-12-25T23:15:17.499Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15152,8 +15155,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-25T23:00:15.948Z",
-  "lastAttempt": "2026-12-25T23:00:15.948Z",
+  "asOf": "2026-12-25T23:15:17.499Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15888,7 +15891,7 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-25T23:00:15.948Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16099,8 +16102,8 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-25T23:00:15.948Z",
-  "lastAttempt": "2026-12-25T23:00:15.948Z",
+  "asOf": "2026-12-25T23:15:17.499Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "items": {
    "NVDA": {
     "session": "post",
@@ -16324,7 +16327,7 @@
     ],
     "fetched": {
      "Finnhub": 106,
-     "Yahoo": 7,
+     "Yahoo": 4,
      "Google News": 50,
      "Nasdaq": 11,
      "Seeking Alpha": 20
@@ -16510,8 +16513,8 @@
     ],
     "fetched": {
      "Finnhub": 147,
-     "Yahoo": 16,
-     "Google News": 9,
+     "Yahoo": 15,
+     "Google News": 8,
      "Nasdaq": 10,
      "Seeking Alpha": 9
     }
@@ -16696,7 +16699,7 @@
     ],
     "fetched": {
      "Finnhub": 180,
-     "Yahoo": 15,
+     "Yahoo": 12,
      "Google News": 36,
      "Nasdaq": 0,
      "Seeking Alpha": 16
@@ -16882,15 +16885,15 @@
     ],
     "fetched": {
      "Finnhub": 138,
-     "Yahoo": 13,
-     "Google News": 40,
+     "Yahoo": 11,
+     "Google News": 41,
      "Nasdaq": 6,
      "Seeking Alpha": 21
     }
    }
   },
-  "asOf": "2026-12-25T22:45:18.582Z",
-  "lastAttempt": "2026-12-25T22:45:18.582Z",
+  "asOf": "2026-12-25T23:15:17.499Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "lastError": null
  },
  "worldNews": {
@@ -16917,11 +16920,25 @@
     "sum": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas."
    },
    {
+    "hd": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+    "pub": "2026-12-25T21:40:21.000Z",
+    "sum": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
+   },
+   {
     "hd": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
     "pub": "2026-12-25T21:23:10.000Z",
     "sum": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba"
+   },
+   {
+    "hd": "Sudan's military and rival RSF battle near Ethiopian border",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+    "pub": "2026-12-25T21:20:09.000Z",
+    "sum": ""
    },
    {
     "hd": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree",
@@ -16942,20 +16959,6 @@
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
     "pub": "2026-12-25T18:29:49.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Finland says object it shot down was likely to have been a Russian cruise missile",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-    "pub": "2026-12-25T18:11:14.000Z",
-    "sum": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
-   },
-   {
-    "hd": "Sudan's military and rival RSF battle near Ethiopian border",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-    "pub": "2026-12-25T18:00:42.000Z",
     "sum": ""
    },
    {
@@ -17122,8 +17125,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-25T22:45:18.582Z",
-  "lastAttempt": "2026-12-25T22:45:18.582Z",
+  "asOf": "2026-12-25T23:15:17.499Z",
+  "lastAttempt": "2026-12-25T23:15:17.499Z",
   "lastError": null
  }
 }
