@@ -18,8 +18,9 @@ The cams directory is created if needed. The JSON write is atomic.
 `--mark <slug>` records a sha1 of the current still. A later write with
 snapshot_slug hashes the jpeg again. snapshot_time moves only when that
 hash differs from the snapshot_hash already stored for the camera. The
-first time there is no stored hash, the previous snapshot_time is kept
-and the hash is recorded. A missing jpeg sets snapshot_ok false and
+first time there is no stored hash, an existing snapshot_time is kept
+and the hash is recorded. A successful snapshot with no previous time
+records the current time. A missing jpeg sets snapshot_ok false and
 keeps the last still time.
 """
 
@@ -229,6 +230,8 @@ def clean_cams(items, prev, attempt_slug):
                 snap_ok = True
                 if snap_hash is None:
                     snap_hash = after
+                    if not snap_time:
+                        snap_time = datetime.now().astimezone().isoformat(timespec="seconds")
                 elif after != snap_hash:
                     snap_time = datetime.now().astimezone().isoformat(timespec="seconds")
                     snap_hash = after
