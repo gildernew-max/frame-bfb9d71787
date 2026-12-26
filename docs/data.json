@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T03:30:22.583Z",
+ "generatedAt": "2026-12-26T03:45:33.052Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -712,7 +712,7 @@
    "isOpen": false,
    "session": null,
    "holiday": "Christmas",
-   "checkedAt": "2026-12-26T03:30:22.583Z"
+   "checkedAt": "2026-12-26T03:45:33.052Z"
   },
   "quotes": {
    "NVDA": {
@@ -7682,11 +7682,13 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-26T03:30:22.583Z",
+  "at": "2026-12-26T03:45:33.052Z",
   "ran": [
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14074,9 +14076,9 @@
     "id": "401873143",
     "start": "2026-12-26T01:15Z",
     "state": "in",
-    "status": "Q4 15:00",
+    "status": "Q4 10:48",
     "period": 4,
-    "clock": "15:00",
+    "clock": "10:48",
     "completed": false,
     "away": {
      "name": "Los Angeles Rams",
@@ -14095,7 +14097,7 @@
      "short": "Seahawks",
      "id": "26",
      "abbrev": "SEA",
-     "score": "10",
+     "score": "17",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
      "record": "9-5",
      "winner": false,
@@ -14599,8 +14601,8 @@
     }
    }
   ],
-  "asOf": "2026-12-26T03:30:22.583Z",
-  "lastAttempt": "2026-12-26T03:30:22.583Z",
+  "asOf": "2026-12-26T03:45:33.052Z",
+  "lastAttempt": "2026-12-26T03:45:33.052Z",
   "lastError": null
  },
  "alerts": {
@@ -14611,8 +14613,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-26T03:30:22.583Z",
-  "lastAttempt": "2026-12-26T03:30:22.583Z",
+  "asOf": "2026-12-26T03:45:33.052Z",
+  "lastAttempt": "2026-12-26T03:45:33.052Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15151,8 +15153,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-26T03:30:22.583Z",
-  "lastAttempt": "2026-12-26T03:30:22.583Z",
+  "asOf": "2026-12-26T03:45:33.052Z",
+  "lastAttempt": "2026-12-26T03:45:33.052Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15887,7 +15889,7 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-26T03:30:22.583Z",
+  "lastAttempt": "2026-12-26T03:45:33.052Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16324,13 +16326,36 @@
     "fetched": {
      "Finnhub": 106,
      "Yahoo": 3,
-     "Google News": 47,
-     "Nasdaq": 11,
+     "Google News": 48,
      "Seeking Alpha": 20
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss",
+      "pub": "2026-12-26T03:08:25.000Z",
+      "sum": "Tesla (NasdaqGS:TSLA) is projected to exceed 500,000 vehicle deliveries in Q4 2026 according to multiple industry analysts. Analyst projections suggest Q4 2026 deliveries would set a new quarterly record for the automaker if achieved. Potential record Q4 volumes are also expected to push Tesla to a new annual delivery high for 2026. Analysts see possible record Q4 deliveries as only one part of Tesla's evolving demand, capacity and supply story. Find out what the 3 warning signs mean for..."
+     },
+     {
+      "hd": "Lucid sends Elon Musk a 35,000-car message",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message?.tsrc=rss",
+      "pub": "2026-12-26T03:03:00.000Z",
+      "sum": "While Tesla built a new car to run without a driver, Lucid is building Uber’s robotaxis on the same line as its family SUV."
+     },
+     {
+      "hd": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+      "pub": "2026-12-26T02:30:07.000Z",
+      "sum": "Quick Read Elon Musk’s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk’s fortune is tied to..."
+     },
      {
       "hd": "Tesla's new $29,990 car comes with an expensive catch",
       "src": "Yahoo Finance",
@@ -16379,27 +16404,6 @@
       "url": "https://finnhub.io/api/news?id=2c8372f7438c7d55d93368ecfeccb90ff96ac79c04406edd389265f114c0124d",
       "pub": "2026-12-25T08:00:06.000Z",
       "sum": "Tesla’s 2026 highlights included a flying Roadster reveal, failed SpaceX merger talks, and plans for a $100B+ Texas chip facility."
-     },
-     {
-      "hd": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2140ce80d7ab849835fe5a668f05202a9f4862d73df0b8e492502c59116f0d55",
-      "pub": "2026-12-25T03:05:01.000Z",
-      "sum": "Tesla is in sight of a record year for electric vehicle deliveries, even as it focuses on ramping its robotaxi rollout, including Cybercab."
-     },
-     {
-      "hd": "Uber founder sends Elon Musk a rare message",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4fffb94cc90b19bd5ed83d53e73b7a5ef7cd939289fc525ed9008c894ab28135",
-      "pub": "2026-12-25T02:37:00.000Z",
-      "sum": "Travis Kalanick built the world’s biggest ride-hailing app. Now he says Tesla’s Cybercab is his daily ride, and he wants to own one."
-     },
-     {
-      "hd": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=fcf6d57e9a197acd13f9d91503a8d6a91d905c4dd5a494d818afcfbe60382429",
-      "pub": "2026-12-25T01:30:04.000Z",
-      "sum": "Quick Read Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production capacity for its Cybercab robotaxi, according to plant manager André Thierig. The company expects construction preparations to begin in early 2027,..."
      },
      {
       "hd": "Tesla Stock Is Up on Christmas Eve. Why December 2026 Still Broke a Winning Streak.",
@@ -16509,14 +16513,23 @@
     ],
     "fetched": {
      "Finnhub": 148,
-     "Yahoo": 15,
-     "Google News": 9,
-     "Nasdaq": 9,
+     "Yahoo": 17,
+     "Google News": 8,
      "Seeking Alpha": 9
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+      "pub": "2026-12-26T02:30:07.000Z",
+      "sum": "Quick Read Elon Musk’s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk’s fortune is tied to..."
+     },
      {
       "hd": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
       "src": "Yahoo Finance",
@@ -16565,13 +16578,6 @@
       "url": "https://finnhub.io/api/news?id=82efa856f0b4a6e472275888b27af4d86ee478b9c5005acecf2112526e7a1e3d",
       "pub": "2026-12-25T15:07:00.000Z",
       "sum": "One sobering reality check greets SpaceX after history."
-     },
-     {
-      "hd": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=13d003afe8fa6dc68d11551811904b078c848de763465ac939f07ac5ac4e350a",
-      "pub": "2026-12-25T14:26:01.000Z",
-      "sum": "SpaceX's post-IPO stock performance hasn't set the world on fire, but the company has big plans for 2027."
      },
      {
       "hd": "EXCLUSIVE: America Is ‘Far Too Dependent’ on Elon Musk’s SpaceX — Expert Warns Starship Transition Could Create New Risks",
@@ -16697,9 +16703,11 @@
      "Finnhub": 181,
      "Yahoo": 13,
      "Google News": 32,
-     "Nasdaq": 0,
      "Seeking Alpha": 16
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "ANT": {
     "items": [
@@ -16883,30 +16891,39 @@
      "Finnhub": 138,
      "Yahoo": 11,
      "Google News": 39,
-     "Nasdaq": 6,
      "Seeking Alpha": 21
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    }
   },
-  "asOf": "2026-12-26T02:45:13.535Z",
-  "lastAttempt": "2026-12-26T02:45:13.535Z",
+  "asOf": "2026-12-26T03:45:33.052Z",
+  "lastAttempt": "2026-12-26T03:45:33.052Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
+    "pub": "2026-12-26T03:01:23.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Myanmar's military-backed leader to visit China ahead of peace conference",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+    "pub": "2026-12-26T02:04:58.000Z",
+    "sum": ""
+   },
    {
     "hd": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-26T02:03:46.000Z",
     "sum": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
-   },
-   {
-    "hd": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
-    "pub": "2026-12-26T02:00:43.000Z",
-    "sum": ""
    },
    {
     "hd": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
@@ -16921,6 +16938,13 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
     "pub": "2026-12-26T01:26:15.000Z",
     "sum": ""
+   },
+   {
+    "hd": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+    "pub": "2026-12-26T00:10:31.000Z",
+    "sum": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
    },
    {
     "hd": "Trinidad and Tobago recalls its diplomats from Cuba",
@@ -16951,11 +16975,11 @@
     "sum": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas."
    },
    {
-    "hd": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-    "pub": "2026-12-25T21:40:21.000Z",
-    "sum": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
+    "hd": "IRGC vies for control of Iran through puppet supreme leader, experts say",
+    "src": "New York Post",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1NreTVYN2MxNVd3SE5XVk9KNmgzMHZhb3NCdDF0elk1dVNlSFdFODZoS1E5Ujd6N1RuSkxwWDBSSEZFNExOTDNVX2sweG5nN0gtY1lqOEFlZXBCdVpsYmlHaElXT3hvYzVNTXRjSmM3YTF5b0FVQ1QtbnB3Y2R4Z2NzR1lmMTBEbGVTMlVhSk1TUXVINy0yeTN2aVFVemRFb2FFd1puSWVINThEY1dMRC1yRQ?oc=5",
+    "pub": "2026-12-25T22:06:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Sudan's military and rival RSF battle near Ethiopian border",
@@ -16983,13 +17007,6 @@
     "src": "Bored Panda",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EZTA4bG83QUYzQm1qa0lOZk5LZF93Yndla2hZUURyMFFEZktKVHpEcUliNVBVaVJnbHhwQ1hTWjU3MFVnRk40ME1Ca2xDcGc1OWxaVWx0VllDa2IzWnc1WnE2aU5VY1htVXg3WTFOV2pTdw?oc=5",
     "pub": "2026-12-25T18:55:43.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Sudan repels RSF cross-border attack from Ethiopia, military says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-    "pub": "2026-12-25T18:00:42.000Z",
     "sum": ""
    },
    {
@@ -17058,7 +17075,7 @@
    {
     "hd": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
     "src": "NBC News",
-    "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVhycnFWWVoxR0VyUzBRYmM3cVJSZFFTcnhHSWFQQk16bUMzZ2R5eTlrcklhckNKVUV2ZHBpUVdYUlJkVXU3MFE2cU1HLUhqRlhYajRHeUVvYXdSclBQazJFbXZXRGxBdkx3Y20yNXJpOGFIMUhsTUZzemJneVhvZVpEdU1CN1hYX1FoYnQ2YUJscERqbmJfX3lWSWJTdlE?oc=5",
     "pub": "2026-12-25T13:59:48.000Z",
     "sum": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the incident."
    },
@@ -17096,13 +17113,6 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52a2tuVGpscUs3VW9TWWhYek1ha19CMDhZaFFHZ2xKU3pETUJ6VVFZdmVCaEE2eER6SlJEVHlYcm5yVmZaRHBLdENjU3RPbkJ6S09UbE9xejZjWkdjci0yOEhyMU1xbEQxcTc2cXdjOV9ISlhrNGNyQ0ZDckJnUQ?oc=5",
     "pub": "2026-12-25T12:10:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWZPM3l6SFhFZGJFc0FoRVFjUDM4c0hvMklxa2RReVRZbUNYU3lRS0F1VVNJVUlPNWh1aVNsLUhGQVc3MEYwYmpTTzBKWFJCc2lUZGd6Y212RlF0bi05aS1YZDU1S2N5Nml1ZUJSbGhqNVJrTWVKMHdtYW5uVnNyTU5JeXF6dXVIZllHbF9Vak5NYm5RSHM1VXV6MGtDU1hMN1VYMXctS2VXdmROTWRj0gG0AUFVX3lxTE1JZnBLWmxHc3dYZTd5LUtiOFVzZk9HU3FoVTJfM2pZZmlTdzNmd0k0M2VxMTl1Z0tTQlQ5T0pUUmdJWG5BTFVDRFBPSlJyODc0cFlqSG1CXzlKZ0pSOGRDOVcxSUw4MFZ3cndFSFpyR1NQMXdjT21VNjhUa2FvazNSQzNVR0h3b0IwUmVkdVNsZnpYZDRhUzEtSmo1c2J5c2FJaUotX3ltWGpRQXRWc3JIZjUyZg?oc=5",
-    "pub": "2026-12-25T11:34:52.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17121,8 +17131,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-26T03:15:17.520Z",
-  "lastAttempt": "2026-12-26T03:15:17.520Z",
+  "asOf": "2026-12-26T03:45:33.052Z",
+  "lastAttempt": "2026-12-26T03:45:33.052Z",
   "lastError": null
  }
 }
