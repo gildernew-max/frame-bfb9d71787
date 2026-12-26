@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T17:00:16.295Z",
+ "generatedAt": "2026-12-26T17:13:23.985Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 42,
+     "temp": 44,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 3,
+     "windMph": 2,
      "windDir": "NW",
-     "observed": "2026-12-26T11:15"
+     "observed": "2026-12-26T12:00"
     },
     "today": {
      "h": 48,
@@ -31,7 +31,7 @@
       "text": "Rain",
       "h": 41,
       "l": 35,
-      "pop": 84
+      "pop": 86
      },
      {
       "date": "2026-12-28",
@@ -69,7 +69,7 @@
       "text": "Rain",
       "h": 41,
       "l": 35,
-      "pop": 84
+      "pop": 86
      },
      {
       "date": "2026-12-28",
@@ -164,15 +164,15 @@
       "t": "2026-12-26T18:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 42,
+      "temp": 43,
       "pop": 0
      },
      {
       "t": "2026-12-26T19:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 40,
-      "pop": 1
+      "temp": 41,
+      "pop": 0
      },
      {
       "t": "2026-12-26T20:00",
@@ -186,20 +186,20 @@
       "i": "cloud",
       "text": "Overcast",
       "temp": 39,
-      "pop": 3
+      "pop": 2
      },
      {
       "t": "2026-12-26T22:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 39,
-      "pop": 2
+      "temp": 38,
+      "pop": 3
      },
      {
       "t": "2026-12-26T23:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 39,
+      "temp": 38,
       "pop": 1
      }
     ]
@@ -208,15 +208,15 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 27,
+     "temp": 28,
      "i": "cloud",
      "cond": "Overcast",
-     "windMph": 5,
+     "windMph": 4,
      "windDir": "SW",
-     "observed": "2026-12-26T10:15"
+     "observed": "2026-12-26T11:00"
     },
     "today": {
-     "h": 36,
+     "h": 35,
      "l": 15,
      "sunrise": "07:49",
      "sunset": "16:36"
@@ -255,8 +255,8 @@
       "date": "2026-12-26",
       "d": "Sat",
       "i": "cloud",
-      "text": "Fog",
-      "h": 36,
+      "text": "Overcast",
+      "h": 35,
       "l": 15,
       "pop": 0
      },
@@ -318,23 +318,23 @@
     "hourly": [
      {
       "t": "2026-12-26T11:00",
-      "i": "partly",
-      "text": "Partly cloudy",
-      "temp": 29,
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 28,
       "pop": 0
      },
      {
       "t": "2026-12-26T12:00",
-      "i": "partly",
-      "text": "Partly cloudy",
-      "temp": 34,
+      "i": "sun",
+      "text": "Mostly clear",
+      "temp": 32,
       "pop": 0
      },
      {
       "t": "2026-12-26T13:00",
-      "i": "partly",
-      "text": "Partly cloudy",
-      "temp": 34,
+      "i": "sun",
+      "text": "Clear",
+      "temp": 35,
       "pop": 0
      },
      {
@@ -355,7 +355,7 @@
       "t": "2026-12-26T16:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
+      "temp": 31,
       "pop": 0
      },
      {
@@ -390,21 +390,21 @@
       "t": "2026-12-26T21:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 24,
+      "temp": 23,
       "pop": 0
      },
      {
       "t": "2026-12-26T22:00",
       "i": "sun",
-      "text": "Clear",
-      "temp": 22,
+      "text": "Mostly clear",
+      "temp": 23,
       "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-26T16:15:21.182Z",
-  "lastAttempt": "2026-12-26T16:15:21.182Z",
+  "asOf": "2026-12-26T17:13:23.985Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": null
  },
  "nfl": {
@@ -7682,14 +7682,17 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-26T17:00:16.295Z",
+  "at": "2026-12-26T17:13:23.985Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "news",
-   "world",
-   "usTempGrid"
+   "worldNews",
+   "movers",
+   "sectors",
+   "usTempGrid",
+   "mexicoHomes"
   ]
  },
  "rates": {
@@ -14601,8 +14604,8 @@
     }
    }
   ],
-  "asOf": "2026-12-26T17:00:16.295Z",
-  "lastAttempt": "2026-12-26T17:00:16.295Z",
+  "asOf": "2026-12-26T17:13:23.985Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": null
  },
  "alerts": {
@@ -14613,8 +14616,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-26T17:00:16.295Z",
-  "lastAttempt": "2026-12-26T17:00:16.295Z",
+  "asOf": "2026-12-26T17:13:23.985Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15153,8 +15156,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-26T17:00:16.295Z",
-  "lastAttempt": "2026-12-26T17:00:16.295Z",
+  "asOf": "2026-12-26T17:13:23.985Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15889,7 +15892,7 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-26T17:00:16.295Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16006,8 +16009,8 @@
     "t": 1798135202
    }
   ],
-  "asOf": "2026-12-26T16:00:16.962Z",
-  "lastAttempt": "2026-12-26T16:00:16.962Z",
+  "asOf": "2026-12-26T17:13:23.985Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": null
  },
  "sectors": {
@@ -16094,8 +16097,8 @@
   ],
   "sessionTime": "2026-12-24T18:00:00.000Z",
   "sessionDate": "2026-12-24",
-  "asOf": "2026-12-26T16:00:16.962Z",
-  "lastAttempt": "2026-12-26T16:00:16.962Z",
+  "asOf": "2026-12-26T17:13:23.985Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": null
  },
  "extended": {
@@ -16897,6 +16900,27 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Houthi Attack Kills 2 in Saudi Capital",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5",
+    "pub": "2026-12-26T16:49:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-26T16:48:08.000Z",
+    "sum": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+   },
+   {
+    "hd": "U.S. warship spotted near Cuba as Trump weighs military action",
+    "src": "NBC News",
+    "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+    "pub": "2026-12-26T16:37:42.000Z",
+    "sum": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area."
+   },
+   {
     "hd": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
@@ -16932,6 +16956,13 @@
     "sum": ""
    },
    {
+    "hd": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
+    "pub": "2026-12-26T15:01:34.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ?oc=5",
@@ -16958,13 +16989,6 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
     "pub": "2026-12-26T14:06:09.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-26T13:50:26.000Z",
-    "sum": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
    },
    {
     "hd": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
@@ -17021,13 +17045,6 @@
     "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
     "pub": "2026-12-26T12:11:00.000Z",
     "sum": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities"
-   },
-   {
-    "hd": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
-    "pub": "2026-12-26T11:02:31.000Z",
-    "sum": ""
    },
    {
     "hd": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
@@ -17091,20 +17108,6 @@
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3IzbXdMT0o3WHZWbzdWUndfODZ5dGdXblJyVjVMZFB5VVFkSzhVdk12OE1jRGVsR1JtTGJ0SVNtS19rdjljWG5WTWZKbGh0bUNYNWNGbVNBSjgyYnBoZGRZUkJFVVF1ZzJEczdfR3I4dlI4SXJ4N3pPTm5EQmRTckhrRnZmcXhsNmd1Q3Z4WG44U0lTYVlNZFF5cWZkbXFFdjJ6b1RLcWk3T0lFN1dBWW1XdDNORXBUMVhj0gG7AUFVX3lxTE5yd29WQlpfaGZEeHQyYWpOTTBVbXpnQlRtUlpHTGVOSDN2V0NWdlJxTmNkbE9PNjdrSUdzOHdNRjE2ajRzMy03SUtXcGZmdE9DbTBvNy1YSHplUlBCX2FQeEw3OHBOcy1uNXFxOFBvUU92eEc4T1d5aFRUaW40a3JxMnlnY2VaUE5BZzF1NUtqM2hFcXpBTHl6ZllSSlJsRlBoTExwUDFPWEUtaWkzLVJNSkJTZ3BYd3ZMWTQ?oc=5",
     "pub": "2026-12-26T07:00:08.000Z",
     "sum": ""
-   },
-   {
-    "hd": "North Korea’s leader attends opening of ski resort with daughter in tow",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmN6OXJqRkc0dHpHeXJrdS03VVpGdm9uSTA3SDBwQnQ2aXVoWTB0ZmlUX1dzOEc4S1A2SWI1RjV0ZzNZeVZUZmNJZ1ZzUEd3b3d0RFBUZER4VkxxNTh3TmxDSG1GNTl0UUx2MFMzN2dDNG5CYlNPWmFGRUFWeWgydl9tSU9mMTNmNXVYNkM2akczLXFERkRBMjFNdjhMY0NpcVVrZm1PUEczd3dQLU9qbVVB0gG3AUFVX3lxTFAtTjZsd0VTQjRZME5wQUZUS3B3SnJZNVpCTllBN3MzQURDLTJZSXFaWmVRSzdXVXFsYkhDdFN1Y2NNRFhqWlBQWk1ESlV5UmRZdWVRb05wbWx4bUJwY0g5X1A1OThFVENFa1U5RjR6b0RTNWFXbENLY29xbHYtYm9CZHdoclphcTJJN3dWaDRfVmJlU0NES3paM0Y5MDI2RFlKY1pxWC0xRzY0dUZRMEozV05FbFVwQQ?oc=5",
-    "pub": "2026-12-26T05:34:44.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Ukrainian mother determined to keep holiday spirit despite war",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
-    "pub": "2026-12-26T05:15:20.000Z",
-    "sum": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children."
    }
   ],
   "feeds": [
@@ -17123,8 +17126,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-26T16:45:16.822Z",
-  "lastAttempt": "2026-12-26T16:45:16.822Z",
+  "asOf": "2026-12-26T17:13:23.985Z",
+  "lastAttempt": "2026-12-26T17:13:23.985Z",
   "lastError": null
  },
  "mexicoHomes": {
@@ -17203,48 +17206,16 @@
      }
     ],
     "checked": "2026-12-26",
-    "checkedAt": "2026-12-26T16:46:53.328Z"
+    "checkedAt": "2026-12-26T17:13:37.971Z"
    },
    "sma": {
     "scanned": 46,
-    "matches": 9,
+    "matches": 8,
     "picks": [
-     {
-      "key": "heu952",
-      "listingId": "NN-HEU952",
-      "name": "Casa on Calzada de la Aurora",
-      "headline": "Casa en Avenida Principal en San Miguel de Allende: Uso Residencial y Comercial",
-      "url": "inmuebles.nocnok.com/propiedad/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro-id-nn-heu952",
-      "cur": "MXN",
-      "price": 13000000,
-      "beds": 4,
-      "baths": 1,
-      "m2": 147,
-      "lot": 293,
-      "addr": "Calzada de la Aurora, San Miguel de Allende Centro",
-      "lat": 20.913662272,
-      "lon": -100.744543076,
-      "photos": [
-       "https://s3.amazonaws.com/nocnok-img/pp-260911140207-b3d5ccbb812e4dc2bfa3f4e86131b4bel.webp",
-       "https://s3.amazonaws.com/nocnok-img/pp-260911140207-46bda49d57cd49c68a4501106b45a25bl.webp",
-       "https://s3.amazonaws.com/nocnok-img/pp-260911140207-7ef99a983df34fb291f9970bc46a2417l.webp"
-      ],
-      "desc": "Casa en Venta en San Miguel de Allende - Uso Habitacional o Comercial\nUbicada en la Avenida Principal, esta casa de estilo antiguo es una joya con múltiples posibilidades. Ya sea que busques un hogar acogedor o una ubicación ideal para tu negocio, esta propiedad lo tiene todo.\nCaracterísticas Principales:\nTerreno: 293 m²\nConstrucción: 147 m²\nUso de Suelo: Habitacional y Comercial\nDistribución:\nCochera: Espacio para dos autos\nEntrada: Pasillo amplio que conduce al interior\nSala y Comedor: Espacios amplios y confortables\nCocina: Tamaño mediano, funcional y práctica\nHabitaciones: Cuatro recámaras cómodas\nBaños: Un baño completo\nPatio de Servicio: Área funcional para tareas diarias\nAcceso a Huerta: Paso de servidumbre que lleva a una encantadora huerta en la parte trasera\nEsta propiedad, con su ubicación privilegiada y su potencial de uso dual, es una oportunidad única en San Miguel de Allende.",
-      "lang": "es",
-      "updated": "2026-09-15",
-      "off": false,
-      "thermal": false,
-      "presale": false,
-      "miles": 0.05,
-      "usd": 654170,
-      "mxn": 13000000,
-      "photoCount": 6,
-      "firstSeen": null
-     },
      {
       "key": "heu950",
       "listingId": "NN-HEU950",
-      "name": "Casa on San Miguel de Allende",
+      "name": "Casa Bella Vista",
       "headline": "Preciosa Casa en Venta en San Miguel de Allende - Casa Bella Vista",
       "url": "inmuebles.nocnok.com/propiedad/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro-id-nn-heu950",
       "cur": "USD",
@@ -17272,14 +17243,46 @@
       "mxn": 12420325,
       "photoCount": 10,
       "firstSeen": null
+     },
+     {
+      "key": "mx22-mg1044",
+      "listingId": "MX22-MG1044",
+      "name": "Casa on Conde de la Canal",
+      "headline": "Casa en San Miguel de Allende Centro, San Miguel de Allende, Guanajuato",
+      "url": "inmuebles.nocnok.com/propiedad/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro-id-mx22-mg1044",
+      "cur": "MXN",
+      "price": 11000000,
+      "beds": 3,
+      "baths": 6,
+      "m2": 250,
+      "lot": 335,
+      "addr": "Conde de la canal, San Miguel de Allende Centro",
+      "lat": 20.9202156,
+      "lon": -100.7571477,
+      "photos": [
+       "https://s3.amazonaws.com/nocnok-img/220210122623-d0ab4d9e0dd84e3b95fd5b9dc06fe841l.jpg",
+       "https://s3.amazonaws.com/nocnok-img/220210122625-97defd1e053749b3bd19d0a9ce145895l.jpg",
+       "https://s3.amazonaws.com/nocnok-img/220210122624-b6918b376d15433787a6385a1c8318c7l.jpg"
+      ],
+      "desc": "Exelente casa para invertir. En una de las ciudades más exitantes de país\nCentro de San Miguel de Allende\nCasa con un estilo colonial en el centro de San Miguel de Allende en la avenida principal que bala a la iglesia de la plaza .\nLa casa cuenta con dos locales comerciales\n4x10 de fondo que dan a la calle principal .\nLocales comerciales.\nEspacios amplios ,en sala comedor ,y recamaras .\nAnímate a conocer esta gran oportunidad de tener una propiedad en constante plusvalía a nivel internacional",
+      "lang": "es",
+      "updated": "2026-08-15",
+      "off": false,
+      "thermal": false,
+      "presale": false,
+      "miles": 0.97,
+      "usd": 553528,
+      "mxn": 11000000,
+      "photoCount": 10,
+      "firstSeen": null
      }
     ],
     "checked": "2026-12-26",
-    "checkedAt": "2026-12-26T16:46:53.328Z"
+    "checkedAt": "2026-12-26T17:13:37.971Z"
    },
    "cdmx": {
     "scanned": 100,
-    "matches": 17,
+    "matches": 16,
     "picks": [
      {
       "key": "hki081",
@@ -17314,40 +17317,40 @@
       "firstSeen": null
      },
      {
-      "key": "hki073",
-      "listingId": "NN-HKI073",
-      "name": "Departamento on Havre",
-      "headline": "Departamento en venta Havre I, colonia Juárez",
-      "url": "inmuebles.nocnok.com/propiedad/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez-id-nn-hki073",
+      "key": "hhf652",
+      "listingId": "NN-HHF652",
+      "name": "Departamento in Juárez",
+      "headline": "Departamento en venta en Paseo de la Reforma, Colonia Juárez, CDMX",
+      "url": "inmuebles.nocnok.com/propiedad/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez-id-nn-hhf652",
       "cur": "MXN",
-      "price": 12216040,
+      "price": 8535100,
       "beds": 2,
-      "baths": 3,
-      "m2": 214,
+      "baths": 2,
+      "m2": 80,
       "lot": null,
-      "addr": "Havre, Juarez",
-      "lat": 19.4271524,
-      "lon": -99.1616559,
+      "addr": "No disponible, Juarez",
+      "lat": 19.4294087,
+      "lon": -99.1624372,
       "photos": [
-       "https://s3.amazonaws.com/nocnok-img/pp-261217103100-176a5bda8afa4955b95714f2cf83709al.webp",
-       "https://s3.amazonaws.com/nocnok-img/pp-261217103100-e5f19d6d03c84c729f87790457cb2145l.webp",
-       "https://s3.amazonaws.com/nocnok-img/pp-261217103100-866eb14015c7437a95bc69b5c50d72f5l.webp"
+       "https://s3.amazonaws.com/nocnok-img/pp-261018014527-fe9e214faf004e1c9cab8e6c0a6e7885l.webp",
+       "https://s3.amazonaws.com/nocnok-img/pp-261018014527-c98f37f8ce744ecb9c39e89237d37113l.webp",
+       "https://s3.amazonaws.com/nocnok-img/pp-261018014527-5e978070bfbd495d92149fe2970cc0e4l.webp"
       ],
-      "desc": "Departamento A-501 en piso 5 en Havre I, calle Havre 41, colonia Juárez, Cuauhtémoc. Desarrollo residencial con fachada conservada. Superficie total de 214 m² y área habitable indicada de 135 m². Cuenta con 2 recámaras, 2 baños completos, 1 medio baño, aire acondicionado, cisterna y 2 estacionamientos cubiertos. Entrega inmediata. Amenidades indicadas en Flexmls: lobby, motor lobby, elevadores, circuito cerrado, salón de usos múltiples, sala de cine, área infantil, sala de juegos, gimnasio, baño de vapor, salas de masaje y roof garden. Ubicación a unos pasos de Paseo de la Reforma.",
+      "desc": "Descubre este moderno departamento en Paseo de la Reforma, ubicado en una de las zonas más icónicas de la Ciudad de México, la Colonia Juárez. Este sector ofrece una excelente conectividad con transporte público y se encuentra cerca de destacados servicios como escuelas, hospitales, centros comerciales, parques y áreas recreativas, ideal para quienes buscan una ubicación estratégica y dinámica.\nEl departamento tiene un precio de venta de $8,535,100 y ofrece una excelente relación de valor para aquellos que buscan invertir en un hogar o propiedad habitacional. Con una construcción de 80 metros cuadrados, el espacio se distribuye eficientemente en dos recámaras y dos baños completos, brindando comodidad en cada ambiente. A pesar de no contar con lugares de estacionamiento, el edificio cuenta con diversas opciones de transporte alrededor.\nCon una sola planta y construido en 2024, el inmueble se encuentra en buen estado, preparado para habitarse de inmediato. Las amenidades del edificio incluyen gimnasio, CCTV, cisterna y vigilancia, además de ser un espacio pet-friendly para aquellos que desean convivir con sus mascotas.\nLa exclusividad de esta oportunidad no debe pasarse por alto. Ven a conocer tu futuro hogar o inversión en el corazón de la Cuauhtémoc. Agenda una visita hoy mismo…",
       "lang": "es",
-      "updated": "2026-12-17",
+      "updated": "2026-12-06",
       "off": false,
       "thermal": false,
       "presale": false,
-      "miles": 0.21,
-      "usd": 614720,
-      "mxn": 12216040,
-      "photoCount": 8,
+      "miles": 0.29,
+      "usd": 429493,
+      "mxn": 8535100,
+      "photoCount": 10,
       "firstSeen": null
      }
     ],
     "checked": "2026-12-26",
-    "checkedAt": "2026-12-26T16:46:53.328Z"
+    "checkedAt": "2026-12-26T17:13:37.971Z"
    }
   },
   "seen": {
@@ -17386,9 +17389,22 @@
     "price": 12216040,
     "cur": "MXN",
     "last": "2026-12-26"
+   },
+   "mx22-mg1044": {
+    "first": null,
+    "price": 11000000,
+    "cur": "MXN",
+    "last": "2026-12-26"
+   },
+   "hhf652": {
+    "first": null,
+    "price": 8535100,
+    "cur": "MXN",
+    "last": "2026-12-26"
    }
   },
   "rate": 19.87252,
-  "lastAttempt": "2026-12-26T16:46:53.328Z"
+  "lastAttempt": "2026-12-26T17:13:37.971Z",
+  "version": 2
  }
 }
