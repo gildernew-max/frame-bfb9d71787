@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T14:30:17.229Z",
+ "generatedAt": "2026-12-26T14:45:19.911Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7682,10 +7682,14 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-26T14:30:17.229Z",
+  "at": "2026-12-26T14:45:19.911Z",
   "ran": [
    "alerts",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
+   "movers",
+   "sectors",
    "usTempGrid"
   ]
  },
@@ -14610,8 +14614,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-26T14:30:17.229Z",
-  "lastAttempt": "2026-12-26T14:30:17.229Z",
+  "asOf": "2026-12-26T14:45:19.911Z",
+  "lastAttempt": "2026-12-26T14:45:19.911Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15150,8 +15154,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-26T14:30:17.229Z",
-  "lastAttempt": "2026-12-26T14:30:17.229Z",
+  "asOf": "2026-12-26T14:45:19.911Z",
+  "lastAttempt": "2026-12-26T14:45:19.911Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15886,7 +15890,7 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-26T14:30:17.229Z",
+  "lastAttempt": "2026-12-26T14:45:19.911Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16003,8 +16007,8 @@
     "t": 1798135202
    }
   ],
-  "asOf": "2026-12-26T13:45:14.530Z",
-  "lastAttempt": "2026-12-26T13:45:14.530Z",
+  "asOf": "2026-12-26T14:45:19.911Z",
+  "lastAttempt": "2026-12-26T14:45:19.911Z",
   "lastError": null
  },
  "sectors": {
@@ -16091,8 +16095,8 @@
   ],
   "sessionTime": "2026-12-24T18:00:00.000Z",
   "sessionDate": "2026-12-24",
-  "asOf": "2026-12-26T13:45:14.530Z",
-  "lastAttempt": "2026-12-26T13:45:14.530Z",
+  "asOf": "2026-12-26T14:45:19.911Z",
+  "lastAttempt": "2026-12-26T14:45:19.911Z",
   "lastError": null
  },
  "extended": {
@@ -16145,23 +16149,30 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Caterpillar (CAT) Deepens Its AI Machinery Push",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/caterpillar-cat-deepens-ai-machinery-140641706.html?.tsrc=rss",
+      "pub": "2026-12-26T14:06:41.000Z",
+      "sum": "Caterpillar (NYSE:CAT) has expanded its collaboration with NVIDIA to develop AI-powered and autonomous construction equipment for global markets. The partnership focuses on integrating NVIDIA computing platforms into Caterpillar machinery, targeting use cases such as autonomous hauling and remote operations. Caterpillar plans to apply the AI equipment roadmap to opportunities in the UK construction equipment market, including infrastructure and energy projects. This expanded Caterpillar and..."
+     },
+     {
       "hd": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=ce9af59b97d13dabd788ed5de2809f061a1b642cfb4b012e6bac2e7eaa2005fd",
       "pub": "2026-12-26T13:18:28.000Z",
       "sum": "The market's biggest stock has dragged the index for months while the average company quietly pulled ahead. Equal weighting looks like the smarter bet this year, but a stubborn track record in selloffs complicates the case."
      },
      {
       "hd": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/opinion-semis-are-the-area-that-could-see-more-buybacks-this-year-nvidia-and-broadcom-holders-should-collect?ref=yahoofinance&tlnk=yf-261226-wc7j4496&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5",
       "pub": "2026-12-26T12:50:57.000Z",
       "sum": "Key TakeawaysMorgan Stanley Wealth Management’s Dan Skelly said chipmakers could see more buybacks, even as Big Tech pulls back. Analysts expect Nvidia’s free cash flow to reach $326 billion in the fiscal year ending January 2028, and Broadcom’s to reach $85."
      },
      {
       "hd": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=013cf9d3ba264cf8762a396f5c738ebb0cf88885d653e812add52d629adc378a",
       "pub": "2026-12-26T12:05:01.000Z",
       "sum": "SpaceX could account for more than one-third of Nvidia's revenue next year."
      },
@@ -16192,13 +16203,6 @@
       "url": "https://finnhub.io/api/news?id=19825278985639c1945ab29250f75b6b52d19b141361cf449ba8e55847ff0cb0",
       "pub": "2026-12-26T10:22:01.000Z",
       "sum": "Nvidia still sells the chips everyone wants, but Marvell gets paid however the AI chip race shakes out, and I think that makes it the more interesting buy right now."
-     },
-     {
-      "hd": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=0c955c9560859ce559d0427f5119c3f7fe66baa31004b9cd02cbb24762d6a95a",
-      "pub": "2026-12-26T08:50:01.000Z",
-      "sum": "Orbital computing could be worth hundreds of billions of dollars for SpaceX."
      },
      {
       "hd": "Jensen Huang and the dark side of the founder myth",
@@ -16321,21 +16325,37 @@
      }
     ],
     "fetched": {
-     "Finnhub": 98,
-     "Yahoo": 8,
-     "Google News": 44,
-     "Nasdaq": 11,
+     "Finnhub": 100,
+     "Yahoo": 7,
+     "Nasdaq": 12,
      "Seeking Alpha": 20
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "TSLA": {
     "items": [
      {
+      "hd": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+      "src": "Yahoo Finance",
+      "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
+      "pub": "2026-12-26T12:43:18.000Z",
+      "sum": "After years of breathless previews, ambitious corporate pronouncements and frustrating delays, Tesla has begun to roll out its long-range electric Semi truck. With a 500-mile range, the company hopes it finally will disrupt the trucking industry in the same way that its electric vehicles transformed cars in America. Electric trucks have the potential to put an important dent in climate change, analysts and climate experts say. While the growth of electric vehicles for consumers have stalled in r"
+     },
+     {
       "hd": "Tesla gears up for UK household energy launch",
       "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=054ccff50458a8655e094ff783617c3559bb47a9f0c4a42f8c1c39cc02c6240a",
+      "url": "https://finnhub.io/api/news?id=cc6ed899be29b7d75fc9e3bcecaf841eceb15d63d91c400bed57cfe877aeb6fc",
       "pub": "2026-12-26T12:00:00.000Z",
       "sum": "Elon Musk’s Tesla is gearing up to enter Britain’s energy market before a March deadline."
+     },
+     {
+      "hd": "Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=a8a692dd17eddeb77ccd999165689dfbc8826ecb668ad8c4d02beefa35f57def",
+      "pub": "2026-12-26T06:46:46.000Z",
+      "sum": "Key TakeawaysJim Chanos says Tesla’s Full Self-Driving is still a supervised Level 2 system after twelve years, and its software revenue is under 2% of Tesla’s total. At 184x forward earnings, Tesla’s stock already prices in a robotaxi business like the one Wells Fargo values at $555 billion on about $24 billion of 2030 revenue."
      },
      {
       "hd": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
@@ -16378,20 +16398,6 @@
       "url": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
       "pub": "2026-12-25T17:00:23.000Z",
       "sum": ""
-     },
-     {
-      "hd": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2d8f24564a3f6109d4bdeeb093d53a357c97991bba5c4caed6867cf923fe7324",
-      "pub": "2026-12-25T16:42:46.000Z",
-      "sum": "Tesla commands a market value about 20 times GM's, yet GM actually earned more over the past year. With four sessions left, a buyback-fueled gap and some looming 2027 cost threats raise a question about which stock the market has priced wrong."
-     },
-     {
-      "hd": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1f8a4ea7d3ac5b09c5e8f81703cdce86c473afc54f9dd540d0545cd7e6d30a48",
-      "pub": "2026-12-25T14:07:33.000Z",
-      "sum": "Tesla trades at 183 times 2027 earnings, yet one Wall Street bull sees a path to a much higher price. Robotaxis, Optimus, and a stalled merger all have to cooperate, and a heavy spending bill could derail the plan."
      },
      {
       "hd": "Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet",
@@ -16507,15 +16513,24 @@
      }
     ],
     "fetched": {
-     "Finnhub": 146,
+     "Finnhub": 145,
      "Yahoo": 15,
-     "Google News": 9,
      "Nasdaq": 9,
      "Seeking Alpha": 9
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX: Scarcity Premium Is Fading; CapEx Risks Heighten Amid Tight Funding",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980366-spacex-scarcity-premium-is-fading-capex-risks-heighten-amid-tight-funding?source=feed_symbol_SPCX",
+      "pub": "2026-12-26T14:20:02.000Z",
+      "sum": "SpaceX's launch scarcity premium faces pressure as $37.5B FQ4 2026 CapEx guidance and 10 GW of 2027 compute plans raise funding risks."
+     },
      {
       "hd": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
       "src": "Yahoo Finance",
@@ -16683,36 +16698,38 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHlzSjVtR0EtU1c2TWJyN3pxeElXTU50T0ZsdUFxNEowZnY5ckttaEtMNC16NmowY09sWVJKV2lLLVh1M1dTVGVzRVB0RGFVamNoS20xMi0wbzYyUVZVdVhNVjhYM2RucUJsendGenA5LV9HblRKYkJiSmEtT2ZGTk9JT1hWZ3h6RjExcFhIZw?oc=5",
       "pub": "2026-12-24T06:22:57.000Z",
       "sum": ""
-     },
-     {
-      "hd": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-      "pub": "2026-12-24T06:16:12.000Z",
-      "sum": "On Wednesday, Space Exploration Technologies Corp. (NASDAQ:SPCX) said it deliberately slowed Starlink connections in Ukraine over suspected unauthorized drone use. SpaceX Admits Restricting Starlink Speeds in Ukraine In a blog post, SpaceX said it restricted Starlink speeds in Ukraine in October after discovering that connections provided under a U.S. Air Force contract were being used to operate drones, which the agreement did not permit. The company said it set the default speed limit for Star"
      }
     ],
     "fetched": {
      "Finnhub": 185,
-     "Yahoo": 14,
-     "Google News": 32,
+     "Yahoo": 17,
      "Nasdaq": 0,
-     "Seeking Alpha": 16
-    }
+     "Seeking Alpha": 17
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "ANT": {
     "items": [
      {
+      "hd": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/26/a-trump-white-house-veteran-bought-anthropic-stock-at-the-ipo-and-nearly-doubled-his-money/?.tsrc=rss",
+      "pub": "2026-12-26T14:22:26.000Z",
+      "sum": "He was the only Anthropic insider to put his own money into the IPO while the top executives sold. Now the stock sits above analyst targets, and a share unlock looms in weeks. Does his bet still mean anything?"
+     },
+     {
       "hd": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-claude-upgrades-mean-130907493.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=c771e412bb3fcbdb1e2efa70efb1dd2e8c06c8b03f64b9c665a58671070f345e",
       "pub": "2026-12-26T13:09:07.000Z",
       "sum": "Anthropic PBC (NasdaqGS:ANT) released Claude Opus 5.6 and Sonnet 5.6 with expanded coding, spatial reasoning and vision features in December 2026. The launch introduced new safeguards that restrict Claude’s use in sensitive biological and cybersecurity research while preserving legitimate enterprise workflows. Anthropic rolled out Claude Duet for workplace automation and Claude 3D Builds for user-led 3D modeling across major cloud distribution partners. Claude Opus 5.6 and Sonnet 5.6 are..."
      },
      {
       "hd": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/26/if-anthropic-broadcom-both-worth-usd2-trillion-alphabet-stock-is-screaming-buy/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=b49fb35283c49d0cd41c7923ab6814af4163f6661465120a9a6cc1e6e3023506",
       "pub": "2026-12-26T12:50:02.000Z",
       "sum": "Alphabet stock looks very undervalued on a sum-of-parts basis."
      },
@@ -16722,6 +16739,13 @@
       "url": "https://finnhub.io/api/news?id=502859f4520f730e3ebfa1d24c9fc6df116ad3f899ceac1a4399a68aa8697408",
       "pub": "2026-12-26T11:28:02.000Z",
       "sum": "Anthropic holds considerable growth potential, but investors should be careful not to overpay."
+     },
+     {
+      "hd": "America’s richest self-made woman got rich on AI. How she’ll give away her billions is an open question",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/america-richest-self-made-woman-112800032.html?.tsrc=rss",
+      "pub": "2026-12-26T11:28:00.000Z",
+      "sum": "The Anthropic president has pledged 80% of her stake to philanthropy. The promise isn't legally binding, and she hasn’t announced any personal gifts."
      },
      {
       "hd": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
@@ -16750,20 +16774,6 @@
       "url": "https://finnhub.io/api/news?id=204fc559f3e30458c9de3fb9c60e9670eecdeebedd1d228a860f91530956350d",
       "pub": "2026-12-25T22:15:00.000Z",
       "sum": "Nadim Kobeissi, Director of Symbolic Software, audited Anthropic’s AI-written cryptography notes. He says one security proof relies on a step slower than breaking the scheme it covers. From Unchained, the no-hype resource for all things crypto."
-     },
-     {
-      "hd": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
-      "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/?.tsrc=rss",
-      "pub": "2026-12-25T20:59:02.000Z",
-      "sum": "CoreWeave's growth falls well short of Anthropic's."
-     },
-     {
-      "hd": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1dc55ee9cfa8a454de3dea1c402a52f943c9ef9de6fa601f657f90fca1da4577",
-      "pub": "2026-12-25T18:00:04.000Z",
-      "sum": "Self-improving artificial intelligence could unlock billions of dollars in new business opportunities, but Anthropic faces a growing challenge in balancing explosive innovation with AI safety."
      },
      {
       "hd": "Anthropic rally helps lift Nasdaq 1.2% during Christmas week",
@@ -16879,20 +16889,29 @@
      }
     ],
     "fetched": {
-     "Finnhub": 139,
-     "Yahoo": 12,
-     "Google News": 37,
-     "Nasdaq": 6,
+     "Finnhub": 141,
+     "Yahoo": 15,
+     "Nasdaq": 7,
      "Seeking Alpha": 21
-    }
+    },
+    "errors": [
+     "Google News: HTTP 429 from news.google.com"
+    ]
    }
   },
-  "asOf": "2026-12-26T13:45:14.530Z",
-  "lastAttempt": "2026-12-26T13:45:14.530Z",
+  "asOf": "2026-12-26T14:45:19.911Z",
+  "lastAttempt": "2026-12-26T14:45:19.911Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+    "pub": "2026-12-26T14:20:04.000Z",
+    "sum": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages."
+   },
    {
     "hd": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
     "src": "BBC News",
@@ -16933,7 +16952,7 @@
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-26T13:05:14.000Z",
-    "sum": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
+    "sum": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
    },
    {
     "hd": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
@@ -17020,13 +17039,6 @@
     "sum": ""
    },
    {
-    "hd": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-    "pub": "2026-12-26T10:01:33.000Z",
-    "sum": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages."
-   },
-   {
     "hd": "Finland says it downed a suspected Russian cruise missile carrying explosives",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
@@ -17105,10 +17117,6 @@
    }
   ],
   "feeds": [
-   "Google News",
-   "AP",
-   "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17119,9 +17127,14 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-26T14:15:32.345Z",
-  "lastAttempt": "2026-12-26T14:15:32.345Z",
+  "feedErrors": [
+   "Google News: HTTP 429 from news.google.com",
+   "AP (Google News): HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "WSJ (Google News): HTTP 503 from news.google.com"
+  ],
+  "asOf": "2026-12-26T14:45:19.911Z",
+  "lastAttempt": "2026-12-26T14:45:19.911Z",
   "lastError": null
  }
 }
