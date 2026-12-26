@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T23:32:22.097Z",
+ "generatedAt": "2026-12-26T23:45:15.547Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7682,8 +7682,13 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-26T23:32:22.097Z",
+  "at": "2026-12-26T23:45:15.547Z",
   "ran": [
+   "alerts",
+   "nflScoreboard",
+   "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14071,9 +14076,9 @@
     "id": "401873145",
     "start": "2026-12-26T21:30Z",
     "state": "in",
-    "status": "Q3 7:53",
+    "status": "Q3 2:31",
     "period": 3,
-    "clock": "7:53",
+    "clock": "2:31",
     "completed": false,
     "away": {
      "name": "Cincinnati Bengals",
@@ -14596,8 +14601,8 @@
     }
    }
   ],
-  "asOf": "2026-12-26T23:30:18.995Z",
-  "lastAttempt": "2026-12-26T23:30:18.995Z",
+  "asOf": "2026-12-26T23:45:15.547Z",
+  "lastAttempt": "2026-12-26T23:45:15.547Z",
   "lastError": null
  },
  "alerts": {
@@ -14608,8 +14613,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-26T23:30:18.995Z",
-  "lastAttempt": "2026-12-26T23:30:18.995Z",
+  "asOf": "2026-12-26T23:45:15.547Z",
+  "lastAttempt": "2026-12-26T23:45:15.547Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15148,8 +15153,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-26T23:30:18.995Z",
-  "lastAttempt": "2026-12-26T23:30:18.995Z",
+  "asOf": "2026-12-26T23:45:15.547Z",
+  "lastAttempt": "2026-12-26T23:45:15.547Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15884,7 +15889,7 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-26T23:32:22.097Z",
+  "lastAttempt": "2026-12-26T23:45:15.547Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16143,6 +16148,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
+      "pub": "2026-12-26T22:30:05.000Z",
+      "sum": "Quick Read Nvidia CEO Jensen Huang says companies should use armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks, arguing that most cybersecurity work should rely on models that are practically free. Huang believes deploying swarms of..."
+     },
+     {
       "hd": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=0dd2a7dbd41e278c83c29f0cb94999b6f105d0c84f14f4d37082d91a0a096dc5",
@@ -16190,13 +16202,6 @@
       "url": "https://finnhub.io/api/news?id=9e76022b281d0d0516b9a617c59ac7c9167249984ddcbb3a6d5dd1d465fc17ac",
       "pub": "2026-12-26T15:57:38.000Z",
       "sum": "Nvidia came calling, and Arm's CEO suddenly had all the leverage. Now a no-strings retention deal runs through 2033, and the shareholder who controls the vote has already picked a side. The real question is who else is watching."
-     },
-     {
-      "hd": "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=567bd28d9e0612bc6341a26289ed022b9cdb2d19cffff362c8bb778db7061a14",
-      "pub": "2026-12-26T15:37:06.000Z",
-      "sum": "Key TakeawaysSemiAnalysis expects SpaceX to build more than Amazon in 2027, after a reported $250 billion Nvidia chip order. SpaceX’s edge is speed: SemiAnalysis estimates xAI builds with about 2 to 3 times fewer peak workers than its peers, with factory-built equipment a key reason."
      },
      {
       "hd": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
@@ -16320,9 +16325,9 @@
     ],
     "fetched": {
      "Finnhub": 100,
-     "Yahoo": 7,
+     "Yahoo": 8,
      "Google News": 45,
-     "Nasdaq": 12,
+     "Nasdaq": 11,
      "Seeking Alpha": 19
     }
    },
@@ -16508,7 +16513,7 @@
      "Finnhub": 146,
      "Yahoo": 12,
      "Google News": 9,
-     "Nasdaq": 9,
+     "Nasdaq": 8,
      "Seeking Alpha": 9
     }
    },
@@ -16878,19 +16883,26 @@
     ],
     "fetched": {
      "Finnhub": 140,
-     "Yahoo": 13,
-     "Google News": 41,
+     "Yahoo": 12,
+     "Google News": 42,
      "Nasdaq": 9,
      "Seeking Alpha": 20
     }
    }
   },
-  "asOf": "2026-12-26T22:45:16.385Z",
-  "lastAttempt": "2026-12-26T22:45:16.385Z",
+  "asOf": "2026-12-26T23:45:15.547Z",
+  "lastAttempt": "2026-12-26T23:45:15.547Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-26T23:19:31.000Z",
+    "sum": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+   },
    {
     "hd": "Beirut suspends all flights as protests block roads again after Christmas pause",
     "src": "BBC News",
@@ -16917,7 +16929,7 @@
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
     "pub": "2026-12-26T22:39:44.000Z",
-    "sum": "At least 13 police officers were injured in clashes with protesters as Netanyahu accused the new government of \"selling the country to supporters of terrorism.\""
+    "sum": "At least 13 police officers were injured in clashes with protesters. Some officials have raised alarm about Netanyahu’s refusal to accept the election results."
    },
    {
     "hd": "Israel Targets Senior Hezbollah Leader in Lebanon",
@@ -16931,13 +16943,6 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
     "pub": "2026-12-26T22:25:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-    "pub": "2026-12-26T22:04:44.000Z",
     "sum": ""
    },
    {
@@ -17009,6 +17014,13 @@
     "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
     "pub": "2026-12-26T18:50:34.000Z",
     "sum": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion."
+   },
+   {
+    "hd": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+    "pub": "2026-12-26T18:01:13.000Z",
+    "sum": ""
    },
    {
     "hd": "Apparent Russian missile was flying toward arms depot in Finland, military says",
@@ -17093,13 +17105,6 @@
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ?oc=5",
     "pub": "2026-12-26T14:52:34.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-    "src": "NBC News",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
-    "pub": "2026-12-26T14:45:49.000Z",
-    "sum": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country."
    }
   ],
   "feeds": [
@@ -17118,8 +17123,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-26T23:15:14.453Z",
-  "lastAttempt": "2026-12-26T23:15:14.453Z",
+  "asOf": "2026-12-26T23:45:15.547Z",
+  "lastAttempt": "2026-12-26T23:45:15.547Z",
   "lastError": null
  },
  "mexicoHomes": {
