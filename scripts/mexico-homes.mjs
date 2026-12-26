@@ -2,10 +2,11 @@
 // Sources: Chapala MLS (Raquet Club) and NOCNOK Inmuebles (San Miguel Centro, Colonia Juárez).
 // Result goes into data.json as `mexicoHomes`. A city that fails keeps its last good picks.
 export const RULES = {
+  version: 2, // raise this after changing a rule: the next run then re-picks right away
   minUsd: 300000, maxUsd: 700000, // the range shown on the Mexico page
   perCity: 2,
-  sma: { list: '/categoria/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro', pages: 3, lat: 20.91394, lon: -100.74376, miles: 1, town: true, beds: 2, m2: 100, minPerM2: 10000 },
-  cdmx: { list: '/categoria/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez', pages: 5, lat: 19.42560, lon: -99.16440, miles: 0.45, beds: 2, m2: 65, minPerM2: 25000 },
+  sma: { list: '/categoria/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro', pages: 3, lat: 20.91394, lon: -100.74376, miles: 1, town: true, beds: 2, near: 0.02, m2: 100, minPerM2: 10000 },
+  cdmx: { list: '/categoria/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez', pages: 5, lat: 19.42560, lon: -99.16440, miles: 0.45, beds: 2, near: 0.06, m2: 65, minPerM2: 25000 },
 };
 export const CHAPALA = 'https://chapalamls.net', NOCNOK = 'https://inmuebles.nocnok.com';
 const UA = 'Mozilla/5.0 (compatible; DaybreakHome/1.0; personal daily check)';
@@ -80,7 +81,7 @@ async function ajijic(get, usd, wait) {
   const inRange = r => usd(r) >= RULES.minUsd && usd(r) <= RULES.maxUsd;
   // Raquet Club first; elsewhere in San Juan Cosalá only homes with their own thermal pool count.
   const live = [...all.values()].filter(r => !r.off && r.price), club = live.filter(r => r.raquet), ok = live.filter(r => (r.raquet || r.cosala) && inRange(r)).sort((a, b) => b.id - a.id).slice(0, 40), out = [];
-  for (const r of ok) { const d = chapalaDetail(await get(CHAPALA + r.path), r.path); await wait(); if (d && d.price && !d.off && d.beds >= 2 && d.m2 >= 100 && inRange(d) && (r.raquet || d.thermal) && !/fractional|residence club|timeshare/i.test(d.name + ' ' + d.desc)) out.push(d); }
+  for (const r of ok) { const d = chapalaDetail(await get(CHAPALA + r.path), r.path); await wait(); if (d && d.price && !d.off && d.beds >= 2 && d.m2 >= 100 && !(d.baths < 2) && inRange(d) && (r.raquet || d.thermal) && !/fractional|residence club|timeshare/i.test(d.name + ' ' + d.desc)) out.push(d); }
   out.sort((a, b) => (b.thermal - a.thermal) || (b.pool - a.pool) || (+b.key.slice(3) - +a.key.slice(3)));
   return { scanned: total, matches: out.length, area: 'Raquet Club', areaCount: club.length, picks: out.slice(0, RULES.perCity) };
 }
@@ -92,10 +93,25 @@ export function nocnokIndex(html) {
     return path && p ? { path, cur: p[1] ? 'USD' : 'MXN', price: num(p[2]), beds: num(/(\d+) rec\b/.exec(t)?.[1]) } : null;
   }).filter(Boolean);
 }
+// Pitched for a shop or office rather than a home.
+const BUSINESS = /uso (de suelo )?(mixto|comercial)|(habitacional|residencial) (o|y|u) comercial|para (tu|su|un) negocio|uso habitacional o/i;
+const plain = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const NO_STREET = /^(no disponible|centro|zona centro|juarez|colonia juarez|san miguel( de allende)?|cuauhtemoc|ciudad de mexico|cdmx|mexico|guanajuato)?$/;
+/** Street name alone ("havre"), or '' when the agent left it out or typed the city instead. */
+export const street = a => { const x = plain(String(a || '').split(',')[0]).replace(/^(calle|avenida|av|callejon|privada|p o)\s+/, '').replace(/\s+\d.*$/, ''); return x.length < 4 || /\bkm\b/.test(x) || NO_STREET.test(x) ? '' : x; };
+/** Same building: same street, one listing naming the other's street, or pins practically on top of each other. */
+export function sameBuilding(a, b, near) {
+  const A = street(a.addr), B = street(b.addr), ta = ' ' + plain(a.headline + ' ' + a.desc) + ' ', tb = ' ' + plain(b.headline + ' ' + b.desc) + ' ';
+  return !!((A && (A === B || tb.includes(' ' + A + ' '))) || (B && ta.includes(' ' + B + ' '))) || miles(a.lat, a.lon, b.lat, b.lon) < near ||
+    (Math.abs(a.price / b.price - 1) < 0.01 && Math.abs(a.m2 - b.m2) < 1);
+}
 // Portal titles are ad copy, so name the home by its street when the listing gives one.
 function nocnokName(g, path) {
   const kind = /departamento/.test(path) ? 'Departamento' : 'Casa', st = String(g.address?.streetAddress || '').trim();
-  if (st.length < 4 || /no disponible|\bkm\b|^centro$/i.test(st)) return kind === 'Casa' ? 'Casa in Centro' : 'Departamento in Juárez';
+  if (!street(st)) {
+    const own = /(?:^|[-–|,:]\s*)(Cas(?:a|ita) (?!en |de |con |in |a |y )[A-ZÁÉÍÓÚÑ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚÑ][\wáéíóúñ]+)?)\s*$/.exec(String(g.name).split(' | ')[0].trim());
+    return own && !/^Casa (En|De|Con|Nueva|Sola|Modelo)\b/.test(own[1]) ? own[1] : kind === 'Casa' ? 'Casa in Centro' : 'Departamento in Juárez';
+  }
   return kind + ' on ' + st.replace(/^calle\s+/i, '').replace(/(^|\s)([a-záéíóúñ])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(De|La|Del|Los|Las|El)\b/g, (w, _, i) => i ? w.toLowerCase() : w);
 }
 export function nocnokDetail(html, path) {
@@ -118,14 +134,14 @@ async function nocnok(get, usd, wait, R) {
   const ok = [...rows.values()].filter(r => usd(r) <= RULES.maxUsd && usd(r) >= RULES.minUsd && !(r.beds < R.beds)).slice(0, 40), out = [];
   for (const r of ok) {
     const d = nocnokDetail(await get(NOCNOK + r.path), r.path); await wait();
-    if (!d || d.off || !d.price || !(d.beds >= R.beds) || !(d.m2 >= R.m2) || !d.lat || usd(d) > RULES.maxUsd || usd(d) < RULES.minUsd) continue;
-    const mxn = d.cur === 'USD' ? d.price * usd.rate : d.price; if (mxn / d.m2 < R.minPerM2 || /fractional|fracci[oó]n\b|fraccional|remate/i.test(d.name + ' ' + d.desc)) continue;
+    if (!d || d.off || !d.price || !(d.beds >= R.beds) || d.baths < 2 || !(d.m2 >= R.m2) || !d.lat || usd(d) > RULES.maxUsd || usd(d) < RULES.minUsd) continue;
+    const mxn = d.cur === 'USD' ? d.price * usd.rate : d.price; if (mxn / d.m2 < R.minPerM2 || /fractional|fracci[oó]n\b|fraccional|remate/i.test(d.headline + ' ' + d.desc) || BUSINESS.test(d.headline + ' ' + d.desc)) continue;
     // Agents tag highway developments as "Centro"; their street line gives them away.
-    if (R.town && /carr(etera|\.)|\bkm\b|fraccionamiento|dr\.? mora|salida a|veneros/i.test(d.addr + ' ' + d.name)) continue;
+    if (R.town && /carr(etera|\.)|\bkm\b|fraccionamiento|dr\.? mora|salida a|veneros/i.test(d.addr + ' ' + d.headline)) continue;
     d.miles = Math.round(miles(d.lat, d.lon, R.lat, R.lon) * 100) / 100; if (d.miles <= R.miles) out.push(d);
   }
   out.sort((a, b) => (a.presale - b.presale) || (a.photos.length < 3) - (b.photos.length < 3) || String(b.updated).localeCompare(String(a.updated)) || a.miles - b.miles);
-  const picks = []; for (const d of out) if (picks.length < RULES.perCity && !picks.some(p => Math.abs(p.price / d.price - 1) < 0.01 && Math.abs(p.m2 - d.m2) < 1)) picks.push(d);
+  const picks = []; for (const d of out) if (picks.length < RULES.perCity && !picks.some(p => sameBuilding(p, d, R.near))) picks.push(d);
   return { scanned: rows.size, matches: out.length, picks };
 }
 
@@ -139,22 +155,24 @@ export async function scanCity(id, get, rate, wait = () => sleep(500)) {
 const etParts = d => Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(d).map(x => [x.type, x.value]));
 /** Runs once a day after 5 a.m. ET (hourly retry after a failure). Returns the new block, or null when nothing is due. */
 export async function updateMexicoHomes(prev, { force = false, get = getText, now = new Date(), wait } = {}) {
-  const e = etParts(now), today = `${e.year}-${e.month}-${e.day}`, old = prev || { cities: {}, seen: {} };
+  const e = etParts(now), today = `${e.year}-${e.month}-${e.day}`, old = prev || { cities: {}, seen: {} }, reruled = old.version !== RULES.version;
+  // New rules re-pick once right away; if that run fails, the hourly retry finishes it.
+  if (reruled) force = true;
   const done = ['ajijic', 'sma', 'cdmx'].every(c => old.cities?.[c]?.checked === today);
   if (!force && (done || +e.hour < 5 || (old.lastAttempt && now - new Date(old.lastAttempt) < 55 * 60e3))) return null;
   let rate = old.rate || 18; try { rate = JSON.parse(await get('https://open.er-api.com/v6/latest/USD')).rates.MXN || rate; } catch { /* keep last */ }
-  const next = { ...old, rate, lastAttempt: now.toISOString(), cities: { ...old.cities }, seen: { ...old.seen } };
+  const next = { ...old, version: RULES.version, rate, lastAttempt: now.toISOString(), cities: { ...old.cities }, seen: { ...old.seen } };
   for (const id of ['ajijic', 'sma', 'cdmx']) {
     if (!force && old.cities?.[id]?.checked === today) continue;
     try {
-      const c = await scanCity(id, get, rate, wait), first = !old.cities?.[id];
+      const c = await scanCity(id, get, rate, wait), first = reruled || !old.cities?.[id];
       for (const p of c.picks) {
         const s = next.seen[p.key] || { first: first ? null : today, price: p.price, cur: p.cur };
         if (s.cur === p.cur && p.price < s.price) { s.dropFrom = s.price; s.dropOn = today; }
         s.price = p.price; s.last = today; next.seen[p.key] = s; p.firstSeen = s.first; if (s.dropFrom > p.price) { p.dropFrom = s.dropFrom; p.dropOn = s.dropOn; }
       }
       next.cities[id] = { ...c, checked: today, checkedAt: now.toISOString() };
-    } catch (err) { next.cities[id] = { ...(old.cities?.[id] || { picks: [] }), lastError: String(err.message || err).slice(0, 160), lastAttempt: now.toISOString() }; }
+    } catch (err) { next.cities[id] = { ...(old.cities?.[id] || { picks: [] }), ...(reruled && { checked: null }), lastError: String(err.message || err).slice(0, 160), lastAttempt: now.toISOString() }; }
   }
   const cut = new Date(now - 120 * 864e5).toISOString().slice(0, 10); for (const k in next.seen) if (next.seen[k].last < cut) delete next.seen[k];
   return next;

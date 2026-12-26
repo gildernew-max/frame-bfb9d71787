@@ -402,7 +402,7 @@ function loadHomes(){
     var H=d&&d.mexicoHomes,i,j,c,b,p,L,today=new Date();
     if(!H||!H.cities)return;
     for(i=0;i<C.length;i++){c=C[i];b=H.cities[c.id];
-      if(!b||!b.picks||!b.checked)continue;
+      if(!b||!b.picks||!(b.checked||b.checkedAt))continue;
       if(!b.picks.length&&b.lastError)continue;
       var lst=[],age=Math.floor((today-new Date(b.checkedAt))/864e5);
       for(j=0;j<b.picks.length;j++){p=b.picks[j];
@@ -410,12 +410,12 @@ function loadHomes(){
         if(p.firstSeen&&(today-new Date(p.firstSeen))/864e5<4)L.tag+='<span class="tagn">NEW</span>';
         if(p.dropFrom&&(today-new Date(p.dropOn))/864e5<15)L.tag+='<span class="tagn cut">CUT '+Math.round((1-p.price/p.dropFrom)*100)+'%</span>';
         L.specs=[p.beds+' bed',p.baths?p.baths+' bath':'',sqft(p.m2),c.id==='ajijic'&&p.pool?'private pool':'',p.presale?'presale':''].filter(function(x){return x}).join(' \u00b7 ');
-        L.fit=c.id==='ajijic'?esc(p.addr):c.id==='sma'?'<b>'+p.miles+' mi from the Parroquia</b> \u00b7 Centro':'<b>'+p.miles+' mi from the heart of Zona Rosa</b> \u00b7 Col. Ju\u00e1rez';
+        L.fit=c.id==='ajijic'?esc(p.addr):c.id==='sma'?'<b>About '+Math.max(p.miles,.1).toFixed(1)+' mi from the Parroquia</b> \u00b7 Centro':'<b>About '+Math.max(p.miles,.1).toFixed(1)+' mi from the heart of Zona Rosa</b> \u00b7 Col. Ju\u00e1rez';
         if(p.updated)L.fit+=' \u00b7 listing updated '+ymd(p.updated,true);
         lst.push(L);
       }
       if(lst.length)c.lst=lst;else continue;
-      c.homes={day:ymd(b.checked,true),when:age>1?'last checked '+ymd(b.checked):'checked '+ymd(b.checked),note:c.id==='ajijic'?b.areaCount+' Raquet Club homes for sale, '+b.matches+' fit. Showing '+(lst[0].live.pool?'private pools':'newest')+' first; the club has a shared thermal pool.':''};
+      c.homes={day:ymd(b.checked||b.checkedAt,true),when:age>1?'last checked '+ymd(b.checked||b.checkedAt):'checked '+ymd(b.checked||b.checkedAt),note:c.id==='ajijic'?b.areaCount+' Raquet Club homes for sale, '+b.matches+' fit. Showing '+(lst[0].live.pool?'private pools':'newest')+' first; the club has a shared thermal pool.':''};
     }
     if(!ovOpen)render();
   });
@@ -517,7 +517,7 @@ function tileMap(el,w,h,L,city,z){
   var L0=cx-w/2,T0=cy-h/2;
   for(x=Math.floor(L0/T);x*T<L0+w;x++)for(y=Math.floor(T0/T);y*T<T0+h;y++)out+='<img alt="" src="https://tile.openstreetmap.org/'+z+'/'+x+'/'+y+'.png" style="left:'+Math.round(x*T-L0)+'px;top:'+Math.round(y*T-T0)+'px;width:'+T+'px;height:'+T+'px">';
   function pin(q,t,c){return '<div class="pin'+c+'" style="left:'+Math.round(q[0]-L0)+'px;top:'+Math.round(q[1]-T0-16)+'px">'+t+'</div>'}
-  el.innerHTML='<div class="tmap" style="width:'+w+'px;height:'+h+'px">'+out+(m?pin(m,mk[2],' mk'):'')+pin(p,'This home','')+'<div class="osm">\u00A9 OpenStreetMap contributors</div></div>';
+  el.innerHTML='<div class="tmap" style="width:'+w+'px;height:'+h+'px">'+out+(m?pin(m,mk[2],' mk'):'')+pin(p,city==='ajijic'?'This home':'This home, approx.','')+'<div class="osm">\u00A9 OpenStreetMap contributors</div></div>';
 }
 function fillOv(){
   var c=C[cur],L=c.lst[ovIdx],k=lkey(L),D=detail(L),n=D.pics.length,j;
