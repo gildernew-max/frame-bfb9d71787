@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T11:00:14.755Z",
+ "generatedAt": "2026-12-26T11:15:15.087Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -13,9 +13,9 @@
      "temp": 28,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 3,
+     "windMph": 4,
      "windDir": "W",
-     "observed": "2026-12-26T05:15"
+     "observed": "2026-12-26T06:15"
     },
     "today": {
      "h": 47,
@@ -31,7 +31,7 @@
       "text": "Rain",
       "h": 44,
       "l": 35,
-      "pop": 79
+      "pop": 83
      },
      {
       "date": "2026-12-28",
@@ -60,7 +60,7 @@
       "text": "Overcast",
       "h": 47,
       "l": 27,
-      "pop": 0
+      "pop": 1
      },
      {
       "date": "2026-12-27",
@@ -69,7 +69,7 @@
       "text": "Rain",
       "h": 44,
       "l": 35,
-      "pop": 79
+      "pop": 83
      },
      {
       "date": "2026-12-28",
@@ -119,24 +119,17 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-26T06:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 29,
-      "pop": 0
-     },
-     {
       "t": "2026-12-26T07:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 28,
+      "temp": 27,
       "pop": 0
      },
      {
       "t": "2026-12-26T08:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 28,
+      "temp": 29,
       "pop": 0
      },
      {
@@ -199,7 +192,14 @@
       "t": "2026-12-26T17:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 45,
+      "temp": 44,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-26T18:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 42,
       "pop": 0
      }
     ]
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 22,
+     "temp": 21,
      "i": "sun",
-     "cond": "Mostly clear",
+     "cond": "Clear",
      "windMph": 3,
      "windDir": "NNW",
-     "observed": "2026-12-26T04:15"
+     "observed": "2026-12-26T05:15"
     },
     "today": {
      "h": 35,
@@ -317,30 +317,23 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-26T05:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 21,
-      "pop": 0
-     },
-     {
       "t": "2026-12-26T06:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Mostly clear",
       "temp": 20,
       "pop": 0
      },
      {
       "t": "2026-12-26T07:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "sun",
+      "text": "Mostly clear",
       "temp": 19,
       "pop": 0
      },
      {
       "t": "2026-12-26T08:00",
-      "i": "cloud",
-      "text": "Overcast",
+      "i": "partly",
+      "text": "Partly cloudy",
       "temp": 17,
       "pop": 0
      },
@@ -362,14 +355,14 @@
       "t": "2026-12-26T11:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 28,
+      "temp": 29,
       "pop": 0
      },
      {
       "t": "2026-12-26T12:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 33,
       "pop": 0
      },
      {
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 31,
       "pop": 0
+     },
+     {
+      "t": "2026-12-26T17:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 28,
+      "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-26T10:15:17.585Z",
-  "lastAttempt": "2026-12-26T10:15:17.585Z",
+  "asOf": "2026-12-26T11:15:15.087Z",
+  "lastAttempt": "2026-12-26T11:15:15.087Z",
   "lastError": null
  },
  "nfl": {
@@ -7682,13 +7682,13 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-26T11:00:14.755Z",
+  "at": "2026-12-26T11:15:15.087Z",
   "ran": [
+   "weather",
    "alerts",
-   "nfl",
-   "news",
-   "world",
-   "rates",
+   "worldNews",
+   "movers",
+   "sectors",
    "usTempGrid"
   ]
  },
@@ -14613,8 +14613,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-26T11:00:14.755Z",
-  "lastAttempt": "2026-12-26T11:00:14.755Z",
+  "asOf": "2026-12-26T11:15:15.087Z",
+  "lastAttempt": "2026-12-26T11:15:15.087Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15889,8 +15889,8 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-26T11:00:14.755Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-26T11:15:15.087Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16006,8 +16006,8 @@
     "t": 1798135202
    }
   ],
-  "asOf": "2026-12-26T10:00:35.098Z",
-  "lastAttempt": "2026-12-26T10:00:35.098Z",
+  "asOf": "2026-12-26T11:15:15.087Z",
+  "lastAttempt": "2026-12-26T11:15:15.087Z",
   "lastError": null
  },
  "sectors": {
@@ -16094,8 +16094,8 @@
   ],
   "sessionTime": "2026-12-24T18:00:00.000Z",
   "sessionDate": "2026-12-24",
-  "asOf": "2026-12-26T10:00:35.098Z",
-  "lastAttempt": "2026-12-26T10:00:35.098Z",
+  "asOf": "2026-12-26T11:15:15.087Z",
+  "lastAttempt": "2026-12-26T11:15:15.087Z",
   "lastError": null
  },
  "extended": {
@@ -16905,6 +16905,20 @@
  "worldNews": {
   "items": [
    {
+    "hd": "Boko Haram attack kills 56 Chadian soldiers, army says",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+    "pub": "2026-12-26T10:49:23.000Z",
+    "sum": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol."
+   },
+   {
+    "hd": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVFaQW1qSC1QdzhGUW1FeFJnU241ZVVlekZxWHFYU1NtQ2Nsc1ZoUzZXVk9DV2UxR2NmWTAydC1HaE9CQTJ1MVI0Z1JyRzlSazQzeVhfWF9tLXhCUTY2Z3V5a2l0TjdrdWlfT20ta0s4bHZOMG9YQkFnZ1ZLc1VFU3JrblFBdEYwOEhaVEhrSGxudklkb3JvR0ZsN0hYX2dvWXVWb3BmLTRNbHc?oc=5",
+    "pub": "2026-12-26T10:32:36.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
@@ -16926,13 +16940,6 @@
     "sum": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
    },
    {
-    "hd": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-    "pub": "2026-12-26T09:04:52.000Z",
-    "sum": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
-   },
-   {
     "hd": "Finland says it downed a suspected Russian cruise missile carrying explosives",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
@@ -16944,6 +16951,20 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
     "pub": "2026-12-26T08:43:39.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ?oc=5",
+    "pub": "2026-12-26T07:59:09.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Iran declares Australian navy a ‘terrorist organisation’ as war of words escalates",
+    "src": "7NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYnRWWHNyX1JhMXhkVXk1X2lZeE5XVkl4Tm5GQjlmY2pabW9NVkxVQkxha3hLZnhXSGVKQmFHT1pJcHFieEZXY0l0RHBXYWF5b0FjeC15b3BnRi1GUEt3eHoyUU1XNXZ4N1BhcDVSdjV3S21fWjVYOXdaM3R2bk1QWlpVaHBzM2JLRERtMDYweDVUR3E1RFpwUHJPSF9DRkJJVDlXWWc5amNWd0hTUDdnNV9KUzVQTzdybkVaOUh0Znp0dldtS3RkbQ?oc=5",
+    "pub": "2026-12-26T07:47:00.000Z",
     "sum": ""
    },
    {
@@ -17092,30 +17113,13 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
     "pub": "2026-12-25T16:30:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Iran designates Australian navy as ‘terrorist organization’ after IRGC listing",
-    "src": "Roya News English",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkR0anVyT3d3QVBmN3QxYXRJdURlZi1uLWI0X09Pd1FJRFNxSGFJeE5CbHZJLWRDSlh5MjZuTnZudFFIQ3NHclVfNWtzMjRsYWRUcU1paHo0QXZwMlNOZHZaYVFVQ3dQbHBfRHpSYUFXeXZ4am9rMXdmakZRREdON05hTDZ0eldWUXVMR0NiVHg0SkpDS1NlRzcwWEVrY0NFb1RXU2xEQ2w1a1Q3a0t0ZnAtN3pyZTl5RmdReGZtWE1mOExjNmdF?oc=5",
-    "pub": "2026-12-25T15:43:10.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-    "src": "Fox News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG1Oa0VFZjZxVElaNmhXa0wxWnZfMHR6Q1FZNzQwWEgxM0VaVjlUMmt1ODVGY2owLWd5NjlsN1d4czdBUC1sWE1RM3JFN01tNmVpSm1RY1ZmakpZSFVoQzFKY28zLWxTcWxYMHZHUHlBNmhwWDRYNTEyeVhMbmJDVmkyd25mZ0dER2pSZG9MSUR3S3B3cENYYjdxZktMMFdJWjhFdmJIaGvSAa4BQVVfeXFMTUFBWmpUZUlRTFNQX2FNUVFHbTNrU0d2U19ubk9CVHBTNkxYVnkzR2NzdG9KOE95VEcxZ2RzM21pa0FoR21vRXJTdzNDekFQdlZxUS1Ka1duQV93aHNvZmdta1hGNC1xdXVSZWczcFZ6QUU4bjNhS0Uzalp0X2d2ZGpFLVJRT043QWFvRzVXQ3hJQXFlOTFVRDg4c0ZCQlV5US14MUNMRlc4aTN4UTRB?oc=5",
-    "pub": "2026-12-25T15:27:46.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Russia May Have Lost More Than 700,000 Troops in Ukraine, but Putin Shows No Signs of Backing Down",
-    "src": "Yahoo",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmlzZUFFU0JXSS1zbHpib1dqdHY4THptR2piMHJyYVAyMmZiSnZCeGUteUdoNVJYU05Kc0dHXy1BTFM0REpGSG9pVmhvMThZT2ZCbF9ZN0x0WGpUVVhqcnVveEsxeVl6VFBxRGk1UG1VY01ubUlNbi1OaWNmdzkwS0pwcW05ME8t?oc=5",
-    "pub": "2026-12-25T14:41:02.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
+   "Google News",
+   "AP",
+   "Reuters",
+   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17126,14 +17130,9 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [
-   "Google News: HTTP 503 from news.google.com",
-   "AP (Google News): HTTP 503 from news.google.com",
-   "Reuters (Google News): HTTP 503 from news.google.com",
-   "WSJ (Google News): HTTP 503 from news.google.com"
-  ],
-  "asOf": "2026-12-26T10:45:31.873Z",
-  "lastAttempt": "2026-12-26T10:45:31.873Z",
+  "feedErrors": [],
+  "asOf": "2026-12-26T11:15:15.087Z",
+  "lastAttempt": "2026-12-26T11:15:15.087Z",
   "lastError": null
  }
 }
