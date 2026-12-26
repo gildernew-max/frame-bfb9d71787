@@ -146,6 +146,14 @@
     font-size:20px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
   .hints b{font-weight:700;color:var(--amber);margin-right:8px}
   .hints span+span::before{content:"\00b7";margin:0 14px;color:rgba(255,244,230,.28)}
+  .nav-bar{flex:none;height:104px;display:flex;align-items:center;border-top:1px solid var(--line)}
+  .daybreak-nav{width:100%;display:flex;align-items:center;justify-content:center;gap:18px;overflow:visible}
+  .adm-tile{height:82px;padding:0 24px 0 20px;display:flex;align-items:center;gap:12px;border-radius:32px;border:1px solid rgba(201,168,106,.35);background:transparent;color:var(--dim);cursor:pointer;font:500 38px/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+  .adm-tile svg{width:42px;height:42px;flex:none;color:#C9A86A}.adm-tile:focus{outline:none}
+  .adm-tile.nav-active{color:var(--ink);border-color:#C9A86A;background:rgba(201,168,106,.14)}
+  .adm-ok{display:none;align-items:center;gap:8px;margin-left:4px;padding-left:12px;border-left:1px solid rgba(201,168,106,.45);font-size:24px;color:var(--dim)}.adm-ok b{color:#C9A86A}
+  .nav-on .adm-tile.nav-focus{color:var(--ink);border-color:#C9A86A;background:rgba(201,168,106,.14);box-shadow:0 0 0 6px rgba(201,168,106,.9),0 0 24px rgba(201,168,106,.5)}
+  .nav-on .adm-tile.nav-focus .adm-ok{display:flex}
   .radar.fx.focus,.cam.fx.focus{z-index:4;outline:4px solid var(--amber);
     box-shadow:0 0 0 4px var(--amber), 0 0 22px 4px rgba(232,177,90,.48)}
   .expand{display:none;position:absolute;left:0;top:0;right:0;bottom:0;z-index:30;
@@ -196,6 +204,7 @@
   </div>
   <div class="grid" id="grid" hidden></div>
   <div class="hints" id="hints"></div>
+  <div class="nav-bar"><nav class="daybreak-nav" id="daybreak-nav" aria-label="Daybreak screens"></nav></div>
   <div id="expand" class="expand" aria-hidden="true">
     <div class="expand-sheet">
       <h2 id="expand-title"></h2>
@@ -207,6 +216,33 @@
     </div>
   </div>
 </div>
+<script>
+(function(){
+var DAYBREAK_TABS=[
+ {id:'nav-home',label:'Home',url:'https://gildernew-max.github.io/frame-bfb9d71787/',back:false,active:false,icon:'grid'},
+ {id:'nav-briefing',label:'Briefing',url:'http://192.168.68.84:8123/local/daybreak-briefing.html',back:true,active:false,icon:'briefing'},
+ {id:'nav-adm',label:'Admissions',url:'http://192.168.68.84:8123/local/daybreak-scoreboard.html?f=coco-admissions.json',back:true,active:false,icon:'cap'},
+ {id:'nav-deliv',label:'Deliveries',url:'http://192.168.68.84:8123/local/daybreak-deliveries.html',back:true,active:false,icon:'box'},
+ {id:'nav-snow',label:'Snowfall',url:'http://192.168.68.84:8123/local/daybreak-snowfall.html',back:true,active:false,icon:'snow'},
+ {id:'nav-travel',label:'Travel',url:'https://gildernew-max.github.io/frame-bfb9d71787/travel.html',back:true,active:false,icon:'plane'},
+ {id:'nav-mexico',label:'Mexico',url:'https://gildernew-max.github.io/frame-bfb9d71787/mexico.html',back:true,active:false,icon:'pin'},
+ {id:'nav-wellness',label:'Wellness',url:'http://192.168.68.84:8123/local/frame-wellness/index.html?v=1798246933',back:true,active:false,icon:'heart'},
+ {id:'nav-lights',label:'Lights',url:'http://192.168.68.84:8123/local/daybreak-lights.html',back:false,active:false,icon:'bulb'},
+ {id:'nav-utility',label:'Utility Room',url:'http://192.168.68.84:8123/local/daybreak-home.html',back:false,active:true,icon:'house'}
+];
+function icon(n){var p={grid:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',briefing:'<path d="M4 3.5h12l4 4V20.5H4z"/><path d="M16 3.5v4h4M8 11h8M8 15h8M8 7h4"/>',cap:'<path d="M2.5 9.2 12 4.8l9.5 4.4L12 13.6z"/><path d="M6.5 11.3v4.6c0 1.6 2.5 3.1 5.5 3.1s5.5-1.5 5.5-3.1v-4.6"/><path d="M21.5 9.2v5.6"/>',box:'<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/><path d="m7.5 5.2 9 4.5"/>',snow:'<path d="M12 2v20M4.93 6l14.14 12M4.93 18 19.07 6M5 12h14"/><path d="m12 2-1.5 2M12 2l1.5 2M12 22l-1.5-2M12 22l1.5 2"/>',plane:'<path d="M2.5 13.5 21 6.5l-3 7-6.5 2.2-2.8 4.3-1.6-.6.8-3.8-4.6-1.5z"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',house:'<path d="M3 11.2 12 4l9 7.2M6 10.2V20h12V10.2M10 20v-6h4v6"/>',pin:'<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>',heart:'<path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.65-9.5 9-9.5 9z"/>'};return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+p[n]+'</svg>'}
+function target(t){return t.url+(t.url.indexOf('?')>=0?'&':'?')+'v='+new Date().getTime()+(t.back?'&back='+encodeURIComponent(location.href):'')}
+var nav=document.getElementById('daybreak-nav'),i,t,a,bar=false,previous=null;
+for(i=0;i<DAYBREAK_TABS.length;i++){t=DAYBREAK_TABS[i];nav.innerHTML+='<a class="adm-tile'+(t.active?' nav-active':'')+'" id="'+t.id+'" href="'+t.url+'" aria-label="Open '+t.label+'"'+(t.active?' aria-current="page"':'')+'>'+icon(t.icon)+'<span>'+t.label+'</span><span class="adm-ok"><b>OK</b>Open</span></a>'}
+function focusTab(n){var a=nav.querySelectorAll('.adm-tile'),i;if(!a.length)return;for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(n<0)n=a.length-1;if(n>=a.length)n=0;a[n].classList.add('nav-focus');a[n].focus()}
+function contentFocus(){return document.querySelector('.fx.focus')||null}
+function below(el){var a=document.querySelectorAll('.fx'),r,b,i;if(!el)return false;r=el.getBoundingClientRect();for(i=0;i<a.length;i++){b=a[i].getBoundingClientRect();if(a[i]!==el&&b.top>r.bottom-20&&b.width>0&&b.height>0)return true}return false}
+function enter(){var a=nav.querySelectorAll('.adm-tile'),n=0;previous=contentFocus();for(n=0;n<a.length;n++)if(a[n].classList.contains('nav-active'))break;bar=true;document.body.classList.add('nav-on');focusTab(n<a.length?n:0)}
+function leave(){var a=nav.querySelectorAll('.adm-tile'),i;bar=false;document.body.classList.remove('nav-on');for(i=0;i<a.length;i++)a[i].classList.remove('nav-focus');if(previous&&previous.focus)previous.focus();previous=null}
+for(i=0;i<DAYBREAK_TABS.length;i++){(function(tab,link){link.addEventListener('click',function(){link.href=target(tab)})})(DAYBREAK_TABS[i],document.getElementById(DAYBREAK_TABS[i].id))}
+window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n,box=document.getElementById('expand');if(box&&box.className.indexOf('open')>=0)return;if(bar){if(k===37||k===39){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement)+(k===37?-1:1);focusTab(n);e.preventDefault();e.stopImmediatePropagation();return}if(k===38||k===40){leave();e.preventDefault();e.stopImmediatePropagation();return}if(k===13){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement);if(n>=0)location.href=target(DAYBREAK_TABS[n]);e.preventDefault();e.stopImmediatePropagation();return}return}if(k===40&&!below(contentFocus())){enter();e.preventDefault();e.stopImmediatePropagation()}} ,true);
+})();
+</script>
 <script>
 (function(){
   'use strict';
