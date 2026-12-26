@@ -4,6 +4,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
 import { runFetch } from './fetcher.mjs';
+import { updateMexicoHomes } from './mexico-homes.mjs';
 
 const args = process.argv.slice(2);
 const outPath = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'docs/data.json';
@@ -14,6 +15,15 @@ if (!env.FINNHUB_KEY && env.FINNHUB_KEY_FILE) {
   try { env.FINNHUB_KEY = (await readFile(env.FINNHUB_KEY_FILE, 'utf8')).trim(); } catch { /* key pending */ }
 }
 const next = await runFetch(prev, env, { force: args.includes('--force') });
+// Mexico tab homes: once a day, and never allowed to break the rest of the dashboard.
+if (prev.mexicoHomes && !next.mexicoHomes) next.mexicoHomes = prev.mexicoHomes;
+try {
+  const homes = await updateMexicoHomes(prev.mexicoHomes, { force: args.includes('--force') });
+  if (homes) {
+    next.mexicoHomes = homes; next.lastRun.ran.push('mexicoHomes');
+    for (const [k, c] of Object.entries(homes.cities)) console.log(`mexico homes ${k}: ${c.scanned ?? 0} read, ${c.matches ?? 0} match, checked ${c.checked}${c.lastError ? ' FAILED ' + c.lastError : ''}`);
+  }
+} catch (e) { console.log('mexico homes: ' + e.message); }
 if (next.lastRun.ran.length || !prev.version) {
   await mkdir(dirname(outPath), { recursive: true });
   await writeFile(outPath, JSON.stringify(next, null, 1) + '\n');

@@ -182,6 +182,22 @@ footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center
 .mbig.on{display:flex}
 .mbig img{max-width:3400px;max-height:1960px;border-radius:20px}
 .mbig .mx{position:absolute;bottom:40px;left:0;right:0;text-align:center;font-size:34px;color:var(--muted)}
+/* scan-to-phone panel + live map */
+.qrb{flex:none;display:grid;grid-template-columns:620px minmax(0,1fr);gap:36px;align-items:center;background:#1e2126;border-radius:16px;padding:30px}
+.qrb .qr{width:620px;height:620px;background:#fff;border-radius:12px;overflow:hidden}.qrb .qr svg{display:block;width:100%;height:100%}
+.qrb .qt b{display:block;font-size:60px;line-height:1.08;font-weight:400;color:var(--gold)}
+.qrb .qt span{display:block;font-size:36px;line-height:1.3;color:var(--ink);margin-top:22px}
+.qrb .qt small{display:block;font-size:28px;line-height:1.3;color:var(--muted);margin-top:22px;overflow-wrap:break-word}
+.tmap{position:relative;width:100%;height:100%;overflow:hidden;background:#e6e4df}
+.ovm .mw .tmap img,.mbig .tmap img{position:absolute;max-width:none;max-height:none;border-radius:0;object-fit:fill}
+.tmap .pin{position:absolute;transform:translate(-50%,-100%);background:#111;color:#f4f1ea;font-size:30px;line-height:1;padding:12px 18px;border-radius:10px;white-space:nowrap;border:3px solid #c9a86a}
+.tmap .pin.mk{border-color:#8a8f98;background:#33373e}
+.tmap .pin:after{content:"";position:absolute;left:50%;bottom:-15px;margin-left:-10px;border:10px solid transparent;border-bottom-width:0;border-top-color:#c9a86a}.tmap .pin.mk:after{border-top-color:#8a8f98}
+.tmap .osm{position:absolute;right:0;bottom:0;background:rgba(255,255,255,.85);color:#222;font-size:22px;padding:4px 12px}
+#mbig-map{display:none;width:3400px;height:1900px;border-radius:20px;overflow:hidden}
+.tagn{display:inline-block;font-size:26px;line-height:1.2;color:#111;background:var(--gold);padding:2px 14px;border-radius:8px;margin-right:14px}
+.tagn.cut{background:#8fd19e}
+.ovf .ou a{color:#9fb3cc;text-decoration:none}
 </style>
 </head>
 <body>
@@ -229,11 +245,11 @@ footer.credits{font-size:28px;color:var(--muted);display:flex;align-items:center
   <div class="ovb">
     <div class="ovph"><div class="big"><img id="ov-p0" alt=""></div><div class="thumbs"><div id="ov-t1"><img id="ov-p1" alt=""></div><div id="ov-t2"><img id="ov-p2" alt=""></div></div></div>
     <div class="ovd"><div class="kv" id="ov-kv"></div><div class="odesc" id="ov-desc"></div></div>
-    <div class="ovm" id="ov-map"><div class="mw"><img id="ov-mapimg" alt="Map"></div><div class="mh">OK on the map to enlarge · legend on the map</div></div>
+    <div class="ovm" id="ov-map"><div class="qrb"><div class="qr" id="ov-qr" role="img" aria-label="QR code for the full listing"></div><div class="qt"><b>Scan for the full listing</b><span id="ov-more"></span><small id="ov-site"></small></div></div><div class="mw" id="ov-mw"><img id="ov-mapimg" alt="Map"><div id="ov-tmap" style="display:none;width:100%;height:100%"></div></div><div class="mh">▼ then OK enlarges the map</div></div>
   </div>
-  <div class="ovf"><span class="ou" id="ov-url"></span><span>◀ ▶ next listing · OK on map enlarges · Back / OK closes</span></div>
+  <div class="ovf"><span class="ou" id="ov-url"></span><span>◀ ▶ next listing · ▼ map · Back / OK closes</span></div>
 </div></div>
-<div class="mbig" id="mbig"><img id="mbig-img" alt="Map enlarged"><div class="mx">Back / OK to return to the listing</div></div>
+<div class="mbig" id="mbig"><img id="mbig-img" alt="Map enlarged"><div id="mbig-map"></div><div class="mx">Back / OK to return to the listing</div></div>
 </div>
 <script>
 (function(){
@@ -260,6 +276,7 @@ for(i=0;i<DAYBREAK_TABS.length;i++){(function(tab,link){link.addEventListener('c
 window.addEventListener('keydown',function(e){var k=e.keyCode||e.which,a,n;if(document.body.className.indexOf('mx-hold')>=0)return;if(k===40&&!bar&&document.querySelectorAll('#lst .li').length&&document.body.className.indexOf('mx-passed')<0)return;if(bar){if(k===37||k===39){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement)+(k===37?-1:1);focusTab(n);e.preventDefault();e.stopImmediatePropagation();return}if(k===38||k===40){leave();e.preventDefault();e.stopImmediatePropagation();return}if(k===13){a=nav.querySelectorAll('.adm-tile');n=Array.prototype.indexOf.call(a,document.activeElement);if(n>=0)location.href=target(DAYBREAK_TABS[n]);e.preventDefault();e.stopImmediatePropagation();return}return}if(k===40){enter();e.preventDefault();e.stopImmediatePropagation()}} ,true);
 })();
 </script>
+<script src="qr.js"></script>
 <script>
 (function(){
 var RATE=19.933218;
@@ -301,7 +318,7 @@ var C=[
 var cur=0,tabs=document.getElementById('switch').getElementsByClassName('city-tab');
 function $(id){return document.getElementById(id)}
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
-function shortUrl(u){var m=/chapalamls\.net\/en\/properties\/residential\/(.*)-(\d+)$/.exec(u);if(m)return 'chapalamls.net \u00b7 '+m[1].replace(/-/g,' ')+' \u00b7 CAR'+m[2];m=/nocnok\.com\/.*-(nn-[a-z0-9]+)$/.exec(u);if(m)return 'inmuebles.nocnok.com \u00b7 '+m[1].toUpperCase();return u}
+function shortUrl(u){var m=/chapalamls\.net\/en\/properties\/residential\/(.*)-(\d+)$/.exec(u);if(m)return 'chapalamls.net \u00b7 '+m[1].replace(/-/g,' ')+' \u00b7 CAR'+m[2];m=/nocnok\.com\/.*-id-([a-z0-9-]+)$/.exec(u);if(m)return 'inmuebles.nocnok.com \u00b7 '+m[1].toUpperCase();return u}
 function comma(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
 function usd(n){return '$'+comma(n)}
 function pad(n){return (n<10?'0':'')+n}
@@ -336,17 +353,18 @@ function render(){
   $('fare-note').textContent=c.fareNote||('Marist spring break · Mar 6\u201314 · round trip, economy · Google Flights, checked Dec 24'+(c.id==='cdmx'?' 12:09 PM ET':' 12:06 PM ET'));
   h='';
   if(c.id==='ajijic'){
-    h+='<div><div class="nomatch">No in-budget listing with a built-in thermal spa right now.</div><div class="near">Near miss: <b>Termal Vista Villas</b> (Raquet Club, \u2248 $396K, \u201Cthermal water pool and jacuzzi\u201D), just went off market.</div></div>';
+    if(c.homes)h+='<div><div class="nomatch">'+(c.lst.some(function(x){return x.thermal})?'Private thermal pool in budget \u2014 see below.':'No in-budget home with its own thermal pool today.')+'</div><div class="near">'+esc(c.homes.note)+'</div></div>';
+    else h+='<div><div class="nomatch">No in-budget listing with a built-in thermal spa right now.</div><div class="near">Near miss: <b>Termal Vista Villas</b> (Raquet Club, \u2248 $396K, \u201Cthermal water pool and jacuzzi\u201D), just went off market.</div></div>';
     h+='<div class="lst two-up aj" style="flex:1">';
   }
   for(i=0;i<c.lst.length;i++){var L=c.lst[i];
     h+='<div class="li">'+''+
-      '<div class="top"><div class="name">'+(c.id==='ajijic'&&i===0?'<span class="badge warn">No private thermal spa \u00B7 Raquet Club fallback</span>':'')+(L.thermal?'<span class="hs">\u2668</span> ':'')+esc(L.name)+'</div><div class="price">'+usd(L.usd)+'<small>MX$'+comma(L.mxn)+'</small></div></div>'+
-      '<div class="specs">'+L.specs+'</div><div class="fit">'+L.fit+'</div><div class="url"><a href="https://'+esc(L.url)+'">'+esc(shortUrl(L.url))+'</a></div></div>';
+      '<div class="top"><div class="name">'+(c.id==='ajijic'&&i===0&&!c.homes?'<span class="badge warn">No private thermal spa \u00B7 Raquet Club fallback</span>':'')+(L.thermal?'<span class="hs">\u2668</span> ':'')+esc(L.name)+'</div><div class="price">'+usd(L.usd)+'<small>MX$'+comma(L.mxn)+'</small></div></div>'+
+      '<div class="specs">'+(L.tag||'')+L.specs+'</div><div class="fit">'+L.fit+'</div><div class="url"><a href="https://'+esc(L.url)+'" target="_blank" rel="noopener">'+esc(shortUrl(L.url))+'</a></div></div>';
   }
   if(c.id==='ajijic')h+='</div>';
   $('lst').className=c.id==='ajijic'?'lst':'lst two-up';
-  $('lst').innerHTML=h;bindLis();renderCol();
+  $('lst').innerHTML=h;bindLis();$('lst-sub').textContent='US$300K\u2013700K'+(c.homes?' \u00b7 '+c.homes.when:'');renderCol();
   h='';for(i=0;i<c.ev.length;i++){h+='<div class="when">'+c.ev[i][0]+'</div><div class="what">'+c.ev[i][1]+'<small>'+c.ev[i][2]+'</small></div>'}
   $('ev').innerHTML=h;$('ev-src').textContent=c.evSrc;
   renderXf(c);
@@ -378,6 +396,30 @@ function loadWx(i){
     c.live=true;render();
   });
 }
+/* Homes: re-picked once a day by the GitHub job (data.json > mexicoHomes). The list above is the fallback. */
+function loadHomes(){
+  getJSON('data.json?v='+new Date().getTime(),function(d){
+    var H=d&&d.mexicoHomes,i,j,c,b,p,L,today=new Date();
+    if(!H||!H.cities)return;
+    for(i=0;i<C.length;i++){c=C[i];b=H.cities[c.id];
+      if(!b||!b.picks||!b.checked)continue;
+      if(!b.picks.length&&b.lastError)continue;
+      var lst=[],age=Math.floor((today-new Date(b.checkedAt))/864e5);
+      for(j=0;j<b.picks.length;j++){p=b.picks[j];
+        L={key:p.key,name:p.name,usd:p.usd,mxn:p.mxn,url:p.url,thermal:p.thermal,photoCount:p.photoCount,live:p,tag:''};
+        if(p.firstSeen&&(today-new Date(p.firstSeen))/864e5<4)L.tag+='<span class="tagn">NEW</span>';
+        if(p.dropFrom&&(today-new Date(p.dropOn))/864e5<15)L.tag+='<span class="tagn cut">CUT '+Math.round((1-p.price/p.dropFrom)*100)+'%</span>';
+        L.specs=[p.beds+' bed',p.baths?p.baths+' bath':'',sqft(p.m2),c.id==='ajijic'&&p.pool?'private pool':'',p.presale?'presale':''].filter(function(x){return x}).join(' \u00b7 ');
+        L.fit=c.id==='ajijic'?esc(p.addr):c.id==='sma'?'<b>'+p.miles+' mi from the Parroquia</b> \u00b7 Centro':'<b>'+p.miles+' mi from the heart of Zona Rosa</b> \u00b7 Col. Ju\u00e1rez';
+        if(p.updated)L.fit+=' \u00b7 listing updated '+ymd(p.updated,true);
+        lst.push(L);
+      }
+      if(lst.length)c.lst=lst;else continue;
+      c.homes={day:ymd(b.checked,true),when:age>1?'last checked '+ymd(b.checked):'checked '+ymd(b.checked),note:c.id==='ajijic'?b.areaCount+' Raquet Club homes for sale, '+b.matches+' fit. Showing '+(lst[0].live.pool?'private pools':'newest')+' first; the club has a shared thermal pool.':''};
+    }
+    if(!ovOpen)render();
+  });
+}
 function loadFx(){
   getJSON('https://open.er-api.com/v6/latest/USD',function(d){
     if(!d||!d.rates||typeof d.rates.MXN!=='number')return;
@@ -404,7 +446,7 @@ function loadFares(){
     render();
   });
 }
-function refreshAll(){var i;for(i=0;i<C.length;i++)loadWx(i);loadFx();loadFares();}
+function refreshAll(){var i;for(i=0;i<C.length;i++)loadWx(i);loadFx();loadFares();loadHomes();}
 
 
 /* ---- cost of living (Numbeo) + listing details ---- */
@@ -441,29 +483,63 @@ var DET={
  si1000346:{id:'NN-SI1000346',addr:'Col. Juárez (Zona Rosa), Cuauhtémoc, Mexico City',beds:'2',baths:'2',built:'1,450 sq ft',lot:'n/a (condo)',year:'Recent construction',hoa:'Not listed',spa:'No thermal spa mentioned',photos:3,
   desc:'In the heart of Mexico City, in Colonia Juárez, this apartment has a strategic location in the vibrant Zona Rosa, surrounded by schools, hospitals, public transport and shopping centers. 1,450 sq ft of construction with 2 bedrooms, 2 full bathrooms and covered parking for 2 cars. Amenities include an integral kitchen, laundry room, accessibility for people with disabilities, CCTV security, elevator, event hall, terrace and roof garden. Recent construction, free of mortgage liens; pets allowed.',src:'NOCNOK description, translated from Spanish'}
 };
-function lkey(L){var m=/(1[0-9]{4})$/.exec(L.url);if(/chapalamls/.test(L.url)&&m)return 'car'+m[1];m=/(nn-[a-z0-9]+)$/.exec(L.url);return m?m[1].replace('nn-',''):''}
+function lkey(L){if(L.key)return L.key;var m=/(1[0-9]{4})$/.exec(L.url);if(/chapalamls/.test(L.url)&&m)return 'car'+m[1];m=/(nn-[a-z0-9]+)$/.exec(L.url);return m?m[1].replace('nn-',''):''}
 var liSel=-1,ovOpen=false,ovIdx=0,mapBig=false,ovMapFocus=false;
 function lis(){return $('lst').querySelectorAll('.li')}
 function hold(){var b=document.body.className.replace(/ ?mx-hold/g,'');document.body.className=b+((liSel>=0||ovOpen)?' mx-hold':'')}
 function paintSel(){hold();var a=lis(),i;for(i=0;i<a.length;i++){if(i===liSel)a[i].className=a[i].className.replace(/ li-focus/g,'')+' li-focus';else a[i].className=a[i].className.replace(/ li-focus/g,'')}}
 function openOv(i){ovIdx=i;ovOpen=true;ovMapFocus=false;mapBig=false;fillOv();$('ov').className='ov on';$('mbig').className='mbig'}
 function closeOv(){ovOpen=false;mapBig=false;$('ov').className='ov';$('mbig').className='mbig';paintSel()}
+/* Details come from the hand-checked set when there is one, otherwise from the daily scan. */
+function detail(L){
+  var k=lkey(L),d=DET[k],o={},x,i;
+  if(d)for(x in d)o[x]=d[x];
+  o.pics=[];
+  if(d){for(i=1;i<=d.photos;i++)o.pics.push('mexico-img/lst-'+k+'-'+i+'.jpg')}
+  if(!L.live)return o;
+  var v=L.live;
+  if(!d){o.pics=v.photos||[];o.addr=v.addr;o.beds=v.beds;o.baths=v.baths;o.desc=v.desc;o.src=v.lang==='es'?'NOCNOK, original Spanish':'Chapala MLS';o.id=v.listingId;
+    o.built=sqft(v.m2);o.lot=v.lot?sqft(v.lot):(/departamento/.test(v.url)?'n/a (condo)':'');o.year=v.presale?'Presale':v.built?'Built '+v.built+(v.remodeled?' \u00b7 remodeled '+v.remodeled:''):'';o.hoa=v.hoa;
+    o.spa=v.thermal?'Private thermal pool':/chapalamls/.test(v.url)?'No private thermal pool mentioned'+(v.pool?' \u00b7 has a private pool':'')+' \u00b7 community thermal pool':'No thermal spa mentioned'}
+  o.updated=v.updated?ymd(v.updated,true):'';
+  return o;
+}
+function sqft(m){return m?comma(Math.round(m*10.7639/10)*10)+' sq ft':''}
+function ymd(s,yr){var m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');return m?MONS[+m[2]-1]+' '+(+m[3])+(yr?', '+m[1]:''):''}
+function drawQr(u){var e=$('ov-qr');try{var q=qrcode(0,'M');q.addData(u);q.make();e.innerHTML=q.createSvgTag({cellSize:4,margin:16,scalable:true})}catch(x){e.innerHTML=''}}
+var MARK={sma:[20.91394,-100.74376,'Parroquia'],cdmx:[19.42702,-99.16766,'\u00C1ngel']};
+function tileMap(el,w,h,L,city,z){
+  var v=L.live,T=512,n=Math.pow(2,z),out='',mk=MARK[city],x,y;
+  if(!v||!v.lat){el.innerHTML='<div class="tmap"></div>';return}
+  function px(lat,lon){var r=lat*Math.PI/180;return[(lon+180)/360*n*T,(1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n*T]}
+  var p=px(v.lat,v.lon),m=mk?px(mk[0],mk[1]):null,cx=p[0],cy=p[1];
+  if(m&&Math.abs(m[0]-p[0])<w*.8&&Math.abs(m[1]-p[1])<h*.75){cx=(p[0]+m[0])/2;cy=(p[1]+m[1])/2+20}else m=null;
+  var L0=cx-w/2,T0=cy-h/2;
+  for(x=Math.floor(L0/T);x*T<L0+w;x++)for(y=Math.floor(T0/T);y*T<T0+h;y++)out+='<img alt="" src="https://tile.openstreetmap.org/'+z+'/'+x+'/'+y+'.png" style="left:'+Math.round(x*T-L0)+'px;top:'+Math.round(y*T-T0)+'px;width:'+T+'px;height:'+T+'px">';
+  function pin(q,t,c){return '<div class="pin'+c+'" style="left:'+Math.round(q[0]-L0)+'px;top:'+Math.round(q[1]-T0-16)+'px">'+t+'</div>'}
+  el.innerHTML='<div class="tmap" style="width:'+w+'px;height:'+h+'px">'+out+(m?pin(m,mk[2],' mk'):'')+pin(p,'This home','')+'<div class="osm">\u00A9 OpenStreetMap contributors</div></div>';
+}
 function fillOv(){
-  var c=C[cur],L=c.lst[ovIdx],D=DET[lkey(L)]||{},k=lkey(L),n=D.photos||0,j;
+  var c=C[cur],L=c.lst[ovIdx],k=lkey(L),D=detail(L),n=D.pics.length,j;
   $('ov-title').innerHTML=esc(L.name)+'<small>'+esc(D.addr||'')+' · '+(ovIdx+1)+' of '+c.lst.length+'</small>';
   $('ov-price').innerHTML=usd(L.usd)+'<small>MX$'+comma(L.mxn)+'</small>';
-  $('ov-p0').src='mexico-img/lst-'+k+'-1.jpg';
-  for(j=1;j<3;j++){var t=$('ov-t'+j);if(j<n){t.style.display='block';$('ov-p'+j).src='mexico-img/lst-'+k+'-'+(j+1)+'.jpg'}else{t.style.display='none'}}
+  $('ov-p0').src=D.pics[0]||'';
+  for(j=1;j<3;j++){var t=$('ov-t'+j);if(j<n){t.style.display='block';$('ov-p'+j).src=D.pics[j]}else{t.style.display='none'}}
   $('ov-t1').parentNode.style.gridTemplateColumns=n>=3?'1fr 1fr':'1fr';
   var spaYes=/^No/.test(D.spa||'No')?false:true;
-  var rows=[['Price',usd(L.usd)+' · MX$'+comma(L.mxn)],['Bedrooms',D.beds],['Bathrooms',D.baths],['Built',D.built],['Lot',D.lot],['Year',D.year],['HOA / fees',D.hoa],['Listing ID',D.id]];
+  var rows=[['Price',usd(L.usd)+' · MX$'+comma(L.mxn)],['Bedrooms',D.beds],['Bathrooms',D.baths],['Built',D.built],['Lot',D.lot],['Year built',D.year],['HOA / fees',D.hoa],['Listing ID',D.id],['Last updated',D.updated||'Not shown by the site'],['Checked',c.homes?c.homes.day:'Dec 24']];
   var h='';for(j=0;j<rows.length;j++)h+='<div><span>'+rows[j][0]+'</span><b>'+esc(rows[j][1]||'Not listed')+'</b></div>';
   h+='<div style="grid-column:1/3"><span>Thermal spa</span><b>'+(spaYes?'<span class="hs">&#9832;</span> ':'')+esc(D.spa||'Not listed')+'</b></div>';
   $('ov-kv').innerHTML=h;
   $('ov-desc').innerHTML='<b>Listing description</b>'+esc(D.desc||'')+' <i>('+esc(D.src||'')+')</i>';
-  $('ov-mapimg').src='mexico-img/map-'+k+'.jpg';
-  $('mbig-img').src='mexico-img/map-'+k+'-big.jpg';
-  $('ov-url').textContent='https://'+L.url;
+  $('ov-url').innerHTML='<a href="https://'+esc(L.url)+'" target="_blank" rel="noopener">https://'+esc(L.url)+'</a>';
+  $('ov-more').textContent=(L.photoCount>3?'All '+L.photoCount+(L.photoCount===10&&/nocnok/.test(L.url)?'+':'')+' photos':'All photos')+', the current price and a way to reach the agent, on your phone.';
+  $('ov-site').textContent='Point your phone\u2019s camera at the code. Opens '+L.url.split('/')[0]+'.';
+  drawQr('https://'+L.url);
+  var own=!!DET[k];
+  $('ov-mapimg').style.display=$('mbig-img').style.display=own?'block':'none';$('ov-tmap').style.display=$('mbig-map').style.display=own?'none':'block';
+  if(own){$('ov-mapimg').src='mexico-img/map-'+k+'.jpg';$('mbig-img').src='mexico-img/map-'+k+'-big.jpg'}
+  else{tileMap($('ov-tmap'),1300,900,L,c.id,c.id==='ajijic'?14:15);tileMap($('mbig-map'),3400,1900,L,c.id,c.id==='ajijic'?14:16)}
   $('ov-map').className='ovm';
   setTimeout(fitDesc,30);
 }
