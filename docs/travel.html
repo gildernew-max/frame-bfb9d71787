@@ -80,6 +80,10 @@ h1 span{white-space:nowrap}
 .low-seen{display:block;color:var(--muted);font-size:36px;line-height:1.08;margin-top:6px;white-space:nowrap}
 .fare.best{background:rgba(201,168,106,.14);border:3px solid var(--gold);padding:3px 19px}
 .fare.best .price{color:var(--gold)}
+.card{padding-top:6px;padding-bottom:4px}.card-head{margin-bottom:2px}
+.fare{padding-top:2px;padding-bottom:2px}.fare.best{padding-top:1px;padding-bottom:1px}
+.detail{margin-top:3px;line-height:1.12}.buy{margin-top:4px}.low-seen{margin-top:3px}
+.chg small{display:inline;margin:0 0 0 14px}
 .badge{display:inline-block;background:var(--gold);color:#111;font-size:36px;font-weight:700;letter-spacing:.06em;padding:3px 14px;border-radius:8px;margin-left:18px;vertical-align:middle}
 .none{font-size:46px;color:var(--muted)}
 #ticker{display:flex;align-items:center;border-top:2px solid var(--line);overflow:hidden;position:relative}
@@ -332,7 +336,7 @@ function fareRow(r,isBest,route,win){
   if(!f)return '<div class="fare">'+head+'<div class="none">No fare ≤1 stop, ≤'+maxHours(win)+'h</div>'+chgHtml(null,meta)+'</div>';
   var st=stopsText(f)+(f.note?' · '+esc(f.note):'');
   var d1='<b>'+esc(st)+'</b><br><span class="nw">'+fmtD(f.out_date)+(f.out_depart?' '+esc(f.out_depart):'')+' → '+fmtD(f.ret_date)+'</span>'+(f.airport?' <span class="nw">· '+esc(f.airport)+'</span>':'');
-  var d2='<span class="nw">Travel time: out <b>'+esc(f.out_duration||'—')+'</b></span> <span class="nw">· back <b>'+esc(f.ret_duration||'—')+'</b></span>';
+  var d2='<span class="nw">Travel time: out <b>'+esc(f.out_duration||'—')+'</b></span>'+(f.ret_duration?' <span class="nw">· back <b>'+esc(f.ret_duration)+'</b></span>':'');
   return '<div class="fare'+(isBest?' best':'')+'">'+head.slice(0,-6)+(isBest&&head.indexOf('al-plus')<0?'<span class="badge">BEST DEAL</span>':'')+'</div>'+
     '<div><div class="price">'+priceHtml(f,route)+(isBest&&head.indexOf('al-plus')>=0?'<span class="badge badge-price">BEST DEAL</span>':'')+'</div><div class="detail">'+d1+'<br>'+d2+'</div></div>'+chgHtml(f,meta)+'</div>';
 }
