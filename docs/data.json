@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T04:30:17.568Z",
+ "generatedAt": "2026-12-27T04:45:15.927Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7682,11 +7682,15 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-27T04:30:17.568Z",
+  "at": "2026-12-27T04:45:15.927Z",
   "ran": [
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
+   "movers",
+   "sectors",
    "usTempGrid"
   ]
  },
@@ -14599,8 +14603,8 @@
     }
    }
   ],
-  "asOf": "2026-12-27T04:30:17.568Z",
-  "lastAttempt": "2026-12-27T04:30:17.568Z",
+  "asOf": "2026-12-27T04:45:15.927Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": null
  },
  "alerts": {
@@ -14611,8 +14615,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-27T04:30:17.568Z",
-  "lastAttempt": "2026-12-27T04:30:17.568Z",
+  "asOf": "2026-12-27T04:45:15.927Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15151,8 +15155,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-27T04:30:17.568Z",
-  "lastAttempt": "2026-12-27T04:30:17.568Z",
+  "asOf": "2026-12-27T04:45:15.927Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15887,7 +15891,7 @@
    36.1
   ],
   "asOf": "2026-12-25T00:45:21.375Z",
-  "lastAttempt": "2026-12-27T04:30:17.568Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16004,8 +16008,8 @@
     "t": 1798135202
    }
   ],
-  "asOf": "2026-12-27T03:30:30.689Z",
-  "lastAttempt": "2026-12-27T03:30:30.689Z",
+  "asOf": "2026-12-27T04:45:15.927Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": null
  },
  "sectors": {
@@ -16092,8 +16096,8 @@
   ],
   "sessionTime": "2026-12-24T18:00:00.000Z",
   "sessionDate": "2026-12-24",
-  "asOf": "2026-12-27T03:30:30.689Z",
-  "lastAttempt": "2026-12-27T03:30:30.689Z",
+  "asOf": "2026-12-27T04:45:15.927Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": null
  },
  "extended": {
@@ -16148,9 +16152,16 @@
      {
       "hd": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f1c80906890b73f9dc1b29f0f1436aa404a10a3845e6ed3edfc8060a17040a54",
       "pub": "2026-12-27T02:52:01.000Z",
       "sum": "Is Archer Aviation a better stock to own than Nvidia for 2027?"
+     },
+     {
+      "hd": "Nvidia Lost a Notch on Its Credit Rating and Faces New China Limits. Why NVDA Stock Investors Shouldn’t Ignore Either",
+      "src": "Yahoo Finance",
+      "url": "https://www.barchart.com/story/news/9444372/nvidia-lost-a-notch-on-its-credit-rating-and-faces-new-china-limits-why-nvda-stock-investors-shouldnt-ignore-either?.tsrc=rss",
+      "pub": "2026-12-26T22:40:35.000Z",
+      "sum": "S&P cut Nvidia's credit rating, and Congress passed tighter China chip limits on the same day, so I'd hold NVDA but wait before buying more."
      },
      {
       "hd": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
@@ -16162,7 +16173,7 @@
      {
       "hd": "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock",
       "src": "Yahoo Finance",
-      "url": "https://www.barchart.com/story/news/9444237/s-p-global-just-lowered-nvidias-credit-rating-what-that-actually-means-for-nvda-stock?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=aaa43e87aa6d5e3303af737bc7277d9038e4761f60771fb8f72190cbca82d5b9",
       "pub": "2026-12-26T21:16:16.000Z",
       "sum": "S&P Global’s downgrade of Nvidia to an AA- rating raises fresh questions about governance and regulatory risks. What should investors do?"
      },
@@ -16193,13 +16204,6 @@
       "url": "https://finnhub.io/api/news?id=d29f3cde1189d449f63a7b90b40e182034c3d07358fc2431c38b13221894424b",
       "pub": "2026-12-26T19:00:05.000Z",
       "sum": "Quick Read Hugging Face CEO Clément Delangue pushed back against Sen. Elizabeth Warren’s call for DOJ scrutiny of Nvidia’s proposed $12.93 billion acquisition, arguing that more regulatory delays could hurt open-source AI development. Warren and other Democratic senators warn that..."
-     },
-     {
-      "hd": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=3e74623ab9bbb8ad4605f270eabfb9a0ff5fc60a5aae54ffdb2bdfef4d0128e2",
-      "pub": "2026-12-26T17:33:15.000Z",
-      "sum": "Retirees love SCHD for its steady payers, yet one lesser-known dividend fund quietly holds the market's biggest tech names and paid off over five years. Before switching, weigh the fee, the swings, and one surprising twist in the long-term record."
      },
      {
       "hd": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
@@ -16510,7 +16514,7 @@
     "fetched": {
      "Finnhub": 146,
      "Yahoo": 13,
-     "Google News": 9,
+     "Google News": 10,
      "Nasdaq": 8,
      "Seeking Alpha": 9
     }
@@ -16520,21 +16524,21 @@
      {
       "hd": "Musk says SpaceX to give two shares to newly claimed child accounts",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-spacex-two-shares-033924759.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=f1cc92d7a9bf2731ec67422bfb1c6af17d318e9b76bb94590792b5318577e46b",
       "pub": "2026-12-27T03:39:24.000Z",
       "sum": "Investing.com-- Elon Musk said SpaceX (NASDAQ:SPCX) will transfer two shares of its stock as soon as possible to every U.S. child whose investment account was claimed after the company’s initial distribution last week."
      },
      {
       "hd": "After Its Big IPO, Is SpaceX Set Up for a Big 2027?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/26/after-its-big-ipo-is-spacex-set-up-for-a-big-2027/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=14b8ee8ff409d97e07b7eb0aa19114b03e9c0e4f8240a4c474c406b391e1bb08",
       "pub": "2026-12-27T03:20:02.000Z",
       "sum": "SpaceX can reward long-term investors if it maintains high sequential growth rates."
      },
      {
       "hd": "Neil deGrasse Tyson Explains Why Elon Musk’s SpaceX Will Never Replace NASA: ‘That’s a Very Short VC Meeting’",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/neil-degrasse-tyson-explains-why-023004573.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=b721aac09973145e8bb2738f7e9b87727dc9071ba02be75d216754fdefe0c41a",
       "pub": "2026-12-27T02:30:04.000Z",
       "sum": "Quick Read Astrophysicist Neil deGrasse Tyson argues that Elon Musk’s SpaceX will never replace NASA because the two serve fundamentally different purposes: SpaceX is a commercial launch provider, while NASA leads scientific exploration and research. Tyson says NASA’s long-term missions..."
      },
@@ -16696,7 +16700,7 @@
     "fetched": {
      "Finnhub": 184,
      "Yahoo": 15,
-     "Google News": 35,
+     "Google News": 34,
      "Nasdaq": 0,
      "Seeking Alpha": 16
     }
@@ -16706,7 +16710,7 @@
      {
       "hd": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/26/here-s-what-usd500-invested-in-anthropic-stock-could-be-worth-by-the-end-of-2027/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=033c541f72f2b20e632dab8162ddc5b9e0c37a709837949365661dafd10c45ef",
       "pub": "2026-12-27T02:20:02.000Z",
       "sum": "What comes next for this industry leader?"
      },
@@ -16880,7 +16884,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 141,
+     "Finnhub": 142,
      "Yahoo": 14,
      "Google News": 42,
      "Nasdaq": 11,
@@ -16888,17 +16892,38 @@
     }
    }
   },
-  "asOf": "2026-12-27T03:45:15.030Z",
-  "lastAttempt": "2026-12-27T03:45:15.030Z",
+  "asOf": "2026-12-27T04:45:15.927Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
+    "hd": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "pub": "2026-12-27T04:25:20.000Z",
+    "sum": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat"
+   },
+   {
+    "hd": "Israeli military says it struck Hezbollah's chief of staff",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+    "pub": "2026-12-27T04:14:41.000Z",
+    "sum": ""
+   },
+   {
     "hd": "See How China’s Navy Is Advancing in the Pacific",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5",
     "pub": "2026-12-27T03:00:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+    "src": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5",
+    "pub": "2026-12-27T02:49:08.000Z",
     "sum": ""
    },
    {
@@ -16931,8 +16956,8 @@
    },
    {
     "hd": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-    "src": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNlR1VjZva1NNYkFvekZxbmZHbEYyWG1GU25vektRWkxMdTBBa19IbHpOY3RDS045SFVaakFyVS1BSjlTUldUZ3RuVEtOaG5tY05nMVVRS28xMkU?oc=5",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-27T00:40:13.000Z",
     "sum": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
    },
@@ -16956,13 +16981,6 @@
     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
     "pub": "2026-12-27T00:02:46.000Z",
     "sum": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government."
-   },
-   {
-    "hd": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-    "pub": "2026-12-27T00:00:00.000Z",
-    "sum": ""
    },
    {
     "hd": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
@@ -17014,13 +17032,6 @@
     "sum": ""
    },
    {
-    "hd": "Israeli military says it struck Hezbollah's chief of staff",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-    "pub": "2026-12-26T21:26:15.000Z",
-    "sum": ""
-   },
-   {
     "hd": "IDF targets Hezbollah's top military commander, Israeli officials say",
     "src": "Axios",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZXJtaDdzeE1aLXJ2TTBxOWEwbU1iV0ZnMW15NS0xdzhQOGYweXBJNHp2a3l5WkVvNXpKY3NTN1BZSlJhT1dhaGxFQzZSQk5vSC1KbTdTaVF3Z2gtZGNmTzlvenlITk13TTc5akh1bWNXdjBpMEE?oc=5",
@@ -17039,6 +17050,13 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3?oc=5",
     "pub": "2026-12-26T20:40:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Russia Launches Barrage Quickly After Ceasefire",
+    "src": "Newser",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzhoUGtQSWdFLVFnRXF4ZExOTXRhelA2NERGUGJhRjNYN01vTW5BU2RxenBUSktwblJTbjFMRkZPa3BXYkFMRzRVRGU3MFI3cUF4MHV4UXNQanhUY3dYLW9EbHVzeWgyZXkwRVlwQUVJdHkwb250TkdqdUhDam5BMWlwR043d0hQb3ZaQnd6QWV0dw?oc=5",
+    "pub": "2026-12-26T20:34:00.000Z",
     "sum": ""
    },
    {
@@ -17089,20 +17107,6 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
     "pub": "2026-12-26T17:32:20.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
-    "pub": "2026-12-26T17:13:26.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-    "pub": "2026-12-26T17:11:21.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17121,8 +17125,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-27T03:45:15.030Z",
-  "lastAttempt": "2026-12-27T03:45:15.030Z",
+  "asOf": "2026-12-27T04:45:15.927Z",
+  "lastAttempt": "2026-12-27T04:45:15.927Z",
   "lastError": null
  },
  "mexicoHomes": {
