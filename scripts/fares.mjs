@@ -74,8 +74,11 @@ async function search(job) {
 function pick(flights, named) {
   const row = (f, airline, note = '') => f && { airline, price: f.price, stops: f.stops, depart: f.depart, minutes: f.minutes,
     airport: f.airport, note: [f.via && `via ${f.via}`, note].filter(Boolean).join(' · ') };
-  return [...named.map((n) => row(flights.find((f) => f.airline === n), n)
-      || row(flights.find((f) => f.soldBy.includes(n)), n, `${flights.find((f) => f.soldBy.includes(n))?.airline} flight, codeshare`) || null),
+  // A named airline's cheapest flight, whether it flies it or sells a seat on a partner's. On a tie, fewer stops, then its own.
+  const own = (f, n) => f.airline === n;
+  const cheapest = (n) => flights.filter((f) => own(f, n) || f.soldBy.includes(n))
+    .sort((x, y) => x.price - y.price || x.stops - y.stops || own(y, n) - own(x, n) || x.minutes - y.minutes)[0];
+  return [...named.map((n) => { const f = cheapest(n); return row(f, n, f && !own(f, n) ? `${f.airline} flight, codeshare` : '') || null; }),
     row(...(() => { const f = flights.find((x) => !named.includes(x.airline)); return [f, f?.airline]; })()) || null];
 }
 
