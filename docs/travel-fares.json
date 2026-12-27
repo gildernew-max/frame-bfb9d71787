@@ -1,722 +1,1517 @@
 {
-  "sample": false,
-  "note": "Live fares, round trip, 1 adult, economy. Only fares with at most 1 stop and, each way, 18 hours or less for spring break and 22 hours or less for late May - early June.",
-  "schema_version": 2,
-  "currency": "USD",
-  "cabin": "economy",
-  "trip": "round_trip",
-  "origin": "ATL",
-  "rules": {
-    "max_stops": 1,
-    "max_duration_each_way_hours": 22,
-    "label": "≤1 stop · ≤22h each way",
-    "by_window": {
-      "spring_break": 18,
-      "june": 22
-    }
+ "sample": false,
+ "note": "Google Flights prices, round trip, 1 adult, economy, at most 1 stop. Spring break is checked daily; each June departure date about once a week.",
+ "schema_version": 2,
+ "currency": "USD",
+ "cabin": "economy",
+ "trip": "round_trip",
+ "origin": "ATL",
+ "rules": {
+  "max_stops": 1,
+  "max_duration_each_way_hours": 22,
+  "label": "≤1 stop · ≤22h each way",
+  "by_window": {
+   "spring_break": 18,
+   "june": 22
+  }
+ },
+ "checked_at": "2026-12-27T17:27:28-05:00",
+ "windows": [
+  {
+   "id": "spring_break",
+   "label": "Marist spring break",
+   "sub": "Mar 6 – 14, 2027 · school off Mon Mar 8 – Fri Mar 12",
+   "start": "2027-03-06",
+   "end": "2027-03-14",
+   "max_duration_each_way_hours": 18,
+   "rule_label": "≤1 stop · ≤18h each way"
   },
-  "checked_at": "2026-12-26T06:15:16-05:00",
-  "windows": [
-    {
-      "id": "spring_break",
-      "label": "Marist spring break",
-      "sub": "Mar 6 – 14, 2027 · school off Mon Mar 8 – Fri Mar 12",
-      "start": "2027-03-06",
-      "end": "2027-03-14",
-      "max_duration_each_way_hours": 18,
-      "rule_label": "≤1 stop · ≤18h each way"
-    },
-    {
-      "id": "june",
-      "label": "Late May – early June",
-      "sub": "Leave any day May 23 – Jun 6 · about 2 weeks",
-      "start": "2027-05-23",
-      "end": "2027-06-20",
-      "max_duration_each_way_hours": 22,
-      "rule_label": "≤1 stop · ≤22h each way"
-    }
+  {
+   "id": "june",
+   "label": "Late May – early June",
+   "sub": "Leave any day May 23 – Jun 6 · about 2 weeks",
+   "start": "2027-05-23",
+   "end": "2027-06-20",
+   "max_duration_each_way_hours": 22,
+   "rule_label": "≤1 stop · ≤22h each way"
+  }
+ ],
+ "routes": [
+  {
+   "id": "seoul",
+   "label": "Seoul",
+   "airports": [
+    "ICN"
+   ],
+   "view": "asia"
+  },
+  {
+   "id": "tokyo",
+   "label": "Tokyo",
+   "airports": [
+    "HND",
+    "NRT"
+   ],
+   "view": "asia"
+  },
+  {
+   "id": "guadalajara",
+   "label": "Guadalajara",
+   "airports": [
+    "GDL"
+   ],
+   "view": "mexico",
+   "sub": "for Ajijic"
+  },
+  {
+   "id": "sanmiguel",
+   "label": "San Miguel",
+   "airports": [
+    "QRO"
+   ],
+   "view": "mexico",
+   "sub": "de Allende"
+  }
+ ],
+ "airlines": [
+  "Korean Air",
+  "Delta"
+ ],
+ "fares": [
+  {
+   "route": "seoul",
+   "window": "spring_break",
+   "airline": "Korean Air",
+   "price_usd": 1446,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "10:45 AM",
+   "out_duration": "15h 55m",
+   "ret_duration": "13h 30m",
+   "airport": "ICN",
+   "note": "",
+   "low_price_usd": 1445.19,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "seoul",
+   "window": "spring_break",
+   "airline": "Delta",
+   "price_usd": 1444,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "9:40 AM",
+   "out_duration": "15h 50m",
+   "ret_duration": "13h 32m",
+   "airport": "ICN",
+   "note": "",
+   "low_price_usd": 1444,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "seoul",
+   "window": "spring_break",
+   "airline": "Other airlines",
+   "price_usd": null,
+   "prev_price_usd": null,
+   "stops": null,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "",
+   "out_duration": "",
+   "ret_duration": "",
+   "airport": "ICN",
+   "note": "No fare ≤1 stop, ≤18h",
+   "low_price_usd": null,
+   "low_seen_at": null
+  },
+  {
+   "route": "tokyo",
+   "window": "spring_break",
+   "airline": "Korean Air",
+   "price_usd": null,
+   "prev_price_usd": null,
+   "stops": null,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "",
+   "out_duration": "",
+   "ret_duration": "",
+   "airport": "HND/NRT",
+   "note": "No fare ≤1 stop, ≤18h",
+   "low_price_usd": null,
+   "low_seen_at": null
+  },
+  {
+   "route": "tokyo",
+   "window": "spring_break",
+   "airline": "Delta",
+   "price_usd": 2580,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "9:45 AM",
+   "out_duration": "14h 20m",
+   "ret_duration": "12h 39m",
+   "airport": "HND",
+   "note": "",
+   "low_price_usd": 2580,
+   "low_seen_at": "2026-12-24T12:17:56-05:00"
+  },
+  {
+   "route": "tokyo",
+   "window": "spring_break",
+   "airline": "United",
+   "price_usd": 2595,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "8:30 AM",
+   "out_duration": "17h 05m",
+   "ret_duration": "16h 04m",
+   "airport": "NRT",
+   "note": "via DEN",
+   "low_price_usd": 2595,
+   "low_seen_at": "2026-12-24T12:17:56-05:00"
+  },
+  {
+   "route": "guadalajara",
+   "window": "spring_break",
+   "airline": "Delta",
+   "price_usd": 669,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "9:50 AM",
+   "out_duration": "4h 03m",
+   "ret_duration": "3h 30m",
+   "airport": "GDL",
+   "note": "",
+   "low_price_usd": 669,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "guadalajara",
+   "window": "spring_break",
+   "airline": "Aeromexico",
+   "price_usd": 669,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "9:50 AM",
+   "out_duration": "4h 03m",
+   "ret_duration": "3h 30m",
+   "airport": "GDL",
+   "note": "Delta flight, codeshare",
+   "low_price_usd": 669,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "guadalajara",
+   "window": "spring_break",
+   "airline": "Frontier / Volaris",
+   "price_usd": 401,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "12:13 PM",
+   "out_duration": "12h 32m",
+   "ret_duration": "9h 20m",
+   "airport": "GDL",
+   "note": "via LAX",
+   "low_price_usd": 401,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "sanmiguel",
+   "window": "spring_break",
+   "airline": "Delta",
+   "price_usd": 1098,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "12:35 PM",
+   "out_duration": "8h 50m",
+   "ret_duration": "",
+   "airport": "QRO",
+   "note": "via MEX",
+   "low_price_usd": 652,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "sanmiguel",
+   "window": "spring_break",
+   "airline": "Aeromexico",
+   "price_usd": 870,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "1:25 PM",
+   "out_duration": "3h 55m",
+   "ret_duration": "3h 20m",
+   "airport": "QRO",
+   "note": "",
+   "low_price_usd": 823,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "sanmiguel",
+   "window": "spring_break",
+   "airline": "Frontier / Volaris",
+   "price_usd": 487,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-14",
+   "out_depart": "9:42 AM",
+   "out_duration": "11h 33m",
+   "ret_duration": "13h 56m",
+   "airport": "QRO",
+   "note": "via DFW",
+   "low_price_usd": 487,
+   "low_seen_at": "2026-12-27T17:27:28-05:00"
+  },
+  {
+   "route": "seoul",
+   "window": "june",
+   "airline": "Korean Air",
+   "price_usd": 1911,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-06-01",
+   "ret_date": "2027-06-14",
+   "out_depart": "8:50 PM",
+   "out_duration": "19h 25m",
+   "ret_duration": "13h 50m",
+   "airport": "ICN",
+   "note": "via EWR",
+   "low_price_usd": 1911,
+   "low_seen_at": "2026-12-24T12:17:56-05:00"
+  },
+  {
+   "route": "seoul",
+   "window": "june",
+   "airline": "Delta",
+   "price_usd": 2008,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-06-01",
+   "ret_date": "2027-06-14",
+   "out_depart": "7:00 AM",
+   "out_duration": "19h 20m",
+   "ret_duration": "13h 40m",
+   "airport": "ICN",
+   "note": "via SLC",
+   "low_price_usd": 1911,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "seoul",
+   "window": "june",
+   "airline": "United",
+   "price_usd": 2019,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-05-27",
+   "ret_date": "2027-06-09",
+   "out_depart": "6:30 AM",
+   "out_duration": "19h 30m",
+   "ret_duration": "",
+   "airport": "ICN",
+   "note": "via SFO",
+   "low_price_usd": 2019,
+   "low_seen_at": "2026-12-27T17:27:28-05:00"
+  },
+  {
+   "route": "tokyo",
+   "window": "june",
+   "airline": "Korean Air",
+   "price_usd": 2465,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-06-04",
+   "ret_date": "2027-06-17",
+   "out_depart": "11:35 AM",
+   "out_duration": "21h 25m",
+   "ret_duration": "20h 35m",
+   "airport": "HND",
+   "note": "via ICN",
+   "low_price_usd": 2464,
+   "low_seen_at": "2026-12-25T06:17:07-05:00"
+  },
+  {
+   "route": "tokyo",
+   "window": "june",
+   "airline": "Delta",
+   "price_usd": 2565,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-05-23",
+   "ret_date": "2027-06-05",
+   "out_depart": "11:15 AM",
+   "out_duration": "14h 00m",
+   "ret_duration": "12h 50m",
+   "airport": "HND",
+   "note": "",
+   "low_price_usd": 2565,
+   "low_seen_at": "2026-12-24T12:17:56-05:00"
+  },
+  {
+   "route": "tokyo",
+   "window": "june",
+   "airline": "Alaska Airlines",
+   "price_usd": 2276,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-05-23",
+   "ret_date": "2027-06-05",
+   "out_depart": "9:00 AM",
+   "out_duration": "18h 00m",
+   "ret_duration": "18h 57m",
+   "airport": "NRT",
+   "note": "via SEA",
+   "low_price_usd": 2276,
+   "low_seen_at": "2026-12-24T12:17:56-05:00"
+  },
+  {
+   "route": "guadalajara",
+   "window": "june",
+   "airline": "Delta",
+   "price_usd": 599,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-05-23",
+   "ret_date": "2027-06-06",
+   "out_depart": "9:55 AM",
+   "out_duration": "3h 30m",
+   "ret_duration": "3h 40m",
+   "airport": "GDL",
+   "note": "",
+   "low_price_usd": 599,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "guadalajara",
+   "window": "june",
+   "airline": "Aeromexico",
+   "price_usd": 599,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-05-23",
+   "ret_date": "2027-06-06",
+   "out_depart": "9:55 AM",
+   "out_duration": "3h 30m",
+   "ret_duration": "3h 40m",
+   "airport": "GDL",
+   "note": "Delta flight, codeshare",
+   "low_price_usd": 599,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "guadalajara",
+   "window": "june",
+   "airline": "Volaris",
+   "price_usd": 310,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-05-23",
+   "ret_date": "2027-06-06",
+   "out_depart": "2:20 PM",
+   "out_duration": "4h 14m",
+   "ret_duration": "3h 40m",
+   "airport": "GDL",
+   "note": "",
+   "low_price_usd": 310,
+   "low_seen_at": "2026-12-27T17:27:28-05:00"
+  },
+  {
+   "route": "sanmiguel",
+   "window": "june",
+   "airline": "Delta",
+   "price_usd": 642,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-05-23",
+   "ret_date": "2027-06-06",
+   "out_depart": "10:15 AM",
+   "out_duration": "6h 18m",
+   "ret_duration": "",
+   "airport": "QRO",
+   "note": "via MEX",
+   "low_price_usd": 642,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "sanmiguel",
+   "window": "june",
+   "airline": "Aeromexico",
+   "price_usd": 642,
+   "prev_price_usd": null,
+   "stops": 0,
+   "out_date": "2027-05-23",
+   "ret_date": "2027-06-06",
+   "out_depart": "2:25 PM",
+   "out_duration": "3h 50m",
+   "ret_duration": "3h 15m",
+   "airport": "QRO",
+   "note": "",
+   "low_price_usd": 642,
+   "low_seen_at": "2026-12-24"
+  },
+  {
+   "route": "sanmiguel",
+   "window": "june",
+   "airline": "Frontier / Volaris",
+   "price_usd": 616,
+   "prev_price_usd": null,
+   "stops": 1,
+   "out_date": "2027-05-27",
+   "ret_date": "2027-06-10",
+   "out_depart": "10:02 AM",
+   "out_duration": "12h 35m",
+   "ret_duration": "9h 49m",
+   "airport": "QRO",
+   "note": "via DFW",
+   "low_price_usd": 616,
+   "low_seen_at": "2026-12-25"
+  }
+ ],
+ "buy_windows": {
+  "basis": "Google Flights 2026 international low-price range, 50-133 days before departure",
+  "sources": [
+   "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+   "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+   "https://www.kayak.com/news/when-are-flights-cheapest/",
+   "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
+   "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html"
   ],
-  "routes": [
-    {
-      "id": "seoul",
-      "label": "Seoul",
-      "airports": [
-        "ICN"
-      ],
-      "view": "asia"
+  "entries": [
+   {
+    "route": "seoul",
+    "window": "spring_break",
+    "anchor_depart": "2027-03-06",
+    "best_buy_start": "2026-10-24",
+    "best_buy_end": "2027-01-15",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
     },
-    {
-      "id": "tokyo",
-      "label": "Tokyo",
-      "airports": [
-        "HND",
-        "NRT"
-      ],
-      "view": "asia"
-    },
-    {
-      "id": "guadalajara",
-      "label": "Guadalajara",
-      "airports": [
-        "GDL"
-      ],
-      "view": "mexico",
-      "sub": "for Ajijic"
-    },
-    {
-      "id": "sanmiguel",
-      "label": "San Miguel",
-      "airports": [
-        "QRO"
-      ],
-      "view": "mexico",
-      "sub": "de Allende"
-    }
-  ],
-  "airlines": [
-    "Korean Air",
-    "Delta"
-  ],
-  "fares": [
-    {
-      "route": "seoul",
-      "window": "spring_break",
-      "airline": "Delta",
-      "price_usd": 1444,
-      "prev_price_usd": 1444,
-      "stops": 0,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "9:40 AM",
-      "out_duration": "15h 50m",
-      "ret_duration": "13h 32m",
-      "airport": "ICN",
-      "note": "",
-      "low_price_usd": 1444,
-      "low_seen_at": "2026-12-24"
-    },
-    {
-      "route": "seoul",
-      "window": "spring_break",
-      "airline": "Korean Air",
-      "price_usd": 1446,
-      "prev_price_usd": 1446,
-      "stops": 0,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "10:45 AM",
-      "out_duration": "15h 55m",
-      "ret_duration": "13h 30m",
-      "airport": "ICN",
-      "note": "",
-      "low_price_usd": 1445.19,
-      "low_seen_at": "2026-12-24"
-    },
-    {
-      "route": "seoul",
-      "window": "spring_break",
-      "airline": "Other airlines",
-      "price_usd": null,
-      "prev_price_usd": null,
-      "stops": null,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "",
-      "out_duration": "",
-      "ret_duration": "",
-      "airport": "ICN",
-      "note": "No fare ≤1 stop, ≤18h",
-      "low_price_usd": null,
-      "low_seen_at": null
-    },
-    {
-      "route": "tokyo",
-      "window": "spring_break",
-      "airline": "Korean Air",
-      "price_usd": null,
-      "prev_price_usd": null,
-      "stops": null,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "",
-      "out_duration": "",
-      "ret_duration": "",
-      "airport": "HND/NRT",
-      "note": "No fare ≤1 stop, ≤18h",
-      "low_price_usd": null,
-      "low_seen_at": null
-    },
-    {
-      "route": "tokyo",
-      "window": "spring_break",
-      "airline": "Delta",
-      "price_usd": 2580,
-      "prev_price_usd": 2580,
-      "stops": 0,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "9:45 AM",
-      "out_duration": "14h 20m",
-      "ret_duration": "12h 39m",
-      "airport": "HND",
-      "note": "",
-      "low_price_usd": 2580,
-      "low_seen_at": "2026-12-24T12:17:56-05:00"
-    },
-    {
-      "route": "tokyo",
-      "window": "spring_break",
-      "airline": "United",
-      "price_usd": 2595,
-      "prev_price_usd": 2595,
-      "stops": 1,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "8:30 AM",
-      "out_duration": "17h 05m",
-      "ret_duration": "16h 04m",
-      "airport": "NRT",
-      "note": "via DEN · home via ORD",
-      "low_price_usd": 2595,
-      "low_seen_at": "2026-12-24T12:17:56-05:00"
-    },
-    {
-      "route": "seoul",
-      "window": "june",
-      "airline": "Delta",
-      "price_usd": 2008,
-      "prev_price_usd": 2008,
-      "stops": 1,
-      "out_date": "2027-06-01",
-      "ret_date": "2027-06-14",
-      "out_depart": "7:00 AM",
-      "out_duration": "19h 20m",
-      "ret_duration": "13h 40m",
-      "airport": "ICN",
-      "note": "via SLC",
-      "low_price_usd": 1911,
-      "low_seen_at": "2026-12-24"
-    },
-    {
-      "route": "seoul",
-      "window": "june",
-      "airline": "Korean Air",
-      "price_usd": 1911,
-      "prev_price_usd": 1911,
-      "stops": 1,
-      "out_date": "2027-06-01",
-      "ret_date": "2027-06-14",
-      "out_depart": "8:50 PM",
-      "out_duration": "19h 25m",
-      "ret_duration": "13h 50m",
-      "airport": "ICN",
-      "note": "via EWR",
-      "low_price_usd": 1911,
-      "low_seen_at": "2026-12-24T12:17:56-05:00"
-    },
-    {
-      "route": "seoul",
-      "window": "june",
-      "airline": "WestJet",
-      "price_usd": 2311,
-      "prev_price_usd": 2336,
-      "stops": 1,
-      "out_date": "2027-05-31",
-      "ret_date": "2027-06-13",
-      "out_depart": "8:15 AM",
-      "out_duration": "21h 30m",
-      "ret_duration": "19h 23m",
-      "airport": "ICN",
-      "note": "via YYC · home via YYZ",
-      "low_price_usd": 2311,
-      "low_seen_at": "2026-12-26T06:15:16-05:00"
-    },
-    {
-      "route": "tokyo",
-      "window": "june",
-      "airline": "Korean Air",
-      "price_usd": 2465,
-      "prev_price_usd": 2464,
-      "stops": 1,
-      "out_date": "2027-06-04",
-      "ret_date": "2027-06-17",
-      "out_depart": "11:35 AM",
-      "out_duration": "21h 25m",
-      "ret_duration": "20h 35m",
-      "airport": "HND",
-      "note": "via ICN both ways",
-      "low_price_usd": 2464,
-      "low_seen_at": "2026-12-25T06:17:07-05:00"
-    },
-    {
-      "route": "tokyo",
-      "window": "june",
-      "airline": "Delta",
-      "price_usd": 2565,
-      "prev_price_usd": 2565,
-      "stops": 0,
-      "out_date": "2027-05-23",
-      "ret_date": "2027-06-05",
-      "out_depart": "11:15 AM",
-      "out_duration": "14h 00m",
-      "ret_duration": "12h 50m",
-      "airport": "HND",
-      "note": "",
-      "low_price_usd": 2565,
-      "low_seen_at": "2026-12-24T12:17:56-05:00"
-    },
-    {
-      "route": "tokyo",
-      "window": "june",
-      "airline": "Alaska Airlines",
-      "price_usd": 2276,
-      "prev_price_usd": 2276,
-      "stops": 1,
-      "out_date": "2027-05-23",
-      "ret_date": "2027-06-05",
-      "out_depart": "9:00 AM",
-      "out_duration": "18h 00m",
-      "ret_duration": "18h 57m",
-      "airport": "NRT",
-      "note": "via SEA both ways",
-      "low_price_usd": 2276,
-      "low_seen_at": "2026-12-24T12:17:56-05:00"
-    },
-    {
-      "route": "guadalajara",
-      "window": "spring_break",
-      "airline": "Delta",
-      "price_usd": 669,
-      "prev_price_usd": 669,
-      "stops": 0,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "9:50 AM",
-      "out_duration": "4h 03m",
-      "ret_duration": "3h 30m",
-      "airport": "GDL",
-      "note": "",
-      "low_price_usd": 669,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20GDL%20on%202027-03-06%20returning%202027-03-14%20on%20Delta"
-    },
-    {
-      "route": "guadalajara",
-      "window": "spring_break",
-      "airline": "Aeromexico",
-      "price_usd": 669,
-      "prev_price_usd": 669,
-      "stops": 0,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "9:50 AM",
-      "out_duration": "4h 03m",
-      "ret_duration": "3h 30m",
-      "airport": "GDL",
-      "note": "Delta flight, codeshare",
-      "low_price_usd": 669,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20GDL%20on%202027-03-06%20returning%202027-03-14%20on%20Aeromexico"
-    },
-    {
-      "route": "guadalajara",
-      "window": "spring_break",
-      "airline": "Frontier / Volaris",
-      "price_usd": 401,
-      "prev_price_usd": 401,
-      "stops": 1,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "12:13 PM",
-      "out_duration": "12h 32m",
-      "ret_duration": "9h 20m",
-      "airport": "GDL",
-      "note": "via LAX",
-      "low_price_usd": 401,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20GDL%20on%202027-03-06%20returning%202027-03-14"
-    },
-    {
-      "route": "sanmiguel",
-      "window": "spring_break",
-      "airline": "Delta",
-      "price_usd": 732,
-      "prev_price_usd": 732,
-      "stops": 0,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "1:25 PM",
-      "out_duration": "3h 55m",
-      "ret_duration": "3h 20m",
-      "airport": "QRO",
-      "note": "Aeromexico flight, codeshare",
-      "low_price_usd": 652,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20QRO%20on%202027-03-06%20returning%202027-03-14%20on%20Delta"
-    },
-    {
-      "route": "sanmiguel",
-      "window": "spring_break",
-      "airline": "Aeromexico",
-      "price_usd": 870,
-      "prev_price_usd": 870,
-      "stops": 0,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "1:25 PM",
-      "out_duration": "3h 55m",
-      "ret_duration": "3h 20m",
-      "airport": "QRO",
-      "note": "",
-      "low_price_usd": 823,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20QRO%20on%202027-03-06%20returning%202027-03-14%20on%20Aeromexico"
-    },
-    {
-      "route": "sanmiguel",
-      "window": "spring_break",
-      "airline": "Frontier / Volaris",
-      "price_usd": 509,
-      "prev_price_usd": 509,
-      "stops": 1,
-      "out_date": "2027-03-06",
-      "ret_date": "2027-03-14",
-      "out_depart": "10:05 PM",
-      "out_duration": "8h 55m",
-      "ret_duration": "13h 56m",
-      "airport": "QRO",
-      "note": "via ORD",
-      "low_price_usd": 509,
-      "low_seen_at": "2026-12-25",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20QRO%20on%202027-03-06%20returning%202027-03-14"
-    },
-    {
-      "route": "guadalajara",
-      "window": "june",
-      "airline": "Delta",
-      "price_usd": 599,
-      "prev_price_usd": 599,
-      "stops": 0,
-      "out_date": "2027-05-23",
-      "ret_date": "2027-06-06",
-      "out_depart": "9:55 AM",
-      "out_duration": "3h 30m",
-      "ret_duration": "3h 40m",
-      "airport": "GDL",
-      "note": "",
-      "low_price_usd": 599,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20GDL%20on%202027-05-23%20returning%202027-06-06%20on%20Delta"
-    },
-    {
-      "route": "guadalajara",
-      "window": "june",
-      "airline": "Aeromexico",
-      "price_usd": 599,
-      "prev_price_usd": 599,
-      "stops": 0,
-      "out_date": "2027-05-23",
-      "ret_date": "2027-06-06",
-      "out_depart": "9:55 AM",
-      "out_duration": "3h 30m",
-      "ret_duration": "3h 40m",
-      "airport": "GDL",
-      "note": "Delta flight, codeshare",
-      "low_price_usd": 599,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20GDL%20on%202027-05-23%20returning%202027-06-06%20on%20Aeromexico"
-    },
-    {
-      "route": "guadalajara",
-      "window": "june",
-      "airline": "Volaris",
-      "price_usd": 477,
-      "prev_price_usd": 477,
-      "stops": 0,
-      "out_date": "2027-05-23",
-      "ret_date": "2027-06-06",
-      "out_depart": "2:20 PM",
-      "out_duration": "4h 14m",
-      "ret_duration": "3h 40m",
-      "airport": "GDL",
-      "note": "",
-      "low_price_usd": 476,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20GDL%20on%202027-05-23%20returning%202027-06-06"
-    },
-    {
-      "route": "sanmiguel",
-      "window": "june",
-      "airline": "Delta",
-      "price_usd": 642,
-      "prev_price_usd": 642,
-      "stops": 0,
-      "out_date": "2027-05-23",
-      "ret_date": "2027-06-06",
-      "out_depart": "2:25 PM",
-      "out_duration": "3h 50m",
-      "ret_duration": "3h 15m",
-      "airport": "QRO",
-      "note": "Aeromexico flight, codeshare",
-      "low_price_usd": 642,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20QRO%20on%202027-05-23%20returning%202027-06-06%20on%20Delta"
-    },
-    {
-      "route": "sanmiguel",
-      "window": "june",
-      "airline": "Aeromexico",
-      "price_usd": 642,
-      "prev_price_usd": 642,
-      "stops": 0,
-      "out_date": "2027-05-23",
-      "ret_date": "2027-06-06",
-      "out_depart": "2:25 PM",
-      "out_duration": "3h 50m",
-      "ret_duration": "3h 15m",
-      "airport": "QRO",
-      "note": "",
-      "low_price_usd": 642,
-      "low_seen_at": "2026-12-24",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20QRO%20on%202027-05-23%20returning%202027-06-06%20on%20Aeromexico"
-    },
-    {
-      "route": "sanmiguel",
-      "window": "june",
-      "airline": "Frontier / Volaris",
-      "price_usd": 616,
-      "prev_price_usd": 616,
-      "stops": 1,
-      "out_date": "2027-05-27",
-      "ret_date": "2027-06-10",
-      "out_depart": "10:02 AM",
-      "out_duration": "12h 35m",
-      "ret_duration": "9h 49m",
-      "airport": "QRO",
-      "note": "via DFW",
-      "low_price_usd": 616,
-      "low_seen_at": "2026-12-25",
-      "url": "https://www.google.com/travel/flights?hl=en&gl=US&curr=USD&q=Flights%20from%20ATL%20to%20QRO%20on%202027-05-27%20returning%202027-06-10"
-    }
-  ],
-  "buy_windows": {
-    "basis": "Google Flights 2026 international low-price range, 50-133 days before departure",
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Departure Sat Mar 6, 2027",
     "sources": [
-      "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-      "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-      "https://www.kayak.com/news/when-are-flights-cheapest/",
-      "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
-      "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html"
-    ],
-    "entries": [
-      {
-        "route": "seoul",
-        "window": "spring_break",
-        "anchor_depart": "2027-03-06",
-        "best_buy_start": "2026-10-24",
-        "best_buy_end": "2027-01-15",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Departure Sat Mar 6, 2027",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      },
-      {
-        "route": "tokyo",
-        "window": "spring_break",
-        "anchor_depart": "2027-03-06",
-        "best_buy_start": "2026-10-24",
-        "best_buy_end": "2027-01-15",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Departure Sat Mar 6, 2027",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      },
-      {
-        "route": "seoul",
-        "window": "june",
-        "anchor_depart": "2027-05-23",
-        "best_buy_start": "2027-01-10",
-        "best_buy_end": "2027-04-03",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      },
-      {
-        "route": "tokyo",
-        "window": "june",
-        "anchor_depart": "2027-05-23",
-        "best_buy_start": "2027-01-10",
-        "best_buy_end": "2027-04-03",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      },
-      {
-        "route": "guadalajara",
-        "window": "spring_break",
-        "anchor_depart": "2027-03-06",
-        "best_buy_start": "2026-10-24",
-        "best_buy_end": "2027-01-15",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Departure Sat Mar 6, 2027",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      },
-      {
-        "route": "sanmiguel",
-        "window": "spring_break",
-        "anchor_depart": "2027-03-06",
-        "best_buy_start": "2026-10-24",
-        "best_buy_end": "2027-01-15",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Departure Sat Mar 6, 2027",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      },
-      {
-        "route": "guadalajara",
-        "window": "june",
-        "anchor_depart": "2027-05-23",
-        "best_buy_start": "2027-01-10",
-        "best_buy_end": "2027-04-03",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      },
-      {
-        "route": "sanmiguel",
-        "window": "june",
-        "anchor_depart": "2027-05-23",
-        "best_buy_start": "2027-01-10",
-        "best_buy_end": "2027-04-03",
-        "days_before": {
-          "start": 133,
-          "end": 50,
-          "lowest_avg": 89
-        },
-        "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
-        "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
-        "sources": [
-          "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-          "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-          "https://www.kayak.com/news/when-are-flights-cheapest/"
-        ]
-      }
-    ],
-    "alternates": [
-      {
-        "name": "CheapAir international airfare study, Asia",
-        "window_days_before": "about 30 to 213 (1 to 7 months)",
-        "best_days_before": 120,
-        "url": "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
-        "dates": {
-          "spring_break": [
-            "2026-08-05",
-            "2027-02-04"
-          ],
-          "june": [
-            "2026-10-22",
-            "2027-04-23"
-          ]
-        },
-        "note": "CheapAir lists June as Asia's most expensive travel month and advises booking early for high-demand seasons."
-      },
-      {
-        "name": "Google Flights 2026, spring break (trips in March or April, all routes)",
-        "window_days_before": "29 to 64",
-        "best_days_before": 50,
-        "url": "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
-        "dates": {
-          "spring_break": [
-            "2027-01-01",
-            "2027-02-05"
-          ]
-        },
-        "note": "Not specific to international or Asia; mostly reflects domestic spring-break trips."
-      },
-      {
-        "name": "KAYAK 2027 booking study, international (all destinations)",
-        "window_days_before": "7 to 14",
-        "url": "https://www.kayak.com/news/when-are-flights-cheapest/",
-        "note": "Outlier; KAYAK itself says to proceed with caution and that demand matters more. Not used."
-      }
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
     ]
-  },
-  "low_tracking": {
-    "fields": [
-      "low_price_usd",
-      "low_seen_at"
-    ],
-    "rule": "On each refresh, for each row (match route+window+airline): if price_usd is a number and (low_price_usd is null or price_usd < low_price_usd), set low_price_usd=price_usd and low_seen_at=refresh date (YYYY-MM-DD, ET). Otherwise keep the previous low_price_usd/low_seen_at. If a row has no fare, carry its previous low forward.",
-    "seeded_from": "2026-12-24T09:55:00-05:00"
-  },
-  "mexico_airlines": [
-    "Delta",
-    "Aeromexico"
+   },
+   {
+    "route": "tokyo",
+    "window": "spring_break",
+    "anchor_depart": "2027-03-06",
+    "best_buy_start": "2026-10-24",
+    "best_buy_end": "2027-01-15",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
+    },
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Departure Sat Mar 6, 2027",
+    "sources": [
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
+    ]
+   },
+   {
+    "route": "seoul",
+    "window": "june",
+    "anchor_depart": "2027-05-23",
+    "best_buy_start": "2027-01-10",
+    "best_buy_end": "2027-04-03",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
+    },
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
+    "sources": [
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.google.com/travel/flights/flights-from-atlanta-to-seoul.html",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
+    ]
+   },
+   {
+    "route": "tokyo",
+    "window": "june",
+    "anchor_depart": "2027-05-23",
+    "best_buy_start": "2027-01-10",
+    "best_buy_end": "2027-04-03",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
+    },
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-ICN or ATL-Tokyo was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
+    "sources": [
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.google.com/travel/flights/flights-from-atlanta-to-tokyo.html",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
+    ]
+   },
+   {
+    "route": "guadalajara",
+    "window": "spring_break",
+    "anchor_depart": "2027-03-06",
+    "best_buy_start": "2026-10-24",
+    "best_buy_end": "2027-01-15",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
+    },
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Departure Sat Mar 6, 2027",
+    "sources": [
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
+    ]
+   },
+   {
+    "route": "sanmiguel",
+    "window": "spring_break",
+    "anchor_depart": "2027-03-06",
+    "best_buy_start": "2026-10-24",
+    "best_buy_end": "2027-01-15",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
+    },
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Departure Sat Mar 6, 2027",
+    "sources": [
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
+    ]
+   },
+   {
+    "route": "guadalajara",
+    "window": "june",
+    "anchor_depart": "2027-05-23",
+    "best_buy_start": "2027-01-10",
+    "best_buy_end": "2027-04-03",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
+    },
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
+    "sources": [
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
+    ]
+   },
+   {
+    "route": "sanmiguel",
+    "window": "june",
+    "anchor_depart": "2027-05-23",
+    "best_buy_start": "2027-01-10",
+    "best_buy_end": "2027-04-03",
+    "days_before": {
+     "start": 133,
+     "end": 50,
+     "lowest_avg": 89
+    },
+    "basis": "Google Flights 2026 analysis (5 years of data): international fares from the US are lowest about 89 days before departure; low-price range 50-133 days out. Google notes the price drop inside that range is small and advises booking international trips as soon as you can. No published booking-window study specific to ATL-Mexico routes was found; the Google Flights route pages only say 'a few months in advance' for international flights.",
+    "anchor_note": "Anchored on the earliest allowed departure, Sun May 23, 2027, so the window is not missed for early departures",
+    "sources": [
+     "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+     "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+     "https://www.kayak.com/news/when-are-flights-cheapest/"
+    ]
+   }
   ],
-  "mexico_checked_at": "2026-12-26T06:19:20-05:00",
-  "previous_checked_at": "2026-12-25T21:14:43-05:00"
+  "alternates": [
+   {
+    "name": "CheapAir international airfare study, Asia",
+    "window_days_before": "about 30 to 213 (1 to 7 months)",
+    "best_days_before": 120,
+    "url": "https://www.cheapair.com/blog/when-is-the-best-time-to-buy-an-international-flight/",
+    "dates": {
+     "spring_break": [
+      "2026-08-05",
+      "2027-02-04"
+     ],
+     "june": [
+      "2026-10-22",
+      "2027-04-23"
+     ]
+    },
+    "note": "CheapAir lists June as Asia's most expensive travel month and advises booking early for high-demand seasons."
+   },
+   {
+    "name": "Google Flights 2026, spring break (trips in March or April, all routes)",
+    "window_days_before": "29 to 64",
+    "best_days_before": 50,
+    "url": "https://blog.google/products-and-platforms/products/search/holiday-travel-trends-2026/",
+    "dates": {
+     "spring_break": [
+      "2027-01-01",
+      "2027-02-05"
+     ]
+    },
+    "note": "Not specific to international or Asia; mostly reflects domestic spring-break trips."
+   },
+   {
+    "name": "KAYAK 2027 booking study, international (all destinations)",
+    "window_days_before": "7 to 14",
+    "url": "https://www.kayak.com/news/when-are-flights-cheapest/",
+    "note": "Outlier; KAYAK itself says to proceed with caution and that demand matters more. Not used."
+   }
+  ]
+ },
+ "low_tracking": {
+  "fields": [
+   "low_price_usd",
+   "low_seen_at"
+  ],
+  "rule": "On each refresh, for each row (match route+window+airline): if price_usd is a number and (low_price_usd is null or price_usd < low_price_usd), set low_price_usd=price_usd and low_seen_at=refresh date (YYYY-MM-DD, ET). Otherwise keep the previous low_price_usd/low_seen_at. If a row has no fare, carry its previous low forward.",
+  "seeded_from": "2026-12-24T09:55:00-05:00"
+ },
+ "mexico_airlines": [
+  "Delta",
+  "Aeromexico"
+ ],
+ "mexico_checked_at": "2026-12-27T17:27:28-05:00",
+ "previous_checked_at": "2026-12-26T06:15:16-05:00",
+ "search_log": {
+  "note": "Written by scripts/fares.mjs. One entry per route and departure date.",
+  "searches": {
+   "seoul|2027-03-06": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-03-06",
+    "ret": "2027-03-14",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 1446,
+      "stops": 0,
+      "depart": "10:45 AM",
+      "minutes": 955,
+      "airport": "ICN",
+      "note": ""
+     },
+     {
+      "airline": "Delta",
+      "price": 1444,
+      "stops": 0,
+      "depart": "9:40 AM",
+      "minutes": 950,
+      "airport": "ICN",
+      "note": ""
+     },
+     null
+    ]
+   },
+   "sanmiguel|2027-03-06": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-03-06",
+    "ret": "2027-03-14",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 1098,
+      "stops": 1,
+      "depart": "12:35 PM",
+      "minutes": 530,
+      "airport": "QRO",
+      "note": "via MEX"
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 870,
+      "stops": 0,
+      "depart": "1:25 PM",
+      "minutes": 235,
+      "airport": "QRO",
+      "note": ""
+     },
+     {
+      "airline": "Frontier / Volaris",
+      "price": 487,
+      "stops": 1,
+      "depart": "9:42 AM",
+      "minutes": 693,
+      "airport": "QRO",
+      "note": "via DFW"
+     }
+    ]
+   },
+   "seoul|2027-05-23": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-23",
+    "ret": "2027-06-05",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 1958,
+      "stops": 1,
+      "depart": "8:50 PM",
+      "minutes": 1165,
+      "airport": "ICN",
+      "note": "via EWR"
+     },
+     {
+      "airline": "Delta",
+      "price": 2108,
+      "stops": 1,
+      "depart": "7:00 AM",
+      "minutes": 1160,
+      "airport": "ICN",
+      "note": "via SLC"
+     },
+     {
+      "airline": "United",
+      "price": 2119,
+      "stops": 1,
+      "depart": "6:30 AM",
+      "minutes": 1170,
+      "airport": "ICN",
+      "note": "via SFO"
+     }
+    ]
+   },
+   "guadalajara|2027-03-06": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-03-06",
+    "ret": "2027-03-14",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 669,
+      "stops": 0,
+      "depart": "9:50 AM",
+      "minutes": 243,
+      "airport": "GDL",
+      "note": ""
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 669,
+      "stops": 0,
+      "depart": "9:50 AM",
+      "minutes": 243,
+      "airport": "GDL",
+      "note": "Delta flight, codeshare"
+     },
+     {
+      "airline": "Frontier / Volaris",
+      "price": 401,
+      "stops": 1,
+      "depart": "12:13 PM",
+      "minutes": 752,
+      "airport": "GDL",
+      "note": "via LAX"
+     }
+    ]
+   },
+   "seoul|2027-05-27": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-27",
+    "ret": "2027-06-09",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 1958,
+      "stops": 1,
+      "depart": "8:50 PM",
+      "minutes": 1165,
+      "airport": "ICN",
+      "note": "via EWR"
+     },
+     {
+      "airline": "Delta",
+      "price": 2133,
+      "stops": 1,
+      "depart": "8:05 AM",
+      "minutes": 1095,
+      "airport": "ICN",
+      "note": "via SLC"
+     },
+     {
+      "airline": "United",
+      "price": 2019,
+      "stops": 1,
+      "depart": "6:30 AM",
+      "minutes": 1170,
+      "airport": "ICN",
+      "note": "via SFO"
+     }
+    ]
+   },
+   "seoul|2027-05-31": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-31",
+    "ret": "2027-06-13",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 1958,
+      "stops": 1,
+      "depart": "8:50 PM",
+      "minutes": 1165,
+      "airport": "ICN",
+      "note": "via EWR"
+     },
+     {
+      "airline": "Delta",
+      "price": 2058,
+      "stops": 1,
+      "depart": "7:00 AM",
+      "minutes": 1160,
+      "airport": "ICN",
+      "note": "via SLC"
+     },
+     {
+      "airline": "Alaska Airlines",
+      "price": 2069,
+      "stops": 1,
+      "depart": "9:00 AM",
+      "minutes": 1170,
+      "airport": "ICN",
+      "note": "via SEA"
+     }
+    ]
+   },
+   "tokyo|2027-03-06": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-03-06",
+    "ret": "2027-03-14",
+    "rows": [
+     null,
+     {
+      "airline": "Delta",
+      "price": 2580,
+      "stops": 0,
+      "depart": "9:45 AM",
+      "minutes": 860,
+      "airport": "HND",
+      "note": ""
+     },
+     {
+      "airline": "United",
+      "price": 2595,
+      "stops": 1,
+      "depart": "8:30 AM",
+      "minutes": 1025,
+      "airport": "NRT",
+      "note": "via DEN"
+     }
+    ]
+   },
+   "seoul|2027-06-01": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-01",
+    "ret": "2027-06-14",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 1911,
+      "stops": 1,
+      "depart": "8:50 PM",
+      "minutes": 1165,
+      "airport": "ICN",
+      "note": "via EWR"
+     },
+     {
+      "airline": "Delta",
+      "price": 2008,
+      "stops": 1,
+      "depart": "7:00 AM",
+      "minutes": 1160,
+      "airport": "ICN",
+      "note": "via SLC"
+     },
+     {
+      "airline": "United",
+      "price": 2019,
+      "stops": 1,
+      "depart": "6:30 AM",
+      "minutes": 1170,
+      "airport": "ICN",
+      "note": "via SFO"
+     }
+    ]
+   },
+   "seoul|2027-06-04": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-04",
+    "ret": "2027-06-17",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 1958,
+      "stops": 1,
+      "depart": "8:50 PM",
+      "minutes": 1165,
+      "airport": "ICN",
+      "note": "via EWR"
+     },
+     {
+      "airline": "Delta",
+      "price": 2058,
+      "stops": 1,
+      "depart": "7:45 AM",
+      "minutes": 1235,
+      "airport": "ICN",
+      "note": "via SEA"
+     },
+     {
+      "airline": "United",
+      "price": 2069,
+      "stops": 1,
+      "depart": "6:30 AM",
+      "minutes": 1170,
+      "airport": "ICN",
+      "note": "via SFO"
+     }
+    ]
+   },
+   "tokyo|2027-05-27": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-27",
+    "ret": "2027-06-09",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 3901,
+      "stops": 1,
+      "depart": "11:35 AM",
+      "minutes": 1285,
+      "airport": "HND",
+      "note": "via ICN"
+     },
+     {
+      "airline": "Delta",
+      "price": 2565,
+      "stops": 0,
+      "depart": "11:15 AM",
+      "minutes": 840,
+      "airport": "HND",
+      "note": ""
+     },
+     {
+      "airline": "Alaska Airlines",
+      "price": 2376,
+      "stops": 1,
+      "depart": "7:00 AM",
+      "minutes": 1200,
+      "airport": "NRT",
+      "note": "via SEA"
+     }
+    ]
+   },
+   "tokyo|2027-05-23": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-23",
+    "ret": "2027-06-05",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 2593,
+      "stops": 1,
+      "depart": "11:35 AM",
+      "minutes": 1285,
+      "airport": "HND",
+      "note": "via ICN"
+     },
+     {
+      "airline": "Delta",
+      "price": 2565,
+      "stops": 0,
+      "depart": "11:15 AM",
+      "minutes": 840,
+      "airport": "HND",
+      "note": ""
+     },
+     {
+      "airline": "Alaska Airlines",
+      "price": 2276,
+      "stops": 1,
+      "depart": "9:00 AM",
+      "minutes": 1080,
+      "airport": "NRT",
+      "note": "via SEA"
+     }
+    ]
+   },
+   "tokyo|2027-06-01": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-01",
+    "ret": "2027-06-14",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 3153,
+      "stops": 1,
+      "depart": "11:35 AM",
+      "minutes": 1285,
+      "airport": "HND",
+      "note": "via ICN"
+     },
+     {
+      "airline": "Delta",
+      "price": 2565,
+      "stops": 0,
+      "depart": "11:15 AM",
+      "minutes": 840,
+      "airport": "HND",
+      "note": ""
+     },
+     {
+      "airline": "Alaska Airlines",
+      "price": 2326,
+      "stops": 1,
+      "depart": "9:00 AM",
+      "minutes": 1080,
+      "airport": "NRT",
+      "note": "via SEA"
+     }
+    ]
+   },
+   "tokyo|2027-05-31": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-31",
+    "ret": "2027-06-13",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 3153,
+      "stops": 1,
+      "depart": "11:35 AM",
+      "minutes": 1285,
+      "airport": "HND",
+      "note": "via ICN"
+     },
+     {
+      "airline": "Delta",
+      "price": 2570,
+      "stops": 1,
+      "depart": "7:25 AM",
+      "minutes": 1000,
+      "airport": "HND",
+      "note": "via MSP"
+     },
+     {
+      "airline": "Alaska Airlines",
+      "price": 2576,
+      "stops": 1,
+      "depart": "9:00 AM",
+      "minutes": 1080,
+      "airport": "NRT",
+      "note": "via SEA"
+     }
+    ]
+   },
+   "tokyo|2027-06-04": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-04",
+    "ret": "2027-06-17",
+    "rows": [
+     {
+      "airline": "Korean Air",
+      "price": 2465,
+      "stops": 1,
+      "depart": "11:35 AM",
+      "minutes": 1285,
+      "airport": "HND",
+      "note": "via ICN"
+     },
+     {
+      "airline": "Delta",
+      "price": 2565,
+      "stops": 0,
+      "depart": "11:15 AM",
+      "minutes": 840,
+      "airport": "HND",
+      "note": ""
+     },
+     {
+      "airline": "Alaska Airlines",
+      "price": 2476,
+      "stops": 1,
+      "depart": "9:00 AM",
+      "minutes": 1080,
+      "airport": "NRT",
+      "note": "via SEA"
+     }
+    ]
+   },
+   "guadalajara|2027-05-23": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-23",
+    "ret": "2027-06-06",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 599,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": ""
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 599,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": "Delta flight, codeshare"
+     },
+     {
+      "airline": "Volaris",
+      "price": 310,
+      "stops": 0,
+      "depart": "2:20 PM",
+      "minutes": 254,
+      "airport": "GDL",
+      "note": ""
+     }
+    ]
+   },
+   "guadalajara|2027-05-31": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-31",
+    "ret": "2027-06-14",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 599,
+      "stops": 1,
+      "depart": "5:20 PM",
+      "minutes": 445,
+      "airport": "GDL",
+      "note": "via MEX"
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 669,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": "Delta flight, codeshare"
+     },
+     {
+      "airline": "Volaris",
+      "price": 384,
+      "stops": 0,
+      "depart": "2:20 PM",
+      "minutes": 254,
+      "airport": "GDL",
+      "note": ""
+     }
+    ]
+   },
+   "guadalajara|2027-06-01": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-01",
+    "ret": "2027-06-15",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 599,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": ""
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 599,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": "Delta flight, codeshare"
+     },
+     {
+      "airline": "American",
+      "price": 604,
+      "stops": 1,
+      "depart": "5:33 PM",
+      "minutes": 398,
+      "airport": "GDL",
+      "note": "via DFW"
+     }
+    ]
+   },
+   "guadalajara|2027-05-27": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-27",
+    "ret": "2027-06-10",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 669,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": ""
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 669,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": "Delta flight, codeshare"
+     },
+     {
+      "airline": "Frontier / Volaris",
+      "price": 656,
+      "stops": 1,
+      "depart": "5:30 AM",
+      "minutes": 657,
+      "airport": "GDL",
+      "note": "via DFW"
+     }
+    ]
+   },
+   "guadalajara|2027-06-04": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-04",
+    "ret": "2027-06-18",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 599,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": ""
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 599,
+      "stops": 0,
+      "depart": "9:55 AM",
+      "minutes": 210,
+      "airport": "GDL",
+      "note": "Delta flight, codeshare"
+     },
+     {
+      "airline": "Volaris",
+      "price": 431,
+      "stops": 0,
+      "depart": "2:20 PM",
+      "minutes": 230,
+      "airport": "GDL",
+      "note": ""
+     }
+    ]
+   },
+   "sanmiguel|2027-05-31": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-31",
+    "ret": "2027-06-14",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 642,
+      "stops": 1,
+      "depart": "10:15 AM",
+      "minutes": 378,
+      "airport": "QRO",
+      "note": "via MEX"
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 642,
+      "stops": 0,
+      "depart": "2:25 PM",
+      "minutes": 230,
+      "airport": "QRO",
+      "note": ""
+     },
+     {
+      "airline": "American",
+      "price": 656,
+      "stops": 1,
+      "depart": "6:00 AM",
+      "minutes": 348,
+      "airport": "QRO",
+      "note": "via DFW"
+     }
+    ]
+   },
+   "sanmiguel|2027-06-04": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-04",
+    "ret": "2027-06-18",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 642,
+      "stops": 1,
+      "depart": "10:15 AM",
+      "minutes": 378,
+      "airport": "QRO",
+      "note": "via MEX"
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 642,
+      "stops": 0,
+      "depart": "2:25 PM",
+      "minutes": 230,
+      "airport": "QRO",
+      "note": ""
+     },
+     {
+      "airline": "Frontier / Volaris",
+      "price": 654,
+      "stops": 1,
+      "depart": "6:48 PM",
+      "minutes": 416,
+      "airport": "QRO",
+      "note": "via IAH"
+     }
+    ]
+   },
+   "sanmiguel|2027-05-23": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-23",
+    "ret": "2027-06-06",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 642,
+      "stops": 1,
+      "depart": "10:15 AM",
+      "minutes": 378,
+      "airport": "QRO",
+      "note": "via MEX"
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 642,
+      "stops": 0,
+      "depart": "2:25 PM",
+      "minutes": 230,
+      "airport": "QRO",
+      "note": ""
+     },
+     {
+      "airline": "American",
+      "price": 661,
+      "stops": 1,
+      "depart": "4:07 PM",
+      "minutes": 384,
+      "airport": "QRO",
+      "note": "via DFW"
+     }
+    ]
+   },
+   "sanmiguel|2027-05-27": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-05-27",
+    "ret": "2027-06-10",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 772,
+      "stops": 1,
+      "depart": "8:20 AM",
+      "minutes": 493,
+      "airport": "QRO",
+      "note": "via MEX"
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 646,
+      "stops": 1,
+      "depart": "10:45 PM",
+      "minutes": 912,
+      "airport": "QRO",
+      "note": "via DTW"
+     },
+     {
+      "airline": "Frontier / Volaris",
+      "price": 616,
+      "stops": 1,
+      "depart": "10:02 AM",
+      "minutes": 755,
+      "airport": "QRO",
+      "note": "via DFW"
+     }
+    ]
+   },
+   "sanmiguel|2027-06-01": {
+    "at": "2026-12-27T17:27:28-05:00",
+    "out": "2027-06-01",
+    "ret": "2027-06-15",
+    "rows": [
+     {
+      "airline": "Delta",
+      "price": 642,
+      "stops": 1,
+      "depart": "10:15 AM",
+      "minutes": 378,
+      "airport": "QRO",
+      "note": "via MEX"
+     },
+     {
+      "airline": "Aeromexico",
+      "price": 642,
+      "stops": 0,
+      "depart": "2:25 PM",
+      "minutes": 230,
+      "airport": "QRO",
+      "note": ""
+     },
+     {
+      "airline": "Frontier / Volaris",
+      "price": 625,
+      "stops": 1,
+      "depart": "10:02 AM",
+      "minutes": 759,
+      "airport": "QRO",
+      "note": "via DFW"
+     }
+    ]
+   }
+  },
+  "searches_left": 226,
+  "renews": "2027-01-03"
+ }
 }
