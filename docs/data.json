@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T22:45:17.015Z",
+ "generatedAt": "2026-12-27T23:00:23.367Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -690,18 +690,18 @@
    "Ars Technica",
    "CNBC",
    "The Information",
-   "Wired",
-   "Google News",
-   "Reuters",
-   "Bloomberg",
-   "Axios"
+   "Wired"
   ],
   "feedErrors": [
-   "VentureBeat: HTTP 429 from venturebeat.com"
+   "VentureBeat: HTTP 429 from venturebeat.com",
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "Bloomberg (Google News): HTTP 503 from news.google.com",
+   "Axios (Google News): HTTP 503 from news.google.com"
   ],
-  "asOf": "2026-12-27T22:00:15.222Z",
-  "lastAttempt": "2026-12-27T22:00:15.222Z",
-  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired · Google News · Reuters · Bloomberg · Axios",
+  "asOf": "2026-12-27T23:00:23.367Z",
+  "lastAttempt": "2026-12-27T23:00:23.367Z",
+  "credit": "TechCrunch · The Verge · MIT Tech Review · Ars Technica · CNBC · The Information · Wired",
   "lastError": null
  },
  "stocks": {
@@ -7682,14 +7682,13 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-27T22:45:17.015Z",
+  "at": "2026-12-27T23:00:23.367Z",
   "ran": [
    "alerts",
    "nflScoreboard",
-   "stockNews",
-   "worldNews",
-   "movers",
-   "sectors",
+   "news",
+   "world",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -14056,8 +14055,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-25T21:45:17.159Z",
-  "lastAttempt": "2026-12-25T21:45:17.159Z",
+  "asOf": "2026-12-27T23:00:23.367Z",
+  "lastAttempt": "2026-12-27T23:00:23.367Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14077,9 +14076,9 @@
     "id": "401873152",
     "start": "2026-12-27T21:05Z",
     "state": "in",
-    "status": "Q3 11:35",
+    "status": "Q3 7:37",
     "period": 3,
-    "clock": "11:35",
+    "clock": "7:37",
     "completed": false,
     "away": {
      "name": "Tennessee Titans",
@@ -14098,7 +14097,7 @@
      "short": "Raiders",
      "id": "13",
      "abbrev": "LV",
-     "score": "13",
+     "score": "16",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
      "record": "5-9",
      "winner": false,
@@ -14110,9 +14109,9 @@
     "id": "401873153",
     "start": "2026-12-27T21:25Z",
     "state": "in",
-    "status": "Halftime",
-    "period": 2,
-    "clock": "0:00",
+    "status": "Q3 9:52",
+    "period": 3,
+    "clock": "9:52",
     "completed": false,
     "away": {
      "name": "San Francisco 49ers",
@@ -14602,8 +14601,8 @@
     }
    }
   ],
-  "asOf": "2026-12-27T22:45:17.015Z",
-  "lastAttempt": "2026-12-27T22:45:17.015Z",
+  "asOf": "2026-12-27T23:00:23.367Z",
+  "lastAttempt": "2026-12-27T23:00:23.367Z",
   "lastError": null
  },
  "alerts": {
@@ -14614,8 +14613,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-27T22:45:17.015Z",
-  "lastAttempt": "2026-12-27T22:45:17.015Z",
+  "asOf": "2026-12-27T23:00:23.367Z",
+  "lastAttempt": "2026-12-27T23:00:23.367Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15890,7 +15889,7 @@
    33.2
   ],
   "asOf": "2026-12-27T19:00:17.930Z",
-  "lastAttempt": "2026-12-27T22:45:17.015Z",
+  "lastAttempt": "2026-12-27T23:00:23.367Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15906,14 +15905,17 @@
     "pub": "2026-12-27T21:08:48.000Z"
    },
    {
-    "src": "Reuters",
-    "hd": "US asked Iran for direct talks, says senior Iranian official",
-    "pub": "2026-12-27T20:57:43.000Z"
+    "src": "BBC News",
+    "hd": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "pub": "2026-12-27T17:51:10.000Z"
    }
   ],
-  "feedErrors": [],
-  "asOf": "2026-12-27T22:00:15.222Z",
-  "lastAttempt": "2026-12-27T22:00:15.222Z",
+  "feedErrors": [
+   "Google News: HTTP 503 from news.google.com",
+   "Reuters: HTTP 503 from news.google.com"
+  ],
+  "asOf": "2026-12-27T23:00:23.367Z",
+  "lastAttempt": "2026-12-27T23:00:23.367Z",
   "lastError": null
  },
  "movers": {
