@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T22:31:43.443Z",
+ "generatedAt": "2026-12-27T22:45:17.015Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7682,8 +7682,14 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-27T22:31:43.443Z",
+  "at": "2026-12-27T22:45:17.015Z",
   "ran": [
+   "alerts",
+   "nflScoreboard",
+   "stockNews",
+   "worldNews",
+   "movers",
+   "sectors",
    "usTempGrid"
   ]
  },
@@ -14071,9 +14077,9 @@
     "id": "401873152",
     "start": "2026-12-27T21:05Z",
     "state": "in",
-    "status": "Halftime",
-    "period": 2,
-    "clock": "0:00",
+    "status": "Q3 11:35",
+    "period": 3,
+    "clock": "11:35",
     "completed": false,
     "away": {
      "name": "Tennessee Titans",
@@ -14104,9 +14110,9 @@
     "id": "401873153",
     "start": "2026-12-27T21:25Z",
     "state": "in",
-    "status": "Q2 1:57",
+    "status": "Halftime",
     "period": 2,
-    "clock": "1:57",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "San Francisco 49ers",
@@ -14596,8 +14602,8 @@
     }
    }
   ],
-  "asOf": "2026-12-27T22:30:27.568Z",
-  "lastAttempt": "2026-12-27T22:30:27.568Z",
+  "asOf": "2026-12-27T22:45:17.015Z",
+  "lastAttempt": "2026-12-27T22:45:17.015Z",
   "lastError": null
  },
  "alerts": {
@@ -14608,8 +14614,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-27T22:30:27.568Z",
-  "lastAttempt": "2026-12-27T22:30:27.568Z",
+  "asOf": "2026-12-27T22:45:17.015Z",
+  "lastAttempt": "2026-12-27T22:45:17.015Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15884,7 +15890,7 @@
    33.2
   ],
   "asOf": "2026-12-27T19:00:17.930Z",
-  "lastAttempt": "2026-12-27T22:31:43.443Z",
+  "lastAttempt": "2026-12-27T22:45:17.015Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16001,8 +16007,8 @@
     "t": 1798135202
    }
   ],
-  "asOf": "2026-12-27T21:35:55.836Z",
-  "lastAttempt": "2026-12-27T21:35:55.836Z",
+  "asOf": "2026-12-27T22:45:17.015Z",
+  "lastAttempt": "2026-12-27T22:45:17.015Z",
   "lastError": null
  },
  "sectors": {
@@ -16089,8 +16095,8 @@
   ],
   "sessionTime": "2026-12-24T18:00:00.000Z",
   "sessionDate": "2026-12-24",
-  "asOf": "2026-12-27T21:35:55.836Z",
-  "lastAttempt": "2026-12-27T21:35:55.836Z",
+  "asOf": "2026-12-27T22:45:17.015Z",
+  "lastAttempt": "2026-12-27T22:45:17.015Z",
   "lastError": null
  },
  "extended": {
@@ -16143,9 +16149,23 @@
    "NVDA": {
     "items": [
      {
+      "hd": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=1a385fcb3251053488bb441f0a6a7379b5d9d84d55bad55d52804edef1831f4d",
+      "pub": "2026-12-27T21:45:00.000Z",
+      "sum": "A White House text calls a Chinese attack on Taiwan inevitable. Here is what is at stake for Nvidia, Apple and US stocks."
+     },
+     {
+      "hd": "Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html?.tsrc=rss",
+      "pub": "2026-12-27T21:30:04.000Z",
+      "sum": "Quick Read Anthony Scaramucci warned that the U.S. government could keep pressuring Nvidia CEO Jensen Huang until he leaves the company if allegations involving restricted chip sales to China prove true. Scaramucci said investigators must determine whether the sales were..."
+     },
+     {
       "hd": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a9f015a0e075944eb2b709c0898eaa03c76378f85dbdb0d55dc63bcbb42264a1",
       "pub": "2026-12-27T19:30:05.000Z",
       "sum": "Quick Read Nvidia CEO Jensen Huang outlined the company’s 2027 priorities in a holiday message to employees, highlighting plans to expand AI computing from data centers on Earth into space. Huang also acknowledged personal leadership shortcomings and pledged stronger compliance,..."
      },
@@ -16183,20 +16203,6 @@
       "url": "https://finnhub.io/api/news?id=4169f5e3ad7b171dc2936459bfdaa3efa2ee237e0d5b2deae4221f12dfb59bab",
       "pub": "2026-12-27T16:00:05.000Z",
       "sum": "Today's big story: The AI Build-Out."
-     },
-     {
-      "hd": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d9a6f99cea74b84e6322e05243dc7181d21b7b275eb1b2888f7c4de6cab73efc",
-      "pub": "2026-12-27T15:51:26.000Z",
-      "sum": "Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be “a frontier AI model company,” putting it on the same turf as OpenAI, Anthropic, Alphabet’s Google and SpaceX’s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia’s expected sales next fiscal year."
-     },
-     {
-      "hd": "Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d99f4e058574458a2638046faf74ee3f510f50e95b47a30d9edcb018b82fb0b1",
-      "pub": "2026-12-27T15:51:22.000Z",
-      "sum": "Key TakeawaysNvidia (NVDA) plans to retain ownership of some of its AI chips, potentially changing the economics of cloud computing providers like IREN (IREN). CoreWeave (CRWV) incurred $846 million in quarterly net interest expense, while Applied Digital (APLD) secured a $5."
      },
      {
       "hd": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes",
@@ -16319,15 +16325,29 @@
      }
     ],
     "fetched": {
-     "Finnhub": 101,
-     "Yahoo": 5,
-     "Google News": 44,
+     "Finnhub": 100,
+     "Yahoo": 4,
+     "Google News": 40,
      "Nasdaq": 13,
-     "Seeking Alpha": 19
+     "Seeking Alpha": 18
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/?.tsrc=rss",
+      "pub": "2026-12-27T22:13:01.000Z",
+      "sum": "Investors who wait until the end of March to buy shares may be surprised by how much waiting has cost them in the past."
+     },
+     {
+      "hd": "Musk: Model Y Is “the Best-Selling Car in the World.” Europe Now Agrees, and Q4 Deliveries Should Show It",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=400dc06ba12ce5ccd7ad30023f99b4d9ba3aea75e627e81a301534541081c903",
+      "pub": "2026-12-27T21:20:33.000Z",
+      "sum": "Key TakeawaysTesla’s Model Y was Europe’s best-selling car in November, with 26,129 registrations, up 132% from a year earlier, and it now leads Europe for 2026. Tesla’s European demand has clearly turned."
+     },
      {
       "hd": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
       "src": "Yahoo Finance",
@@ -16376,20 +16396,6 @@
       "url": "https://finnhub.io/api/news?id=9123e0b6741741c49079c0898e8983e91be9793bfb884d9fa387373d8734bd09",
       "pub": "2026-12-27T00:41:02.000Z",
       "sum": "We like to think Tesla Superchargers are the fastest way to juice up our EVs, —but that's already outdated.NIO's battery swap stations are changing the game in China, hitting over 70 million swaps across 3,200 locations. But BYD might have an even cooler trick up its sleeve: a charger delivering 250 miles (400 km) of range in just 5 minutes, thanks to new battery tech and groundbreaking power delivery.Meanwhile, China's rapid advancements in EV technology have shaken up the global luxury car market, leaving European brands scrambling. Is China the future of electric cars?Subscribe to The…"
-     },
-     {
-      "hd": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-      "src": "Yahoo Finance",
-      "url": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
-      "pub": "2026-12-26T21:04:05.000Z",
-      "sum": "After years of breathless previews, ambitious corporate pronouncements and frustrating delays, Tesla has begun to roll out its long-range electric Semi truck. With a 500-mile range, the company hopes it finally will disrupt the trucking industry in the same way that its electric vehicles transformed cars in America. Electric trucks have the potential to put an important dent in climate change, analysts and climate experts say. While the growth of electric vehicles for consumers have stalled in r"
-     },
-     {
-      "hd": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=85bb0f973ea7167d125c24399430176845f334f957dcd63ad785bb3d4ea0ac07",
-      "pub": "2026-12-26T18:06:48.000Z",
-      "sum": "Key TakeawaysTesla delivered its first Cybercab to an outside customer on Dec. 23, eight days ahead of its end-of-2026 target."
      },
      {
       "hd": "Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes",
@@ -16515,16 +16521,30 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Fantastic News for SpaceX Stock Investors",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/27/fantastic-news-for-spacex-stock-investors/?.tsrc=rss",
+      "pub": "2026-12-27T22:32:02.000Z",
+      "sum": "The company is clearly highly innovative, but that might not be enough to make the stock a buy."
+     },
+     {
+      "hd": "Musk: Space Will Be “by Far the Cheapest Place to Put AI” Within 36 Months. That’s Bad News for CoreWeave",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-space-will-be-by-far-the-cheapest-place-to-put-ai-within-36-months-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-6m4xhwj2&.tsrc=rss",
+      "pub": "2026-12-27T22:06:20.000Z",
+      "sum": "Key TakeawaysOn Dec. 22, SpaceX recovered a whole Starship for the first time."
+     },
+     {
       "hd": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
       "src": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/27/billionaire-carl-icahn-slashed-his-stake-in-a-company-with-a-20-billion-spacex-deal-by-64/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=d38d8d0e42f39befe52a318b4017383d2663e2b4afe8dee235525076bbd31d15",
       "pub": "2026-12-27T20:55:54.000Z",
       "sum": "Icahn trimmed a stock tied to one of the biggest spectrum deals in years, yet the move may matter less than the fine print. What EchoStar shareholders really own depends on a closing date more than a year away."
      },
      {
       "hd": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=1a8864003c0154188f098eb1b3871f148e5600454d3b7348ae1e5f701f668aa2",
       "pub": "2026-12-27T20:37:17.000Z",
       "sum": "Key TakeawaysBarclays estimates quarterly revenue growth at Anthropic (ANT) slowed from 47% to 14%. SpaceX (SPCX) initially secured $1."
      },
@@ -16555,20 +16575,6 @@
       "url": "https://finnhub.io/api/news?id=253e14767c81d8330dfdacba0b3c2793a6f8d487e892b87f13e992198c216a50",
       "pub": "2026-12-27T17:20:24.000Z",
       "sum": "Key TakeawaysSpaceX (SPCX) aims to reach approximately 13 gigawatts of computing capacity by the end of 2027. Its Starbase permit application lists 4."
-     },
-     {
-      "hd": "Musk Calls Exponential Growth “the Most Powerful Force in the Universe.” SpaceX’s Revenue Forecasts Count on It",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=64cce082b3e336217e246167876e78a6a4ad8e9f825af0eb17b87c5b1e66851d",
-      "pub": "2026-12-27T17:20:22.000Z",
-      "sum": "Key TakeawaysElon Musk called exponential growth “the most powerful force in the Universe” on Christmas Day, replying to a post on SpaceX’s 170 orbital launch attempts in 2025. Analysts expect SpaceX’s revenue to nearly quadruple to $186 billion in 2027, a far steeper climb than its launches ever made."
-     },
-     {
-      "hd": "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=441d1d2a3a1d8a6e95217a944d6905fce755c11d08dd92b24f7368299b967f3a",
-      "pub": "2026-12-27T17:06:47.000Z",
-      "sum": "Space Exploration Technologies (NasdaqGS:SPCX) is under scrutiny over a Texas air permit for a major gas plant serving its data centers. The facility reportedly operates under a \"portable\" air permit that allows relocation with limited fresh oversight of emissions impacts. Environmental advocates argue the permit process involved minimal public notice and may conflict with Texas air quality regulations. Several U.S. lawmakers have pressed Texas regulators for details on SpaceX's portable air..."
      },
      {
       "hd": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%",
@@ -16691,9 +16697,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 184,
-     "Yahoo": 14,
-     "Google News": 29,
+     "Finnhub": 183,
+     "Yahoo": 15,
+     "Google News": 30,
      "Nasdaq": 0,
      "Seeking Alpha": 14
     }
@@ -16703,14 +16709,14 @@
      {
       "hd": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=1a8864003c0154188f098eb1b3871f148e5600454d3b7348ae1e5f701f668aa2",
       "pub": "2026-12-27T20:37:17.000Z",
       "sum": "Key TakeawaysBarclays estimates quarterly revenue growth at Anthropic (ANT) slowed from 47% to 14%. SpaceX (SPCX) initially secured $1."
      },
      {
       "hd": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?ref=yahoofinance&tlnk=yf-261227-f7f375q4&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=37645a48ea0f97eefc9b4e438191bd87c468a8227f49faca649274b652a68774",
       "pub": "2026-12-27T20:20:39.000Z",
       "sum": "Key TakeawaysBarclays estimates Anthropic’s revenue will grow about 14% in the fourth quarter from the third, after 47% growth in the third quarter. About $9."
      },
@@ -16877,7 +16883,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 148,
+     "Finnhub": 149,
      "Yahoo": 17,
      "Google News": 38,
      "Nasdaq": 11,
@@ -16885,12 +16891,26 @@
     }
    }
   },
-  "asOf": "2026-12-27T21:45:16.377Z",
-  "lastAttempt": "2026-12-27T21:45:16.377Z",
+  "asOf": "2026-12-27T22:45:17.015Z",
+  "lastAttempt": "2026-12-27T22:45:17.015Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "US Democrats, some Republicans warn against Trump attack on Cuba",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+    "pub": "2026-12-27T22:09:43.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+    "pub": "2026-12-27T21:53:00.000Z",
+    "sum": ""
+   },
    {
     "hd": "Will Serbia’s New Government Take On Russia?",
     "src": "The New York Times",
@@ -16920,18 +16940,18 @@
     "sum": ""
    },
    {
+    "hd": "Serbia's Saicic set to win presidential vote",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+    "pub": "2026-12-27T20:52:40.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
     "pub": "2026-12-27T20:48:54.000Z",
     "sum": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn."
-   },
-   {
-    "hd": "US Democrats, some Republicans warn against Trump attack on Cuba",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-    "pub": "2026-12-27T20:39:34.000Z",
-    "sum": ""
    },
    {
     "hd": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
@@ -16948,13 +16968,6 @@
     "sum": "In the third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government, demonstrations gave way to vandalism and clashes with police and civilians."
    },
    {
-    "hd": "Serbia's Saicic set to win presidential vote-pollster",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-    "pub": "2026-12-27T20:18:44.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Polls close in Serbia's election for new president weeks after Vučić ousted",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
@@ -16969,11 +16982,25 @@
     "sum": ""
    },
    {
+    "hd": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
+    "pub": "2026-12-27T19:51:16.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
     "pub": "2026-12-27T19:34:21.000Z",
     "sum": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border."
+   },
+   {
+    "hd": "Houthis claim responsibility for attack on Saudi power station",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
+    "pub": "2026-12-27T19:25:02.000Z",
+    "sum": ""
    },
    {
     "hd": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
@@ -17018,13 +17045,6 @@
     "sum": ""
    },
    {
-    "hd": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-    "pub": "2026-12-27T16:29:10.000Z",
-    "sum": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat"
-   },
-   {
     "hd": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
@@ -17039,24 +17059,17 @@
     "sum": ""
    },
    {
+    "hd": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
+    "pub": "2026-12-27T16:29:10.000Z",
+    "sum": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat"
+   },
+   {
     "hd": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
     "pub": "2026-12-27T16:27:08.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Haiti omits former president from candidate list for 2027 presidential election",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
-    "pub": "2026-12-27T16:02:58.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
-    "pub": "2026-12-27T15:41:07.000Z",
     "sum": ""
    },
    {
@@ -17093,16 +17106,13 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0c3cU9PSTgxTFhhbE4wdlVnWkZ0WkJTSkQwLTNwOGV6cS1mTTFGZTc3UU9FTDRneGV3V3RhNS0xaWpxNjY3UGNFa0d6TENnYi1kMzEzMldEcFVQc1lkZnVwY1RQbzZrV21NN2dKMkh6ZzE2a2VhZnluOVdLNlY5MHBqeFBfRXI0MVRtRXFlYw?oc=5",
     "pub": "2026-12-27T14:37:11.000Z",
     "sum": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine."
-   },
-   {
-    "hd": "Putin says he has ‘a certain chemistry’ with Trump",
-    "src": "The Hill",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTZwbzdMamxNRzAzR2REdllXQmNLR0t3YmV3RllOcVBUQTZWM0tURU42WFRabkZ4NngyaUdGUHI1ekdTd0dTTHdyMDdfaUJCM1dnQlhUSGl6ZXJ4S01TaFYzVnZ4MWV5Um5FRF9LNHQ2ZElNcGxNek55cWlhWlNkM0F2V1NMQjhSUHY2eWN30gGTAUFVX3lxTE80NXNhc3pubnY1MlladFlmbnptZGxrdFhjQ3c2YTJ5dEZrNVZHMXhFVnV1VTNmd1ZPVHNVX2hKVU8wUk1aeTJweGc2MG9WYlBxd1MtT19uVWVBYmFVTkstQW9rdVF5RV9fLWI5dHlKNldKb2U5NEhkZDVIUzVZdDFsUUdYT1ZjTXJkdlZlWG9uS2pzTQ?oc=5",
-    "pub": "2026-12-27T14:08:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
+   "Google News",
+   "AP",
+   "Reuters",
+   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17113,14 +17123,9 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [
-   "Google News: HTTP 503 from news.google.com",
-   "AP (Google News): HTTP 503 from news.google.com",
-   "Reuters (Google News): HTTP 503 from news.google.com",
-   "WSJ (Google News): HTTP 503 from news.google.com"
-  ],
-  "asOf": "2026-12-27T22:15:28.461Z",
-  "lastAttempt": "2026-12-27T22:15:28.461Z",
+  "feedErrors": [],
+  "asOf": "2026-12-27T22:45:17.015Z",
+  "lastAttempt": "2026-12-27T22:45:17.015Z",
   "lastError": null
  },
  "mexicoHomes": {
