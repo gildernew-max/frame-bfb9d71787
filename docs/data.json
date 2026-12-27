@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T21:35:55.836Z",
+ "generatedAt": "2026-12-27T21:45:16.377Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7682,10 +7682,12 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-27T21:35:55.836Z",
+  "at": "2026-12-27T21:45:16.377Z",
   "ran": [
-   "movers",
-   "sectors",
+   "alerts",
+   "nflScoreboard",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14070,45 +14072,12 @@
   "byes": [],
   "games": [
    {
-    "id": "401873149",
-    "start": "2026-12-27T18:00Z",
-    "state": "in",
-    "status": "OT 0:58",
-    "period": 5,
-    "clock": "0:58",
-    "completed": false,
-    "away": {
-     "name": "Cleveland Browns",
-     "short": "Browns",
-     "id": "5",
-     "abbrev": "CLE",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-     "record": "8-6",
-     "winner": false,
-     "color": "#472a08",
-     "rank": null
-    },
-    "home": {
-     "name": "Baltimore Ravens",
-     "short": "Ravens",
-     "id": "33",
-     "abbrev": "BAL",
-     "score": "20",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-     "record": "4-9-1",
-     "winner": false,
-     "color": "#29126f",
-     "rank": null
-    }
-   },
-   {
     "id": "401873152",
     "start": "2026-12-27T21:05Z",
     "state": "in",
-    "status": "Q1 2:51",
-    "period": 1,
-    "clock": "2:51",
+    "status": "Q2 15:00",
+    "period": 2,
+    "clock": "15:00",
     "completed": false,
     "away": {
      "name": "Tennessee Titans",
@@ -14127,7 +14096,7 @@
      "short": "Raiders",
      "id": "13",
      "abbrev": "LV",
-     "score": "0",
+     "score": "3",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
      "record": "5-9",
      "winner": false,
@@ -14139,16 +14108,16 @@
     "id": "401873153",
     "start": "2026-12-27T21:25Z",
     "state": "in",
-    "status": "Q1 12:29",
+    "status": "Q1 4:32",
     "period": 1,
-    "clock": "12:29",
+    "clock": "4:32",
     "completed": false,
     "away": {
      "name": "San Francisco 49ers",
      "short": "49ers",
      "id": "25",
      "abbrev": "SF",
-     "score": "0",
+     "score": "3",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
      "record": "13-1",
      "winner": false,
@@ -14532,6 +14501,39 @@
     }
    },
    {
+    "id": "401873149",
+    "start": "2026-12-27T18:00Z",
+    "state": "post",
+    "status": "Final/OT",
+    "period": 5,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "Cleveland Browns",
+     "short": "Browns",
+     "id": "5",
+     "abbrev": "CLE",
+     "score": "20",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+     "record": "8-7",
+     "winner": false,
+     "color": "#472a08",
+     "rank": null
+    },
+    "home": {
+     "name": "Baltimore Ravens",
+     "short": "Ravens",
+     "id": "33",
+     "abbrev": "BAL",
+     "score": "23",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+     "record": "5-9-1",
+     "winner": true,
+     "color": "#29126f",
+     "rank": null
+    }
+   },
+   {
     "id": "401873150",
     "start": "2026-12-27T18:00Z",
     "state": "post",
@@ -14598,8 +14600,8 @@
     }
    }
   ],
-  "asOf": "2026-12-27T21:30:14.956Z",
-  "lastAttempt": "2026-12-27T21:30:14.956Z",
+  "asOf": "2026-12-27T21:45:16.377Z",
+  "lastAttempt": "2026-12-27T21:45:16.377Z",
   "lastError": null
  },
  "alerts": {
@@ -14610,8 +14612,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-27T21:30:14.956Z",
-  "lastAttempt": "2026-12-27T21:30:14.956Z",
+  "asOf": "2026-12-27T21:45:16.377Z",
+  "lastAttempt": "2026-12-27T21:45:16.377Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15886,7 +15888,7 @@
    33.2
   ],
   "asOf": "2026-12-27T19:00:17.930Z",
-  "lastAttempt": "2026-12-27T21:35:55.836Z",
+  "lastAttempt": "2026-12-27T21:45:16.377Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16322,7 +16324,7 @@
     ],
     "fetched": {
      "Finnhub": 101,
-     "Yahoo": 4,
+     "Yahoo": 5,
      "Google News": 44,
      "Nasdaq": 13,
      "Seeking Alpha": 19
@@ -16517,6 +16519,20 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
+      "src": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/27/billionaire-carl-icahn-slashed-his-stake-in-a-company-with-a-20-billion-spacex-deal-by-64/?.tsrc=rss",
+      "pub": "2026-12-27T20:55:54.000Z",
+      "sum": "Icahn trimmed a stock tied to one of the biggest spectrum deals in years, yet the move may matter less than the fine print. What EchoStar shareholders really own depends on a closing date more than a year away."
+     },
+     {
+      "hd": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss",
+      "pub": "2026-12-27T20:37:17.000Z",
+      "sum": "Key TakeawaysBarclays estimates quarterly revenue growth at Anthropic (ANT) slowed from 47% to 14%. SpaceX (SPCX) initially secured $1."
+     },
+     {
       "hd": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=87145897d52ec37f0f0aa6ed03e9327d9bc65235d2580bda1fd0087c4e5ef446",
@@ -16557,20 +16573,6 @@
       "url": "https://finnhub.io/api/news?id=441d1d2a3a1d8a6e95217a944d6905fce755c11d08dd92b24f7368299b967f3a",
       "pub": "2026-12-27T17:06:47.000Z",
       "sum": "Space Exploration Technologies (NasdaqGS:SPCX) is under scrutiny over a Texas air permit for a major gas plant serving its data centers. The facility reportedly operates under a \"portable\" air permit that allows relocation with limited fresh oversight of emissions impacts. Environmental advocates argue the permit process involved minimal public notice and may conflict with Texas air quality regulations. Several U.S. lawmakers have pressed Texas regulators for details on SpaceX's portable air..."
-     },
-     {
-      "hd": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d9a6f99cea74b84e6322e05243dc7181d21b7b275eb1b2888f7c4de6cab73efc",
-      "pub": "2026-12-27T15:51:26.000Z",
-      "sum": "Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be “a frontier AI model company,” putting it on the same turf as OpenAI, Anthropic, Alphabet’s Google and SpaceX’s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia’s expected sales next fiscal year."
-     },
-     {
-      "hd": "There’s “Absolutely No Financing Topic for SpaceX in 2027,” per New Street’s Pierre Ferragu. Jim Chanos Disagrees. Who’s Right?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=98a52d9465806c99f3d085299b2e38377c9d960809a67143f361583342374bcc",
-      "pub": "2026-12-27T15:51:11.000Z",
-      "sum": "Key TakeawaysSpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and Jim Chanos expects it to raise another company’s lifetime capital every three months. New Street’s Pierre Ferragu puts the gap at about $170 billion over two years and says it’s easy to fund."
      },
      {
       "hd": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%",
@@ -16695,13 +16697,27 @@
     "fetched": {
      "Finnhub": 184,
      "Yahoo": 14,
-     "Google News": 31,
+     "Google News": 29,
      "Nasdaq": 0,
-     "Seeking Alpha": 15
+     "Seeking Alpha": 14
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/forget-anthropic-spacex-has-1-25-billion-a-month-riding-on-its-slowdown?ref=yahoofinance&tlnk=yf-261227-hgwq4gww&.tsrc=rss",
+      "pub": "2026-12-27T20:37:17.000Z",
+      "sum": "Key TakeawaysBarclays estimates quarterly revenue growth at Anthropic (ANT) slowed from 47% to 14%. SpaceX (SPCX) initially secured $1."
+     },
+     {
+      "hd": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/anthropics-growth-is-set-to-slow-to-about-14-per-barclays-cipher-digital-has-a-9-1-billion-problem?ref=yahoofinance&tlnk=yf-261227-f7f375q4&.tsrc=rss",
+      "pub": "2026-12-27T20:20:39.000Z",
+      "sum": "Key TakeawaysBarclays estimates Anthropic’s revenue will grow about 14% in the fourth quarter from the third, after 47% growth in the third quarter. About $9."
+     },
      {
       "hd": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
       "src": "Yahoo Finance",
@@ -16743,20 +16759,6 @@
       "url": "https://finnhub.io/api/news?id=34f14612706ada7512394c461c763d55d652b5931440fa96af0910d4447e47d2",
       "pub": "2026-12-27T16:30:04.000Z",
       "sum": "Today's big story: The AI Build-Out."
-     },
-     {
-      "hd": "Can Retirees Own Anthropic Without Risking Their Savings?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=edd2928ad09da774f79b0f3571ed261b637b24770cb005a0df9755bee03b3410",
-      "pub": "2026-12-27T15:51:34.000Z",
-      "sum": "Today's big story: The AI Build-Out."
-     },
-     {
-      "hd": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d9a6f99cea74b84e6322e05243dc7181d21b7b275eb1b2888f7c4de6cab73efc",
-      "pub": "2026-12-27T15:51:26.000Z",
-      "sum": "Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be “a frontier AI model company,” putting it on the same turf as OpenAI, Anthropic, Alphabet’s Google and SpaceX’s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia’s expected sales next fiscal year."
      },
      {
       "hd": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%",
@@ -16887,18 +16889,39 @@
     }
    }
   },
-  "asOf": "2026-12-27T20:45:14.358Z",
-  "lastAttempt": "2026-12-27T20:45:14.358Z",
+  "asOf": "2026-12-27T21:45:16.377Z",
+  "lastAttempt": "2026-12-27T21:45:16.377Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Will Serbia’s New Government Take On Russia?",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+    "pub": "2026-12-27T21:30:21.000Z",
+    "sum": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges."
+   },
+   {
+    "hd": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "pub": "2026-12-27T21:12:10.000Z",
+    "sum": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports."
+   },
    {
     "hd": "Serbia's student-led movement declares victory in presidential election",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-27T21:08:48.000Z",
     "sum": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+   },
+   {
+    "hd": "US asked Iran for direct talks, says senior Iranian official",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+    "pub": "2026-12-27T20:57:43.000Z",
+    "sum": ""
    },
    {
     "hd": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
@@ -16922,13 +16945,6 @@
     "sum": "President Miguel Díaz-Canel said his country is not a threat to the United States, amid speculation the Trump administration could launch a military operation."
    },
    {
-    "hd": "US asked Iran for direct talks, says senior Iranian official",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-    "pub": "2026-12-27T20:25:41.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
     "src": "The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUF4Nm93TkVISk9rMTdvQkw5VklJTjdTeHJfbmd0UXRtN3A2b1g1N1pva3RHYmpESDI4eWhyN1MwMk9GRUYwbGhkUW5PakEwd3hoNHh6Z2lDQllEZllOS2F6dlREUlZ2ejBDZGdDVEdpc2RuaXJDbnB6c0owSy00a2s2Zk1oN1ItdlBwaTJxYUY0bmFicHhZN0RkcUpyRmFmRVhfU2hya0hsQjVYalFZ?oc=5",
@@ -16948,6 +16964,13 @@
     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-27T20:01:39.000Z",
     "sum": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured."
+   },
+   {
+    "hd": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "src": "DW",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
+    "pub": "2026-12-27T20:01:29.000Z",
+    "sum": ""
    },
    {
     "hd": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
@@ -16992,18 +17015,18 @@
     "sum": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
    },
    {
-    "hd": "Will Serbia’s New Government Take On Russia?",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-    "pub": "2026-12-27T16:54:42.000Z",
-    "sum": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges."
-   },
-   {
     "hd": "Germany deports Syrian mother, child stuck at Munich Airport for weeks amid asylum dispute",
     "src": "DW",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1VUTjBDcVNQR1p3dDlNYUZyUE9EUmMxOFlUblZON0szeDZmdFN4OVpmX3ctV2V1VUtuZEpNbFFHN08yOTJfRHpSUzY4Wll2VDY4WHUzeWdfaTdkZlRfSlV0MjdNck9jXzd0UVhQQ1BCZ2VVY01KNDY0QzdjcEkxQV9sdFlKREQ5Wjh2c2FFT1p3T0xJY1hRVU5LeFNkNEp6dEZFbNIBpAFBVV95cUxNdlZ5akIxdzdoQzRNcWVYUzBFeUtVYUROaThpYlFiLWFWSGRScHBWRmZfMW1XamdiZjNqWWFILXNwSGQ1emlRZ21YaFF1MWFic014U3JqbmRfYVJkOWZSM19RYzJ4SU10VnRvS3loZ3JGaERqMmJ0S1VBYWhNd3Z6aDVtamxLbmNucm9mdTVZWWR1bjBsVHhLNGtFU0dxYnJEeVlQTA?oc=5",
     "pub": "2026-12-27T16:47:27.000Z",
     "sum": ""
+   },
+   {
+    "hd": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
+    "pub": "2026-12-27T16:29:10.000Z",
+    "sum": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat"
    },
    {
     "hd": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
@@ -17018,13 +17041,6 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3?oc=5",
     "pub": "2026-12-27T16:29:10.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-    "pub": "2026-12-27T16:29:10.000Z",
-    "sum": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat"
    },
    {
     "hd": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
@@ -17088,20 +17104,6 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTZwbzdMamxNRzAzR2REdllXQmNLR0t3YmV3RllOcVBUQTZWM0tURU42WFRabkZ4NngyaUdGUHI1ekdTd0dTTHdyMDdfaUJCM1dnQlhUSGl6ZXJ4S01TaFYzVnZ4MWV5Um5FRF9LNHQ2ZElNcGxNek55cWlhWlNkM0F2V1NMQjhSUHY2eWN30gGTAUFVX3lxTE80NXNhc3pubnY1MlladFlmbnptZGxrdFhjQ3c2YTJ5dEZrNVZHMXhFVnV1VTNmd1ZPVHNVX2hKVU8wUk1aeTJweGc2MG9WYlBxd1MtT19uVWVBYmFVTkstQW9rdVF5RV9fLWI5dHlKNldKb2U5NEhkZDVIUzVZdDFsUUdYT1ZjTXJkdlZlWG9uS2pzTQ?oc=5",
     "pub": "2026-12-27T14:08:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-    "src": "Euronews",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpJamFWcHA0WEhFd2dFcXpyNDkybkhZQy1SYko1NzRoTG9kZjlTeVphUnJ3ODF4S3dNbjl2MmMxcm52VkFnSmFKeGZ1anpwUzI2R3BLaGdPdkFjY3BSazVyTDF3bGxZRWNtVjV2ejZWY3lCYnMwcU9sbnc3a1VQQ0w1Wm5RNkhFT0dHR2RBcEFicDlvNUQ0bDg5blBYcVc0SUZwYzlVam0?oc=5",
-    "pub": "2026-12-27T13:58:58.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "In Yemen, an Ancient Port City Girds for War",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-    "pub": "2026-12-27T13:35:15.000Z",
-    "sum": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge."
    }
   ],
   "feeds": [
@@ -17120,8 +17122,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-27T21:15:14.379Z",
-  "lastAttempt": "2026-12-27T21:15:14.379Z",
+  "asOf": "2026-12-27T21:45:16.377Z",
+  "lastAttempt": "2026-12-27T21:45:16.377Z",
   "lastError": null
  },
  "mexicoHomes": {
