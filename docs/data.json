@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T01:00:16.952Z",
+ "generatedAt": "2026-12-28T01:15:31.704Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -13,9 +13,9 @@
      "temp": 41,
      "i": "cloud",
      "cond": "Overcast",
-     "windMph": 6,
+     "windMph": 7,
      "windDir": "NW",
-     "observed": "2026-12-27T19:15"
+     "observed": "2026-12-27T20:15"
     },
     "today": {
      "h": 44,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-27T20:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 41,
-      "pop": 0
-     },
-     {
       "t": "2026-12-27T21:00",
       "i": "cloud",
       "text": "Overcast",
@@ -136,14 +129,14 @@
       "t": "2026-12-27T22:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 40,
+      "temp": 41,
       "pop": 0
      },
      {
       "t": "2026-12-27T23:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 40,
+      "temp": 41,
       "pop": 0
      },
      {
@@ -162,23 +155,23 @@
      },
      {
       "t": "2026-12-28T02:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 38,
+      "i": "partly",
+      "text": "Partly cloudy",
+      "temp": 39,
       "pop": 0
      },
      {
       "t": "2026-12-28T03:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 37,
+      "temp": 36,
       "pop": 0
      },
      {
       "t": "2026-12-28T04:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 36,
+      "temp": 35,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 34,
       "pop": 0
+     },
+     {
+      "t": "2026-12-28T08:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 33,
+      "pop": 0
      }
     ]
    },
@@ -213,7 +213,7 @@
      "cond": "Overcast",
      "windMph": 5,
      "windDir": "SE",
-     "observed": "2026-12-27T18:15"
+     "observed": "2026-12-27T19:15"
     },
     "today": {
      "h": 36,
@@ -225,10 +225,10 @@
      {
       "date": "2026-12-28",
       "d": "Mon",
-      "i": "cloud",
-      "text": "Fog",
-      "h": 34,
-      "l": 26,
+      "i": "snow",
+      "text": "Light snow",
+      "h": 35,
+      "l": 27,
       "pop": 47
      },
      {
@@ -263,10 +263,10 @@
      {
       "date": "2026-12-28",
       "d": "Mon",
-      "i": "cloud",
-      "text": "Fog",
-      "h": 34,
-      "l": 26,
+      "i": "snow",
+      "text": "Light snow",
+      "h": 35,
+      "l": 27,
       "pop": 47
      },
      {
@@ -291,7 +291,7 @@
       "date": "2026-12-31",
       "d": "Thu",
       "i": "cloud",
-      "text": "Overcast",
+      "text": "Fog",
       "h": 34,
       "l": 28,
       "pop": 1
@@ -309,20 +309,13 @@
       "date": "2027-01-02",
       "d": "Sat",
       "i": "cloud",
-      "text": "Overcast",
+      "text": "Fog",
       "h": 36,
       "l": 29,
       "pop": 8
      }
     ],
     "hourly": [
-     {
-      "t": "2026-12-27T19:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 29,
-      "pop": 0
-     },
      {
       "t": "2026-12-27T20:00",
       "i": "cloud",
@@ -369,7 +362,7 @@
       "t": "2026-12-28T02:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 27,
+      "temp": 28,
       "pop": 0
      },
      {
@@ -383,7 +376,7 @@
       "t": "2026-12-28T04:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 28,
+      "temp": 27,
       "pop": 0
      },
      {
@@ -397,14 +390,21 @@
       "t": "2026-12-28T06:00",
       "i": "cloud",
       "text": "Overcast",
+      "temp": 28,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-28T07:00",
+      "i": "cloud",
+      "text": "Overcast",
       "temp": 27,
       "pop": 0
      }
     ]
    }
   },
-  "asOf": "2026-12-28T00:15:15.705Z",
-  "lastAttempt": "2026-12-28T00:15:15.705Z",
+  "asOf": "2026-12-28T01:15:31.704Z",
+  "lastAttempt": "2026-12-28T01:15:31.704Z",
   "lastError": null
  },
  "nfl": {
@@ -7682,14 +7682,12 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-28T01:00:16.952Z",
+  "at": "2026-12-28T01:15:31.704Z",
   "ran": [
+   "weather",
    "alerts",
    "nflScoreboard",
-   "news",
-   "world",
-   "movers",
-   "sectors",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14057,8 +14055,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-28T01:00:16.952Z",
-  "lastAttempt": "2026-12-28T01:00:16.952Z",
+  "asOf": "2026-12-28T01:15:31.704Z",
+  "lastAttempt": "2026-12-28T01:15:31.704Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14603,8 +14601,8 @@
     }
    }
   ],
-  "asOf": "2026-12-28T01:00:16.952Z",
-  "lastAttempt": "2026-12-28T01:00:16.952Z",
+  "asOf": "2026-12-28T01:15:31.704Z",
+  "lastAttempt": "2026-12-28T01:15:31.704Z",
   "lastError": null
  },
  "alerts": {
@@ -14615,8 +14613,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-28T01:00:16.952Z",
-  "lastAttempt": "2026-12-28T01:00:16.952Z",
+  "asOf": "2026-12-28T01:15:31.704Z",
+  "lastAttempt": "2026-12-28T01:15:31.704Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15891,7 +15889,7 @@
    33.2
   ],
   "asOf": "2026-12-27T19:00:17.930Z",
-  "lastAttempt": "2026-12-28T01:00:16.952Z",
+  "lastAttempt": "2026-12-28T01:15:31.704Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16899,11 +16897,32 @@
  "worldNews": {
   "items": [
    {
-    "hd": "Serbia’s student-backed Saicic declares victory in presidential election",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHJkOVpSNHVkUnJZWmNkakxLY0dwd1ExNnA1UDcyM2pEZHdkUFg0NnVyVUNHNXJmRGpiVHpEZFNoX0FNX25rWTJHSjZvTjV0enozZlJSRkl4bkNVV0JSbG1QNHNEWWhpYnBmd3hQUjNTNm9qWEw3SjI0NTVITFlYVlNNc092YmFYb2RXaENxdGdZRTN2d0lxRUkzRDhIeWI4dnZTRlhTS3BEQnBaYlRV0gG0AUFVX3lxTE8weklTVzJ0NUVQdnZsZEZNb2NNYXhkNTZiYllCcDRMcTlGNmlCT2tkOFhVb0ZEM3k0MllELWNjSmpJa0gzSGZmOUhCMmdYS1Q5WlBENzBXV1R6RkdYd2Vlb2FWTTNHY0Z6d2toNU04NTRCREs3OHB0NU9jdGtLbnNTT2JOWElyNk0tYTVmb2dkNnExM2tlMDU2bmZmMDB6d1RpclE4ZEhfNWdacHE4NndBdS1QVw?oc=5",
-    "pub": "2026-12-28T00:21:57.000Z",
+    "hd": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+    "pub": "2026-12-28T00:53:00.000Z",
     "sum": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+   },
+   {
+    "hd": "US asked Iran for direct talks, says senior Iranian official",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+    "pub": "2026-12-28T00:49:54.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "China completes US trade barrier probes, holds back findings",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+    "pub": "2026-12-28T00:47:43.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+    "pub": "2026-12-28T00:10:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Three Israeli strikes target Beirut's southern suburbs, two Lebanese security sources say",
@@ -16931,13 +16950,6 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
     "pub": "2026-12-27T23:17:59.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-    "pub": "2026-12-27T22:25:00.000Z",
     "sum": ""
    },
    {
@@ -16969,16 +16981,9 @@
     "sum": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week."
    },
    {
-    "hd": "US asked Iran for direct talks, says senior Iranian official",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-    "pub": "2026-12-27T20:57:43.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejFuWE5DY0FaMjA4dW1JajZCQmtnUEtWOEtjZnltVnFiaE1pZU55c0hwSExOWWFJTVlLUER2SHRmSUFlT3VhVmtTWTZIMXpfYmFGYVBRY0hLaG9tZkZ4cnBKNUViUUJGbUZidlhqZGlncE91ZzhuZkl4Y1Z2ZWVLZ1c0UGljRTZvNW5zN0k4MFR1Qkp6QUE?oc=5",
     "pub": "2026-12-27T20:48:54.000Z",
     "sum": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn."
    },
@@ -17015,13 +17020,6 @@
     "src": "DW",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1VUTjBDcVNQR1p3dDlNYUZyUE9EUmMxOFlUblZON0szeDZmdFN4OVpmX3ctV2V1VUtuZEpNbFFHN08yOTJfRHpSUzY4Wll2VDY4WHUzeWdfaTdkZlRfSlV0MjdNck9jXzd0UVhQQ1BCZ2VVY01KNDY0QzdjcEkxQV9sdFlKREQ5Wjh2c2FFT1p3T0xJY1hRVU5LeFNkNEp6dEZFbNIBpAFBVV95cUxNdlZ5akIxdzdoQzRNcWVYUzBFeUtVYUROaThpYlFiLWFWSGRScHBWRmZfMW1XamdiZjNqWWFILXNwSGQ1emlRZ21YaFF1MWFic014U3JqbmRfYVJkOWZSM19RYzJ4SU10VnRvS3loZ3JGaERqMmJ0S1VBYWhNd3Z6aDVtamxLbmNucm9mdTVZWWR1bjBsVHhLNGtFU0dxYnJEeVlQTA?oc=5",
     "pub": "2026-12-27T19:52:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
-    "pub": "2026-12-27T19:51:16.000Z",
     "sum": ""
    },
    {
@@ -17125,8 +17123,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-28T00:45:28.898Z",
-  "lastAttempt": "2026-12-28T00:45:28.898Z",
+  "asOf": "2026-12-28T01:15:31.704Z",
+  "lastAttempt": "2026-12-28T01:15:31.704Z",
   "lastError": null
  },
  "mexicoHomes": {
