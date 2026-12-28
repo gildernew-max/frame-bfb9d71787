@@ -8,6 +8,7 @@
 //
 //   SERPAPI_KEY=... node scripts/fares.mjs [--file docs/travel-fares.json]
 import { readFileSync, writeFileSync, renameSync } from 'node:fs';
+import { updateMexicoEvents } from './mexico-events.mjs';
 
 const API = process.env.SERPAPI_BASE || 'https://serpapi.com';
 const KEY = process.env.SERPAPI_KEY || '';
@@ -191,4 +192,5 @@ async function main() {
 }
 
 // A fares problem must never stop the rest of the board from updating.
-main().catch((e) => console.log(`::warning::fares: ${e.message}`));
+await main().catch((e) => console.log(`::warning::fares: ${e.message}`));
+if (KEY) await updateMexicoEvents(data, { ask, today, stamp }).then((did) => did && save()).catch((e) => console.log(`::warning::events: ${e.message}`));
