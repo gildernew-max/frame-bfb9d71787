@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T07:00:15.372Z",
+ "generatedAt": "2026-12-28T07:15:21.626Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 39,
+     "temp": 38,
      "i": "sun",
-     "cond": "Mostly clear",
+     "cond": "Clear",
      "windMph": 13,
-     "windDir": "NW",
-     "observed": "2026-12-28T01:15"
+     "windDir": "NNW",
+     "observed": "2026-12-28T02:15"
     },
     "today": {
      "h": 46,
@@ -119,17 +119,10 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-28T02:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 37,
-      "pop": 0
-     },
-     {
       "t": "2026-12-28T03:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 36,
+      "temp": 37,
       "pop": 0
      },
      {
@@ -171,14 +164,14 @@
       "t": "2026-12-28T09:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 36,
+      "temp": 37,
       "pop": 0
      },
      {
       "t": "2026-12-28T10:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 39,
+      "temp": 40,
       "pop": 0
      },
      {
@@ -192,11 +185,18 @@
       "t": "2026-12-28T12:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 44,
+      "temp": 43,
       "pop": 0
      },
      {
       "t": "2026-12-28T13:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 45,
+      "pop": 0
+     },
+     {
+      "t": "2026-12-28T14:00",
       "i": "sun",
       "text": "Clear",
       "temp": 45,
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 30,
+     "temp": 29,
      "i": "cloud",
      "cond": "Overcast",
      "windMph": 9,
      "windDir": "SSE",
-     "observed": "2026-12-28T00:15"
+     "observed": "2026-12-28T01:15"
     },
     "today": {
      "h": 37,
@@ -235,7 +235,7 @@
       "date": "2026-12-30",
       "d": "Wed",
       "i": "cloud",
-      "text": "Overcast",
+      "text": "Fog",
       "h": 34,
       "l": 22,
       "pop": 0
@@ -258,7 +258,7 @@
       "text": "Snow",
       "h": 37,
       "l": 29,
-      "pop": 43
+      "pop": 42
      },
      {
       "date": "2026-12-29",
@@ -273,7 +273,7 @@
       "date": "2026-12-30",
       "d": "Wed",
       "i": "cloud",
-      "text": "Overcast",
+      "text": "Fog",
       "h": 34,
       "l": 22,
       "pop": 0
@@ -300,7 +300,7 @@
       "date": "2027-01-02",
       "d": "Sat",
       "i": "cloud",
-      "text": "Fog",
+      "text": "Overcast",
       "h": 35,
       "l": 29,
       "pop": 7
@@ -317,38 +317,31 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-28T01:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 29,
-      "pop": 0
-     },
-     {
       "t": "2026-12-28T02:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 30,
       "pop": 0
      },
      {
       "t": "2026-12-28T03:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 30,
       "pop": 0
      },
      {
       "t": "2026-12-28T04:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 29,
       "pop": 0
      },
      {
       "t": "2026-12-28T05:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 29,
+      "temp": 30,
       "pop": 0
      },
      {
@@ -383,7 +376,7 @@
       "t": "2026-12-28T10:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
+      "temp": 33,
       "pop": 3
      },
      {
@@ -398,13 +391,20 @@
       "i": "snow",
       "text": "Snow",
       "temp": 35,
-      "pop": 23
+      "pop": 30
+     },
+     {
+      "t": "2026-12-28T13:00",
+      "i": "snow",
+      "text": "Light snow",
+      "temp": 36,
+      "pop": 42
      }
     ]
    }
   },
-  "asOf": "2026-12-28T06:15:17.351Z",
-  "lastAttempt": "2026-12-28T06:15:17.351Z",
+  "asOf": "2026-12-28T07:15:21.626Z",
+  "lastAttempt": "2026-12-28T07:15:21.626Z",
   "lastError": null
  },
  "nfl": {
@@ -7682,11 +7682,10 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-28T07:00:15.372Z",
+  "at": "2026-12-28T07:15:21.626Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "world",
    "futures",
    "usTempGrid"
   ]
@@ -14054,8 +14053,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-28T07:00:15.372Z",
-  "lastAttempt": "2026-12-28T07:00:15.372Z",
+  "asOf": "2026-12-28T07:15:21.626Z",
+  "lastAttempt": "2026-12-28T07:15:21.626Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14612,8 +14611,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-28T07:00:15.372Z",
-  "lastAttempt": "2026-12-28T07:00:15.372Z",
+  "asOf": "2026-12-28T07:15:21.626Z",
+  "lastAttempt": "2026-12-28T07:15:21.626Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15888,7 +15887,7 @@
    15.7
   ],
   "asOf": "2026-12-28T05:30:16.706Z",
-  "lastAttempt": "2026-12-28T07:00:15.372Z",
+  "lastAttempt": "2026-12-28T07:15:21.626Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
