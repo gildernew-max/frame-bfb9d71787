@@ -468,25 +468,25 @@
   .news-li.on{color:var(--ink)}.news-li.on i{color:var(--gold)}
 
   /* Full-width, quiet market ribbon instead of a static footer */
-  .nav-footer{height:110px;border-top:1px solid rgba(201,168,106,.24);position:relative;min-width:0;
+  .nav-footer{height:110px;border-top:1px solid rgba(201,168,106,.24);position:relative;top:27px;min-width:0;
     display:flex;align-items:stretch}
-  .source-line{flex:none;display:flex;align-items:center;gap:14px;padding-left:28px}
+  .source-line{position:absolute;left:-21px;top:0;bottom:0;display:flex;align-items:center}
   .refresh-asof{font-size:30px;letter-spacing:.12em;text-transform:uppercase;color:var(--hint);white-space:nowrap;font-weight:500}
   .refresh-asof[hidden]{display:none!important}
-  .refresh-btn{appearance:none;-webkit-appearance:none;margin:0;padding:0;width:56px;height:56px;border:0;
-    border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;flex:none;
+  .refresh-btn{appearance:none;-webkit-appearance:none;margin:0;padding:0;width:82px;height:82px;border:1px solid rgba(201,168,106,.35);
+    border-radius:50%;background:transparent;color:var(--gold);cursor:pointer;flex:none;
     display:flex;align-items:center;justify-content:center}
-  .refresh-btn .refresh-icon{width:32px;height:32px;display:block}
+  .refresh-btn .refresh-icon{width:42px;height:42px;display:block}
   .refresh-btn:hover{color:var(--gold)}
   .refresh-btn:focus,.refresh-btn:focus-visible{outline:none;color:var(--gold);
     box-shadow:0 0 0 2px rgba(201,168,106,.55),0 0 0 5px rgba(201,168,106,.22)}
   .refresh-btn.spinning{color:var(--gold);pointer-events:none}
   .refresh-btn.spinning .refresh-icon{animation:refresh-spin .8s linear infinite}
   @keyframes refresh-spin{to{transform:rotate(360deg)}}
-  .daybreak-nav{flex:1;min-width:0;display:flex;align-items:center;justify-content:flex-end;gap:18px;padding:0 0 0 28px;overflow:visible}
+  .daybreak-nav{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:18px;padding:0;overflow:visible}
   .adm-tile{appearance:none;-webkit-appearance:none;margin:0;height:82px;padding:0 24px 0 20px;flex:none;
     display:flex;align-items:center;gap:12px;border-radius:32px;border:1px solid rgba(201,168,106,.26);background:transparent;
-    color:var(--hint);cursor:pointer;font:500 38px/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+    color:var(--hint);cursor:pointer;font:500 38px/1 Inter,"SF Pro Display",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
   .adm-tile svg{width:42px;height:42px;flex:none;color:var(--gold)}
   .adm-tile:focus{outline:none}
   .adm-tile.nav-active{color:var(--ink);border-color:rgba(201,168,106,.62);background:rgba(201,168,106,.08)}
@@ -1525,7 +1525,7 @@ function applyWeather(w){
     document.querySelector('.atlanta-cards').setAttribute('aria-label','Atlanta current conditions and three-day forecast');
     document.querySelector('.atlanta-now').setAttribute('aria-label',`Atlanta: ${a.now.temp} degrees, ${a.now.cond}`);
   }
-  $('wx-deck').textContent=`Main location · ${w.credit||'Weather: Open-Meteo'}${ao.stale?' · stale':''}`;
+  $('wx-deck').textContent=`Main location${ao.stale?' · stale':''}`;
   const nowStamp=(w.asOf?fmtTime(w.asOf):'')+(ao.stale?' · stale':'');
   $('wx-now-note').textContent=nowStamp; $('sp-note').textContent=nowStamp;
 }
