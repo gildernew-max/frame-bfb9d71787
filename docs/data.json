@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T10:00:16.616Z",
+ "generatedAt": "2026-12-28T10:15:20.867Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -13,9 +13,9 @@
      "temp": 36,
      "i": "sun",
      "cond": "Clear",
-     "windMph": 12,
+     "windMph": 11,
      "windDir": "NNW",
-     "observed": "2026-12-28T04:15"
+     "observed": "2026-12-28T05:15"
     },
     "today": {
      "h": 46,
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-28T05:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 36,
-      "pop": 0
-     },
-     {
       "t": "2026-12-28T06:00",
       "i": "sun",
       "text": "Clear",
@@ -136,7 +129,7 @@
       "t": "2026-12-28T07:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 34,
+      "temp": 35,
       "pop": 0
      },
      {
@@ -201,6 +194,13 @@
       "text": "Clear",
       "temp": 45,
       "pop": 0
+     },
+     {
+      "t": "2026-12-28T17:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 43,
+      "pop": 0
      }
     ]
    },
@@ -209,11 +209,11 @@
     "tz": "America/Chicago",
     "now": {
      "temp": 28,
-     "i": "partly",
-     "cond": "Partly cloudy",
+     "i": "sun",
+     "cond": "Mostly clear",
      "windMph": 9,
      "windDir": "SSE",
-     "observed": "2026-12-28T03:15"
+     "observed": "2026-12-28T04:15"
     },
     "today": {
      "h": 37,
@@ -258,7 +258,7 @@
       "text": "Snow",
       "h": 37,
       "l": 28,
-      "pop": 38
+      "pop": 44
      },
      {
       "date": "2026-12-29",
@@ -317,24 +317,17 @@
     ],
     "hourly": [
      {
-      "t": "2026-12-28T04:00",
-      "i": "partly",
-      "text": "Partly cloudy",
-      "temp": 28,
-      "pop": 0
-     },
-     {
       "t": "2026-12-28T05:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 29,
+      "temp": 28,
       "pop": 0
      },
      {
       "t": "2026-12-28T06:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 29,
+      "temp": 28,
       "pop": 0
      },
      {
@@ -348,63 +341,70 @@
       "t": "2026-12-28T08:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 28,
+      "temp": 29,
       "pop": 0
      },
      {
       "t": "2026-12-28T09:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 30,
+      "temp": 31,
       "pop": 1
      },
      {
       "t": "2026-12-28T10:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
-      "pop": 4
+      "temp": 34,
+      "pop": 3
      },
      {
       "t": "2026-12-28T11:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 36,
-      "pop": 9
+      "temp": 37,
+      "pop": 8
      },
      {
       "t": "2026-12-28T12:00",
       "i": "rain",
       "text": "Drizzle",
       "temp": 36,
-      "pop": 23
+      "pop": 22
      },
      {
       "t": "2026-12-28T13:00",
       "i": "snow",
       "text": "Snow",
-      "temp": 34,
-      "pop": 38
+      "temp": 35,
+      "pop": 44
      },
      {
       "t": "2026-12-28T14:00",
-      "i": "snow",
-      "text": "Light snow",
-      "temp": 36,
-      "pop": 27
+      "i": "rain",
+      "text": "Drizzle",
+      "temp": 35,
+      "pop": 32
      },
      {
       "t": "2026-12-28T15:00",
       "i": "cloud",
       "text": "Overcast",
       "temp": 36,
-      "pop": 17
+      "pop": 18
+     },
+     {
+      "t": "2026-12-28T16:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 35,
+      "pop": 12
      }
     ]
    }
   },
-  "asOf": "2026-12-28T09:15:16.163Z",
-  "lastAttempt": "2026-12-28T09:15:16.163Z",
+  "asOf": "2026-12-28T10:15:20.867Z",
+  "lastAttempt": "2026-12-28T10:15:20.867Z",
   "lastError": null
  },
  "nfl": {
@@ -7682,15 +7682,13 @@
   "closeFetchedFor": "2026-12-23"
  },
  "lastRun": {
-  "at": "2026-12-28T10:00:16.616Z",
+  "at": "2026-12-28T10:15:20.867Z",
   "ran": [
+   "weather",
    "alerts",
-   "movers",
-   "sectors",
    "extended",
    "futures",
-   "usTempGrid",
-   "mexicoHomes"
+   "usTempGrid"
   ]
  },
  "rates": {
@@ -14056,8 +14054,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-28T10:00:16.616Z",
-  "lastAttempt": "2026-12-28T10:00:16.616Z",
+  "asOf": "2026-12-28T10:15:20.867Z",
+  "lastAttempt": "2026-12-28T10:15:20.867Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14614,8 +14612,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-28T10:00:16.616Z",
-  "lastAttempt": "2026-12-28T10:00:16.616Z",
+  "asOf": "2026-12-28T10:15:20.867Z",
+  "lastAttempt": "2026-12-28T10:15:20.867Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15890,7 +15888,7 @@
    15.7
   ],
   "asOf": "2026-12-28T05:30:16.706Z",
-  "lastAttempt": "2026-12-28T10:00:16.616Z",
+  "lastAttempt": "2026-12-28T10:15:20.867Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16101,44 +16099,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-28T10:00:16.616Z",
-  "lastAttempt": "2026-12-28T10:00:16.616Z",
+  "asOf": "2026-12-28T10:15:20.867Z",
+  "lastAttempt": "2026-12-28T10:15:20.867Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 137.83,
-    "time": 1798451996,
+    "price": 137.97,
+    "time": 1798452915,
     "ref": 141.83,
     "refTime": 1798135200,
-    "change": -4,
-    "changePct": -2.82027779736304
+    "change": -3.8600000000000136,
+    "changePct": -2.721568074455343
    },
    "TSLA": {
     "session": "pre",
-    "price": 384.8,
-    "time": 1798451943,
+    "price": 385.165,
+    "time": 1798452865,
     "ref": 393.52,
     "refTime": 1798135200,
-    "change": -8.71999999999997,
-    "changePct": -2.2158975401504297
+    "change": -8.354999999999961,
+    "changePct": -2.1231449481601854
    },
    "SPCX": {
     "session": "pre",
-    "price": 153.16,
-    "time": 1798452005,
+    "price": 153.3086,
+    "time": 1798452851,
     "ref": 155.15,
     "refTime": 1798135200,
-    "change": -1.990000000000009,
-    "changePct": -1.2826297131807987
+    "change": -1.841399999999993,
+    "changePct": -1.1868514340960317
    },
    "ANT": {
     "session": "pre",
-    "price": 153,
-    "time": 1798452017,
+    "price": 153.65,
+    "time": 1798452882,
     "ref": 157.05,
     "refTime": 1798135201,
-    "change": -4.050000000000011,
-    "changePct": -2.5787965616045914
+    "change": -3.4000000000000057,
+    "changePct": -2.164915631964346
    }
   }
  },
