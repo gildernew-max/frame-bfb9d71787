@@ -1134,6 +1134,12 @@ async function fetchRates(prevRates, et) {
   for (const s of FRED_SERIES) {
     try {
       const rows = await fetchFredSeries(s.id);
+      if (s.id === 'DGS10') { // Treasury.gov posts the same official rate days before FRED does
+        try {
+          const newest = rows[rows.length - 1].date, extra = (await fetchTreasuryDGS10(et)).filter(r => r.date > newest);
+          if (extra.length) { rows.push(...extra); usedTreasury = true; }
+        } catch { /* FRED alone is fine */ }
+      }
       const latest = rows[rows.length - 1];
       const prior = rows[rows.length - 2] || null;
       const entry = { id: s.id, name: s.name, latest, prior, yearAgo: yearAgoObs(rows, latest.date) };
