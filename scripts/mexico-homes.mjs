@@ -2,9 +2,10 @@
 // Sources: Chapala MLS (Raquet Club) and NOCNOK Inmuebles (San Miguel Centro, Colonia Juárez).
 // Result goes into data.json as `mexicoHomes`. A city that fails keeps its last good picks.
 export const RULES = {
-  version: 2, // raise this after changing a rule: the next run then re-picks right away
+  version: 3, // raise this after changing a rule: the next run then re-picks right away
   minUsd: 300000, maxUsd: 700000, // the range shown on the Mexico page
   perCity: 2,
+  spares: 10, // further matches per city, for the page's New homes button
   sma: { list: '/categoria/casa-en-venta/guanajuato/san-miguel-de-allende/san-miguel-de-allende-centro', pages: 3, lat: 20.91394, lon: -100.74376, miles: 1, town: true, beds: 2, near: 0.02, m2: 100, minPerM2: 10000 },
   cdmx: { list: '/categoria/departamento-en-venta/ciudad-de-mexico/cuauhtemoc/juarez', pages: 5, lat: 19.42560, lon: -99.16440, miles: 0.45, beds: 2, near: 0.06, m2: 65, minPerM2: 25000 },
 };
@@ -83,7 +84,7 @@ async function ajijic(get, usd, wait) {
   const live = [...all.values()].filter(r => !r.off && r.price), club = live.filter(r => r.raquet), ok = live.filter(r => (r.raquet || r.cosala) && inRange(r)).sort((a, b) => b.id - a.id).slice(0, 40), out = [];
   for (const r of ok) { const d = chapalaDetail(await get(CHAPALA + r.path), r.path); await wait(); if (d && d.price && !d.off && d.beds >= 2 && d.m2 >= 100 && !(d.baths < 2) && inRange(d) && (r.raquet || d.thermal) && !/fractional|residence club|timeshare/i.test(d.name + ' ' + d.desc)) out.push(d); }
   out.sort((a, b) => (b.thermal - a.thermal) || (b.pool - a.pool) || (+b.key.slice(3) - +a.key.slice(3)));
-  return { scanned: total, matches: out.length, area: 'Raquet Club', areaCount: club.length, picks: out.slice(0, RULES.perCity) };
+  return { scanned: total, matches: out.length, area: 'Raquet Club', areaCount: club.length, picks: out.slice(0, RULES.perCity), more: out.slice(RULES.perCity, RULES.perCity + RULES.spares) };
 }
 
 /* ---- NOCNOK ---- */
@@ -141,14 +142,14 @@ async function nocnok(get, usd, wait, R) {
     d.miles = Math.round(miles(d.lat, d.lon, R.lat, R.lon) * 100) / 100; if (d.miles <= R.miles) out.push(d);
   }
   out.sort((a, b) => (a.presale - b.presale) || (a.photos.length < 3) - (b.photos.length < 3) || String(b.updated).localeCompare(String(a.updated)) || a.miles - b.miles);
-  const picks = []; for (const d of out) if (picks.length < RULES.perCity && !picks.some(p => sameBuilding(p, d, R.near))) picks.push(d);
-  return { scanned: rows.size, matches: out.length, picks };
+  const uniq = []; for (const d of out) if (uniq.length < RULES.perCity + RULES.spares && !uniq.some(p => sameBuilding(p, d, R.near))) uniq.push(d);
+  return { scanned: rows.size, matches: out.length, picks: uniq.slice(0, RULES.perCity), more: uniq.slice(RULES.perCity) };
 }
 
 export async function scanCity(id, get, rate, wait = () => sleep(500)) {
   const usd = r => r.cur === 'USD' ? r.price : r.price / rate; usd.rate = rate;
   const c = await (id === 'ajijic' ? ajijic(get, usd, wait) : nocnok(get, usd, wait, RULES[id]));
-  c.picks.forEach(p => { p.usd = Math.round(usd(p)); p.mxn = Math.round(p.cur === 'MXN' ? p.price : p.price * rate); p.photoCount = p.photos.length; p.photos = p.photos.slice(0, 3); });
+  [...c.picks, ...c.more].forEach(p => { p.usd = Math.round(usd(p)); p.mxn = Math.round(p.cur === 'MXN' ? p.price : p.price * rate); p.photoCount = p.photos.length; p.photos = p.photos.slice(0, 3); });
   return c;
 }
 
