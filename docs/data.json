@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T01:15:16.877Z",
+ "generatedAt": "2026-12-29T01:45:15.097Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7621,15 +7621,13 @@
   "closeFetchedFor": "2026-12-28"
  },
  "lastRun": {
-  "at": "2026-12-29T01:15:16.877Z",
+  "at": "2026-12-29T01:45:15.097Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
-   "news",
+   "stockNews",
    "worldNews",
-   "world",
    "futures",
    "usTempGrid"
   ]
@@ -13989,62 +13987,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T01:15:16.877Z",
-  "lastAttempt": "2026-12-29T01:15:16.877Z",
+  "asOf": "2026-12-29T01:45:15.097Z",
+  "lastAttempt": "2026-12-29T01:45:15.097Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7471.5,
-    "lastTime": 1798506324,
-    "settle": 7481.25,
+    "last": 7470,
+    "lastTime": 1798508124,
+    "settle": 7481.5,
     "settleDate": "2026-12-28",
     "indexClose": 7418.97,
-    "change": -9.75,
-    "changePct": -0.13032581453634084,
-    "expectedOpen": 7409.301166917294,
+    "change": -11.5,
+    "changePct": -0.15371249081066632,
+    "expectedOpen": 7407.566116420504,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28154.5,
-    "lastTime": 1798506324,
+    "last": 28165,
+    "lastTime": 1798508118,
     "settle": 28186.5,
     "settleDate": "2026-12-28",
     "indexClose": 25090.63,
-    "change": -32,
-    "changePct": -0.11352952654639632,
-    "expectedOpen": 25062.14472655349,
+    "change": -21.5,
+    "changePct": -0.07627765064836003,
+    "expectedOpen": 25071.491456903128,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50803,
-    "lastTime": 1798506306,
+    "last": 50756,
+    "lastTime": 1798508125,
     "settle": 50842,
     "settleDate": "2026-12-28",
     "indexClose": 50481.92,
-    "change": -39,
-    "changePct": -0.0767082333503796,
-    "expectedOpen": 50443.196211006645,
+    "change": -86,
+    "changePct": -0.1691514889264781,
+    "expectedOpen": 50396.52908068133,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2710.2,
-    "lastTime": 1798506319,
+    "last": 2707.7,
+    "lastTime": 1798508121,
     "settle": 2712.300048828125,
     "settleDate": "2026-12-28",
     "indexClose": null,
-    "change": -2.100048828125182,
-    "changePct": -0.07742686245323514,
+    "change": -4.600048828125182,
+    "changePct": -0.16959955555480216,
     "expectedOpen": null,
     "valid": true
    }
@@ -14060,10 +14058,10 @@
    {
     "id": "401873155",
     "start": "2026-12-29T01:15Z",
-    "state": "pre",
-    "status": "Mon 8:15 PM ET",
-    "period": 0,
-    "clock": "0:00",
+    "state": "in",
+    "status": "Q1 0:33",
+    "period": 1,
+    "clock": "0:33",
     "completed": false,
     "away": {
      "name": "New York Giants",
@@ -14586,8 +14584,8 @@
     }
    }
   ],
-  "asOf": "2026-12-29T01:15:16.877Z",
-  "lastAttempt": "2026-12-29T01:15:16.877Z",
+  "asOf": "2026-12-29T01:45:15.097Z",
+  "lastAttempt": "2026-12-29T01:45:15.097Z",
   "lastError": null
  },
  "alerts": {
@@ -14598,8 +14596,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T01:15:16.877Z",
-  "lastAttempt": "2026-12-29T01:15:16.877Z",
+  "asOf": "2026-12-29T01:45:15.097Z",
+  "lastAttempt": "2026-12-29T01:45:15.097Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14941,11 +14939,11 @@
    {
     "id": "401915453",
     "start": "2026-12-28T22:00Z",
-    "state": "in",
-    "status": "Q4 6:57",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "6:57",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "Duke Blue Devils",
      "short": "Duke",
@@ -14953,7 +14951,7 @@
      "abbrev": "DUKE",
      "score": "14",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-     "record": "7-5",
+     "record": "7-6",
      "winner": false,
      "color": "#00539b",
      "rank": null
@@ -14963,10 +14961,10 @@
      "short": "Arizona",
      "id": "12",
      "abbrev": "ARIZ",
-     "score": "17",
+     "score": "24",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-     "record": "9-3",
-     "winner": false,
+     "record": "10-3",
+     "winner": true,
      "color": "#cc0033",
      "rank": 14
     }
@@ -15138,8 +15136,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-29T01:15:16.877Z",
-  "lastAttempt": "2026-12-29T01:15:16.877Z",
+  "asOf": "2026-12-29T01:45:15.097Z",
+  "lastAttempt": "2026-12-29T01:45:15.097Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15874,8 +15872,8 @@
    13.4
   ],
   "asOf": "2026-12-28T13:15:39.555Z",
-  "lastAttempt": "2026-12-29T01:15:16.877Z",
-  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "lastAttempt": "2026-12-29T01:45:15.097Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16133,6 +16131,27 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+      "pub": "2026-12-29T01:20:03.000Z",
+      "sum": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company."
+     },
+     {
+      "hd": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr&.tsrc=rss",
+      "pub": "2026-12-29T00:50:17.000Z",
+      "sum": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital expenditures in 2026, while IREN (IREN) has secured a $9."
+     },
+     {
+      "hd": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
+      "pub": "2026-12-29T00:50:15.000Z",
+      "sum": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill only pays off if AI demand keeps up with Musk’s timeline."
+     },
+     {
       "hd": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
       "src": "Yahoo Finance",
       "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
@@ -16173,27 +16192,6 @@
       "url": "https://finnhub.io/api/news?id=791f1016b2a729ac9c0f915bd5af1fe06e4ad5a3b25a351b25555d41d7bebf86",
       "pub": "2026-12-28T22:11:22.000Z",
       "sum": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Monday.com ranked 9th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating AI investments in a single company. The"
-     },
-     {
-      "hd": "Penguin Solutions (PENG): Revenue Up 68% and a 104% Upside Target, Tied to the Memory Cycle",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=02ebc5c4383d70e734912edc29a1d151707a8ca1aa04237b188f0df64003e65d",
-      "pub": "2026-12-28T22:11:13.000Z",
-      "sum": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Penguin Solutions ranked 8th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating AI investments in a single company."
-     },
-     {
-      "hd": "Innodata (INOD): Two Customers Making Up 74% of Revenue Of The Data Engineering Company",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f1a17b555f21f682abd0c1df50fddc1072d4dd4a9829ae8634ab57a5fccf12fb",
-      "pub": "2026-12-28T22:11:02.000Z",
-      "sum": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Innodata ranked 7th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating AI investments in a single company. The"
-     },
-     {
-      "hd": "Pagaya Technologies (PGY): AI Underwriting at 9.4x Earnings, With Fee Margins Under Pressure",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=898b5258ea104ecaebe856aab17d5cc63a09f5acbd358ad28e1f93492e0ef1bd",
-      "pub": "2026-12-28T22:10:53.000Z",
-      "sum": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Pagaya Technologies ranked 6th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating AI investments in a single company."
      },
      {
       "hd": "Nvidia: Governance Issues And Political Scrutiny Create A Turbulent '27 (Downgrade)",
@@ -16310,8 +16308,8 @@
     ],
     "fetched": {
      "Finnhub": 108,
-     "Yahoo": 10,
-     "Google News": 34,
+     "Yahoo": 12,
+     "Google News": 32,
      "Nasdaq": 5,
      "Seeking Alpha": 21
     }
@@ -16321,7 +16319,7 @@
      {
       "hd": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a25a336978df2d17679e8993cfac6454b1cb721dc26c855a14485af2e60319c7",
       "pub": "2026-12-29T00:23:21.000Z",
       "sum": "Waymo indicated that driverless vehicles could appear on Philadelphia streets in the coming weeks."
      },
@@ -16505,6 +16503,27 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
+      "pub": "2026-12-29T00:50:15.000Z",
+      "sum": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill only pays off if AI demand keeps up with Musk’s timeline."
+     },
+     {
+      "hd": "Musk: Looped Grok Models Let SpaceX “Set Effort Levels Easily.” That Makes Their Higher Serving Cost Easier to Charge For",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-looped-grok-models-let-spacex-set-effort-levels-easily-that-makes-their-higher-serving-cost-easier-to-charge-for?ref=yahoofinance&tlnk=yf-261228-652rc9m8&.tsrc=rss",
+      "pub": "2026-12-29T00:39:08.000Z",
+      "sum": "Key TakeawaysElon Musk admitted that looped Grok models cost more to run, but said they let SpaceX set effort levels easily by choosing how many loops a model runs. SpaceX picked a looped 1."
+     },
+     {
+      "hd": "Musk: Starlink Is “Not Meant for Offensive Military Actions.” That Eases the Threat to SpaceX’s Pentagon Work",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-starlink-is-not-meant-for-offensive-military-actions-that-eases-the-threat-to-spacexs-pentagon-work?ref=yahoofinance&tlnk=yf-261228-cgvhqcxj&.tsrc=rss",
+      "pub": "2026-12-29T00:36:14.000Z",
+      "sum": "Key TakeawaysAir Force Secretary Troy Meink told Sen. Richard Blumenthal that SpaceX followed its Ukraine contract, and Elon Musk says Starlink’s terms have always ruled out offensive military use."
+     },
+     {
       "hd": "Musk: Starship Will Lift Rivals’ Entire Year of Payload “in a Day” Within 3 or 4 Years",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/musk-starship-will-lift-rivals-entire-year-of-payload-in-a-day-within-3-or-4-years?ref=yahoofinance&tlnk=yf-261228-2xw59f5w&.tsrc=rss",
@@ -16538,27 +16557,6 @@
       "url": "https://finnhub.io/api/news?id=b559e92c9c85dc8eba3d7878b8328a30cbe10a8b462dbc2c3ca9dc99a588376e",
       "pub": "2026-12-28T20:31:22.000Z",
       "sum": "Rocket shortages are slowing Amazon's satellite internet expansion."
-     },
-     {
-      "hd": "How Data Center Power Deals Will Impact Bloom Energy Stock",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7892cc3dd4acc1916488de802ff740b8a5d96f358b89e7132da1c23e650dc8b0",
-      "pub": "2026-12-28T20:07:02.000Z",
-      "sum": "Bloom Energy has been highlighted by several research firms as a key equipment supplier for on-site data center power, including potential fuel cell deployments tied to SpaceX’s planned multi-gigawatt computing campuses and broader AI infrastructure buildouts. The combination of stronger recent earnings, raised operating guidance, and a large funding backstop from Brookfield positions Bloom Energy to pursue sizable data center power projects that could test how effectively it scales..."
-     },
-     {
-      "hd": "Elon Musk Says Starlink Capturing 51% of Global Internet Is ‘Quite Likely,’ Sees Rest of Industry Growing Much Slower",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1b6fa7c815fd20425136fff70c44c02a92ad35b0f32f6a5fb6722732565d2d09",
-      "pub": "2026-12-28T19:00:06.000Z",
-      "sum": "Quick Read Elon Musk says Starlink could eventually capture 51% of the global internet market, arguing that its satellite network has room to scale much faster than traditional internet providers. The projection underscores SpaceX’s ambitions to expand beyond rocket launches..."
-     },
-     {
-      "hd": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=3157cc5a41e08119a84ca242de1353241fc0da1dbeb68e007fa9bb37492d1e41",
-      "pub": "2026-12-28T18:50:24.000Z",
-      "sum": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return."
      },
      {
       "hd": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is Worth Nowhere Near Its Current Valuation",
@@ -16682,7 +16680,7 @@
     ],
     "fetched": {
      "Finnhub": 176,
-     "Yahoo": 10,
+     "Yahoo": 13,
      "Google News": 24,
      "Nasdaq": 0,
      "Seeking Alpha": 11
@@ -16694,8 +16692,15 @@
       "hd": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
-      "pub": "2026-12-29T00:04:08.000Z",
+      "pub": "2026-12-29T01:34:09.000Z",
       "sum": ""
+     },
+     {
+      "hd": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+      "pub": "2026-12-29T01:20:03.000Z",
+      "sum": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company."
      },
      {
       "hd": "DeepSeek outperforms Mythos and Astra in $1,000 cybersecurity test",
@@ -16759,13 +16764,6 @@
       "url": "https://finnhub.io/api/news?id=ba347357fb2dad50b6c99674c46317f5912ef7fe085e289e83ca4f2f10acd1e7",
       "pub": "2026-12-28T18:33:00.000Z",
       "sum": "Anthropic has attracted plenty of attention from Wall Street. Now Musk is adding a different kind of attention."
-     },
-     {
-      "hd": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=66f88ec2085ce3e22594667d14bde8c6172e2a3a9af5cb9a79f4bfff49af3966",
-      "pub": "2026-12-28T18:25:53.000Z",
-      "sum": "Host Jake Conley and his panel of experts weigh in on the AI trade and which names will matter in 2027. Today's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Gav Blaxberg, WOLF Financial CEO; Shay Boloor, Futurum Chief Market Strategist; and Sarah Kunst, Cleo Capital Managing Director."
      },
      {
       "hd": "Anthropic's Biotech Bet Is Just One Reason I'm Bullish",
@@ -16868,25 +16866,39 @@
     ],
     "fetched": {
      "Finnhub": 149,
-     "Yahoo": 12,
+     "Yahoo": 13,
      "Google News": 26,
      "Nasdaq": 9,
      "Seeking Alpha": 15
     }
    }
   },
-  "asOf": "2026-12-29T00:45:14.085Z",
-  "lastAttempt": "2026-12-29T00:45:14.085Z",
+  "asOf": "2026-12-29T01:45:15.097Z",
+  "lastAttempt": "2026-12-29T01:45:15.097Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
-    "hd": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-    "pub": "2026-12-29T00:57:00.000Z",
+    "hd": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+    "pub": "2026-12-29T01:41:40.000Z",
     "sum": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard."
+   },
+   {
+    "hd": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2VqZ242c2tiNDc1V1hKbjI5RkRKS0RWTFNkWjFXRVFiVUxEWnM4UlY4Zm4tTzNwVC1EVG4wbE1XMzN0Y3k2QVBsY1RMN0NhNUt2b2Z2TmdGYTI1WnBJLU1kNzVORFdOWGNFT2dRQ1I4N3NHYUlabjgzNVRJMlZTX3g5V2N4LTZGZ1R1a01pOWJqNTFQOWtOV1pISnIydmF6VTVHQTNvOGs5UnJuZ2FuWGxnM3p5Sm51cDI2Qk1BRldfdzY0aFE?oc=5",
+    "pub": "2026-12-29T01:32:31.000Z",
+    "sum": "Finnish President Alexander Stubb demanded an account of events that brought a Russian cruise missile over his territory, where his air force shot it down."
+   },
+   {
+    "hd": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+    "pub": "2026-12-29T00:58:00.000Z",
+    "sum": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades"
    },
    {
     "hd": "U.S. launches strikes against Cuba, Trump announces",
@@ -16903,13 +16915,6 @@
     "sum": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack"
    },
    {
-    "hd": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2VqZ242c2tiNDc1V1hKbjI5RkRKS0RWTFNkWjFXRVFiVUxEWnM4UlY4Zm4tTzNwVC1EVG4wbE1XMzN0Y3k2QVBsY1RMN0NhNUt2b2Z2TmdGYTI1WnBJLU1kNzVORFdOWGNFT2dRQ1I4N3NHYUlabjgzNVRJMlZTX3g5V2N4LTZGZ1R1a01pOWJqNTFQOWtOV1pISnIydmF6VTVHQTNvOGs5UnJuZ2FuWGxnM3p5Sm51cDI2Qk1BRldfdzY0aFE?oc=5",
-    "pub": "2026-12-29T00:22:05.000Z",
-    "sum": "Finnish President Alexander Stubb demanded an account of events that brought a Russian cruise missile over his territory, where his air force shot it down."
-   },
-   {
     "hd": "Houthi Attack Kills Two in Saudi Capital",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5",
@@ -16924,11 +16929,11 @@
     "sum": "Cuba’s power structure bears little similarity to that of Venezuela, where the U.S. won increasing influence by swapping in a new leader."
    },
    {
-    "hd": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "hd": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
     "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-    "pub": "2026-12-28T23:53:00.000Z",
-    "sum": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+    "pub": "2026-12-29T00:07:00.000Z",
+    "sum": "The missile crossed into Finland due to a \"technical malfunction\" Putin says."
    },
    {
     "hd": "Flight disruptions ripple across the Americas after US attack on Cuba",
@@ -16980,13 +16985,6 @@
     "sum": ""
    },
    {
-    "hd": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-    "pub": "2026-12-28T22:42:55.000Z",
-    "sum": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons."
-   },
-   {
     "hd": "See How China’s Navy Is Advancing in the Pacific",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5",
@@ -17015,18 +17013,18 @@
     "sum": ""
    },
    {
+    "hd": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+    "src": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2F4YmpnVGVPMWItNF9rWjBjbkJOZUkyQ1FudjVBRVBjUHJQTWFGOWVUTTR1ZUpOMUVUZlJxVDYzeFlRODBpQmg2dHEzT1hBLS1rQnhVcU1lbmZGVjRDa05qRFJrYVNqWEptNVk1Q1Vic3Fld0xRUV9QTHhjeElUR2tkZFdXaGhTdG96YnBPYy1JazhiaUR3NzluVGI?oc=5",
+    "pub": "2026-12-28T22:15:01.000Z",
+    "sum": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives."
+   },
+   {
     "hd": "Cuba vows defiance after U.S. military strikes",
     "src": "NPR",
     "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
     "pub": "2026-12-28T21:59:07.000Z",
     "sum": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires."
-   },
-   {
-    "hd": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
-    "pub": "2026-12-28T21:36:00.000Z",
-    "sum": "The missile crossed into Finland due to a \"technical malfunction\" Putin says."
    },
    {
     "hd": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
@@ -17108,8 +17106,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-29T01:15:16.877Z",
-  "lastAttempt": "2026-12-29T01:15:16.877Z",
+  "asOf": "2026-12-29T01:45:15.097Z",
+  "lastAttempt": "2026-12-29T01:45:15.097Z",
   "lastError": null
  },
  "mexicoHomes": {
