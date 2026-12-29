@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T21:15:16.859Z",
+ "generatedAt": "2026-12-29T21:30:14.686Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,16 +7626,11 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-29T21:15:16.859Z",
+  "at": "2026-12-29T21:30:14.686Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
-   "movers",
-   "sectors",
-   "stocks:close",
-   "series",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13996,62 +13991,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T21:15:16.859Z",
-  "lastAttempt": "2026-12-29T21:15:16.859Z",
+  "asOf": "2026-12-29T21:30:14.686Z",
+  "lastAttempt": "2026-12-29T21:30:14.686Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7453.5,
-    "lastTime": 1798578317,
+    "last": 7452.75,
+    "lastTime": 1798579224,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": -1.75,
-    "changePct": -0.023473391234365044,
-    "expectedOpen": 7391.6645182924785,
+    "change": -2.5,
+    "changePct": -0.03353341604909292,
+    "expectedOpen": 7390.920740417826,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28011.5,
-    "lastTime": 1798578319,
-    "settle": 28020.5,
+    "last": 27998.5,
+    "lastTime": 1798579225,
+    "settle": 28020.25,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": -9,
-    "changePct": -0.0321193411966239,
-    "expectedOpen": 24928.322614442997,
+    "change": -21.75,
+    "changePct": -0.07762243377557303,
+    "expectedOpen": 24916.97581220724,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50828,
-    "lastTime": 1798578317,
+    "last": 50821,
+    "lastTime": 1798579212,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 15,
-    "changePct": 0.029520004723200755,
-    "expectedOpen": 50470.834595871136,
+    "change": 8,
+    "changePct": 0.0157440025190404,
+    "expectedOpen": 50463.88378446461,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2705.6,
-    "lastTime": 1798578320,
+    "last": 2703.2,
+    "lastTime": 1798579207,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 0.799951171874909,
-    "changePct": 0.029575242436922236,
+    "change": -1.600048828125182,
+    "changePct": -0.059155900593037,
     "expectedOpen": null,
     "valid": true
    }
@@ -14605,8 +14600,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T21:15:16.859Z",
-  "lastAttempt": "2026-12-29T21:15:16.859Z",
+  "asOf": "2026-12-29T21:30:14.686Z",
+  "lastAttempt": "2026-12-29T21:30:14.686Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15881,7 +15876,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-29T21:15:16.859Z",
+  "lastAttempt": "2026-12-29T21:30:14.686Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16092,44 +16087,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T21:15:16.859Z",
-  "lastAttempt": "2026-12-29T21:15:16.859Z",
+  "asOf": "2026-12-29T21:30:14.686Z",
+  "lastAttempt": "2026-12-29T21:30:14.686Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 140.0734,
-    "time": 1798578909,
+    "price": 139.9504,
+    "time": 1798579823,
     "ref": 140.11,
     "refTime": 1798578000,
-    "change": -0.03660000000002128,
-    "changePct": -0.026122332453087774
+    "change": -0.15960000000001173,
+    "changePct": -0.11391049889373471
    },
    "TSLA": {
     "session": "post",
-    "price": 384.12,
-    "time": 1798578844,
+    "price": 384.13,
+    "time": 1798579789,
     "ref": 384.24,
     "refTime": 1798578000,
-    "change": -0.12000000000000455,
-    "changePct": -0.031230480949407807
+    "change": -0.11000000000001364,
+    "changePct": -0.028627940870292953
    },
    "SPCX": {
     "session": "post",
-    "price": 154.24,
-    "time": 1798578918,
+    "price": 154.5,
+    "time": 1798579790,
     "ref": 154.5,
     "refTime": 1798578000,
-    "change": -0.2599999999999909,
-    "changePct": -0.16828478964400706
+    "change": 0,
+    "changePct": 0
    },
    "ANT": {
     "session": "post",
-    "price": 150.77,
-    "time": 1798578919,
+    "price": 151.15,
+    "time": 1798579824,
     "ref": 150.34,
     "refTime": 1798578001,
-    "change": 0.4300000000000068,
-    "changePct": 0.28601835838765916
+    "change": 0.8100000000000023,
+    "changePct": 0.5387787681255836
    }
   }
  },
@@ -16139,6 +16134,13 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc&.tsrc=rss",
+      "pub": "2026-12-29T21:07:13.000Z",
+      "sum": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029."
+     },
      {
       "hd": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
       "src": "Yahoo Finance",
@@ -16194,13 +16196,6 @@
       "url": "https://finnhub.io/api/news?id=a7b97b75ff0a10bb07c09bc533a9981fb9ad77f2e3cb805fe199c48028c3b6a1",
       "pub": "2026-12-29T18:50:28.000Z",
       "sum": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller’s claims about SoftBank Group’s role in Arm’s revenue added to the pressure."
-     },
-     {
-      "hd": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d9bcfd0cd2159b4b8f5a3dec29a10f070e6d752041b7351ae851edb12a0f28ef",
-      "pub": "2026-12-29T18:40:45.000Z",
-      "sum": "Michael Burry Waits to Strike as AI Rally Danger Builds"
      },
      {
       "hd": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade)",
@@ -16318,12 +16313,10 @@
     "fetched": {
      "Finnhub": 120,
      "Yahoo": 6,
-     "Nasdaq": 11,
+     "Google News": 24,
+     "Nasdaq": 12,
      "Seeking Alpha": 21
-    },
-    "errors": [
-     "Google News: HTTP 429 from news.google.com"
-    ]
+    }
    },
    "TSLA": {
     "items": [
@@ -16505,7 +16498,7 @@
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 14,
+     "Yahoo": 13,
      "Google News": 9,
      "Nasdaq": 7,
      "Seeking Alpha": 7
@@ -16513,6 +16506,20 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Kratos vs Rocket Lab: how the two space stocks compare",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-vs-rocket-lab-two-211054990.html?.tsrc=rss",
+      "pub": "2026-12-29T21:10:54.000Z",
+      "sum": "Investing.com -- The space sector is in a rebuilding phase, not a collapse. The Sep 22, 2026 Investing.com outlook described a hangover after the SpaceX IPO: space stocks ran 50–100% into the listing, then fell as capital rotated into the giant. Read more That article is three months old. Since then, the pure plays have fallen further while SpaceX (SPCX) has recovered."
+     },
+     {
+      "hd": "Jefferies Says SpaceX Could Add 10 Gigawatts of AI Capacity in 2027",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-says-spacex-could-add-204425099.html?.tsrc=rss",
+      "pub": "2026-12-29T20:44:25.000Z",
+      "sum": "Shares rise 1.93% as the target implies nearly six times the computing power SpaceX had installed at the end of September."
+     },
      {
       "hd": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
       "src": "Yahoo Finance",
@@ -16554,20 +16561,6 @@
       "url": "https://finnhub.io/api/news?id=ddec5dc29c6a6555b9e9dcfc4b02871757709a11a4ada958da8109146df893d7",
       "pub": "2026-12-29T19:44:43.000Z",
       "sum": "Key TakeawaysTesla (TSLA) and SpaceX (SPCX) terminated merger discussions on December 7, though Gene Munster expects negotiations to resume in 2027. Alphabet (GOOG) and Amazon (AMZN) reported cloud revenue growth of 103% and 39%, respectively, in the third quarter."
-     },
-     {
-      "hd": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/spacex-made-future-ventures-investors-194430805.html?.tsrc=rss",
-      "pub": "2026-12-29T19:44:30.000Z",
-      "sum": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine."
-     },
-     {
-      "hd": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=134325625f72492374e50713da9c894e3ec77f76e761728b33a74035b804a681",
-      "pub": "2026-12-29T18:56:51.000Z",
-      "sum": "The chipmaker has fallen on hard times, but things might be looking up."
      },
      {
       "hd": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
@@ -16700,6 +16693,13 @@
    "ANT": {
     "items": [
      {
+      "hd": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-faces-unexpected-challenge-heading-210242206.html?.tsrc=rss",
+      "pub": "2026-12-29T21:02:42.000Z",
+      "sum": "Anthropic faces a delicate balance between security and growth."
+     },
+     {
       "hd": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/musk-grok-4-8-is-just-beta-testing-within-spacex-tesla-and-trusted-partners-anthropic-gets-a-little-more-time?ref=yahoofinance&tlnk=yf-261229-wghg6v27&.tsrc=rss",
@@ -16747,13 +16747,6 @@
       "url": "https://finnhub.io/api/news?id=8ca447cf33f5f3036b564c3ed5811dd8339ced0b3966298d3f0cc8199e07c3b2",
       "pub": "2026-12-29T17:59:27.000Z",
       "sum": "Anthropic said it ran the controversial data collection to detect potential fraud like account reselling."
-     },
-     {
-      "hd": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=477e404a765be68f11cfded2e110c9b61816078e5c1383400149587e362dfdf4",
-      "pub": "2026-12-29T17:52:53.000Z",
-      "sum": "Cathie Wood and Jim Cramer are both putting money into Anthropic, PBC (NASDAQ:ANT) after a sharp opening run. ARK's disclosed fund holdings show that Wood's ARK Space and Defense Innovation ETF held 83,696 Anthropic shares as of December 28. Those shares are worth $12,996,315 at the current price, and the fund held none as of"
      },
      {
       "hd": "Anthropic: The IPO Rally Could End Badly",
@@ -16877,19 +16870,33 @@
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 11,
+     "Yahoo": 10,
      "Google News": 16,
      "Nasdaq": 10,
      "Seeking Alpha": 13
     }
    }
   },
-  "asOf": "2026-12-29T21:00:16.668Z",
-  "lastAttempt": "2026-12-29T21:00:16.668Z",
+  "asOf": "2026-12-29T21:30:14.686Z",
+  "lastAttempt": "2026-12-29T21:30:14.686Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Cubans shaken by U.S. strikes fear getting caught up in a wider war",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/29/cubans-wait-uncertainty-their-leaders-stick-an-old-playbook/",
+    "pub": "2026-12-29T21:23:18.000Z",
+    "sum": "Havana residents say they are worried about escalation and government crackdowns as their president vows to resist concessions to Trump."
+   },
+   {
+    "hd": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+    "pub": "2026-12-29T21:17:53.000Z",
+    "sum": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival."
+   },
    {
     "hd": "Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news",
     "src": "AP News",
@@ -17033,8 +17040,8 @@
    {
     "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
     "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
-    "pub": "2026-12-29T18:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
+    "pub": "2026-12-29T18:01:18.000Z",
     "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
    },
    {
@@ -17085,20 +17092,6 @@
     "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
     "pub": "2026-12-29T17:06:00.000Z",
     "sum": "To see how Finland has long prepared for a potential crisis, CBS News went inside the nuclear shelters beneath Helsinki."
-   },
-   {
-    "hd": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-    "pub": "2026-12-29T16:47:55.000Z",
-    "sum": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia."
-   },
-   {
-    "hd": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
-    "pub": "2026-12-29T15:53:00.000Z",
-    "sum": "A Ukrainian official says that Russia and Ukraine are set to swap 700 prisoners of war this week"
    }
   ],
   "feeds": [
@@ -17117,8 +17110,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-29T21:00:16.668Z",
-  "lastAttempt": "2026-12-29T21:00:16.668Z",
+  "asOf": "2026-12-29T21:30:14.686Z",
+  "lastAttempt": "2026-12-29T21:30:14.686Z",
   "lastError": null
  },
  "mexicoHomes": {
