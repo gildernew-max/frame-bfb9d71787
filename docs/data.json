@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T20:45:17.982Z",
+ "generatedAt": "2026-12-29T21:00:16.668Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-29T20:45:17.982Z"
+   "checkedAt": "2026-12-29T21:00:16.668Z"
   },
   "quotes": {
    "NVDA": {
@@ -7662,13 +7662,14 @@
   "closeFetchedFor": "2026-12-28"
  },
  "lastRun": {
-  "at": "2026-12-29T20:45:17.982Z",
+  "at": "2026-12-29T21:00:16.668Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14636,8 +14637,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T20:45:17.982Z",
-  "lastAttempt": "2026-12-29T20:45:17.982Z",
+  "asOf": "2026-12-29T21:00:16.668Z",
+  "lastAttempt": "2026-12-29T21:00:16.668Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15912,7 +15913,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-29T20:45:17.982Z",
+  "lastAttempt": "2026-12-29T21:00:16.668Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15942,95 +15943,95 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-29T20:45:17.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-29T21:00:01.000Z",
   "sessionDate": "2026-12-29",
   "gainers": [
    {
     "s": "NGL",
     "n": "NGL ENERGY PARTNERS LP",
-    "ch": 11.24,
-    "px": 17.12,
-    "cap": 2119700736,
-    "t": 1798577086
+    "ch": 11.96,
+    "px": 17.23,
+    "cap": 2133320064,
+    "t": 1798577998
    },
    {
     "s": "IONQ",
     "n": "IonQ, Inc.",
-    "ch": 8.49,
-    "px": 32.08,
-    "cap": 14849251328,
-    "t": 1798577117
+    "ch": 8.52,
+    "px": 32.09,
+    "cap": 14853879808,
+    "t": 1798578000
    },
    {
     "s": "MRNA",
     "n": "Moderna, Inc.",
-    "ch": 7.7,
-    "px": 252.905,
-    "cap": 102330662912,
-    "t": 1798577115
+    "ch": 6.89,
+    "px": 251,
+    "cap": 101559861248,
+    "t": 1798578000
    },
    {
     "s": "BEP",
     "n": "Brookfield Renewable Partners I",
-    "ch": 6.37,
-    "px": 36.88,
-    "cap": 25212239872,
-    "t": 1798577117
+    "ch": 6.75,
+    "px": 37.01,
+    "cap": 25301110784,
+    "t": 1798578000
    },
    {
-    "s": "USAR",
-    "n": "USA Rare Earth, Inc.",
-    "ch": 6.31,
-    "px": 7.3303,
-    "cap": 2751207680,
-    "t": 1798577117
+    "s": "INSW",
+    "n": "International Seaways, Inc.",
+    "ch": 6.09,
+    "px": 118.14,
+    "cap": 6043492864,
+    "t": 1798577999
    }
   ],
   "losers": [
    {
     "s": "MAAS",
     "n": "Maase Inc.",
-    "ch": -39.15,
-    "px": 12.37,
-    "cap": 5469711872,
-    "t": 1798577115
+    "ch": -40.63,
+    "px": 12.07,
+    "cap": 5337059328,
+    "t": 1798578001
    },
    {
     "s": "PLBL",
     "n": "Polibeli Group Ltd",
-    "ch": -16.48,
-    "px": 6.565,
-    "cap": 2405333760,
-    "t": 1798577039
+    "ch": -15.39,
+    "px": 6.65,
+    "cap": 2436476672,
+    "t": 1798578000
    },
    {
     "s": "PURR",
     "n": "Hyperliquid Strategies Inc",
-    "ch": -8.27,
-    "px": 7.485,
-    "cap": 2073410176,
-    "t": 1798577117
+    "ch": -8.46,
+    "px": 7.47,
+    "cap": 2069254912,
+    "t": 1798578000
    },
    {
     "s": "AGLT",
     "n": "Agility Robotics, Inc.",
-    "ch": -7.36,
-    "px": 14.6931,
-    "cap": 3557050880,
-    "t": 1798577114
+    "ch": -7.25,
+    "px": 14.71,
+    "cap": 3561142272,
+    "t": 1798578001
    },
    {
     "s": "GLXY",
     "n": "Galaxy Digital Inc.",
-    "ch": -5.96,
-    "px": 10.015,
-    "cap": 3863155712,
-    "t": 1798577116
+    "ch": -6.29,
+    "px": 9.98,
+    "cap": 3849654784,
+    "t": 1798578001
    }
   ],
-  "asOf": "2026-12-29T20:45:17.982Z",
-  "lastAttempt": "2026-12-29T20:45:17.982Z",
+  "asOf": "2026-12-29T21:00:16.668Z",
+  "lastAttempt": "2026-12-29T21:00:16.668Z",
   "lastError": null
  },
  "sectors": {
@@ -16040,91 +16041,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 166.28,
-    "d": -0.63,
-    "t": 1798577116
+    "px": 166.3,
+    "d": -0.62,
+    "t": 1798577999
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 115.99,
+    "px": 116,
     "d": -0.86,
-    "t": 1798577115
+    "t": 1798577999
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 118.39,
-    "d": -0.1,
-    "t": 1798577108
+    "px": 118.44,
+    "d": -0.06,
+    "t": 1798577995
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 55.97,
-    "d": -0.03,
-    "t": 1798577113
+    "px": 55.95,
+    "d": -0.05,
+    "t": 1798577999
    },
    {
     "s": "XLV",
     "n": "Health Care",
     "px": 181.73,
     "d": 0.21,
-    "t": 1798577117
+    "t": 1798578000
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 169.1,
-    "d": -0.33,
-    "t": 1798577110
+    "px": 169.14,
+    "d": -0.31,
+    "t": 1798577999
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 89.13,
-    "d": -0.18,
-    "t": 1798577117
+    "px": 89.22,
+    "d": -0.08,
+    "t": 1798577998
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 63.1,
-    "d": 1.28,
-    "t": 1798577111
+    "px": 63.12,
+    "d": 1.32,
+    "t": 1798577997
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 43.6,
-    "d": -0.08,
-    "t": 1798577111
+    "px": 43.61,
+    "d": -0.06,
+    "t": 1798577997
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 44.86,
-    "d": -0.72,
-    "t": 1798577111
+    "px": 44.88,
+    "d": -0.68,
+    "t": 1798577995
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 49.93,
-    "d": 0.11,
-    "t": 1798577115
+    "px": 49.98,
+    "d": 0.22,
+    "t": 1798577997
    }
   ],
-  "sessionTime": "2026-12-29T20:45:17.000Z",
+  "sessionTime": "2026-12-29T21:00:00.000Z",
   "sessionDate": "2026-12-29",
-  "asOf": "2026-12-29T20:45:17.982Z",
-  "lastAttempt": "2026-12-29T20:45:17.982Z",
+  "asOf": "2026-12-29T21:00:16.668Z",
+  "lastAttempt": "2026-12-29T21:00:16.668Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T14:30:13.806Z",
-  "lastAttempt": "2026-12-29T14:30:13.806Z",
+  "asOf": "2026-12-29T21:00:16.668Z",
+  "lastAttempt": "2026-12-29T21:00:16.668Z",
   "items": {
    "NVDA": {
     "session": "pre",
@@ -16170,6 +16171,20 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/29/what-would-it-take-for-a-usd10-000-investment-in-nvidia-stock-to-double-by-2030/?.tsrc=rss",
+      "pub": "2026-12-29T20:36:01.000Z",
+      "sum": "The chipmaker's stock has taken a beating, but there's a path to a huge rebound rally."
+     },
+     {
+      "hd": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-trading-just-15-202538137.html?.tsrc=rss",
+      "pub": "2026-12-29T20:25:38.000Z",
+      "sum": "Nvidia's China Controversy Has Wall Street Watching as a $284 Stock Scenario Emerges"
+     },
      {
       "hd": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
       "src": "Yahoo Finance",
@@ -16218,20 +16233,6 @@
       "url": "https://finnhub.io/api/news?id=d9bcfd0cd2159b4b8f5a3dec29a10f070e6d752041b7351ae851edb12a0f28ef",
       "pub": "2026-12-29T18:40:45.000Z",
       "sum": "Michael Burry Waits to Strike as AI Rally Danger Builds"
-     },
-     {
-      "hd": "Forget Nvidia: Boeing Has More to Lose From China’s Answer to the Chip Law",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e298be09bbfff7e23c96d41b13de4330e441b960305c45e5a00ff5d8bc1d99da",
-      "pub": "2026-12-29T18:36:21.000Z",
-      "sum": "Key TakeawaysPresident Trump said Sunday he won’t sign the chip export bill, but it’s still set to become law, and China has promised countermeasures. Boeing looks more exposed than Nvidia, since Xiamen Airlines’ order for 50 737-8s, worth about $7."
-     },
-     {
-      "hd": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6c5ae62f76f6c1de126726ccf2f035f7aa700c0dad6800e60c8b37edb0f99ffb",
-      "pub": "2026-12-29T18:35:23.000Z",
-      "sum": "Key TakeawaysNvidia is down 25% in 2026 while AMD is up 122%, leaving Nvidia priced far below its own history and AMD near its five-year average. Nvidia grew revenue faster than AMD last quarter at much higher gross margins, and analysts expect its earnings to keep rising."
      },
      {
       "hd": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade)",
@@ -16348,27 +16349,50 @@
     ],
     "fetched": {
      "Finnhub": 120,
-     "Yahoo": 8,
-     "Google News": 24,
+     "Yahoo": 6,
      "Nasdaq": 11,
      "Seeking Alpha": 21
-    }
+    },
+    "errors": [
+     "Google News: HTTP 429 from news.google.com"
+    ]
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/29/teslas-optimus-vs-agilitys-digit-only-1-humanoid-robot-has-paying-customers-today/?.tsrc=rss",
+      "pub": "2026-12-29T20:36:01.000Z",
+      "sum": "Agility secured commercial customers before Tesla, but does that make it the better investment?"
+     },
+     {
+      "hd": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-grok-4-8-is-just-beta-testing-within-spacex-tesla-and-trusted-partners-anthropic-gets-a-little-more-time?ref=yahoofinance&tlnk=yf-261229-wghg6v27&.tsrc=rss",
+      "pub": "2026-12-29T20:33:38.000Z",
+      "sum": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 is being tested only inside SpaceX and Tesla and with trusted partners, days after promising at least a beta version shortly after Christmas."
+     },
+     {
+      "hd": "Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-dips-nhtsa-expands-202906963.html?.tsrc=rss",
+      "pub": "2026-12-29T20:29:06.000Z",
+      "sum": "U.S. Safety Agency Broadens Tesla Investigation More Than 21-Fold, Putting Millions of Vehicles Under Scrutiny"
+     },
+     {
+      "hd": "Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-faces-fresh-multimillion-202124166.html?.tsrc=rss",
+      "pub": "2026-12-29T20:21:24.000Z",
+      "sum": "Tesla's signature vehicle design faces mounting regulatory scrutiny."
+     },
      {
       "hd": "Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla?",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=ddec5dc29c6a6555b9e9dcfc4b02871757709a11a4ada958da8109146df893d7",
       "pub": "2026-12-29T19:44:43.000Z",
       "sum": "Key TakeawaysTesla (TSLA) and SpaceX (SPCX) terminated merger discussions on December 7, though Gene Munster expects negotiations to resume in 2027. Alphabet (GOOG) and Amazon (AMZN) reported cloud revenue growth of 103% and 39%, respectively, in the third quarter."
-     },
-     {
-      "hd": "US Expands Probe of Tesla Door Handles to 3.7 Million Vehicles",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUxwaFRiWjNDYTh1R0RoellrYWFQbmZmYTVxempkbnlTTnpJZTMxSVJrR0VLMWdUN2F2djN3ZTBLRTUzZGJhNzlXV2t1NkVaWkJxWUdURGlwdXRvUzczcnlNdHVQU0dJa1RsS0hzSkF6aml1dHVwVmQ1NGJtZHg4UGtWMDNRWmtBaTI2NWtkZGgxR1EtNTdyV0VjMTdldEJkLTRBYmY5eGs4UG9IV3NaZW16NA?oc=5",
-      "pub": "2026-12-29T19:18:14.000Z",
-      "sum": "Shares edge 0.13% higher as U.S. safety regulators move to a deeper review that could lead to a recall request."
      },
      {
       "hd": "Tesla Has Started 3 Years in a Row With a Brutal Drop: Why Bulls Buy the Dip",
@@ -16390,41 +16414,6 @@
       "url": "https://finnhub.io/api/news?id=74ea7cd0bfba4a04b55e14046c5b968287f467a0d8ef6c89eaf06b195cbbb577",
       "pub": "2026-12-29T17:14:31.000Z",
       "sum": "In August, Cathie Wood‘s chief futurist, Brett Winton, expected Tesla (NASDAQ:TSLA) and SpaceX (NASDAQ:SPCX) to announce a merger by year-end. Now Winton expects talks to restart within three to six months, Stocktwits reported Tuesday, citing his CNBC interview. Elon Musk’s..."
-     },
-     {
-      "hd": "Autonomous Driving, Robotics, and Energy Storage Drive Tesla’s (TSLA) Physical AI Thesis",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=90a07fc4c5302c1b37af0082d9e3b5e4ca37ab4533c8935cea380b8938d20ff9",
-      "pub": "2026-12-29T16:39:37.000Z",
-      "sum": "Nightview Capital, an investment management company, released its Q3 2026 investor letter for the Nightview Fund. The letter can be downloaded here. The firm compared the current artificial intelligence boom to Britain’s railway speculation in the 1840s, highlighting how correctly identifying transformative technologies does not necessarily translate into successful investments, particularly when valuations become excessive."
-     },
-     {
-      "hd": "Amazon Is the ‘Best Robotics Play in the Market’ — ‘Even Better Than Tesla,’ Says Joseph Carlson",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c4fe0dd857d42f7ecebc9cae18cc134233acd54d903541b3986de386e0efe176",
-      "pub": "2026-12-29T16:16:56.000Z",
-      "sum": "Investor Joseph Carlson sees Amazon (NASDAQ:AMZN) as a better bet on robotics than Tesla (NASDAQ:TSLA). He thinks robots could help Amazon sell more without hiring at the same pace, lifting its profit margins. \"Amazon, I believe, is the best robotics..."
-     },
-     {
-      "hd": "Jeff Bezos-backed Slate Auto starts building its $24,950 electric truck as Tesla’s Cybertruck winds down",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ccf679b9eafc8f510e1c750c13ee8973285fb74b7d71590bd4b9f78f74c5c200",
-      "pub": "2026-12-29T16:14:47.000Z",
-      "sum": "The two-seat pickup has manual windows and a projected 205-mile range. New buyers could wait until July 2027, months after the first deliveries are due."
-     },
-     {
-      "hd": "Owning a Cybercab Nets Out to About “$8 a Ride,” per Jason Calacanis. That’s a Problem for Uber",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=aa8c079965b29b03995d8577cf32a8309d25304a16f2655e5af76bb6dd9d39f1",
-      "pub": "2026-12-29T16:07:10.000Z",
-      "sum": "Key TakeawaysTesla (TSLA:NASDAQ) has started delivering Cybercabs to private owners. Jason Calacanis puts the all-in cost of owning one at about $800 a month, or $8 a ride at 100 rides a month."
-     },
-     {
-      "hd": "NHTSA Expands Probe Into Tesla Door Handle Failures",
-      "src": "Nasdaq",
-      "url": "https://www.nasdaq.com/articles/nhtsa-expands-probe-tesla-door-handle-failures",
-      "pub": "2026-12-29T13:43:59.000Z",
-      "sum": "(RTTNews) - The National Highway Traffic Safety Administration has initiated an engineering analysis into Tesla's (TSLA) door handles, which prevent further entry and potentially entrap vehicle occupants."
      },
      {
       "hd": "Tesla door handles face broader NHTSA engineering analysis",
@@ -16530,11 +16519,25 @@
       "url": "https://finnhub.io/api/news?id=90dc6373f76a0bc4d9681801665c9789066a16dacf550854f7a8290786fb0164",
       "pub": "2026-12-25T13:00:05.000Z",
       "sum": "SpaceX’s eventful 2026 included xAI and Cursor acquisitions, a record $80B+ IPO, volatile trading, and proposed merger talks with Tesla."
+     },
+     {
+      "hd": "Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=2c8372f7438c7d55d93368ecfeccb90ff96ac79c04406edd389265f114c0124d",
+      "pub": "2026-12-25T08:00:06.000Z",
+      "sum": "Tesla’s 2026 highlights included a flying Roadster reveal, failed SpaceX merger talks, and plans for a $100B+ Texas chip facility."
+     },
+     {
+      "hd": "Tesla Stock Is Up on Christmas Eve. Why December 2026 Still Broke a Winning Streak.",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1k4cnl0S1lJNjZ2c0pxekVacDlCMWk2MnpCNGh6QmFaSVhjalJ3cFpEeGZTRkxxT2U2RkVJTDZaMEszd0JLWWd1YjR3OGR2dzkxR2plU2FHUVZ3Ry1CWEJncnRtbnhsbVBhbDBMdTl6Mzh2dGZDeTN1ZjNrOHBiZ0xVZHFMZnBNRE5ZdjJ3dkRzQ2dIN1ZFM2hSYjE?oc=5",
+      "pub": "2026-12-24T15:51:00.000Z",
+      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 12,
+     "Yahoo": 14,
      "Google News": 9,
      "Nasdaq": 7,
      "Seeking Alpha": 7
@@ -16542,6 +16545,20 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-grok-4-8-is-just-beta-testing-within-spacex-tesla-and-trusted-partners-anthropic-gets-a-little-more-time?ref=yahoofinance&tlnk=yf-261229-wghg6v27&.tsrc=rss",
+      "pub": "2026-12-29T20:33:38.000Z",
+      "sum": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 is being tested only inside SpaceX and Tesla and with trusted partners, days after promising at least a beta version shortly after Christmas."
+     },
+     {
+      "hd": "SpaceX Seeks FCC Approval for 605 Satellite \"Lunarlink\" Network Around the Moon",
+      "src": "Yahoo Finance",
+      "url": "https://www.cryptoprowl.com/releases/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-network-around-the-moon-8563?.tsrc=rss",
+      "pub": "2026-12-29T20:17:00.000Z",
+      "sum": "SpaceX (NASDAQ: $SPCX) has asked the Federal Communications Commission for permission to launch 605 satellites for..."
+     },
      {
       "hd": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
       "src": "Yahoo Finance",
@@ -16585,20 +16602,6 @@
       "sum": "The chipmaker has fallen on hard times, but things might be looking up."
      },
      {
-      "hd": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=124a0a44093a48995c338c0d60ae1781e85aab2e0f11a2184a4aff59019f3426",
-      "pub": "2026-12-29T18:30:57.000Z",
-      "sum": "Investing.com -- SpaceX (NASDAQ:SPCX) has asked the Federal Communications Commission for permission to launch Lunarlink, a 605-satellite network designed to bring high-speed internet and communications to the Moon. SpaceX shares rose 2.3% in Tuesday trading after the filing came out, reversing earlier losses."
-     },
-     {
-      "hd": "SpaceX seeks US approval for Lunarlink satellite network around moon",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
-      "pub": "2026-12-29T17:48:07.000Z",
-      "sum": "SpaceX plans to deploy 288 satellites in lunar orbit and 317 satellites to support communications aboard Starship and other spacecraft traveling between Earth and the Moon"
-     },
-     {
       "hd": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
       "src": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3E1ODI4UTdCSWtNYUdrSDN1OUdPQ290bElSa2hYTUFqVVBSbnplMnFJS1FiSk9EVHZlemJQYWtuU25aUXptbkpaMVIySkxVQThpblgyQWhvdVdtVjZRSW5jbmFMdHM2UFoxNFZWRHdwUUxLY2MwVFZSYmY3MTRTVEdOZlplY2k0cGdRRmJnclRvWWdRaTRsQTln?oc=5",
@@ -16611,13 +16614,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWG9ESHFkZjRVT0tHMVduWDdVMkZkVlI5ZUJOVmZNQzVyeGt6SWw1MGdSQzlyUVMwd0lYWGdKaVFZeGtYMU1SZlp6NHBKZkNVeUtycTE1ZWM3TS1QOXljTzJidmM?oc=5",
       "pub": "2026-12-29T17:38:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Cathie Wood's Futurist Expects Tesla-SpaceX Talks to Restart as Valuation Gap Hits $573B",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=74ea7cd0bfba4a04b55e14046c5b968287f467a0d8ef6c89eaf06b195cbbb577",
-      "pub": "2026-12-29T17:14:31.000Z",
-      "sum": "In August, Cathie Wood‘s chief futurist, Brett Winton, expected Tesla (NASDAQ:TSLA) and SpaceX (NASDAQ:SPCX) to announce a merger by year-end. Now Winton expects talks to restart within three to six months, Stocktwits reported Tuesday, citing his CNBC interview. Elon Musk’s..."
      },
      {
       "hd": "SpaceX Asks to Launch Satellite Network for Moon Communications",
@@ -16716,6 +16712,13 @@
       "url": "https://finnhub.io/api/news?id=3c5a82eb200fdad91f3cbb102c06ce34da8d74276ceac1477cda9472c4d11600",
       "pub": "2026-12-28T16:04:31.000Z",
       "sum": "Microsoft shares are edging lower Monday. Forecasts cited in a Morgan Stanley research note suggest SpaceX could outspend Microsoft in 2027."
+     },
+     {
+      "hd": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+      "src": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vXzdpLS1NTl80NUFNRXY5bUpUXzljRmk2QVRsTzRmVXBGWm5LcVNuYjhmZDVPX3VIdjFMdVpuMzJWaFhQRURrYVg1Qk1MUU5LR1hMUFF1d2JOWWVpUnpkUm9OUGlLTlluRWRrc242MHk?oc=5",
+      "pub": "2026-12-28T05:01:44.000Z",
+      "sum": ""
      }
     ],
     "fetched": {
@@ -16728,6 +16731,13 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-grok-4-8-is-just-beta-testing-within-spacex-tesla-and-trusted-partners-anthropic-gets-a-little-more-time?ref=yahoofinance&tlnk=yf-261229-wghg6v27&.tsrc=rss",
+      "pub": "2026-12-29T20:33:38.000Z",
+      "sum": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 is being tested only inside SpaceX and Tesla and with trusted partners, days after promising at least a beta version shortly after Christmas."
+     },
      {
       "hd": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
       "src": "Yahoo Finance",
@@ -16783,13 +16793,6 @@
       "url": "https://seekingalpha.com/article/4980900-anthropic-the-ipo-rally-could-end-badly?source=feed_symbol_ANT",
       "pub": "2026-12-29T17:22:47.000Z",
       "sum": "The bear case on Anthropic: Q3 margin fell to 8.2%, compute costs hit 58% of revenue, and $900.9 billion in future compute commitments pose risks."
-     },
-     {
-      "hd": "Arm Is Up 63% in 2026 but Still 59% Below Its High: Take Profits, or Buy More?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b9224ebe6ec78d378d7c871b3aa8ab26f09fdd368d9ef5457ce309e6ca1512d6",
-      "pub": "2026-12-29T17:21:14.000Z",
-      "sum": "Key TakeawaysArm is up 63. 1% in 2026 after a volatile December that brought a short seller’s attack and a new partnership with Anthropic."
      },
      {
       "hd": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -16913,12 +16916,54 @@
     }
    }
   },
-  "asOf": "2026-12-29T20:30:19.154Z",
-  "lastAttempt": "2026-12-29T20:30:19.154Z",
+  "asOf": "2026-12-29T21:00:16.668Z",
+  "lastAttempt": "2026-12-29T21:00:16.668Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFdISjdMVXBLdUROLXctMW9XMHVPLXViWS1UZVpvV2tpcFBPT0RoRm5haUFFdnBNZ01xckd6U2t5TTV5ODczTmpBekU4VldsVVhreVJ6ZnF2cGJkWlZ4MXRrcC1JRUQ0QXFGX1l5V3M2bjVwWmM1ZDF2QVI4RUNHOWNXY0JrWTR3Sk9FV1dXaWtNa2NnM3pWVktjRjcxc1o2VXZaQw?oc=5",
+    "pub": "2026-12-29T20:53:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-29T20:40:58.000Z",
+    "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+   },
+   {
+    "hd": "US and Cuban diplomats spar at United Nations over airstrikes",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+    "pub": "2026-12-29T20:40:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "pub": "2026-12-29T20:37:48.000Z",
+    "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
+   },
+   {
+    "hd": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
+    "pub": "2026-12-29T20:28:09.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+    "src": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanhub0dpRlprQzhFakU1ekVCRmZZMl82UU5OS0toMGp5TzJaOHNhamZGTFRXN3RNaGhkcnNUeFYzQ0N0NGNVb2lDcHBxUTN5cXdFMlNBZkduLUNvSWhzVDN4aWQzak90QVV0NHNpQkUyZE9uSDdNVDR0c1VyY1I1YjlmYjhkaUJsWE5vNGhYSFNBRmVFTWhTSEZuVWFBSU5PRjBVbVA4QWRqbjYxNnR1UQ?oc=5",
+    "pub": "2026-12-29T20:12:00.000Z",
+    "sum": ""
+   },
    {
     "hd": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
     "src": "The New York Times",
@@ -16932,13 +16977,6 @@
     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
     "pub": "2026-12-29T19:54:01.000Z",
     "sum": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police."
-   },
-   {
-    "hd": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-29T19:53:33.000Z",
-    "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
    },
    {
     "hd": "What Trump’s Cuba Attack Means for 2027",
@@ -16983,13 +17021,6 @@
     "sum": ""
    },
    {
-    "hd": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
-    "pub": "2026-12-29T19:04:40.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
@@ -16997,10 +17028,10 @@
     "sum": "Elon Musk's company insisted it found “extensive” unauthorized drone use by Kyiv."
    },
    {
-    "hd": "US and Cuban diplomats spar at United Nations over airstrikes",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
-    "pub": "2026-12-29T18:57:00.000Z",
+    "hd": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGlSSDI2Yi1SX18xQWZVc0pqeVJOV2dQbDhLUVRoZktIVTFaQ3FZMnl2Z3pFNXYtdFUwXzZ3bnIwcnBNRHpraG9ZYW1NZldEd1I1WWx2TVpBb1o5Uk9rdkd3M0xacERTdUhiYk01X3lYVUNVZW1SWnRpWW81WHF6ekxWSks1YmlJbDJobFhkZGtBUTF6ZHZzM2JxMGlkNFJhdFdmTE10RXFpLXBYSnV0dFZn?oc=5",
+    "pub": "2026-12-29T18:45:06.000Z",
     "sum": ""
    },
    {
@@ -17100,34 +17131,6 @@
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
     "pub": "2026-12-29T15:53:00.000Z",
     "sum": "A Ukrainian official says that Russia and Ukraine are set to swap 700 prisoners of war this week"
-   },
-   {
-    "hd": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862",
-    "pub": "2026-12-29T15:46:11.000Z",
-    "sum": "Cameroon's defense ministry says 12 soldiers were killed in a weekend ambush by Islamist militants in the Lake Chad region"
-   },
-   {
-    "hd": "Trump’s justification for Cuba strikes falls flat in Washington",
-    "src": "Politico",
-    "url": "https://www.politico.com/news/2026/12/29/trump-administration-assessment-cuba-01228995",
-    "pub": "2026-12-29T15:00:00.000Z",
-    "sum": "Current and former officials said their closed-door discussions had included few if any concerns about Cuban attacks against the homeland."
-   },
-   {
-    "hd": "FAA Extends Cuba Airspace Ban, Trump Defends Attack On Cuba: Live Updates",
-    "src": "HuffPost",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40OWRJQzNSLVBNNVRzdUJLYmlrUUdaRUtKRDlwVU5pX2FfNnFfQ0R4cHhmY2dUM2VrY1hZWHZ5OFRHTURiOE5WTHJpaHFFMXlyc3p5b2Z4WjNIY3lHTF9MLWdBT3NCRXpQT3R4aDd2em1LZUVIN1RVWHJR0gF_QVVfeXFMUGVhSGVQRl9Xb3gtTi15MUtzbVFja19RNXk0OFdBSHpIY0FnbWxCWjZReFptTHlIQzRkQkdKdm1JMm5qdU00VjBnNWVXWVRQMGx2cENGdEFrYks1RGFKVkRyZS03MkhwZWJlNmtWbE10Um5pUFZ3SkxOVlV0ZmpIVQ?oc=5",
-    "pub": "2026-12-29T14:50:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHFLQlhya1RESmNEdkxHNWV5SDBhcTFhdG1UcDZvTGRydlNXS1M4c2hCSWRZS1AzdGpBZFVzUm54RHljSEdvM2cwbWo0TEhUWXZORzYxdmZpV29ySnVLYWRFaGl1YlNtRDVTMG1vM1BuX055QVJKVlF2Rm1KS3FkS3h4NTl6d0tRTHkyVC1vcVp2b2di?oc=5",
-    "pub": "2026-12-29T14:45:12.000Z",
-    "sum": "Ivory Coast has started sending 750 troops to Haiti to help the police fight gangs, according to state-run media"
    }
   ],
   "feeds": [
@@ -17146,8 +17149,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-29T20:30:19.154Z",
-  "lastAttempt": "2026-12-29T20:30:19.154Z",
+  "asOf": "2026-12-29T21:00:16.668Z",
+  "lastAttempt": "2026-12-29T21:00:16.668Z",
   "lastError": null
  },
  "mexicoHomes": {
