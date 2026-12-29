@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T08:51:39.364Z",
+ "generatedAt": "2026-12-29T09:00:17.274Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7621,8 +7621,13 @@
   "closeFetchedFor": "2026-12-28"
  },
  "lastRun": {
-  "at": "2026-12-29T08:51:39.364Z",
+  "at": "2026-12-29T09:00:17.274Z",
   "ran": [
+   "alerts",
+   "stockNews",
+   "worldNews",
+   "extended",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13981,62 +13986,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T08:45:14.583Z",
-  "lastAttempt": "2026-12-29T08:45:14.583Z",
+  "asOf": "2026-12-29T09:00:17.274Z",
+  "lastAttempt": "2026-12-29T09:00:17.274Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7484.75,
-    "lastTime": 1798533305,
+    "last": 7479.5,
+    "lastTime": 1798534218,
     "settle": 7481.5,
     "settleDate": "2026-12-28",
     "indexClose": 7418.97,
-    "change": 3.25,
-    "changePct": 0.043440486533449174,
-    "expectedOpen": 7422.19283666377,
+    "change": -2,
+    "changePct": -0.02673260709750719,
+    "expectedOpen": 7416.986715899218,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28236,
-    "lastTime": 1798533313,
+    "last": 28217.25,
+    "lastTime": 1798534227,
     "settle": 28186.5,
     "settleDate": "2026-12-28",
     "indexClose": 25090.63,
-    "change": 49.5,
-    "changePct": 0.1756159863764568,
-    "expectedOpen": 25134.693157362566,
+    "change": 30.75,
+    "changePct": 0.10909477941567772,
+    "expectedOpen": 25118.002567452506,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50772,
-    "lastTime": 1798533310,
+    "last": 50730,
+    "lastTime": 1798534227,
     "settle": 50842,
     "settleDate": "2026-12-28",
     "indexClose": 50481.92,
-    "change": -70,
-    "changePct": -0.13768144447504033,
-    "expectedOpen": 50412.41576334526,
+    "change": -112,
+    "changePct": -0.2202903111600645,
+    "expectedOpen": 50370.713221352424,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2706.9,
-    "lastTime": 1798533311,
+    "last": 2705.1,
+    "lastTime": 1798534217,
     "settle": 2712.300048828125,
     "settleDate": "2026-12-28",
     "indexClose": null,
-    "change": -5.400048828124909,
-    "changePct": -0.19909481734729353,
+    "change": -7.200048828125091,
+    "changePct": -0.2654591563804285,
     "expectedOpen": null,
     "valid": true
    }
@@ -14590,8 +14595,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T08:45:14.583Z",
-  "lastAttempt": "2026-12-29T08:45:14.583Z",
+  "asOf": "2026-12-29T09:00:17.274Z",
+  "lastAttempt": "2026-12-29T09:00:17.274Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15866,7 +15871,7 @@
    13.4
   ],
   "asOf": "2026-12-28T13:15:39.555Z",
-  "lastAttempt": "2026-12-29T08:51:39.364Z",
+  "lastAttempt": "2026-12-29T09:00:17.274Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16077,13 +16082,13 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T01:00:17.398Z",
-  "lastAttempt": "2026-12-29T01:00:17.398Z",
+  "asOf": "2026-12-29T09:00:17.274Z",
+  "lastAttempt": "2026-12-29T09:00:17.274Z",
   "items": {
    "NVDA": {
     "session": "post",
     "price": 141.81,
-    "time": 1798505998,
+    "time": 1798505700,
     "ref": 141.85,
     "refTime": 1798491600,
     "change": -0.03999999999999204,
@@ -16092,7 +16097,7 @@
    "TSLA": {
     "session": "post",
     "price": 385.1894,
-    "time": 1798505972,
+    "time": 1798505700,
     "ref": 385.83,
     "refTime": 1798491600,
     "change": -0.6406000000000063,
@@ -16101,7 +16106,7 @@
    "SPCX": {
     "session": "post",
     "price": 154.59,
-    "time": 1798505945,
+    "time": 1798505700,
     "ref": 154.47,
     "refTime": 1798491600,
     "change": 0.12000000000000455,
@@ -16110,7 +16115,7 @@
    "ANT": {
     "session": "post",
     "price": 154.6516,
-    "time": 1798505997,
+    "time": 1798505700,
     "ref": 154.16,
     "refTime": 1798491601,
     "change": 0.49160000000000537,
@@ -16124,6 +16129,27 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "BUZZ HPC president says data center deposits for AI tenants have tripled in three months",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/crypto/innovation/buzz-hpc-president-says-data-center-deposits-for-ai-tenants-have-tripled-in-three-months?.tsrc=rss",
+      "pub": "2026-12-29T08:35:54.000Z",
+      "sum": "For most of the past two years, the AI build-out ran on a simple assumption: demand for computing power would keep growing, and anyone with chips and a customer could find a place to plug them in. That assumption has been tested this fall. Nvidia, the chipmaker at the center of the AI boom, went..."
+     },
+     {
+      "hd": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+      "pub": "2026-12-29T08:27:42.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/?.tsrc=rss",
+      "pub": "2026-12-29T08:20:02.000Z",
+      "sum": "According to reports, SpaceX is set to spend $250 billion on Nvidia chips in 2027."
+     },
      {
       "hd": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
       "src": "Yahoo Finance",
@@ -16165,20 +16191,6 @@
       "url": "https://finnhub.io/api/news?id=01b565c65d5603bb2314bc3d9c00860a992a163412b8ca1c09bc11520a17bb51",
       "pub": "2026-12-29T03:03:00.000Z",
       "sum": "Two chip giants carry almost half the load."
-     },
-     {
-      "hd": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=a0ee439eaae4d6eb344a39b6bec50a15f3a46ded1b24487cdf2fd99201049400",
-      "pub": "2026-12-29T02:45:39.000Z",
-      "sum": "Investing.com -- Singapore has filed criminal charges against Megaspeed International over its alleged involvement in the illegal transfer of Nvidia-powered servers, stepping up efforts to curb the diversion of restricted artificial intelligence chips to China."
-     },
-     {
-      "hd": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=0f145c0028b76ab7eb4d83ee22a6690f38acb5673e33912757e84ee207d3dec9",
-      "pub": "2026-12-29T01:20:03.000Z",
-      "sum": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company."
      },
      {
       "hd": "Nvidia: Governance Issues And Political Scrutiny Create A Turbulent '27 (Downgrade)",
@@ -16291,19 +16303,12 @@
       "url": "https://finnhub.io/api/news?id=e38c31d5bf1369f7e58583bdd8498cb991870f65869733e8c35b23b575e24899",
       "pub": "2026-12-28T07:08:03.000Z",
       "sum": "NVIDIA stock fell about 3% premarket Monday as tighter U.S. AI chip export rules and strikes on Cuba fueled a tech sell-off."
-     },
-     {
-      "hd": "'Nvidia reshuffles a key organization for testing its AI chips' - Business Insider Exclusive",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=9f4fb54c8290cca581373a775a07eefbcb22c2d2f3191ee358c43d80683e5154",
-      "pub": "2026-12-28T06:18:27.000Z",
-      "sum": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12"
      }
     ],
     "fetched": {
      "Finnhub": 112,
-     "Yahoo": 12,
-     "Google News": 29,
+     "Yahoo": 13,
+     "Google News": 28,
      "Nasdaq": 7,
      "Seeking Alpha": 21
     }
@@ -16497,6 +16502,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/29/elon-musk-just-gave-nvidia-and-spacex-investors-great-news-for-2027/?.tsrc=rss",
+      "pub": "2026-12-29T08:20:02.000Z",
+      "sum": "According to reports, SpaceX is set to spend $250 billion on Nvidia chips in 2027."
+     },
+     {
       "hd": "SpaceX uncovers troubling details behind its Starlink limits",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=5e6cd297a2e734e733fb723b5364a43d2a9f0f53c109ba8a3e8b853037ac4bc4",
@@ -16544,13 +16556,6 @@
       "url": "https://finnhub.io/api/news?id=aa37ca72bdae8da03b42618a7575eea590ca437362ce6d6a48b856a6f4c73b13",
       "pub": "2026-12-28T21:37:00.000Z",
       "sum": "“There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year,” Musk said in a post on X."
-     },
-     {
-      "hd": "SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=71e8326917cb5c7c29e9b34e4b1db0829728b7c27523fe0aac30b5944f621eb6",
-      "pub": "2026-12-28T20:50:17.000Z",
-      "sum": "Key TakeawaysOn Dec. 24, Jefferies kept its Buy rating and $210 price target on SpaceX."
      },
      {
       "hd": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is Worth Nowhere Near Its Current Valuation",
@@ -16859,20 +16864,69 @@
      }
     ],
     "fetched": {
-     "Finnhub": 149,
+     "Finnhub": 148,
      "Yahoo": 11,
-     "Google News": 23,
+     "Google News": 22,
      "Nasdaq": 9,
      "Seeking Alpha": 15
     }
    }
   },
-  "asOf": "2026-12-29T08:00:13.540Z",
-  "lastAttempt": "2026-12-29T08:00:13.540Z",
+  "asOf": "2026-12-29T09:00:17.274Z",
+  "lastAttempt": "2026-12-29T09:00:17.274Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship",
+    "src": "The National",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5",
+    "pub": "2026-12-29T08:50:22.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+    "pub": "2026-12-29T08:45:36.000Z",
+    "sum": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild."
+   },
+   {
+    "hd": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "pub": "2026-12-29T08:20:59.000Z",
+    "sum": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard."
+   },
+   {
+    "hd": "Putin says Russian missile crossed into Finland unintentionally",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+    "pub": "2026-12-29T08:19:35.000Z",
+    "sum": "Russian President Vladimir Putin admitted on Monday that a Russian missile had crossed into Finnish airspace, calling the incident \"unintentional.\""
+   },
+   {
+    "hd": "US attack on Cuba divides Washington's allies",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
+    "pub": "2026-12-29T08:12:43.000Z",
+    "sum": "Trump’s Monday strikes on Cuba followed months of escalating rhetoric and 67 years of shifting tensions between Washington and Havana."
+   },
+   {
+    "hd": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-29T07:58:59.000Z",
+    "sum": "One survivor was recovered after the plane came down on Monday, authorities say."
+   },
+   {
+    "hd": "Trump's remarks raise concerns in Taiwan over US policy shift",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+    "pub": "2026-12-29T07:46:24.000Z",
+    "sum": ""
+   },
    {
     "hd": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
     "src": "The New York Times",
@@ -16881,18 +16935,11 @@
     "sum": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States."
    },
    {
-    "hd": "Is the US attack on Cuba legal?",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-    "pub": "2026-12-29T07:24:54.000Z",
-    "sum": "Trump’s Monday strikes on Cuba followed months of escalating rhetoric and 67 years of shifting tensions between Washington and Havana."
-   },
-   {
-    "hd": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-    "pub": "2026-12-29T07:24:30.000Z",
-    "sum": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard."
+    "hd": "We asked military experts what to expect from Russia's war in Ukraine in 2027 — here is their outlook",
+    "src": "The Kyiv Independent",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHZoRFZuNGdFeXFWd1BmV3hxZTNNRVdaOXFNeUFlZ0ZXZXZLaG8zYUNic1V0NnRvT01LUmJJUUNqOW8xVWdid2FWNWQ2OUltd2tNbHdXUnVGaVdvMzVUMTg4emxTQnplMlJIUkZEMUt0MUtfbmd5VTFoZUUzeE9mbE0zTlBVU3k5NnpBWFZJN05iV0hldWYwaDI4WlV4SmttWG1kbmpSWGhIRTI1bzc3TG0xNl9RTkw1WmJINURnR213MHFJU2c?oc=5",
+    "pub": "2026-12-29T07:18:16.000Z",
+    "sum": "From missile strikes to an escalating hybrid war, these were the year’s key developments."
    },
    {
     "hd": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
@@ -16907,20 +16954,6 @@
     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
     "pub": "2026-12-29T06:57:28.000Z",
     "sum": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
-   },
-   {
-    "hd": "Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship",
-    "src": "The National",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5",
-    "pub": "2026-12-29T06:53:35.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-    "src": "NPR",
-    "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-    "pub": "2026-12-29T06:29:50.000Z",
-    "sum": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader."
    },
    {
     "hd": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
@@ -16941,14 +16974,7 @@
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-29T05:11:42.000Z",
-    "sum": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
-   },
-   {
-    "hd": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-    "pub": "2026-12-29T05:01:12.000Z",
-    "sum": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild."
+    "sum": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
    },
    {
     "hd": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
@@ -16969,13 +16995,6 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS285aGF6Y2RBQVRXYUVZOXBiM09fM29lMmxnaEduUUlJWUhwcUNsclQzUGFxbV9FbzdYVzlTMXJ2dVB3QVhrRndraWhIVkVrTE9UblJja3hxdHE2NHpEV0VfMTVwck9IYmE3VUhQRm9KakZudzRURnl3STBrakk2OFdZcHQyQ1Z5VFNxd3laaWhFbFNPQnpYTXBDUnAwQQ?oc=5",
     "pub": "2026-12-29T04:17:59.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Trump's Taiwan remarks raise concerns over US policy shift",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
-    "pub": "2026-12-29T04:09:29.000Z",
     "sum": ""
    },
    {
@@ -17024,7 +17043,7 @@
     "hd": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGlSSDI2Yi1SX18xQWZVc0pqeVJOV2dQbDhLUVRoZktIVTFaQ3FZMnl2Z3pFNXYtdFUwXzZ3bnIwcnBNRHpraG9ZYW1NZldEd1I1WWx2TVpBb1o5Uk9rdkd3M0xacERTdUhiYk01X3lYVUNVZW1SWnRpWW81WHF6ekxWSks1YmlJbDJobFhkZGtBUTF6ZHZzM2JxMGlkNFJhdFdmTE10RXFpLXBYSnV0dFZn?oc=5",
-    "pub": "2026-12-29T00:31:22.000Z",
+    "pub": "2026-12-29T00:42:46.000Z",
     "sum": ""
    },
    {
@@ -17063,25 +17082,11 @@
     "sum": ""
    },
    {
-    "hd": "What to Know About the U.S. Military Strikes on Cuba",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-    "pub": "2026-12-28T23:45:02.000Z",
-    "sum": "The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government."
-   },
-   {
-    "hd": "In Cuba, the White House could have a simpler economic picture than in Iran",
-    "src": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWVrMGNKaXN3RnBTY1IxMmZJdXlSMXJfVG5ISi1qVHFGSi0xRU9VbWhmeXhSeHNPV3JDMjN2bVNzSXp6eF9mVGVPQlZzcmFVUG9xenJpZzZJZGw3T1Y0dGZlZFZPcnVnUHpCWi1rcHBPQzFNTVZBNnVqZk56dkxyVHF4M2xIUnVOUURYRTdYUkRab2pPaUZWdDN5NGFSZ3ZIV2lhR2R6SlBOSm5Ca05yWnIyQVJnbmRKLUVrQTF0LVljY0RrMlEzVjVWWQ?oc=5",
-    "pub": "2026-12-28T23:21:05.000Z",
+    "hd": "Flight disruptions ripple across the Americas after US attack on Cuba",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
+    "pub": "2026-12-28T23:52:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-    "pub": "2026-12-28T22:50:08.000Z",
-    "sum": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island."
    }
   ],
   "feeds": [
@@ -17100,8 +17105,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-29T08:00:13.540Z",
-  "lastAttempt": "2026-12-29T08:00:13.540Z",
+  "asOf": "2026-12-29T09:00:17.274Z",
+  "lastAttempt": "2026-12-29T09:00:17.274Z",
   "lastError": null
  },
  "mexicoHomes": {
