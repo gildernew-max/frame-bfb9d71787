@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T22:45:18.389Z",
+ "generatedAt": "2026-12-29T23:00:17.445Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,11 +7626,13 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-29T22:45:18.389Z",
+  "at": "2026-12-29T23:00:17.445Z",
   "ran": [
    "alerts",
-   "nflScoreboard",
+   "stockNews",
+   "worldNews",
    "extended",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13989,62 +13991,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T21:45:17.358Z",
-  "lastAttempt": "2026-12-29T21:45:17.358Z",
+  "asOf": "2026-12-29T23:00:17.445Z",
+  "lastAttempt": "2026-12-29T23:00:17.445Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7452.25,
-    "lastTime": 1798580100,
+    "last": 7452,
+    "lastTime": 1798581599,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": -3,
-    "changePct": -0.040240099258911505,
-    "expectedOpen": 7390.424888501391,
+    "change": -3.25,
+    "changePct": -0.0435934408638208,
+    "expectedOpen": 7390.176962543174,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28007,
-    "lastTime": 1798580111,
-    "settle": 28020.25,
+    "last": 28009.5,
+    "lastTime": 1798581599,
+    "settle": 28020.5,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": -13.25,
-    "changePct": -0.04728722977132609,
-    "expectedOpen": 24924.540299390617,
+    "change": -11,
+    "changePct": -0.03925697257365143,
+    "expectedOpen": 24926.542750985882,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50818,
-    "lastTime": 1798580089,
+    "last": 50822,
+    "lastTime": 1798581597,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 5,
-    "changePct": 0.009840001574400252,
-    "expectedOpen": 50460.90486529038,
+    "change": 9,
+    "changePct": 0.017712002833920455,
+    "expectedOpen": 50464.87675752268,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2703,
-    "lastTime": 1798580116,
+    "last": 2704.7,
+    "lastTime": 1798581597,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": -1.800048828125,
-    "changePct": -0.06655016251219326,
+    "change": -0.1000488281251819,
+    "changePct": -0.003698936199314578,
     "expectedOpen": null,
     "valid": true
    }
@@ -14598,8 +14600,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T22:45:18.389Z",
-  "lastAttempt": "2026-12-29T22:45:18.389Z",
+  "asOf": "2026-12-29T23:00:17.445Z",
+  "lastAttempt": "2026-12-29T23:00:17.445Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15874,7 +15876,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-29T22:45:18.389Z",
+  "lastAttempt": "2026-12-29T23:00:17.445Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16085,44 +16087,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T22:45:18.389Z",
-  "lastAttempt": "2026-12-29T22:45:18.389Z",
+  "asOf": "2026-12-29T23:00:17.445Z",
+  "lastAttempt": "2026-12-29T23:00:17.445Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 139.7083,
-    "time": 1798584316,
+    "price": 139.89,
+    "time": 1798585224,
     "ref": 140.11,
     "refTime": 1798578000,
-    "change": -0.4017000000000053,
-    "changePct": -0.28670330454643156
+    "change": -0.22000000000002728,
+    "changePct": -0.15701948469061972
    },
    "TSLA": {
     "session": "post",
-    "price": 383.8593,
-    "time": 1798584253,
+    "price": 383.4,
+    "time": 1798585183,
     "ref": 384.24,
     "refTime": 1798578000,
-    "change": -0.38069999999999027,
-    "changePct": -0.09907870081198997
+    "change": -0.8400000000000318,
+    "changePct": -0.21861336664585462
    },
    "SPCX": {
     "session": "post",
-    "price": 154.4,
-    "time": 1798584284,
+    "price": 154.29,
+    "time": 1798585213,
     "ref": 154.5,
     "refTime": 1798578000,
-    "change": -0.09999999999999432,
-    "changePct": -0.06472491909384746
+    "change": -0.21000000000000796,
+    "changePct": -0.13592233009709254
    },
    "ANT": {
     "session": "post",
-    "price": 151.23,
-    "time": 1798584315,
+    "price": 151.49,
+    "time": 1798585228,
     "ref": 150.34,
     "refTime": 1798578001,
-    "change": 0.8899999999999864,
-    "changePct": 0.5919914859651366
+    "change": 1.1500000000000057,
+    "changePct": 0.7649328189437313
    }
   }
  },
@@ -16132,6 +16134,13 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/opinion-renting-chips-is-actually-positive-for-the-nvidia-model-per-dan-ives-coreweave-holders-should-hope-hes-wrong?ref=yahoofinance&tlnk=yf-261229-9qj73grj&.tsrc=rss",
+      "pub": "2026-12-29T21:54:11.000Z",
+      "sum": "Key TakeawaysNvidia (NVDA) could generate recurring revenue by renting Vera Rubin systems rather than selling them to regional cloud providers. CoreWeave (CRWV) reported $207 million in third-quarter operating income against $846 million in net interest expense."
+     },
      {
       "hd": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
       "src": "Yahoo Finance",
@@ -16175,18 +16184,11 @@
       "sum": "Shares edge 0.10% higher after Burry says AI spending could peak within a year; Nvidia's own filing sizes its support for partners."
      },
      {
-      "hd": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+      "hd": "Jensen Huang Takes His Own Phone to China. Chevron's CEO Won't: His Devices Come Back Loaded With Unknown Software",
       "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=81c828b7937c392e74cb8f9b7ce24d0137fd03bb03bc76a6115c0026843f9e4c",
-      "pub": "2026-12-29T21:30:03.000Z",
-      "sum": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now"
-     },
-     {
-      "hd": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d1e3c8bbe9107da28164eb8db938c7a4bcab98795fba7ef2548be6d8d285c2bb",
-      "pub": "2026-12-29T21:07:13.000Z",
-      "sum": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029."
+      "url": "https://finance.yahoo.com/technology/articles/jensen-huang-takes-own-phone-213006685.html?.tsrc=rss",
+      "pub": "2026-12-29T21:30:06.000Z",
+      "sum": "Quick Read Chevron CEO Mike Wirth says the oil giant faces tens of millions of attempts to break into its computer systems every year. AI has accelerated the company’s cybersecurity efforts, with recent security patch activity exceeding that of several..."
      },
      {
       "hd": "Nvidia's grip on AI market loosens as Huang's troubles persist",
@@ -16310,7 +16312,7 @@
     ],
     "fetched": {
      "Finnhub": 121,
-     "Yahoo": 10,
+     "Yahoo": 11,
      "Google News": 23,
      "Nasdaq": 12,
      "Seeking Alpha": 20
@@ -16318,6 +16320,13 @@
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-delivers-two-cybercabs-did-213009200.html?.tsrc=rss",
+      "pub": "2026-12-29T21:30:09.000Z",
+      "sum": "Quick Read Tesla delivered two Cybercabs to private buyers for a reported base price of $29,990, appearing to meet Elon Musk’s promise to sell one for $30,000 or less before 2027. The sales have sparked a dispute on Polymarket over..."
+     },
      {
       "hd": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today",
       "src": "Yahoo Finance",
@@ -16366,13 +16375,6 @@
       "url": "https://finnhub.io/api/news?id=3c63e91e020bc8ae64baef9f3673e71941654ac1393b7c9a92d886e4285836a0",
       "pub": "2026-12-29T17:15:49.000Z",
       "sum": "Wall Street bought the robot and AI dream, and Tesla shares lagged the market for five years. One investor says the real opportunity was parked in plain sight all along, and a looming trade barrier could decide whether it pays off."
-     },
-     {
-      "hd": "Cathie Wood's Futurist Expects Tesla-SpaceX Talks to Restart as Valuation Gap Hits $573B",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=74ea7cd0bfba4a04b55e14046c5b968287f467a0d8ef6c89eaf06b195cbbb577",
-      "pub": "2026-12-29T17:14:31.000Z",
-      "sum": "In August, Cathie Wood‘s chief futurist, Brett Winton, expected Tesla (NASDAQ:TSLA) and SpaceX (NASDAQ:SPCX) to announce a merger by year-end. Now Winton expects talks to restart within three to six months, Stocktwits reported Tuesday, citing his CNBC interview. Elon Musk’s..."
      },
      {
       "hd": "Tesla door handles face broader NHTSA engineering analysis",
@@ -16496,13 +16498,11 @@
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 10,
+     "Yahoo": 11,
+     "Google News": 9,
      "Nasdaq": 8,
      "Seeking Alpha": 7
-    },
-    "errors": [
-     "Google News: HTTP 429 from news.google.com"
-    ]
+    }
    },
    "SPCX": {
     "items": [
@@ -16685,13 +16685,20 @@
     "fetched": {
      "Finnhub": 172,
      "Yahoo": 12,
-     "Google News": 20,
+     "Google News": 21,
      "Nasdaq": 0,
      "Seeking Alpha": 13
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-can-dominate-ai-and-still-be-a-terrible-investment-warns-analyst/cNdDIkbRafQ?.tsrc=rss",
+      "pub": "2026-12-29T22:40:23.000Z",
+      "sum": "“A company can revolutionize an industry, dominate its competitors, and still be a terrible investment…,” Ben Woodward, Chief Market Strategist at Waterloo Capital, said in a post on X."
+     },
      {
       "hd": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
       "src": "Yahoo Finance",
@@ -16740,13 +16747,6 @@
       "url": "https://finnhub.io/api/news?id=ae255e5be4c19097e6fe53cc62f5f35598e42b685985272bca4a8eaabc745723",
       "pub": "2026-12-29T18:23:02.000Z",
       "sum": "One analyst sees \"a lot of runway\" for the Claude maker, but a $1,000 share price would make Anthropic worth about four times as much as Nvidia."
-     },
-     {
-      "hd": "How Investors May Respond To Macquarie Tech Group (ASX:MAQ) 15 Year Anthropic Lease",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=285a85adae88ae3c0847552c1f485bd5b32921608eea3a42b72874cf378d31ba",
-      "pub": "2026-12-29T18:06:26.000Z",
-      "sum": "Macquarie Technology Group reported that its Macquarie Data Centres subsidiary signed a 15-year IC3 SuperWest lease with an Anthropic unit, with phased capacity delivery, targeted yield on cost, and pass-through operating expenses including power and water. The A$1.1b IC3 SuperWest build, backed by upsized A$950m debt facilities and a straight-lined lease that is expected to reach about A$230m of annual accounting EBITDA, highlights how Macquarie Technology Group is scaling long-term..."
      },
      {
       "hd": "Anthropic: The IPO Rally Could End Badly",
@@ -16877,12 +16877,47 @@
     }
    }
   },
-  "asOf": "2026-12-29T22:30:18.777Z",
-  "lastAttempt": "2026-12-29T22:30:18.777Z",
+  "asOf": "2026-12-29T23:00:17.445Z",
+  "lastAttempt": "2026-12-29T23:00:17.445Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+    "pub": "2026-12-29T22:45:09.000Z",
+    "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
+   },
+   {
+    "hd": "US and Cuban diplomats spar at United Nations over airstrikes",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+    "pub": "2026-12-29T22:44:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "pub": "2026-12-29T22:40:40.000Z",
+    "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
+   },
+   {
+    "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
+    "pub": "2026-12-29T22:32:48.000Z",
+    "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
+   },
+   {
+    "hd": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+    "pub": "2026-12-29T22:32:24.000Z",
+    "sum": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba."
+   },
    {
     "hd": "See How China’s Navy Is Advancing in the Pacific",
     "src": "WSJ",
@@ -16896,6 +16931,20 @@
     "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
     "pub": "2026-12-29T21:59:24.000Z",
     "sum": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words."
+   },
+   {
+    "hd": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+    "pub": "2026-12-29T21:57:15.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
+    "pub": "2026-12-29T21:48:15.000Z",
+    "sum": ""
    },
    {
     "hd": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
@@ -16954,20 +17003,6 @@
     "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
    },
    {
-    "hd": "US and Cuban diplomats spar at United Nations over airstrikes",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
-    "pub": "2026-12-29T20:40:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "pub": "2026-12-29T20:37:48.000Z",
-    "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
-   },
-   {
     "hd": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
@@ -17003,24 +17038,10 @@
     "sum": "Regional leaders are likely to diversify security partnerships away from the United States."
    },
    {
-    "hd": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-    "pub": "2026-12-29T19:39:46.000Z",
-    "sum": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge."
-   },
-   {
-    "hd": "U.N. Security Council holds emergency meeting today after Cuba strikes",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "pub": "2026-12-29T19:27:43.000Z",
-    "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
-   },
-   {
-    "hd": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
-    "pub": "2026-12-29T19:26:15.000Z",
+    "hd": "American tourists warned to avoid crowds in South Asian country over homemade bomb risks",
+    "src": "New York Post",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXAxR0hrcG5vckUwamZadDAxUEJTVFBsQUdaTHgxcG9iVmpvT1JoNEpLOFJIUk9IT1Rvc1N2N1BCUGZfaHN1cE96ZmFTZlZodVJIWm1PSjJCSkdzTVd0S1BlbXNOMjZqYmhNc3NxUFMwQWsxY3RmcE1xZXltVEs1dVNOOGxvbElFWTdKM0xscDNyTkVYQ2dMdzgwZnlhcndQaFNOUTEwRXZWWE5yTU5wdVlQbXFKMnFoR09KMENBOHJXQktSVlFubWNB?oc=5",
+    "pub": "2026-12-29T19:15:00.000Z",
     "sum": ""
    },
    {
@@ -17029,13 +17050,6 @@
     "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
     "pub": "2026-12-29T19:11:23.000Z",
     "sum": "Here's what we know about the drones destroyed in U.S. airstrikes on Cuba."
-   },
-   {
-    "hd": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
-    "pub": "2026-12-29T19:10:08.000Z",
-    "sum": ""
    },
    {
     "hd": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
@@ -17059,24 +17073,10 @@
     "sum": ""
    },
    {
-    "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
-    "pub": "2026-12-29T18:01:18.000Z",
-    "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
-   },
-   {
-    "hd": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
-    "pub": "2026-12-29T17:57:47.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-    "src": "NPR",
-    "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-    "pub": "2026-12-29T17:36:55.000Z",
+    "hd": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
+    "src": "PBS",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3hNa1JpRmlpcWNKQy1aUTh4TXpGUVBHeFJlbTdJalRZTEVjeFZfR01ySE5PcnI3bmRZNnRLT1dNOWN6TFBTa2hLQVowcDBYc01CZWdRamZvbzdOdTV6N2NIZlZybzgtUEJHMkY1b08yTUZnYTAzX3o3NG1NUzU2QzVlVTlNbzJ0LXNvaFpWendaZ0pYVzNKRVRKNTctZXdpdGdEUldTS3k2TnhLMFZ5Rmx3TFBHODBBbktRbHJmUDZaZDVqNG5OUENR?oc=5",
+    "pub": "2026-12-29T18:00:44.000Z",
     "sum": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
    },
    {
@@ -17095,6 +17095,7 @@
    }
   ],
   "feeds": [
+   "Google News",
    "AP",
    "Reuters",
    "WSJ",
@@ -17108,11 +17109,9 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [
-   "Google News: HTTP 429 from news.google.com"
-  ],
-  "asOf": "2026-12-29T22:30:18.777Z",
-  "lastAttempt": "2026-12-29T22:30:18.777Z",
+  "feedErrors": [],
+  "asOf": "2026-12-29T23:00:17.445Z",
+  "lastAttempt": "2026-12-29T23:00:17.445Z",
   "lastError": null
  },
  "mexicoHomes": {
