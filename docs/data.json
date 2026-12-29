@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T07:45:15.119Z",
+ "generatedAt": "2026-12-29T08:00:13.540Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7621,10 +7621,11 @@
   "closeFetchedFor": "2026-12-28"
  },
  "lastRun": {
-  "at": "2026-12-29T07:45:15.119Z",
+  "at": "2026-12-29T08:00:13.540Z",
   "ran": [
    "alerts",
-   "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13984,62 +13985,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T07:45:15.119Z",
-  "lastAttempt": "2026-12-29T07:45:15.119Z",
+  "asOf": "2026-12-29T08:00:13.540Z",
+  "lastAttempt": "2026-12-29T08:00:13.540Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7485.25,
-    "lastTime": 1798529714,
+    "last": 7484.75,
+    "lastTime": 1798530613,
     "settle": 7481.5,
     "settleDate": "2026-12-28",
     "indexClose": 7418.97,
-    "change": 3.75,
-    "changePct": 0.05012363830782597,
-    "expectedOpen": 7422.6886576889665,
+    "change": 3.25,
+    "changePct": 0.043440486533449174,
+    "expectedOpen": 7422.19283666377,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28237.25,
-    "lastTime": 1798529715,
+    "last": 28236.25,
+    "lastTime": 1798530619,
     "settle": 28186.5,
     "settleDate": "2026-12-28",
     "indexClose": 25090.63,
-    "change": 50.75,
-    "changePct": 0.18005073350717543,
-    "expectedOpen": 25135.805863356574,
+    "change": 49.75,
+    "changePct": 0.17650293580260054,
+    "expectedOpen": 25134.91569856137,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50812,
-    "lastTime": 1798529681,
+    "last": 50804,
+    "lastTime": 1798530620,
     "settle": 50842,
     "settleDate": "2026-12-28",
     "indexClose": 50481.92,
-    "change": -30,
-    "changePct": -0.05900633334644586,
-    "expectedOpen": 50452.13247000511,
+    "change": -38,
+    "changePct": -0.07474135557216474,
+    "expectedOpen": 50444.18912867315,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2709.9,
-    "lastTime": 1798529710,
+    "last": 2709.6,
+    "lastTime": 1798530620,
     "settle": 2712.300048828125,
     "settleDate": "2026-12-28",
     "indexClose": null,
-    "change": -2.400048828124909,
-    "changePct": -0.08848758562541312,
+    "change": -2.700048828125091,
+    "changePct": -0.09954830879760788,
     "expectedOpen": null,
     "valid": true
    }
@@ -14593,8 +14594,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T07:45:15.119Z",
-  "lastAttempt": "2026-12-29T07:45:15.119Z",
+  "asOf": "2026-12-29T08:00:13.540Z",
+  "lastAttempt": "2026-12-29T08:00:13.540Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15869,7 +15870,7 @@
    13.4
   ],
   "asOf": "2026-12-28T13:15:39.555Z",
-  "lastAttempt": "2026-12-29T07:45:15.119Z",
+  "lastAttempt": "2026-12-29T08:00:13.540Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16305,7 +16306,7 @@
     ],
     "fetched": {
      "Finnhub": 112,
-     "Yahoo": 13,
+     "Yahoo": 12,
      "Google News": 29,
      "Nasdaq": 7,
      "Seeking Alpha": 21
@@ -16677,8 +16678,8 @@
     ],
     "fetched": {
      "Finnhub": 175,
-     "Yahoo": 13,
-     "Google News": 21,
+     "Yahoo": 12,
+     "Google News": 20,
      "Nasdaq": 0,
      "Seeking Alpha": 11
     }
@@ -16870,12 +16871,54 @@
     }
    }
   },
-  "asOf": "2026-12-29T07:00:29.378Z",
-  "lastAttempt": "2026-12-29T07:00:29.378Z",
+  "asOf": "2026-12-29T08:00:13.540Z",
+  "lastAttempt": "2026-12-29T08:00:13.540Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+    "pub": "2026-12-29T07:32:08.000Z",
+    "sum": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States."
+   },
+   {
+    "hd": "Is the US attack on Cuba legal?",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+    "pub": "2026-12-29T07:24:54.000Z",
+    "sum": "Trump’s Monday strikes on Cuba followed months of escalating rhetoric and 67 years of shifting tensions between Washington and Havana."
+   },
+   {
+    "hd": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "pub": "2026-12-29T07:24:30.000Z",
+    "sum": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard."
+   },
+   {
+    "hd": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+    "pub": "2026-12-29T07:12:22.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+    "src": "NPR",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "pub": "2026-12-29T06:57:28.000Z",
+    "sum": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
+   },
+   {
+    "hd": "Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship",
+    "src": "The National",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1J5ajBWZUZ1U3hEaU56c1l0TjhjSFVEd3Vha1NZWkFYeHRGUWZfNkhLSVAwMGVBMWNjMzNqVDd2d1Npem1nMkFNc01NZzl6aTlQOHBFT3FIZ1pRNHBvUnZoRFY3eXdtcXNQemhSd1NjaUtzU2Y3XzRRaDRGZDhkd2c1bXRoT3kyU2FfTjh4YUtVSEE0RmE2Rw?oc=5",
+    "pub": "2026-12-29T06:53:35.000Z",
+    "sum": ""
+   },
    {
     "hd": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
     "src": "NPR",
@@ -16889,13 +16932,6 @@
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
     "pub": "2026-12-29T05:47:02.000Z",
     "sum": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law."
-   },
-   {
-    "hd": "Is the US attack on Cuba legal?",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-    "pub": "2026-12-29T05:21:28.000Z",
-    "sum": "Trump’s Monday strikes on Cuba followed months of escalating rhetoric and 67 years of shifting tensions between Washington and Havana."
    },
    {
     "hd": "Russia's Putin admits Finland missile incursion, blames technical fault",
@@ -16912,13 +16948,6 @@
     "sum": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
    },
    {
-    "hd": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
-    "pub": "2026-12-29T05:02:35.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
@@ -16931,13 +16960,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFNvWEZYLU02b09POVhPOFgxLTgyeEd0U2ZIQXpVWkhIeVpLSDFIaDZtYmIwZVlFeU12UG4yZ19GcDZvU201ZUVVYWlEVGFKU05nU0phWC1rcWVhSlFQUHprUVZIWjgzUDdhVm1felVaTkNqYVhNaWRkWmVkNGNRYWg2MXNsbUdORjhUNW1rRm14cDFHR1MtRjViQWV6WEZ6MXN2eHI1MGY?oc=5",
     "pub": "2026-12-29T05:01:00.000Z",
     "sum": "Most governments were quick to condemn the military action—with a few notable exceptions."
-   },
-   {
-    "hd": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-    "pub": "2026-12-29T04:33:43.000Z",
-    "sum": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard."
    },
    {
     "hd": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
@@ -16954,6 +16976,13 @@
     "sum": ""
    },
    {
+    "hd": "Trump's Taiwan remarks raise concerns over US policy shift",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+    "pub": "2026-12-29T04:09:29.000Z",
+    "sum": ""
+   },
+   {
     "hd": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVFaQW1qSC1QdzhGUW1FeFJnU241ZVVlekZxWHFYU1NtQ2Nsc1ZoUzZXVk9DV2UxR2NmWTAydC1HaE9CQTJ1MVI0Z1JyRzlSazQzeVhfWF9tLXhCUTY2Z3V5a2l0TjdrdWlfT20ta0s4bHZOMG9YQkFnZ1ZLc1VFU3JrblFBdEYwOEhaVEhrSGxudklkb3JvR0ZsN0hYX2dvWXVWb3BmLTRNbHc?oc=5",
@@ -16961,18 +16990,18 @@
     "sum": ""
    },
    {
+    "hd": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+    "pub": "2026-12-29T02:50:14.000Z",
+    "sum": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades"
+   },
+   {
     "hd": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-29T02:49:28.000Z",
     "sum": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
-   },
-   {
-    "hd": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-    "pub": "2026-12-29T02:04:00.000Z",
-    "sum": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades"
    },
    {
     "hd": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -17057,34 +17086,6 @@
     "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
     "pub": "2026-12-28T22:50:08.000Z",
     "sum": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island."
-   },
-   {
-    "hd": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-    "pub": "2026-12-28T22:48:03.000Z",
-    "sum": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control."
-   },
-   {
-    "hd": "See How China’s Navy Is Advancing in the Pacific",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5",
-    "pub": "2026-12-28T22:31:17.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-    "pub": "2026-12-28T22:30:18.000Z",
-    "sum": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States."
-   },
-   {
-    "hd": "Europe Races to Guard Its Energy Grid From Attack",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekJwZUhjRVJ1ejVwQ3U4Z1JlYmtkMG82WmJWRW5HTFJoNTZLNlczYVV4YXhaNUQ4YnF6dVhHbThjZHJucDV5ck9sd1YybnAzOEdfekpPenRQeU91MHJEUXhTQWxDZWFWeFl2LWJ1R3BiQkEwWlM5WkpBdFdnVnVNd3RJNjRKdGJuTW9HZWlhd3ZkLWFGa2c?oc=5",
-    "pub": "2026-12-28T22:19:35.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17103,8 +17104,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-29T07:00:29.378Z",
-  "lastAttempt": "2026-12-29T07:00:29.378Z",
+  "asOf": "2026-12-29T08:00:13.540Z",
+  "lastAttempt": "2026-12-29T08:00:13.540Z",
   "lastError": null
  },
  "mexicoHomes": {
