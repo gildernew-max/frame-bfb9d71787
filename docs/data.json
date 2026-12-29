@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T04:15:16.337Z",
+ "generatedAt": "2026-12-29T04:30:15.765Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7621,13 +7621,10 @@
   "closeFetchedFor": "2026-12-28"
  },
  "lastRun": {
-  "at": "2026-12-29T04:15:16.337Z",
+  "at": "2026-12-29T04:30:15.765Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
-   "news",
-   "world",
    "futures",
    "usTempGrid"
   ]
@@ -13987,62 +13984,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T04:15:16.337Z",
-  "lastAttempt": "2026-12-29T04:15:16.337Z",
+  "asOf": "2026-12-29T04:30:15.765Z",
+  "lastAttempt": "2026-12-29T04:30:15.765Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7481.5,
-    "lastTime": 1798517110,
-    "settle": 7481.5,
+    "last": 7479.5,
+    "lastTime": 1798518014,
+    "settle": 7481.25,
     "settleDate": "2026-12-28",
     "indexClose": 7418.97,
-    "change": 0,
-    "changePct": 0,
-    "expectedOpen": 7418.97,
+    "change": -1.75,
+    "changePct": -0.023391812865497078,
+    "expectedOpen": 7417.234568421053,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28228,
-    "lastTime": 1798517117,
+    "last": 28201,
+    "lastTime": 1798518014,
     "settle": 28186.5,
     "settleDate": "2026-12-28",
     "indexClose": 25090.63,
-    "change": 41.5,
-    "changePct": 0.14723360473985772,
-    "expectedOpen": 25127.57183900094,
+    "change": 14.5,
+    "changePct": 0.05144306671633584,
+    "expectedOpen": 25103.53738953045,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50806,
-    "lastTime": 1798517097,
+    "last": 50811,
+    "lastTime": 1798518010,
     "settle": 50842,
     "settleDate": "2026-12-28",
     "indexClose": 50481.92,
-    "change": -36,
-    "changePct": -0.07080760001573502,
-    "expectedOpen": 50446.17496400614,
+    "change": -31,
+    "changePct": -0.06097321112466072,
+    "expectedOpen": 50451.139552338616,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2709.5,
-    "lastTime": 1798517108,
+    "last": 2708.9,
+    "lastTime": 1798518005,
     "settle": 2712.300048828125,
     "settleDate": "2026-12-28",
     "indexClose": null,
-    "change": -2.800048828125,
-    "changePct": -0.1032352165216672,
+    "change": -3.400048828124909,
+    "changePct": -0.12535666286603994,
     "expectedOpen": null,
     "valid": true
    }
@@ -14055,39 +14052,6 @@
   "season": 2026,
   "byes": [],
   "games": [
-   {
-    "id": "401873155",
-    "start": "2026-12-29T01:15Z",
-    "state": "in",
-    "status": "Q4 0:35",
-    "period": 4,
-    "clock": "0:35",
-    "completed": false,
-    "away": {
-     "name": "New York Giants",
-     "short": "Giants",
-     "id": "19",
-     "abbrev": "NYG",
-     "score": "10",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-     "record": "8-5-1",
-     "winner": false,
-     "color": "#003c7f",
-     "rank": null
-    },
-    "home": {
-     "name": "Detroit Lions",
-     "short": "Lions",
-     "id": "8",
-     "abbrev": "DET",
-     "score": "17",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-     "record": "11-3",
-     "winner": false,
-     "color": "#0076b6",
-     "rank": null
-    }
-   },
    {
     "id": "401873140",
     "start": "2026-12-25T01:15Z",
@@ -14582,10 +14546,43 @@
      "color": "#002a5c",
      "rank": null
     }
+   },
+   {
+    "id": "401873155",
+    "start": "2026-12-29T01:15Z",
+    "state": "post",
+    "status": "Final",
+    "period": 4,
+    "clock": "0:00",
+    "completed": true,
+    "away": {
+     "name": "New York Giants",
+     "short": "Giants",
+     "id": "19",
+     "abbrev": "NYG",
+     "score": "10",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+     "record": "8-6-1",
+     "winner": false,
+     "color": "#003c7f",
+     "rank": null
+    },
+    "home": {
+     "name": "Detroit Lions",
+     "short": "Lions",
+     "id": "8",
+     "abbrev": "DET",
+     "score": "17",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+     "record": "12-3",
+     "winner": true,
+     "color": "#0076b6",
+     "rank": null
+    }
    }
   ],
-  "asOf": "2026-12-29T04:15:16.337Z",
-  "lastAttempt": "2026-12-29T04:15:16.337Z",
+  "asOf": "2026-12-29T04:30:15.765Z",
+  "lastAttempt": "2026-12-29T04:30:15.765Z",
   "lastError": null
  },
  "alerts": {
@@ -14596,8 +14593,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T04:15:16.337Z",
-  "lastAttempt": "2026-12-29T04:15:16.337Z",
+  "asOf": "2026-12-29T04:30:15.765Z",
+  "lastAttempt": "2026-12-29T04:30:15.765Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15872,7 +15869,7 @@
    13.4
   ],
   "asOf": "2026-12-28T13:15:39.555Z",
-  "lastAttempt": "2026-12-29T04:15:16.337Z",
+  "lastAttempt": "2026-12-29T04:30:15.765Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
