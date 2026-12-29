@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T02:30:38.272Z",
+ "generatedAt": "2026-12-29T02:45:16.534Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7621,10 +7621,12 @@
   "closeFetchedFor": "2026-12-28"
  },
  "lastRun": {
-  "at": "2026-12-29T02:30:38.272Z",
+  "at": "2026-12-29T02:45:16.534Z",
   "ran": [
    "alerts",
    "nflScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13984,62 +13986,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T02:30:38.272Z",
-  "lastAttempt": "2026-12-29T02:30:38.272Z",
+  "asOf": "2026-12-29T02:45:16.534Z",
+  "lastAttempt": "2026-12-29T02:45:16.534Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7473,
-    "lastTime": 1798510661,
+    "last": 7477.75,
+    "lastTime": 1798511725,
     "settle": 7481.25,
     "settleDate": "2026-12-28",
     "indexClose": 7418.97,
-    "change": -8.25,
-    "changePct": -0.11027568922305764,
-    "expectedOpen": 7410.788679699248,
+    "change": -3.5,
+    "changePct": -0.046783625730994156,
+    "expectedOpen": 7415.499136842105,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28164.25,
-    "lastTime": 1798510657,
+    "last": 28199.25,
+    "lastTime": 1798511715,
     "settle": 28186.5,
     "settleDate": "2026-12-28",
     "indexClose": 25090.63,
-    "change": -22.25,
-    "changePct": -0.0789384989267912,
-    "expectedOpen": 25070.823833306724,
+    "change": 12.75,
+    "changePct": 0.04523442073332978,
+    "expectedOpen": 25101.979601138843,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50798,
-    "lastTime": 1798510655,
+    "last": 50811,
+    "lastTime": 1798511600,
     "settle": 50842,
     "settleDate": "2026-12-28",
     "indexClose": 50481.92,
-    "change": -44,
-    "changePct": -0.08654262224145391,
-    "expectedOpen": 50438.23162267416,
+    "change": -31,
+    "changePct": -0.06097321112466072,
+    "expectedOpen": 50451.139552338616,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2708.7,
-    "lastTime": 1798510653,
+    "last": 2710.3,
+    "lastTime": 1798511722,
     "settle": 2712.300048828125,
     "settleDate": "2026-12-28",
     "indexClose": null,
-    "change": -3.600048828125182,
-    "changePct": -0.13273047831417537,
+    "change": -2.000048828124818,
+    "changePct": -0.07373995472915905,
     "expectedOpen": null,
     "valid": true
    }
@@ -14056,9 +14058,9 @@
     "id": "401873155",
     "start": "2026-12-29T01:15Z",
     "state": "in",
-    "status": "Q2 2:00",
+    "status": "Halftime",
     "period": 2,
-    "clock": "2:00",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "New York Giants",
@@ -14077,7 +14079,7 @@
      "short": "Lions",
      "id": "8",
      "abbrev": "DET",
-     "score": "7",
+     "score": "14",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
      "record": "11-3",
      "winner": false,
@@ -14581,8 +14583,8 @@
     }
    }
   ],
-  "asOf": "2026-12-29T02:30:38.272Z",
-  "lastAttempt": "2026-12-29T02:30:38.272Z",
+  "asOf": "2026-12-29T02:45:16.534Z",
+  "lastAttempt": "2026-12-29T02:45:16.534Z",
   "lastError": null
  },
  "alerts": {
@@ -14593,8 +14595,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T02:30:38.272Z",
-  "lastAttempt": "2026-12-29T02:30:38.272Z",
+  "asOf": "2026-12-29T02:45:16.534Z",
+  "lastAttempt": "2026-12-29T02:45:16.534Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15869,7 +15871,7 @@
    13.4
   ],
   "asOf": "2026-12-28T13:15:39.555Z",
-  "lastAttempt": "2026-12-29T02:30:38.272Z",
+  "lastAttempt": "2026-12-29T02:45:16.534Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16130,35 +16132,35 @@
      {
       "hd": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=0f145c0028b76ab7eb4d83ee22a6690f38acb5673e33912757e84ee207d3dec9",
       "pub": "2026-12-29T01:20:03.000Z",
       "sum": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company."
      },
      {
       "hd": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=5c6815ca102a61ade714a9217db577a5f2c90531f065ab924b23223ca0305ec4",
       "pub": "2026-12-29T00:50:17.000Z",
       "sum": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital expenditures in 2026, while IREN (IREN) has secured a $9."
      },
      {
       "hd": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=e730f1fc429747a41bf94842f61cffa41e763a7fd2cd97b623d34e3050d651f4",
       "pub": "2026-12-29T00:50:15.000Z",
       "sum": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill only pays off if AI demand keeps up with Musk’s timeline."
      },
      {
       "hd": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=1ea6c5e4fe6da38763cf8e7405a7663d7fa03517a3c32ff58dc6ec143811c5ce",
       "pub": "2026-12-29T00:19:50.000Z",
       "sum": "President Donald Trump on Monday directed targeted military strikes against Cuba"
      },
      {
       "hd": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=77ed0f44f3a9d0be518d87f6d1b1bde94f3dc3d82bb7480549a43a56a17f60d7",
       "pub": "2026-12-29T00:00:00.000Z",
       "sum": "Hive’s Frank Holmes says Bitcoin and Nvidia moves can outweigh strong results, while its AI cloud business keeps growing."
      },
@@ -16304,9 +16306,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 108,
+     "Finnhub": 109,
      "Yahoo": 12,
-     "Google News": 32,
+     "Google News": 31,
      "Nasdaq": 5,
      "Seeking Alpha": 21
     }
@@ -16349,6 +16351,13 @@
       "sum": "After years of breathless previews, ambitious corporate pronouncements and frustrating delays, Tesla has begun to roll out its long-range electric Semi truck. With a 500-mile range, the company hopes it finally will disrupt the trucking industry in the same way that its electric vehicles transformed cars in America. Electric trucks have the potential to put an important dent in climate change, analysts and climate experts say. While the growth of electric vehicles for consumers have stalled in r"
      },
      {
+      "hd": "Tesla Sold Its First Cybercab With No Steering Wheel for $29,990 and YouTuber Marques Brownlee May Have to Shave His Head. What It Means for TSLA Stock.",
+      "src": "Yahoo Finance",
+      "url": "https://www.barchart.com/story/news/9457390/tesla-sold-its-first-cybercab-with-no-steering-wheel-for-29-990-and-youtuber-marques-brownlee-may-have-to-shave-his-head-what-it-means-for-tsla-stock?.tsrc=rss",
+      "pub": "2026-12-28T20:23:11.000Z",
+      "sum": "Tesla's first Cybercab sale is a big milestone that could cost Brownlee his hair, but it won't move Tesla's revenue or justify its steep valuation anytime soon."
+     },
+     {
       "hd": "Tesla faces unexpected twist as 20 EVs disappear",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=00871f6d3d67d06924adc7c709f3f58c0dd0f7d4f47de132a4a423c0b40e1c40",
@@ -16368,13 +16377,6 @@
       "url": "https://finnhub.io/api/news?id=a5b603df0e2a7e8c3d455b7c95b36eb12bf1ddad964d1f9bca0194573809e87b",
       "pub": "2026-12-28T19:30:03.000Z",
       "sum": "Franklin Templeton, the investment management firm, released its Q3 2026 investor letter for “Franklin Growth Opportunities Fund”, an actively managed U.S. equity mutual fund. The letter can be downloaded here. U.S. equities rose in Q3, with a shift from large-cap growth to value shares, reversed in September. Strong corporate earnings boosted sentiment, despite narrower market"
-     },
-     {
-      "hd": "Tesla Says Tap-Anywhere FSD Is “Rolling Out Shortly” With v15.2, Past Musk’s Window. Owners Should Expect More Slippage",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4759e66f832841eb01456afcb77f76844e19acc93787e92eeedc0ac831e68b9f",
-      "pub": "2026-12-28T19:07:23.000Z",
-      "sum": "Key TakeawaysTesla said on Dec. 24 that a new feature is “rolling out shortly” with FSD v15."
      },
      {
       "hd": "Tesla Drivers Love Their Cars. Why Elon Musk Wants to Stop Making Them.",
@@ -16490,40 +16492,47 @@
      }
     ],
     "fetched": {
-     "Finnhub": 153,
-     "Yahoo": 13,
+     "Finnhub": 154,
+     "Yahoo": 14,
      "Google News": 7,
-     "Nasdaq": 6,
+     "Nasdaq": 7,
      "Seeking Alpha": 6
     }
    },
    "SPCX": {
     "items": [
      {
+      "hd": "SpaceX uncovers troubling details behind its Starlink limits",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/stocks/spcx-elon-musk-spacex-reveals-why-it-slowed-starlink-speeds-in-ukraine?.tsrc=rss",
+      "pub": "2026-12-29T02:37:00.000Z",
+      "sum": "Musk’s company says it discovered widespread unauthorized use after imposing speed restrictions."
+     },
+     {
       "hd": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=e730f1fc429747a41bf94842f61cffa41e763a7fd2cd97b623d34e3050d651f4",
       "pub": "2026-12-29T00:50:15.000Z",
       "sum": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill only pays off if AI demand keeps up with Musk’s timeline."
      },
      {
       "hd": "Musk: Looped Grok Models Let SpaceX “Set Effort Levels Easily.” That Makes Their Higher Serving Cost Easier to Charge For",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/musk-looped-grok-models-let-spacex-set-effort-levels-easily-that-makes-their-higher-serving-cost-easier-to-charge-for?ref=yahoofinance&tlnk=yf-261228-652rc9m8&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=b9658835f42242a5475dbd4b98d97dd2a6d5536c036f62b3e11a867ffe1b440e",
       "pub": "2026-12-29T00:39:08.000Z",
       "sum": "Key TakeawaysElon Musk admitted that looped Grok models cost more to run, but said they let SpaceX set effort levels easily by choosing how many loops a model runs. SpaceX picked a looped 1."
      },
      {
       "hd": "Musk: Starlink Is “Not Meant for Offensive Military Actions.” That Eases the Threat to SpaceX’s Pentagon Work",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/musk-starlink-is-not-meant-for-offensive-military-actions-that-eases-the-threat-to-spacexs-pentagon-work?ref=yahoofinance&tlnk=yf-261228-cgvhqcxj&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=196878077ee78ff6d713619868d85862a2592e6b3222d74f55dbfb277a6f70c2",
       "pub": "2026-12-29T00:36:14.000Z",
       "sum": "Key TakeawaysAir Force Secretary Troy Meink told Sen. Richard Blumenthal that SpaceX followed its Ukraine contract, and Elon Musk says Starlink’s terms have always ruled out offensive military use."
      },
      {
       "hd": "Musk: Starship Will Lift Rivals’ Entire Year of Payload “in a Day” Within 3 or 4 Years",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/musk-starship-will-lift-rivals-entire-year-of-payload-in-a-day-within-3-or-4-years?ref=yahoofinance&tlnk=yf-261228-2xw59f5w&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=5df4b1aeece156ed1c13d25a03b9ad405b81f8fb0ac1a698e097d5b54891186c",
       "pub": "2026-12-29T00:28:42.000Z",
       "sum": "Key TakeawaysElon Musk said that in about 3 or 4 years, Starship will put more payload into orbit in a day than the rest of Earth does in a year. He said it in reply to a chart showing SpaceX carried 85."
      },
@@ -16547,13 +16556,6 @@
       "url": "https://finnhub.io/api/news?id=71e8326917cb5c7c29e9b34e4b1db0829728b7c27523fe0aac30b5944f621eb6",
       "pub": "2026-12-28T20:50:17.000Z",
       "sum": "Key TakeawaysOn Dec. 24, Jefferies kept its Buy rating and $210 price target on SpaceX."
-     },
-     {
-      "hd": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b559e92c9c85dc8eba3d7878b8328a30cbe10a8b462dbc2c3ca9dc99a588376e",
-      "pub": "2026-12-28T20:31:22.000Z",
-      "sum": "Rocket shortages are slowing Amazon's satellite internet expansion."
      },
      {
       "hd": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is Worth Nowhere Near Its Current Valuation",
@@ -16676,7 +16678,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 176,
+     "Finnhub": 175,
      "Yahoo": 13,
      "Google News": 24,
      "Nasdaq": 0,
@@ -16695,7 +16697,7 @@
      {
       "hd": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=0f145c0028b76ab7eb4d83ee22a6690f38acb5673e33912757e84ee207d3dec9",
       "pub": "2026-12-29T01:20:03.000Z",
       "sum": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company."
      },
@@ -16864,14 +16866,14 @@
     "fetched": {
      "Finnhub": 149,
      "Yahoo": 13,
-     "Google News": 26,
+     "Google News": 25,
      "Nasdaq": 9,
      "Seeking Alpha": 15
     }
    }
   },
-  "asOf": "2026-12-29T01:45:15.097Z",
-  "lastAttempt": "2026-12-29T01:45:15.097Z",
+  "asOf": "2026-12-29T02:45:16.534Z",
+  "lastAttempt": "2026-12-29T02:45:16.534Z",
   "lastError": null
  },
  "worldNews": {
@@ -16896,6 +16898,13 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2VqZ242c2tiNDc1V1hKbjI5RkRKS0RWTFNkWjFXRVFiVUxEWnM4UlY4Zm4tTzNwVC1EVG4wbE1XMzN0Y3k2QVBsY1RMN0NhNUt2b2Z2TmdGYTI1WnBJLU1kNzVORFdOWGNFT2dRQ1I4N3NHYUlabjgzNVRJMlZTX3g5V2N4LTZGZ1R1a01pOWJqNTFQOWtOV1pISnIydmF6VTVHQTNvOGs5UnJuZ2FuWGxnM3p5Sm51cDI2Qk1BRldfdzY0aFE?oc=5",
     "pub": "2026-12-29T01:32:31.000Z",
     "sum": "Finnish President Alexander Stubb demanded an account of events that brought a Russian cruise missile over his territory, where his air force shot it down."
+   },
+   {
+    "hd": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDBPYWFIbUpseHNZdWhrbHZkUktISjJ1TVdtVktORzdWTExOOElITk16djlhWWcyWU1aZnJGZ0lpaGNYdlhjcUo2TGdJa3ZwNGNtREpKd1hRMEdCXy1HX1BNeUlEdmpDVHRBTlVYWG5yR1hjZEdwRTMzQ0VLVEFlZ3Mtcl9Kcl9tUW1PMnF6QlF5U1ptNVVudWN2Sm14RkVSNlo1bkhvZVBpbHNiMWJZ?oc=5",
+    "pub": "2026-12-29T00:45:41.000Z",
+    "sum": "“If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them,” Trump wrote on Truth Social early Monday."
    },
    {
     "hd": "U.S. launches strikes against Cuba, Trump announces",
@@ -16926,7 +16935,7 @@
     "sum": "Cuba’s power structure bears little similarity to that of Venezuela, where the U.S. won increasing influence by swapping in a new leader."
    },
    {
-    "hd": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
+    "hd": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
     "pub": "2026-12-29T00:07:00.000Z",
@@ -16966,13 +16975,6 @@
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWVrMGNKaXN3RnBTY1IxMmZJdXlSMXJfVG5ISi1qVHFGSi0xRU9VbWhmeXhSeHNPV3JDMjN2bVNzSXp6eF9mVGVPQlZzcmFVUG9xenJpZzZJZGw3T1Y0dGZlZFZPcnVnUHpCWi1rcHBPQzFNTVZBNnVqZk56dkxyVHF4M2xIUnVOUURYRTdYUkRab2pPaUZWdDN5NGFSZ3ZIV2lhR2R6SlBOSm5Ca05yWnIyQVJnbmRKLUVrQTF0LVljY0RrMlEzVjVWWQ?oc=5",
     "pub": "2026-12-28T23:21:05.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDBPYWFIbUpseHNZdWhrbHZkUktISjJ1TVdtVktORzdWTExOOElITk16djlhWWcyWU1aZnJGZ0lpaGNYdlhjcUo2TGdJa3ZwNGNtREpKd1hRMEdCXy1HX1BNeUlEdmpDVHRBTlVYWG5yR1hjZEdwRTMzQ0VLVEFlZ3Mtcl9Kcl9tUW1PMnF6QlF5U1ptNVVudWN2Sm14RkVSNlo1bkhvZVBpbHNiMWJZ?oc=5",
-    "pub": "2026-12-28T23:14:00.000Z",
-    "sum": "“If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them,” Trump wrote on Truth Social early Monday."
    },
    {
     "hd": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
@@ -17103,8 +17105,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-29T02:15:17.060Z",
-  "lastAttempt": "2026-12-29T02:15:17.060Z",
+  "asOf": "2026-12-29T02:45:16.534Z",
+  "lastAttempt": "2026-12-29T02:45:16.534Z",
   "lastError": null
  },
  "mexicoHomes": {
