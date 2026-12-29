@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T03:30:13.544Z",
+ "generatedAt": "2026-12-29T03:45:17.678Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7621,10 +7621,12 @@
   "closeFetchedFor": "2026-12-28"
  },
  "lastRun": {
-  "at": "2026-12-29T03:30:13.544Z",
+  "at": "2026-12-29T03:45:17.678Z",
   "ran": [
    "alerts",
    "nflScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13984,62 +13986,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-29T03:30:13.544Z",
-  "lastAttempt": "2026-12-29T03:30:13.544Z",
+  "asOf": "2026-12-29T03:45:17.678Z",
+  "lastAttempt": "2026-12-29T03:45:17.678Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7482.75,
-    "lastTime": 1798514409,
+    "last": 7481.75,
+    "lastTime": 1798515328,
     "settle": 7481.5,
     "settleDate": "2026-12-28",
     "indexClose": 7418.97,
-    "change": 1.25,
-    "changePct": 0.01670787943594199,
-    "expectedOpen": 7420.209552562989,
+    "change": 0.25,
+    "changePct": 0.0033415758871883985,
+    "expectedOpen": 7419.217910512599,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28234,
-    "lastTime": 1798514412,
+    "last": 28233.75,
+    "lastTime": 1798515327,
     "settle": 28186.5,
     "settleDate": "2026-12-28",
     "indexClose": 25090.63,
-    "change": 47.5,
-    "changePct": 0.16852039096730706,
-    "expectedOpen": 25132.91282777216,
+    "change": 47.25,
+    "changePct": 0.16763344154116333,
+    "expectedOpen": 25132.69028657336,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50830,
-    "lastTime": 1798514406,
+    "last": 50817,
+    "lastTime": 1798515325,
     "settle": 50842,
     "settleDate": "2026-12-28",
     "indexClose": 50481.92,
-    "change": -12,
-    "changePct": -0.02360253333857834,
-    "expectedOpen": 50470.004988002045,
+    "change": -25,
+    "changePct": -0.04917194445537154,
+    "expectedOpen": 50457.09705833759,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2711.2,
-    "lastTime": 1798514399,
+    "last": 2710,
+    "lastTime": 1798515240,
     "settle": 2712.300048828125,
     "settleDate": "2026-12-28",
     "indexClose": null,
-    "change": -1.100048828125182,
-    "changePct": -0.04055778521260833,
+    "change": -2.300048828125,
+    "changePct": -0.08480067790135379,
     "expectedOpen": null,
     "valid": true
    }
@@ -14056,16 +14058,16 @@
     "id": "401873155",
     "start": "2026-12-29T01:15Z",
     "state": "in",
-    "status": "Q3 0:34",
-    "period": 3,
-    "clock": "0:34",
+    "status": "Q4 11:45",
+    "period": 4,
+    "clock": "11:45",
     "completed": false,
     "away": {
      "name": "New York Giants",
      "short": "Giants",
      "id": "19",
      "abbrev": "NYG",
-     "score": "0",
+     "score": "7",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
      "record": "8-5-1",
      "winner": false,
@@ -14581,8 +14583,8 @@
     }
    }
   ],
-  "asOf": "2026-12-29T03:30:13.544Z",
-  "lastAttempt": "2026-12-29T03:30:13.544Z",
+  "asOf": "2026-12-29T03:45:17.678Z",
+  "lastAttempt": "2026-12-29T03:45:17.678Z",
   "lastError": null
  },
  "alerts": {
@@ -14593,8 +14595,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-29T03:30:13.544Z",
-  "lastAttempt": "2026-12-29T03:30:13.544Z",
+  "asOf": "2026-12-29T03:45:17.678Z",
+  "lastAttempt": "2026-12-29T03:45:17.678Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15869,7 +15871,7 @@
    13.4
   ],
   "asOf": "2026-12-28T13:15:39.555Z",
-  "lastAttempt": "2026-12-29T03:30:13.544Z",
+  "lastAttempt": "2026-12-29T03:45:17.678Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16128,6 +16130,20 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+      "pub": "2026-12-29T03:03:00.000Z",
+      "sum": "Two chip giants carry almost half the load."
+     },
+     {
+      "hd": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss",
+      "pub": "2026-12-29T02:45:39.000Z",
+      "sum": "Investing.com -- Singapore has filed criminal charges against Megaspeed International over its alleged involvement in the illegal transfer of Nvidia-powered servers, stepping up efforts to curb the diversion of restricted artificial intelligence chips to China."
+     },
+     {
       "hd": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=0f145c0028b76ab7eb4d83ee22a6690f38acb5673e33912757e84ee207d3dec9",
@@ -16175,20 +16191,6 @@
       "url": "https://finnhub.io/api/news?id=fdfe0ffefd0a1e96f7e01118c4432fd20281024555eff4cec1362a2ad9c8747a",
       "pub": "2026-12-28T22:42:32.000Z",
       "sum": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push."
-     },
-     {
-      "hd": "Opera Limited (OPRA): A 77% Upside Target at 9.8x Earnings, With E-Commerce Slowing",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=74661f8c6b5027a9161b6a3880bfd4a78cd370f2872c3c85f89eb81d932b0fa7",
-      "pub": "2026-12-28T22:11:31.000Z",
-      "sum": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Opera Limited ranked 10th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating AI investments in a single company."
-     },
-     {
-      "hd": "Monday.com (MNDY): $36 Million in AI ARR as Growth Slows to the High Teens",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=791f1016b2a729ac9c0f915bd5af1fe06e4ad5a3b25a351b25555d41d7bebf86",
-      "pub": "2026-12-28T22:11:22.000Z",
-      "sum": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Monday.com ranked 9th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating AI investments in a single company. The"
      },
      {
       "hd": "Nvidia: Governance Issues And Political Scrutiny Create A Turbulent '27 (Downgrade)",
@@ -16678,7 +16680,7 @@
     "fetched": {
      "Finnhub": 175,
      "Yahoo": 13,
-     "Google News": 24,
+     "Google News": 23,
      "Nasdaq": 0,
      "Seeking Alpha": 11
     }
@@ -16870,12 +16872,19 @@
     }
    }
   },
-  "asOf": "2026-12-29T02:45:16.534Z",
-  "lastAttempt": "2026-12-29T02:45:16.534Z",
+  "asOf": "2026-12-29T03:45:17.678Z",
+  "lastAttempt": "2026-12-29T03:45:17.678Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVFaQW1qSC1QdzhGUW1FeFJnU241ZVVlekZxWHFYU1NtQ2Nsc1ZoUzZXVk9DV2UxR2NmWTAydC1HaE9CQTJ1MVI0Z1JyRzlSazQzeVhfWF9tLXhCUTY2Z3V5a2l0TjdrdWlfT20ta0s4bHZOMG9YQkFnZ1ZLc1VFU3JrblFBdEYwOEhaVEhrSGxudklkb3JvR0ZsN0hYX2dvWXVWb3BmLTRNbHc?oc=5",
+    "pub": "2026-12-29T03:36:43.000Z",
+    "sum": ""
+   },
    {
     "hd": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
     "src": "Reuters",
@@ -16933,7 +16942,7 @@
     "sum": "Cuba’s power structure bears little similarity to that of Venezuela, where the U.S. won increasing influence by swapping in a new leader."
    },
    {
-    "hd": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
+    "hd": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
     "pub": "2026-12-29T00:07:00.000Z",
@@ -16951,6 +16960,13 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
     "pub": "2026-12-28T23:52:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Thousands of Cubans march in Havana to oppose US attack",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS285aGF6Y2RBQVRXYUVZOXBiM09fM29lMmxnaEduUUlJWUhwcUNsclQzUGFxbV9FbzdYVzlTMXJ2dVB3QVhrRndraWhIVkVrTE9UblJja3hxdHE2NHpEV0VfMTVwck9IYmE3VUhQRm9KakZudzRURnl3STBrakk2OFdZcHQyQ1Z5VFNxd3laaWhFbFNPQnpYTXBDUnAwQQ?oc=5",
+    "pub": "2026-12-28T23:47:03.000Z",
     "sum": ""
    },
    {
@@ -17071,20 +17087,6 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
     "pub": "2026-12-28T21:00:10.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
-    "src": "Fox News",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXVscjNoZmcwWFZ6OUNPcDBrOFA3RU16eFI5WGtObTlDaFlSY3FTX3NLWlFidFl3UG9XaUpmYktrTm45b0RJTGZlVHJiMDNha3BELVdtYlZuR1ZmQkM5endWZUR0Tkg2dnJJbW5YeDlDdkx2cWp4LTBoNzhFLXc4MkN3MVJudjVnYlVCUVE1ck41cVlwbTFCM3VYcTJKY3oyZ2Rv0gGoAUFVX3lxTE5WaUdsdVZMZUVDdjFPN3NPdHNBR1ZVdVVJMndwRDExeTNUZmNhNmJhRWxPX29vaEtoR3drVUZHM1Yyc1pPZHdnTk0xalQxSWFMNVhLbEVsZ2NUeW5YUlVseWtEcE1UX2xDaE1qUkg1aXNibnNjMTg4bU01eGk3QURPSXg1enhtSElIODFaQ3N5aEw3RXUyYWJDdVZTNXU0andOX1FKTklLdg?oc=5",
-    "pub": "2026-12-28T20:52:52.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484",
-    "pub": "2026-12-28T20:40:28.000Z",
-    "sum": "Gunmen have killed at least 18 people in Nigeria's northwestern Zamfara state"
    }
   ],
   "feeds": [
@@ -17103,8 +17105,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-29T03:15:15.286Z",
-  "lastAttempt": "2026-12-29T03:15:15.286Z",
+  "asOf": "2026-12-29T03:45:17.678Z",
+  "lastAttempt": "2026-12-29T03:45:17.678Z",
   "lastError": null
  },
  "mexicoHomes": {
