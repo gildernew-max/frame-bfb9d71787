@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T10:45:17.058Z",
+ "generatedAt": "2026-12-30T11:00:20.091Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -465,8 +465,8 @@
     "season": "2026"
    }
   ],
-  "asOf": "2026-12-29T11:00:18.392Z",
-  "lastAttempt": "2026-12-29T11:00:18.392Z",
+  "asOf": "2026-12-30T11:00:20.091Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "lastError": null
  },
  "news": {
@@ -7626,9 +7626,13 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T10:45:17.058Z",
+  "at": "2026-12-30T11:00:20.091Z",
   "ran": [
    "alerts",
+   "nfl",
+   "stockNews",
+   "worldNews",
+   "rates",
    "extended",
    "futures",
    "usTempGrid"
@@ -7642,16 +7646,16 @@
     "id": "DGS10",
     "name": "10-Year Treasury",
     "latest": {
+     "date": "2026-12-29",
+     "v": 5.07
+    },
+    "prior": {
      "date": "2026-12-28",
      "v": 5.04
     },
-    "prior": {
-     "date": "2026-12-24",
-     "v": 5.04
-    },
     "yearAgo": {
-     "date": "2025-12-26",
-     "v": 4.14
+     "date": "2025-12-29",
+     "v": 4.12
     },
     "history5y": [
      [
@@ -8699,8 +8703,8 @@
       5.04
      ],
      [
-      "2026-12-28",
-      5.04
+      "2026-12-29",
+      5.07
      ]
     ],
     "history10y": [
@@ -10793,8 +10797,8 @@
       5.04
      ],
      [
-      "2026-12-28",
-      5.04
+      "2026-12-29",
+      5.07
      ]
     ]
    },
@@ -10802,16 +10806,16 @@
     "id": "DGS7",
     "name": "7-Year Treasury",
     "latest": {
+     "date": "2026-12-28",
+     "v": 4.94
+    },
+    "prior": {
      "date": "2026-12-24",
      "v": 4.93
     },
-    "prior": {
-     "date": "2026-12-23",
-     "v": 4.93
-    },
     "yearAgo": {
-     "date": "2025-12-24",
-     "v": 3.91
+     "date": "2025-12-26",
+     "v": 3.89
     },
     "history5y": [
      [
@@ -11857,6 +11861,10 @@
      [
       "2026-12-24",
       4.93
+     ],
+     [
+      "2026-12-28",
+      4.94
      ]
     ],
     "history10y": [
@@ -13947,6 +13955,10 @@
      [
       "2026-12-24",
       4.93
+     ],
+     [
+      "2026-12-28",
+      4.94
      ]
     ]
    },
@@ -13954,15 +13966,15 @@
     "id": "DFF",
     "name": "Fed funds (effective)",
     "latest": {
-     "date": "2026-12-25",
+     "date": "2026-12-28",
      "v": 4.14
     },
     "prior": {
-     "date": "2026-12-24",
+     "date": "2026-12-27",
      "v": 4.14
     },
     "yearAgo": {
-     "date": "2025-12-25",
+     "date": "2025-12-28",
      "v": 3.64
     }
    },
@@ -13983,68 +13995,68 @@
     }
    }
   },
-  "asOf": "2026-12-29T11:00:18.392Z",
-  "lastAttempt": "2026-12-29T11:00:18.392Z",
+  "asOf": "2026-12-30T11:00:20.091Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "lastError": null
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T10:45:17.058Z",
-  "lastAttempt": "2026-12-30T10:45:17.058Z",
+  "asOf": "2026-12-30T11:00:20.091Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7454.75,
-    "lastTime": 1798626914,
+    "last": 7455.25,
+    "lastTime": 1798627830,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": -0.5,
-    "changePct": -0.006706683209818584,
-    "expectedOpen": 7392.904148083565,
+    "change": 0,
+    "changePct": 0,
+    "expectedOpen": 7393.4,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28096.75,
-    "lastTime": 1798626912,
+    "last": 28101,
+    "lastTime": 1798627829,
     "settle": 28020.5,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": 76.25,
-    "changePct": 0.2721221962491747,
-    "expectedOpen": 25004.18929430238,
+    "change": 80.5,
+    "changePct": 0.28728966292535824,
+    "expectedOpen": 25007.971504148743,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50775,
-    "lastTime": 1798626905,
+    "last": 50777,
+    "lastTime": 1798627819,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": -38,
-    "changePct": -0.07478401196544192,
-    "expectedOpen": 50418.207023793126,
+    "change": -36,
+    "changePct": -0.07084801133568182,
+    "expectedOpen": 50420.19296990928,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2704.2,
-    "lastTime": 1798626900,
+    "last": 2704.1,
+    "lastTime": 1798627829,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": -0.6000488281251819,
-    "changePct": -0.022184590997222052,
+    "change": -0.700048828125091,
+    "changePct": -0.025881721956800184,
     "expectedOpen": null,
     "valid": true
    }
@@ -14598,8 +14610,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T10:45:17.058Z",
-  "lastAttempt": "2026-12-30T10:45:17.058Z",
+  "asOf": "2026-12-30T11:00:20.091Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15874,7 +15886,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T10:45:17.058Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16085,44 +16097,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T10:45:17.058Z",
-  "lastAttempt": "2026-12-30T10:45:17.058Z",
+  "asOf": "2026-12-30T11:00:20.091Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 140.4,
-    "time": 1798627507,
+    "price": 140.32,
+    "time": 1798628402,
     "ref": 140.11,
     "refTime": 1798578000,
-    "change": 0.28999999999999204,
-    "changePct": 0.20698022981942188
+    "change": 0.20999999999997954,
+    "changePct": 0.14988223538646742
    },
    "TSLA": {
     "session": "pre",
-    "price": 385,
-    "time": 1798627437,
+    "price": 385.0142,
+    "time": 1798628253,
     "ref": 384.24,
     "refTime": 1798578000,
-    "change": 0.7599999999999909,
-    "changePct": 0.1977930460129062
+    "change": 0.7742000000000075,
+    "changePct": 0.20148865292525703
    },
    "SPCX": {
     "session": "pre",
-    "price": 155.43,
-    "time": 1798627433,
+    "price": 155.4,
+    "time": 1798628392,
     "ref": 154.5,
     "refTime": 1798578000,
-    "change": 0.9300000000000068,
-    "changePct": 0.60194174757282
+    "change": 0.9000000000000057,
+    "changePct": 0.5825242718446638
    },
    "ANT": {
     "session": "pre",
-    "price": 153.45,
-    "time": 1798627508,
+    "price": 153.25,
+    "time": 1798628416,
     "ref": 150.34,
     "refTime": 1798578001,
-    "change": 3.109999999999985,
-    "changePct": 2.0686444060130276
+    "change": 2.9099999999999966,
+    "changePct": 1.9356126114141257
    }
   }
  },
@@ -16132,6 +16144,20 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-anthropic-face-new-threats-in-2027-says-jeff-park-but-crypto-is-set-for-a-great-comeback/cNdyDIyRaQ9?.tsrc=rss",
+      "pub": "2026-12-30T10:30:54.000Z",
+      "sum": "Jeff Park anticipates companies like Anthropic will be squeezed out by cheaper, openly available AI models."
+     },
+     {
+      "hd": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/30/jim-cramer-just-called-these-2-artificial-intelligence-ai-stocks-generational-companies-nvidia-wasn-t-one-of-them/?.tsrc=rss",
+      "pub": "2026-12-30T10:26:01.000Z",
+      "sum": "Jim Cramer is looking beyond the usual suspects for exposure to long-term opportunities in artificial intelligence (AI)."
+     },
      {
       "hd": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
       "src": "Yahoo Finance",
@@ -16187,20 +16213,6 @@
       "url": "https://finnhub.io/api/news?id=c8ea3986e1ed7e8c3cdeb88c8a3d877c882a8c3c57ccabafe86259abec766540",
       "pub": "2026-12-30T04:44:27.000Z",
       "sum": "Nvidia Corp. (NASDAQ:NVDA) chips were never the real lever over China, according to Futurum Group CEO Daniel Newman, who said access to advanced chipmaking equipment is what limits Beijing’s artificial intelligence ambitions. Chips Were Never the Lever In a post on X Tuesday, the tech analyst said China will seek to build its own chips whether the U.S. sells or bans Nvidia’s, but the real lever is “a Dutch company most Americans can’t name.” “I never believed for a moment that us giving Nvidia t"
-     },
-     {
-      "hd": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=5f8866a70cfb8d1ded4cd664f8cc7a85943b27c57b2a3ce3a4e870a86770827e",
-      "pub": "2026-12-30T04:22:43.000Z",
-      "sum": "Ives called Megaspeed the “elephant in the room” as Jensen Huang prepares to demonstrate his leadership of Nvidia and the broader tech industry heading into 2027."
-     },
-     {
-      "hd": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=d00d9de23f150d39aff7155c65bec58f3672411c7e0670e2f3c8d9a1d405aaa3",
-      "pub": "2026-12-30T03:24:07.000Z",
-      "sum": "James Demmert favors Nvidia over Broadcom, seeing potential for NVDA to double by 2027."
      },
      {
       "hd": "Nvidia: A 51% Drop Is Not A Buy Signal",
@@ -16310,8 +16322,8 @@
     ],
     "fetched": {
      "Finnhub": 125,
-     "Yahoo": 6,
-     "Google News": 19,
+     "Yahoo": 5,
+     "Google News": 18,
      "Nasdaq": 11,
      "Seeking Alpha": 21
     }
@@ -16682,7 +16694,7 @@
     ],
     "fetched": {
      "Finnhub": 170,
-     "Yahoo": 11,
+     "Yahoo": 9,
      "Google News": 20,
      "Nasdaq": 0,
      "Seeking Alpha": 13
@@ -16690,6 +16702,13 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-anthropic-face-new-threats-in-2027-says-jeff-park-but-crypto-is-set-for-a-great-comeback/cNdyDIyRaQ9?.tsrc=rss",
+      "pub": "2026-12-30T10:30:54.000Z",
+      "sum": "Jeff Park anticipates companies like Anthropic will be squeezed out by cheaper, openly available AI models."
+     },
      {
       "hd": "CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
       "src": "Yahoo Finance",
@@ -16745,13 +16764,6 @@
       "url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
       "pub": "2026-12-29T22:14:31.000Z",
       "sum": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss."
-     },
-     {
-      "hd": "How to Play the Selloff in Anthropic Stock",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=9d5125b768c79b9c6f7b29c1882d793e7992614af72f1155c413dd252db40791",
-      "pub": "2026-12-29T21:12:47.000Z",
-      "sum": "Anthropic's sharp recovery following its Nasdaq-100 inclusion selloff highlights strong investor appetite, but its trillion-dollar valuation and upcoming share unlocks warrant caution."
      },
      {
       "hd": "Anthropic: The IPO Rally Could End Badly",
@@ -16870,17 +16882,45 @@
      "Finnhub": 149,
      "Yahoo": 13,
      "Google News": 14,
-     "Nasdaq": 10,
+     "Nasdaq": 9,
      "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2026-12-30T10:30:14.533Z",
-  "lastAttempt": "2026-12-30T10:30:14.533Z",
+  "asOf": "2026-12-30T11:00:20.091Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Netanyahu refusing to leave prime minister's residence, citing security",
+    "src": "CBS News",
+    "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+    "pub": "2026-12-30T10:58:15.000Z",
+    "sum": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence."
+   },
+   {
+    "hd": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
+    "pub": "2026-12-30T10:56:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Catch up on the AP’s coverage of the US airstrikes on Cuba",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
+    "pub": "2026-12-30T10:33:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+    "pub": "2026-12-30T10:27:42.000Z",
+    "sum": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025"
+   },
    {
     "hd": "Russian strikes trap miners in Zelenskyy’s hometown hours before holiday ceasefire",
     "src": "NBC News",
@@ -16894,6 +16934,13 @@
     "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
     "pub": "2026-12-30T10:16:19.000Z",
     "sum": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?"
+   },
+   {
+    "hd": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5",
+    "pub": "2026-12-30T10:13:20.000Z",
+    "sum": ""
    },
    {
     "hd": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
@@ -16949,7 +16996,7 @@
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-30T07:34:28.000Z",
-    "sum": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\"."
+    "sum": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
    },
    {
     "hd": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
@@ -17022,6 +17069,13 @@
     "sum": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”"
    },
    {
+    "hd": "Democratic lawmakers say Israel should release Palestinian US citizen Hatem Mohtaseb",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTG5UUDdXQ2hLUUowSzF3WjA4bXgwMEZqcVVZR21FSFYzS25kZ2pFYlhtV1ljYjVLYVJCN3JlSDRGS3JSM0pnYVNvY3R5ZENVZzdpQkVockE0dHVzVzRVSW1tancycjd5bV9fN0NQY0Rqd0xNUHM4cW5xVjFoWlNOV2lPM2dFWUlfay1WTTktSVBrUmJRVTdudnprM3JEcTE5eE9kOEw3aUVQNHBSTVk5RE5aRWdvcUdaX0tBOA?oc=5",
+    "pub": "2026-12-30T03:41:17.000Z",
+    "sum": ""
+   },
+   {
     "hd": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEtYVUNiSW9FaGlhdDVGN2NHZmg3UVpDQVhIYTdjeUh5aHY2ek8tSXlENXBCYjdyZi1fOVI5b05ENEtMZ2pGdE43UHdlSUZrTVF1endkcUNNeVBYT1EtNVlaSXhMM2tpajRMd1VhSXpqRG4xTTdNZldDUG9Lc1BwZTJPaVo2amxHXzRjdFo0Z2piQTR1ellwZmdqOUxjYlRBUUVWZ2xXRHp3OXVjZnBYdE8zWDliWHBL?oc=5",
@@ -17036,13 +17090,6 @@
     "sum": ""
    },
    {
-    "hd": "Key points from North Korean leader Kim Jong Un's year-end policy speech",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5",
-    "pub": "2026-12-30T02:47:43.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
     "src": "The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
@@ -17054,41 +17101,6 @@
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5",
     "pub": "2026-12-30T02:00:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Cubans shaken by U.S. strikes fear getting caught up in a wider war",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/29/cubans-wait-uncertainty-their-leaders-stick-an-old-playbook/",
-    "pub": "2026-12-30T01:48:11.000Z",
-    "sum": "Havana residents say they are worried about escalation and government crackdowns as their president vows to resist concessions to Trump."
-   },
-   {
-    "hd": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-    "pub": "2026-12-30T01:42:01.000Z",
-    "sum": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba."
-   },
-   {
-    "hd": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "pub": "2026-12-30T01:33:14.000Z",
-    "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
-   },
-   {
-    "hd": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-30T01:21:28.000Z",
-    "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
-   },
-   {
-    "hd": "Russian Offensive Campaign Assessment, December 29, 2026",
-    "src": "Institute for the Study of War",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHhJdlV6eDFpZ0g4VzVLWmFGakxxQVFDMGVVUnBmREdlallpcm5lQTQ1WlRQX0xZdS1TLTNZVFRoMkhZWUF1dmRFZXV6RGVseGZsdjBkcUs0U2gzSkh5Q0locS1Gd2RDV1QxVVUzUTBMQVFEUlZfenpKMXlEV3VBVS1GNVR1eUNhQkZqRm4tOHowOTcyRVNWbWJCei1PSFpEamJ2SHV5S2VoRUJN?oc=5",
-    "pub": "2026-12-30T00:43:14.000Z",
     "sum": ""
    }
   ],
@@ -17108,8 +17120,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T10:30:14.533Z",
-  "lastAttempt": "2026-12-30T10:30:14.533Z",
+  "asOf": "2026-12-30T11:00:20.091Z",
+  "lastAttempt": "2026-12-30T11:00:20.091Z",
   "lastError": null
  },
  "mexicoHomes": {
