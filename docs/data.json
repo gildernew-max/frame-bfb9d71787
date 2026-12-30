@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T10:15:13.822Z",
+ "generatedAt": "2026-12-30T10:30:14.533Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,12 +7626,11 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T10:15:13.822Z",
+  "at": "2026-12-30T10:30:14.533Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -13992,8 +13991,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T10:15:13.822Z",
-  "lastAttempt": "2026-12-30T10:15:13.822Z",
+  "asOf": "2026-12-30T10:30:14.533Z",
+  "lastAttempt": "2026-12-30T10:30:14.533Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
@@ -14013,46 +14012,49 @@
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28094.25,
-    "lastTime": 1798625114,
+    "last": 28083.25,
+    "lastTime": 1798626025,
     "settle": 28020.25,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": 74,
-    "changePct": 0.26409471721344385,
-    "expectedOpen": 25002.187535478806,
+    "change": 63,
+    "changePct": 0.22483739438441838,
+    "expectedOpen": 24992.398199123847,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50797,
-    "lastTime": 1798625113,
+    "last": 50789,
+    "lastTime": 1798626020,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": -16,
-    "changePct": -0.0314880050380808,
-    "expectedOpen": 50440.05243107079,
+    "change": -24,
+    "changePct": -0.04723200755712121,
+    "expectedOpen": 50432.10864660619,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2705.7,
-    "lastTime": 1798625100,
+    "last": 2704.3,
+    "lastTime": 1798626014,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 0.8999511718748181,
-    "changePct": 0.033272373396500375,
+    "change": -0.5000488281248181,
+    "changePct": -0.018487460037627107,
     "expectedOpen": null,
     "valid": true
    }
   },
-  "tradingNow": true
+  "tradingNow": true,
+  "symbolErrors": [
+   "SPX: Yahoo: no settle bar for 2026-12-29"
+  ]
  },
  "nflScoreboard": {
   "provider": "ESPN",
@@ -14601,8 +14603,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T10:15:13.822Z",
-  "lastAttempt": "2026-12-30T10:15:13.822Z",
+  "asOf": "2026-12-30T10:30:14.533Z",
+  "lastAttempt": "2026-12-30T10:30:14.533Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15877,7 +15879,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T10:15:13.822Z",
+  "lastAttempt": "2026-12-30T10:30:14.533Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16088,22 +16090,22 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T10:15:13.822Z",
-  "lastAttempt": "2026-12-30T10:15:13.822Z",
+  "asOf": "2026-12-30T10:30:14.533Z",
+  "lastAttempt": "2026-12-30T10:30:14.533Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 140.26,
-    "time": 1798625714,
+    "price": 140.31,
+    "time": 1798626624,
     "ref": 140.11,
     "refTime": 1798578000,
-    "change": 0.14999999999997726,
-    "changePct": 0.10705873956175666
+    "change": 0.19999999999998863,
+    "changePct": 0.14274498608235572
    },
    "TSLA": {
     "session": "pre",
     "price": 384.85,
-    "time": 1798625644,
+    "time": 1798626606,
     "ref": 384.24,
     "refTime": 1798578000,
     "change": 0.6100000000000136,
@@ -16112,7 +16114,7 @@
    "SPCX": {
     "session": "pre",
     "price": 155.3,
-    "time": 1798625516,
+    "time": 1798626413,
     "ref": 154.5,
     "refTime": 1798578000,
     "change": 0.8000000000000114,
@@ -16120,12 +16122,12 @@
    },
    "ANT": {
     "session": "pre",
-    "price": 153.02,
-    "time": 1798625714,
+    "price": 153.08,
+    "time": 1798626623,
     "ref": 150.34,
     "refTime": 1798578001,
-    "change": 2.680000000000007,
-    "changePct": 1.782626047625387
+    "change": 2.740000000000009,
+    "changePct": 1.8225355860050612
    }
   }
  },
@@ -16138,7 +16140,7 @@
      {
       "hd": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=0c6b83f2693eb34888a2fa57156a6a226eab70d895f3f3921a927b25a02f1957",
       "pub": "2026-12-30T08:26:37.000Z",
       "sum": "Chinese memory chipmakers CXMT and YMTC are also expanding aggressively."
      },
@@ -16227,6 +16229,13 @@
       "sum": ""
      },
      {
+      "hd": "Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume",
+      "src": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=766e665899d420c5d47949850315c96d0f3874968547306f68f33b138026e0ce",
+      "pub": "2026-12-29T19:05:24.000Z",
+      "sum": "Most-active S&P 500 stocks all traded lower on December 29, with NVIDIA drawing the heaviest volume and Micron posting the sharpest decline."
+     },
+     {
       "hd": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade)",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4980903-nvidia-why-im-finally-leaning-bullish-with-reservations-rating-upgrade?source=feed_symbol_NVDA",
@@ -16302,20 +16311,13 @@
       "url": "https://seekingalpha.com/article/4980676-nvidia-governance-issues-and-political-scrutiny-create-a-turbulent-27-downgrade?source=feed_symbol_NVDA",
       "pub": "2026-12-28T21:22:12.000Z",
       "sum": "Nvidia Corporation's AI exposure and low valuation contrast with control flaws that may take quarters or a year to fix; scrutiny could persist into 2027."
-     },
-     {
-      "hd": "Nvidia, Critical Metals, Moderna, Coinbase, Carnival, and More Stocks That Explain Today’s Market",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NHRLcFg0aGlrMEEyc3lyVFJyRm9QQTJBUWZXOGR1R3ZELVlGbUtQTjhpcFpfNUk3eGV3T2g4YUI5XzVmSnZ3N0wyLUgyUHpVZEU3LTlhanVRRXJOd3lISjJBa1Q?oc=5",
-      "pub": "2026-12-28T21:16:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
-     "Finnhub": 129,
-     "Yahoo": 8,
+     "Finnhub": 125,
+     "Yahoo": 6,
      "Google News": 19,
-     "Nasdaq": 10,
+     "Nasdaq": 11,
      "Seeking Alpha": 21
     }
    },
@@ -16508,6 +16510,20 @@
    "SPCX": {
     "items": [
      {
+      "hd": "SpaceX Just Made History. The Stock Will Do This in 2027, According to Wall Street.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/30/spacex-made-history-stock-do-this-2027-wall-street/?.tsrc=rss",
+      "pub": "2026-12-30T10:18:01.000Z",
+      "sum": "SpaceX's latest Starship breakthrough could strengthen its competitive advantages and unlock substantial revenue opportunities in the years ahead."
+     },
+     {
+      "hd": "Company News for Dec 30, 2026",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=3a7aec0f6810bb5a5eca56e9b5a1190aa85fc243dd89d99d21f1fad32b24246b",
+      "pub": "2026-12-30T08:28:00.000Z",
+      "sum": "Companies In The Article Are:SPCX,FTNT,MRNA and AAL"
+     },
+     {
       "hd": "Starlink, Explained: The Engine Behind SpaceX Stock",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=c45ed676312fa3cd15af47e33251570f399eb002b46181d25fffb29a4a9efae9",
@@ -16569,20 +16585,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWG9ESHFkZjRVT0tHMVduWDdVMkZkVlI5ZUJOVmZNQzVyeGt6SWw1MGdSQzlyUVMwd0lYWGdKaVFZeGtYMU1SZlp6NHBKZkNVeUtycTE1ZWM3TS1QOXljTzJidmM?oc=5",
       "pub": "2026-12-29T21:18:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Kratos vs Rocket Lab: how the two space stocks compare",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ddcb8413f0e7d45a7c0068bba06b2394f6ae9b11708875e5ef7624e6d916fef7",
-      "pub": "2026-12-29T21:10:54.000Z",
-      "sum": "Investing.com -- The space sector is in a rebuilding phase, not a collapse. The Sep 22, 2026 Investing.com outlook described a hangover after the SpaceX IPO: space stocks ran 50–100% into the listing, then fell as capital rotated into the giant. Read more That article is three months old. Since then, the pure plays have fallen further while SpaceX (SPCX) has recovered."
-     },
-     {
-      "hd": "Jefferies Says SpaceX Could Add 10 Gigawatts of AI Capacity in 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=8d7510972b28548c190920f7c4be4b92ba89996194cb537cc72dfa0ab45d8a37",
-      "pub": "2026-12-29T20:44:25.000Z",
-      "sum": "Shares rise 1.93% as the target implies nearly six times the computing power SpaceX had installed at the end of September."
      },
      {
       "hd": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
@@ -16684,19 +16686,26 @@
      }
     ],
     "fetched": {
-     "Finnhub": 171,
-     "Yahoo": 13,
+     "Finnhub": 170,
+     "Yahoo": 11,
      "Google News": 20,
      "Nasdaq": 0,
-     "Seeking Alpha": 14
+     "Seeking Alpha": 13
     }
    },
    "ANT": {
     "items": [
      {
+      "hd": "CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=442ffc55894ccbe5b222c7cbccbee6b1a30fd73709be309b0a2889a92cf94e31",
+      "pub": "2026-12-30T09:27:40.000Z",
+      "sum": "Cipher agreed to pay the first $359.3 million of costs over the original budget for the site."
+     },
+     {
       "hd": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/30/openai-burned-13-billion-last-quarter-and-missed-its-targets-here-s-what-it-means-for-anthropic-in-2027/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=ac5adfd690ba96630bf04ee3a9e02f3f15e553bac7f6f19cb14600bea48927bd",
       "pub": "2026-12-30T08:50:02.000Z",
       "sum": "Anthropic's fourth-quarter report could show whether OpenAI's trouble is unique or industry-wide."
      },
@@ -16748,13 +16757,6 @@
       "url": "https://finnhub.io/api/news?id=9d5125b768c79b9c6f7b29c1882d793e7992614af72f1155c413dd252db40791",
       "pub": "2026-12-29T21:12:47.000Z",
       "sum": "Anthropic's sharp recovery following its Nasdaq-100 inclusion selloff highlights strong investor appetite, but its trillion-dollar valuation and upcoming share unlocks warrant caution."
-     },
-     {
-      "hd": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=35ad8b4b163c7e8538511e055f2b6fc82daf5dc69f21eca97be40d2efcb351ce",
-      "pub": "2026-12-29T21:02:42.000Z",
-      "sum": "Anthropic faces a delicate balance between security and growth."
      },
      {
       "hd": "Anthropic: The IPO Rally Could End Badly",
@@ -16878,18 +16880,53 @@
     }
    }
   },
-  "asOf": "2026-12-30T09:30:18.196Z",
-  "lastAttempt": "2026-12-30T09:30:18.196Z",
+  "asOf": "2026-12-30T10:30:14.533Z",
+  "lastAttempt": "2026-12-30T10:30:14.533Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Russian strikes trap miners in Zelenskyy’s hometown hours before holiday ceasefire",
+    "src": "NBC News",
+    "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
+    "pub": "2026-12-30T10:19:31.000Z",
+    "sum": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins."
+   },
+   {
+    "hd": "He Helped Beat Back Heroin but Worries About the Next Drug War",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+    "pub": "2026-12-30T10:16:19.000Z",
+    "sum": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?"
+   },
+   {
+    "hd": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
+    "pub": "2026-12-30T10:03:04.000Z",
+    "sum": "At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity."
+   },
+   {
+    "hd": "How Trump seized Maduro and remade Venezuela into a vassal state",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/30/how-trump-seized-maduro-remade-venezuela-into-vassal-state/",
+    "pub": "2026-12-30T10:00:00.000Z",
+    "sum": "Nearly a year after the United States took control, the country remains adrift and unstable, with remnants of the old regime intact and a return to democracy on hold."
+   },
    {
     "hd": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
     "pub": "2026-12-30T09:27:19.000Z",
     "sum": "Officials in Ukraine say that Russian overnight barrages knocked out the water and power supply in parts of the Ukrainian capital Kyiv and in large parts of the southern city of Odesa"
+   },
+   {
+    "hd": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+    "pub": "2026-12-30T09:22:36.000Z",
+    "sum": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week."
    },
    {
     "hd": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
@@ -16906,7 +16943,7 @@
     "sum": "“If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them,” Trump wrote on Truth Social early Monday."
    },
    {
-    "hd": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+    "hd": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
     "pub": "2026-12-30T08:23:33.000Z",
@@ -16983,9 +17020,9 @@
     "sum": ""
    },
    {
-    "hd": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+    "hd": "Kim Jong-un Vows to Deploy More Long-Range Missiles in Wake of Cuba Strike",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWm5NVEdXa3VXSW91Nmd3VmFfRzlKVzdhZ3F5VFl1aTNNZWNGOTJSZFJ3V1VtOWVQVHpxREFjY2l0Q3BvdXk0S0JodXIzbVl4c2l1ZWNXQjJpYUVMQXF0ZVBKMTFFR29QLTBjNGtUc1RrdTFLVW4xVThUNzJaXzVzVjh2YjlzUVJKWWc?oc=5",
     "pub": "2026-12-30T03:59:06.000Z",
     "sum": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”"
    },
@@ -17053,45 +17090,10 @@
     "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
    },
    {
-    "hd": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-    "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWJSLUc2cFBPTVZVVFpvbEE3bk5SbXpEX1V6cnE0Y0pQX3Mxc3RNQ3RnUUJnYXlJT0tOdFpYTHpTenpjOXQ4SmpqVG80UjB6cFJNRlZZZVc0QWdEeDl5MUxqSlpmcVZJT2VkYThQR2FaeTBmLUxVUGZLU1BrR3Z0bg?oc=5",
-    "pub": "2026-12-30T01:13:03.000Z",
-    "sum": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks."
-   },
-   {
     "hd": "Russian Offensive Campaign Assessment, December 29, 2026",
     "src": "Institute for the Study of War",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHhJdlV6eDFpZ0g4VzVLWmFGakxxQVFDMGVVUnBmREdlallpcm5lQTQ1WlRQX0xZdS1TLTNZVFRoMkhZWUF1dmRFZXV6RGVseGZsdjBkcUs0U2gzSkh5Q0locS1Gd2RDV1QxVVUzUTBMQVFEUlZfenpKMXlEV3VBVS1GNVR1eUNhQkZqRm4tOHowOTcyRVNWbWJCei1PSFpEamJ2SHV5S2VoRUJN?oc=5",
     "pub": "2026-12-30T00:43:14.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Russian air attack strikes buildings in Kyiv, mayor says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-    "pub": "2026-12-30T00:16:16.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
-    "src": "The Kyiv Independent",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTJsaXJNcmNJdmdLMEttTmZSZ0JsckJ6TlRCT196SE5ORDRCMjk1Rm9PZDZqTzVhYVdiU3NjTGFoWGRWbFFxNjNKcTYtcjNUUUpOYVRRQkctS1FEdnZJV0Nac1pzRG9CeERtWGxJd09jdFBUaWlKU2g3TFJvVWhiRjVrb0Q0dnlpVWRZM19SbnFmSVE?oc=5",
-    "pub": "2026-12-29T23:18:46.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
-    "src": "The Independent",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbThtaG9DZ29WRFFwbTd2ZUtuejk0MjlIcGZ3QkdVakd6NS1DelVGalduaUhNUWROb1hBWVhSZ2xOeGd0cmtwT1NsaUFpWnByNUQ0VlBNQ1lBMDFOTU03aTFtWGNhLTZmOVB3RTg3T3A5X1lpelFzM2lnVUtKbS1RUmdKMC1fQW5NaEVPNkhQblZBMi01OU9YVFlFdmVtT2VoRS1UYnhYbDlXUnExcXd3a1lSU00?oc=5",
-    "pub": "2026-12-29T23:08:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Frontier Airlines plane swept in New York after bomb threat and no explosives found",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeC1OTHU0ZDZJMGF1MC1VYjZUZDdIelNjbmo0RDdTQnFkSkg5bjk2LXBuLUx4Q3NBYjlGMWVXRC1QLUY1Y1RQaHdQYl9IamZqYnZTeW8wREZlSTJxbW9fY05KSUw2cURTWVI0Q09Uc1pvRVdvSlF0WkVTcEo1NWt3MVVtNzhhXzZnWjVfRHhSYTV0YjZVSndZRU05dnNwMlR2NkNjQVNLQWQ?oc=5",
-    "pub": "2026-12-29T22:54:00.000Z",
     "sum": ""
    }
   ],
@@ -17111,8 +17113,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T09:30:18.196Z",
-  "lastAttempt": "2026-12-30T09:30:18.196Z",
+  "asOf": "2026-12-30T10:30:14.533Z",
+  "lastAttempt": "2026-12-30T10:30:14.533Z",
   "lastError": null
  },
  "mexicoHomes": {
