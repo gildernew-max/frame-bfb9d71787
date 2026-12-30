@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T11:15:15.845Z",
+ "generatedAt": "2026-12-30T11:30:17.514Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,13 +7626,11 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T11:15:15.845Z",
+  "at": "2026-12-30T11:30:17.514Z",
   "ran": [
-   "weather",
    "alerts",
-   "nflScoreboard",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -14001,21 +13999,21 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T11:15:15.845Z",
-  "lastAttempt": "2026-12-30T11:15:15.845Z",
+  "asOf": "2026-12-30T11:30:17.514Z",
+  "lastAttempt": "2026-12-30T11:30:17.514Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7454.5,
-    "lastTime": 1798628715,
+    "last": 7457,
+    "lastTime": 1798629627,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": -0.75,
-    "changePct": -0.010060024814727876,
-    "expectedOpen": 7392.656222125347,
+    "change": 1.75,
+    "changePct": 0.023473391234365044,
+    "expectedOpen": 7395.135481707521,
     "valid": true
    },
    "NASDAQ": {
@@ -14036,32 +14034,35 @@
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50777,
-    "lastTime": 1798628710,
+    "last": 50810,
+    "lastTime": 1798629624,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": -36,
-    "changePct": -0.07084801133568182,
-    "expectedOpen": 50420.19296990928,
+    "change": -3,
+    "changePct": -0.005904000944640151,
+    "expectedOpen": 50452.96108082577,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2704.2,
-    "lastTime": 1798628704,
+    "last": 2705.5,
+    "lastTime": 1798629626,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": -0.6000488281251819,
-    "changePct": -0.022184590997222052,
+    "change": 0.699951171875,
+    "changePct": 0.025878111477344104,
     "expectedOpen": null,
     "valid": true
    }
   },
-  "tradingNow": true
+  "tradingNow": true,
+  "symbolErrors": [
+   "NASDAQ: Yahoo: no settle bar for 2026-12-29"
+  ]
  },
  "nflScoreboard": {
   "provider": "ESPN",
@@ -14610,8 +14611,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T11:15:15.845Z",
-  "lastAttempt": "2026-12-30T11:15:15.845Z",
+  "asOf": "2026-12-30T11:30:17.514Z",
+  "lastAttempt": "2026-12-30T11:30:17.514Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15886,7 +15887,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T11:15:15.845Z",
+  "lastAttempt": "2026-12-30T11:30:17.514Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16097,44 +16098,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T11:15:15.845Z",
-  "lastAttempt": "2026-12-30T11:15:15.845Z",
+  "asOf": "2026-12-30T11:30:17.514Z",
+  "lastAttempt": "2026-12-30T11:30:17.514Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 140.45,
-    "time": 1798629314,
+    "price": 140.5059,
+    "time": 1798630221,
     "ref": 140.11,
     "refTime": 1798578000,
-    "change": 0.339999999999975,
-    "changePct": 0.24266647634000066
+    "change": 0.39589999999998327,
+    "changePct": 0.2825636999500273
    },
    "TSLA": {
     "session": "pre",
-    "price": 385,
-    "time": 1798629148,
+    "price": 385.01,
+    "time": 1798630212,
     "ref": 384.24,
     "refTime": 1798578000,
-    "change": 0.7599999999999909,
-    "changePct": 0.1977930460129062
+    "change": 0.7699999999999818,
+    "changePct": 0.2003955860920211
    },
    "SPCX": {
     "session": "pre",
-    "price": 155.19,
-    "time": 1798629288,
+    "price": 155.43,
+    "time": 1798630225,
     "ref": 154.5,
     "refTime": 1798578000,
-    "change": 0.6899999999999977,
-    "changePct": 0.44660194174757134
+    "change": 0.9300000000000068,
+    "changePct": 0.60194174757282
    },
    "ANT": {
     "session": "pre",
-    "price": 152.83,
-    "time": 1798629303,
+    "price": 153.21,
+    "time": 1798630151,
     "ref": 150.34,
     "refTime": 1798578001,
-    "change": 2.490000000000009,
-    "changePct": 1.6562458427564246
+    "change": 2.8700000000000045,
+    "changePct": 1.9090062524943492
    }
   }
  },
@@ -16164,6 +16165,13 @@
       "url": "https://finnhub.io/api/news?id=0c6b83f2693eb34888a2fa57156a6a226eab70d895f3f3921a927b25a02f1957",
       "pub": "2026-12-30T08:26:37.000Z",
       "sum": "Chinese memory chipmakers CXMT and YMTC are also expanding aggressively."
+     },
+     {
+      "hd": "Singapore hits Megaspeed—the company at the center of Nvidia’s China scandal—with criminal charges",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-hits-megaspeed-company-center-081318382.html?.tsrc=rss",
+      "pub": "2026-12-30T08:13:18.000Z",
+      "sum": "The charges come as the Southeast Asian nation tries to safeguard its reputation as a neutral business hub."
      },
      {
       "hd": "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump",
@@ -16206,13 +16214,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
       "pub": "2026-12-30T05:01:10.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c8ea3986e1ed7e8c3cdeb88c8a3d877c882a8c3c57ccabafe86259abec766540",
-      "pub": "2026-12-30T04:44:27.000Z",
-      "sum": "Nvidia Corp. (NASDAQ:NVDA) chips were never the real lever over China, according to Futurum Group CEO Daniel Newman, who said access to advanced chipmaking equipment is what limits Beijing’s artificial intelligence ambitions. Chips Were Never the Lever In a post on X Tuesday, the tech analyst said China will seek to build its own chips whether the U.S. sells or bans Nvidia’s, but the real lever is “a Dutch company most Americans can’t name.” “I never believed for a moment that us giving Nvidia t"
      },
      {
       "hd": "Nvidia: A 51% Drop Is Not A Buy Signal",
@@ -16321,8 +16322,8 @@
      }
     ],
     "fetched": {
-     "Finnhub": 125,
-     "Yahoo": 5,
+     "Finnhub": 124,
+     "Yahoo": 6,
      "Google News": 18,
      "Nasdaq": 11,
      "Seeking Alpha": 21
@@ -16330,6 +16331,13 @@
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa?.tsrc=rss",
+      "pub": "2026-12-30T11:06:32.000Z",
+      "sum": "Baird expects Tesla to gradually ramp up Optimus production at its Fremont facility."
+     },
      {
       "hd": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
       "src": "Yahoo Finance",
@@ -16378,13 +16386,6 @@
       "url": "https://finnhub.io/api/news?id=c5d3b6bb95539b0a0ea00481ce2697890d2d911a249e4f1c2d56987925783df0",
       "pub": "2026-12-29T20:21:24.000Z",
       "sum": "Tesla's signature vehicle design faces mounting regulatory scrutiny."
-     },
-     {
-      "hd": "Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=ddec5dc29c6a6555b9e9dcfc4b02871757709a11a4ada958da8109146df893d7",
-      "pub": "2026-12-29T19:44:43.000Z",
-      "sum": "Key TakeawaysTesla (TSLA) and SpaceX (SPCX) terminated merger discussions on December 7, though Gene Munster expects negotiations to resume in 2027. Alphabet (GOOG) and Amazon (AMZN) reported cloud revenue growth of 103% and 39%, respectively, in the third quarter."
      },
      {
       "hd": "Tesla Door Probe Expands to Cover Most US Cars Since 2013",
@@ -16508,7 +16509,7 @@
     ],
     "fetched": {
      "Finnhub": 145,
-     "Yahoo": 10,
+     "Yahoo": 11,
      "Google News": 9,
      "Nasdaq": 8,
      "Seeking Alpha": 7
@@ -16516,6 +16517,13 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa?.tsrc=rss",
+      "pub": "2026-12-30T11:06:32.000Z",
+      "sum": "Baird expects Tesla to gradually ramp up Optimus production at its Fremont facility."
+     },
      {
       "hd": "SpaceX Just Made History. The Stock Will Do This in 2027, According to Wall Street.",
       "src": "Yahoo Finance",
@@ -16578,13 +16586,6 @@
       "url": "https://finnhub.io/api/news?id=d8ca2cacc3adc79e4d007f55ed4c2de0683c0d79f27658ba4efa306d583ce4d7",
       "pub": "2026-12-29T22:02:08.000Z",
       "sum": "Today, we cover IREN’s complaint to the PUCT about its 150 MW Childress expansion that ERCOT left out of Batch Zero’s base load classification due to a collateral issue with…"
-     },
-     {
-      "hd": "Veteran Bank Names SpaceX Its Top 2027 AI Power Play",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=9214b93c61315bbf9c091fe2ecb9c4de6843de27b8df95a97723bf7f419e6db2",
-      "pub": "2026-12-29T21:38:07.000Z",
-      "sum": "Jefferies Has a Big Message for SpaceX Investors as $1.5 Trillion Spending Looms"
      },
      {
       "hd": "Moderna, Micron, IonQ, Alphabet, CrowdStrike, SpaceX, and More Stocks That Explain Today’s Market",
@@ -16694,10 +16695,10 @@
     ],
     "fetched": {
      "Finnhub": 170,
-     "Yahoo": 9,
+     "Yahoo": 10,
      "Google News": 20,
      "Nasdaq": 0,
-     "Seeking Alpha": 13
+     "Seeking Alpha": 12
     }
    },
    "ANT": {
@@ -16880,23 +16881,30 @@
     ],
     "fetched": {
      "Finnhub": 149,
-     "Yahoo": 13,
+     "Yahoo": 12,
      "Google News": 14,
      "Nasdaq": 9,
-     "Seeking Alpha": 12
+     "Seeking Alpha": 11
     }
    }
   },
-  "asOf": "2026-12-30T11:00:20.091Z",
-  "lastAttempt": "2026-12-30T11:00:20.091Z",
+  "asOf": "2026-12-30T11:30:17.514Z",
+  "lastAttempt": "2026-12-30T11:30:17.514Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
-    "hd": "Netanyahu refusing to leave prime minister's residence, citing security",
+    "hd": "How CNN’s Havana bureau chief is covering the U.S. attack on Cuba",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/30/what-its-like-be-an-american-journalist-cuba-covering-attack/",
+    "pub": "2026-12-30T11:00:00.000Z",
+    "sum": "At a time when all eyes are on Cuba, CNN's Patrick Oppmann is one of a few American reporters on the ground."
+   },
+   {
+    "hd": "Netanyahu refusing to leave Israeli prime minister's residence, citing security at private home",
     "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUlZd0lrajRjNUpvTEJYdzRaQzFUcEk1Y2o1ejJFamxWRlJwdU51Q19fS2ZLRnpPajRnd1BOQ0hYbjk0YjlYekFBcnhaME80M1AtOUExVjFZY1FqNmJWTWVaYmstS2Q5b0phSjBVV0k3UzNpZjd5WVEtWXJITEFJN0M3NkxVdnM?oc=5",
     "pub": "2026-12-30T10:58:15.000Z",
     "sum": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence."
    },
@@ -16950,6 +16958,13 @@
     "sum": "At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity."
    },
    {
+    "hd": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+    "pub": "2026-12-30T10:01:28.000Z",
+    "sum": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week."
+   },
+   {
     "hd": "How Trump seized Maduro and remade Venezuela into a vassal state",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/30/how-trump-seized-maduro-remade-venezuela-into-vassal-state/",
@@ -16962,13 +16977,6 @@
     "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
     "pub": "2026-12-30T09:27:19.000Z",
     "sum": "Officials in Ukraine say that Russian overnight barrages knocked out the water and power supply in parts of the Ukrainian capital Kyiv and in large parts of the southern city of Odesa"
-   },
-   {
-    "hd": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-    "pub": "2026-12-30T09:22:36.000Z",
-    "sum": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week."
    },
    {
     "hd": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
@@ -17055,6 +17063,13 @@
     "sum": ""
    },
    {
+    "hd": "Beirut explosion that Hezbollah blamed on shoe factory was actually drone factory blast — reports",
+    "src": "The Times of Israel",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbmw2dC11YTk5VkZRWlBDczQxbHBrYlAtd25sVmo1VWJQT2pZM0s0SkFVZUFyeS1DVEc2VTJzc0dsbFdDTnpVTDlTQXZySkVvM293Q0RXU1dlWl9Vc3dNQldVMDBHaVpDY1dnNzAzbTVjMEs0MUNnZXdZZ3pHQjg3NlVWYkkyQjhFd1k5bjhCcVZyX1lTX3BWeTVnMV9WbmdYTlR5ZzVxV0VlR3oxNzR4WXBiOUh4cGJaZ3lpNFNod0N2OW9B0gHKAUFVX3lxTE9zeUZ2eDA0R2xOa1M3bGgzY0Z0SWp6cVBtemMwdjJ3Y2JMQnhQWEpCRnJTLS1tcEJFZTItNmtQcm5pYThTaHF4WExlZE5qcGtwQkpETVMwUmhOblgwa2d2QXViTzVIUU15OGlEYXdlbmlxaUdSZU95VDRwdXFtd2VBVnp2cWRWYlRyM1BFaUJEVDlKVlowdG4xXzJtNzBFU1pSUGJ4akQ3Wk8tb2ROYjM5OU16QjBtYmt0SVpRbzRGZlRDU0MyRnY3NUE?oc=5",
+    "pub": "2026-12-30T04:40:34.000Z",
+    "sum": ""
+   },
+   {
     "hd": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
@@ -17088,20 +17103,6 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
     "pub": "2026-12-30T02:56:31.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
-    "pub": "2026-12-30T02:00:00.000Z",
-    "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
-   },
-   {
-    "hd": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5",
-    "pub": "2026-12-30T02:00:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17120,8 +17121,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T11:00:20.091Z",
-  "lastAttempt": "2026-12-30T11:00:20.091Z",
+  "asOf": "2026-12-30T11:30:17.514Z",
+  "lastAttempt": "2026-12-30T11:30:17.514Z",
   "lastError": null
  },
  "mexicoHomes": {
