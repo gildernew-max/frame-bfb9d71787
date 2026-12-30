@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T01:15:14.187Z",
+ "generatedAt": "2026-12-30T01:30:18.985Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,12 +7626,12 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T01:15:14.187Z",
+  "at": "2026-12-30T01:30:18.985Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13991,62 +13991,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T01:15:14.187Z",
-  "lastAttempt": "2026-12-30T01:15:14.187Z",
+  "asOf": "2026-12-30T01:30:18.985Z",
+  "lastAttempt": "2026-12-30T01:30:18.985Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7451.5,
-    "lastTime": 1798592711,
+    "last": 7453,
+    "lastTime": 1798593629,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": -3.75,
-    "changePct": -0.05030012407363938,
-    "expectedOpen": 7389.681110626739,
+    "change": -2.25,
+    "changePct": -0.030180074444183625,
+    "expectedOpen": 7391.168666376043,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28016,
-    "lastTime": 1798592714,
-    "settle": 28020.25,
+    "last": 28019.75,
+    "lastTime": 1798593629,
+    "settle": 28020.5,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": -4.25,
-    "changePct": -0.015167602002123465,
-    "expectedOpen": 24932.549756408313,
+    "change": -0.75,
+    "changePct": -0.002676611766385325,
+    "expectedOpen": 24935.664551203583,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50824,
-    "lastTime": 1798592707,
+    "last": 50837,
+    "lastTime": 1798593621,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 11,
-    "changePct": 0.021648003463680555,
-    "expectedOpen": 50466.86270363883,
+    "change": 24,
+    "changePct": 0.04723200755712121,
+    "expectedOpen": 50479.771353393815,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2705.3,
-    "lastTime": 1798592663,
+    "last": 2705.7,
+    "lastTime": 1798593623,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 0.4999511718751819,
-    "changePct": 0.018483849558187843,
+    "change": 0.8999511718748181,
+    "changePct": 0.033272373396500375,
     "expectedOpen": null,
     "valid": true
    }
@@ -14600,8 +14600,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T01:15:14.187Z",
-  "lastAttempt": "2026-12-30T01:15:14.187Z",
+  "asOf": "2026-12-30T01:30:18.985Z",
+  "lastAttempt": "2026-12-30T01:30:18.985Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15140,8 +15140,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-29T20:00:17.707Z",
-  "lastAttempt": "2026-12-29T20:00:17.707Z",
+  "asOf": "2026-12-30T01:30:18.985Z",
+  "lastAttempt": "2026-12-30T01:30:18.985Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15876,7 +15876,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T01:15:14.187Z",
+  "lastAttempt": "2026-12-30T01:30:18.985Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16312,7 +16312,7 @@
     ],
     "fetched": {
      "Finnhub": 124,
-     "Yahoo": 10,
+     "Yahoo": 8,
      "Google News": 22,
      "Nasdaq": 11,
      "Seeking Alpha": 20
@@ -16323,7 +16323,7 @@
      {
       "hd": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3cbed7258fe1b5a229d75c621b2f312c6cae51ffbb9976146a607d092fe049ee",
       "pub": "2026-12-30T00:17:57.000Z",
       "sum": "Twenty-eight analysts on average expect Tesla to deliver 481,871 vehicles in Q4, according to company-compiled estimates."
      },
@@ -16498,14 +16498,21 @@
     ],
     "fetched": {
      "Finnhub": 145,
-     "Yahoo": 10,
-     "Google News": 10,
+     "Yahoo": 9,
+     "Google News": 9,
      "Nasdaq": 8,
      "Seeking Alpha": 7
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Elon Musk sends Trump Account parents a $310 SpaceX message",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/elon-musk-sends-trump-account-parents-a-310-spacex-message?.tsrc=rss",
+      "pub": "2026-12-30T01:03:00.000Z",
+      "sum": "Elon Musk says families who missed the first SpaceX share drop will get theirs, too. Parents of 17-year-olds may not have time to wait."
+     },
      {
       "hd": "SpaceX: Debt Fears Should Fade As 2027 Profits Surge",
       "src": "Seeking Alpha",
@@ -16516,7 +16523,7 @@
      {
       "hd": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=aa433dac53d0e45b9d02403ef65d020b4866aa189f42e0534dcc08a41b88ee14",
       "pub": "2026-12-29T22:53:25.000Z",
       "sum": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes."
      },
@@ -16568,13 +16575,6 @@
       "url": "https://finnhub.io/api/news?id=a43746e333d0a820d3b5ab76e26ab39c80ec93de9594279a9f52a0f961734efb",
       "pub": "2026-12-29T20:13:00.000Z",
       "sum": "Two massive rookies just joined his Charitable Trust."
-     },
-     {
-      "hd": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c7a5666354ca58c49ba8afaa08bc6e19afdd60ae0672693fd0b0ed46552b67c8",
-      "pub": "2026-12-29T19:55:44.000Z",
-      "sum": "One of the largest buyers of AI hardware just vouched for the pricing discipline at NVIDIA (NASDAQ:NVDA). SpaceX (NASDAQ:SPCX) founder Elon Musk replied on X early on December 29 to a Yahoo Finance post. In it, Yahoo Finance's Brian Sozzi discussed NVIDIA \"rolling out the red carpet for SpaceX.\" Elon Musk wrote: \"As far as"
      },
      {
       "hd": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
@@ -16668,23 +16668,23 @@
       "sum": "Ericsson CEO warns Starlink’s growing influence and scale could force Europe’s fragmented telecom industry to consolidate."
      },
      {
-      "hd": "Elon Musk Tells Parents to Claim Next Tranche of SpaceX Shares Through Trump Accounts by This Date — Scott Bessent Calls It an ‘Amazing Gift’",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=1538fe54f38b1a5ca66f6fcd89a5c45f106acbbfa92a0a0285e64671edc66b51",
-      "pub": "2026-12-29T00:42:00.000Z",
-      "sum": "Elon Musk urges parents to claim Trump accounts as SpaceX prepares to donate two shares to 4 million newly claimed accounts."
-     },
-     {
       "hd": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What's Going On?",
       "src": "Benzinga",
       "url": "https://finnhub.io/api/news?id=3c5a82eb200fdad91f3cbb102c06ce34da8d74276ceac1477cda9472c4d11600",
       "pub": "2026-12-28T16:04:31.000Z",
       "sum": "Microsoft shares are edging lower Monday. Forecasts cited in a Morgan Stanley research note suggest SpaceX could outspend Microsoft in 2027."
+     },
+     {
+      "hd": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is Worth Nowhere Near Its Current Valuation",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=706c10e8b28508e0fd822b3c4d1bd82c7b6e4fd7bc61d030f895585307059c4a",
+      "pub": "2026-12-28T07:11:41.000Z",
+      "sum": "Jim Chanos is shorting SpaceX, calling its valuation inflated and citing unproven projects, governance risks, debt and capital needs."
      }
     ],
     "fetched": {
      "Finnhub": 172,
-     "Yahoo": 13,
+     "Yahoo": 14,
      "Google News": 20,
      "Nasdaq": 0,
      "Seeking Alpha": 14
@@ -16695,14 +16695,14 @@
      {
       "hd": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-can-dominate-ai-and-still-be-a-terrible-investment-warns-analyst/cNdDIkbRafQ?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=b6a368977f58f4801660a20afedca67df0d139ddfb1cfe81e55be1a3c3ce4a7a",
       "pub": "2026-12-29T22:40:23.000Z",
       "sum": "“A company can revolutionize an industry, dominate its competitors, and still be a terrible investment…,” Ben Woodward, Chief Market Strategist at Waterloo Capital, said in a post on X."
      },
      {
       "hd": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
       "pub": "2026-12-29T22:14:31.000Z",
       "sum": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss."
      },
@@ -16869,7 +16869,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 147,
+     "Finnhub": 148,
      "Yahoo": 9,
      "Google News": 15,
      "Nasdaq": 10,
@@ -16877,17 +16877,45 @@
     }
    }
   },
-  "asOf": "2026-12-30T00:30:17.336Z",
-  "lastAttempt": "2026-12-30T00:30:17.336Z",
+  "asOf": "2026-12-30T01:30:18.985Z",
+  "lastAttempt": "2026-12-30T01:30:18.985Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
+    "hd": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-30T01:21:28.000Z",
+    "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+   },
+   {
+    "hd": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5",
+    "pub": "2026-12-30T01:20:18.000Z",
+    "sum": "The former Israeli prime minister says he can’t leave until security measures at his private home are in place."
+   },
+   {
+    "hd": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+    "pub": "2026-12-30T01:13:03.000Z",
+    "sum": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks."
+   },
+   {
+    "hd": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
+    "pub": "2026-12-30T01:10:37.000Z",
+    "sum": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state media says"
+   },
+   {
     "hd": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-    "pub": "2026-12-30T00:56:24.000Z",
+    "pub": "2026-12-30T01:09:37.000Z",
     "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
    },
    {
@@ -16912,11 +16940,11 @@
     "sum": ""
    },
    {
-    "hd": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5",
-    "pub": "2026-12-29T23:31:56.000Z",
-    "sum": "The former Israeli prime minister says he can’t leave until security measures at his private home are in place."
+    "hd": "Russian air attack strikes buildings in Kyiv, mayor says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+    "pub": "2026-12-30T00:16:16.000Z",
+    "sum": ""
    },
    {
     "hd": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
@@ -16930,6 +16958,13 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5",
     "pub": "2026-12-29T22:54:34.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Frontier Airlines plane swept in New York after bomb threat and no explosives found",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeC1OTHU0ZDZJMGF1MC1VYjZUZDdIelNjbmo0RDdTQnFkSkg5bjk2LXBuLUx4Q3NBYjlGMWVXRC1QLUY1Y1RQaHdQYl9IamZqYnZTeW8wREZlSTJxbW9fY05KSUw2cURTWVI0Q09Uc1pvRVdvSlF0WkVTcEo1NWt3MVVtNzhhXzZnWjVfRHhSYTV0YjZVSndZRU05dnNwMlR2NkNjQVNLQWQ?oc=5",
+    "pub": "2026-12-29T22:54:00.000Z",
     "sum": ""
    },
    {
@@ -16952,6 +16987,13 @@
     "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
     "pub": "2026-12-29T22:32:24.000Z",
     "sum": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba."
+   },
+   {
+    "hd": "Trump’s Cuba strike threatens to stretch an already strained military even thinner",
+    "src": "ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnhJeWRvYkpnMnZVMjJ0WDBJbzduMHFPUUQ5VUNWeE1SbzkxdWxxS3VEcldUR0h3LUl0TkF3dW9IcWw0M3FINXZlclNXRU1yQnJYRnZ1TzRvTk1xM25hLUhCMkpKWElmVDNGWXBWNkZQQ3hmZVVIRzR2QXBIMngyblE1VzFlQnBlRHMySVJkTTlFNWQ5MVRUWHh4cXoyQXNtSmJsS0U5dWo2MmRKT3Rz0gG0AUFVX3lxTE5HNlEteHIxMjZkMW1yNmNESTF4VHc2SzFRQWxoWjMzY1RfQ3lSclFqNHY3OFFzYUoxSGdMSVVEN05CUjctbDR3M1VEMmpSYXdFV3dQNzZxcXZ3Qmw3ZEt3Z3BwMjVmYUk0YjlOZ2JvbXpHR2w5Z1dwT0s3aDJ3RE5Ra1BqdWtwOFV5YmtHSl9sQ1lGWVJwMVRFM0d2X0NwTm1QMklBSXRMWFBleXFTLWpIc2ZXQQ?oc=5",
+    "pub": "2026-12-29T22:24:42.000Z",
+    "sum": "“If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them,” Trump wrote on Truth Social early Monday."
    },
    {
     "hd": "See How China’s Navy Is Advancing in the Pacific",
@@ -16982,17 +17024,10 @@
     "sum": ""
    },
    {
-    "hd": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE?oc=5",
-    "pub": "2026-12-29T21:34:10.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Trump’s Cuba Strike Raises Taiwan Fears",
-    "src": "Foreign Policy",
-    "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/",
-    "pub": "2026-12-29T21:26:26.000Z",
+    "hd": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+    "src": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
+    "pub": "2026-12-29T21:31:47.000Z",
     "sum": "The attack comes at a delicate moment."
    },
    {
@@ -17017,13 +17052,6 @@
     "sum": ""
    },
    {
-    "hd": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-29T20:40:58.000Z",
-    "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
-   },
-   {
     "hd": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
     "src": "The Guardian",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanhub0dpRlprQzhFakU1ekVCRmZZMl82UU5OS0toMGp5TzJaOHNhamZGTFRXN3RNaGhkcnNUeFYzQ0N0NGNVb2lDcHBxUTN5cXdFMlNBZkduLUNvSWhzVDN4aWQzak90QVV0NHNpQkUyZE9uSDdNVDR0c1VyY1I1YjlmYjhkaUJsWE5vNGhYSFNBRmVFTWhTSEZuVWFBSU5PRjBVbVA4QWRqbjYxNnR1UQ?oc=5",
@@ -17036,13 +17064,6 @@
     "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
     "pub": "2026-12-29T20:01:57.000Z",
     "sum": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba."
-   },
-   {
-    "hd": "Several Cuban Activists Arrested After U.S. Strike",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-    "pub": "2026-12-29T19:54:01.000Z",
-    "sum": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police."
    },
    {
     "hd": "What Trump’s Cuba Attack Means for 2027",
@@ -17071,27 +17092,6 @@
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGlSSDI2Yi1SX18xQWZVc0pqeVJOV2dQbDhLUVRoZktIVTFaQ3FZMnl2Z3pFNXYtdFUwXzZ3bnIwcnBNRHpraG9ZYW1NZldEd1I1WWx2TVpBb1o5Uk9rdkd3M0xacERTdUhiYk01X3lYVUNVZW1SWnRpWW81WHF6ekxWSks1YmlJbDJobFhkZGtBUTF6ZHZzM2JxMGlkNFJhdFdmTE10RXFpLXBYSnV0dFZn?oc=5",
     "pub": "2026-12-29T18:47:31.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Netanyahu refusing to leave prime minister's residence, citing security",
-    "src": "CBS News",
-    "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-    "pub": "2026-12-29T18:40:04.000Z",
-    "sum": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence."
-   },
-   {
-    "hd": "Trump and other officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkdNYUV3SUViWEt2SjgzLTNfY29ScW00VGhlbUF5M2xKc1lCeUs5eDJJNDRKMHI2c091YU9LblpiQ1drZEh4UG1UUktUakI0V2dxcWxDa1NRbUxlRnZCT3ZTQm9ncFhCcEJXX055aTlWd0FwTkw5N2thMlFhOWxPVEFkM0hRODQxN0IyRWhFTjE1TFdPbEhZdlVEaw?oc=5",
-    "pub": "2026-12-29T18:28:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "‘Putin Will Lose This War’: Zelensky Reveals What Could Tip the Balance",
-    "src": "Kyiv Post",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wQ3VpMXNLcngzLVp2YkFnVlF4eXdGaUVHY3pvWVZDaHdhRmtQei1JbHBlLWdWQVB5bGptVVQtc3JIeTFZSlJnbFJpUQ?oc=5",
-    "pub": "2026-12-29T18:23:12.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17110,8 +17110,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T01:00:29.773Z",
-  "lastAttempt": "2026-12-30T01:00:29.773Z",
+  "asOf": "2026-12-30T01:30:18.985Z",
+  "lastAttempt": "2026-12-30T01:30:18.985Z",
   "lastError": null
  },
  "mexicoHomes": {
