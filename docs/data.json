@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T08:15:14.945Z",
+ "generatedAt": "2026-12-30T08:30:20.110Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,12 +7626,11 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T08:15:14.945Z",
+  "at": "2026-12-30T08:30:20.110Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13991,62 +13990,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T08:15:14.945Z",
-  "lastAttempt": "2026-12-30T08:15:14.945Z",
+  "asOf": "2026-12-30T08:30:20.110Z",
+  "lastAttempt": "2026-12-30T08:30:20.110Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7458,
-    "lastTime": 1798617914,
+    "last": 7454,
+    "lastTime": 1798618827,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": 2.75,
-    "changePct": 0.03688675765400221,
-    "expectedOpen": 7396.127185540391,
+    "change": -1.25,
+    "changePct": -0.01676670802454646,
+    "expectedOpen": 7392.160370208912,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28072.75,
-    "lastTime": 1798617914,
-    "settle": 28020.25,
+    "last": 28056.75,
+    "lastTime": 1798618811,
+    "settle": 28020.5,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": 52.5,
-    "changePct": 0.18736449532034866,
-    "expectedOpen": 24983.053832603207,
+    "change": 36.25,
+    "changePct": 0.12936956870862404,
+    "expectedOpen": 24968.592025160146,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50829,
-    "lastTime": 1798617914,
+    "last": 50798,
+    "lastTime": 1798618819,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 16,
-    "changePct": 0.0314880050380808,
-    "expectedOpen": 50471.827568929206,
+    "change": -15,
+    "changePct": -0.029520004723200755,
+    "expectedOpen": 50441.04540412887,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2706.2,
-    "lastTime": 1798617915,
+    "last": 2705.5,
+    "lastTime": 1798618826,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 1.399951171874818,
-    "changePct": 0.05175802819440785,
+    "change": 0.699951171875,
+    "changePct": 0.025878111477344104,
     "expectedOpen": null,
     "valid": true
    }
@@ -14600,8 +14599,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T08:15:14.945Z",
-  "lastAttempt": "2026-12-30T08:15:14.945Z",
+  "asOf": "2026-12-30T08:30:20.110Z",
+  "lastAttempt": "2026-12-30T08:30:20.110Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15876,7 +15875,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T08:15:14.945Z",
+  "lastAttempt": "2026-12-30T08:30:20.110Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16135,16 +16134,23 @@
    "NVDA": {
     "items": [
      {
+      "hd": "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=9b4f07efe58ba46b6c52692cee133c53283d040c5b670b2988c2fda584543cb1",
+      "pub": "2026-12-30T07:41:39.000Z",
+      "sum": "China's Taiwan Affairs Office said Taiwan’s leaders are placing the country’s relationship with Washington above its own economic interests."
+     },
+     {
       "hd": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=621c8e398cd3e65eb2040a8fa4243e887a371b59547fd7a79deff78b9096550b",
       "pub": "2026-12-30T06:06:07.000Z",
       "sum": "BlackBerry’s 2026 comeback, powered by booming QNX automotive and robotics software sales, puts Canada’s top stock title within reach."
      },
      {
       "hd": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=2b39c05fa7a62131397678676e00e4c45c3da9da1ef34735b4f227df8ed1724a",
       "pub": "2026-12-30T06:00:47.000Z",
       "sum": "Yardeni sees persistent investor pessimism as a contrarian bullish signal and warned that following “perma bears” could leave investors missing market rebounds."
      },
@@ -16166,7 +16172,7 @@
       "hd": "How China’s illicit Nvidia chip trade intersects with its AI industry",
       "src": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
-      "pub": "2026-12-30T05:00:04.000Z",
+      "pub": "2026-12-30T05:01:10.000Z",
       "sum": ""
      },
      {
@@ -16203,13 +16209,6 @@
       "url": "https://finnhub.io/api/news?id=b93268a6e6eb29a1a66c218ebd9bd31f970bddb28e3e0b89dd95360e2425b542",
       "pub": "2026-12-30T02:11:09.000Z",
       "sum": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners test and harden real world AI applications built on platforms like Langflow. We..."
-     },
-     {
-      "hd": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b7322d8b7043e497a1f4fe666235dc2d1aa8b3ccc375517a434da5194351e0c8",
-      "pub": "2026-12-30T02:05:34.000Z",
-      "sum": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand."
      },
      {
       "hd": "Nvidia's grip on AI market loosens as Huang's troubles persist",
@@ -16311,9 +16310,9 @@
      }
     ],
     "fetched": {
-     "Finnhub": 127,
+     "Finnhub": 129,
      "Yahoo": 10,
-     "Google News": 20,
+     "Google News": 19,
      "Nasdaq": 10,
      "Seeking Alpha": 21
     }
@@ -16375,6 +16374,13 @@
       "url": "https://finnhub.io/api/news?id=ddec5dc29c6a6555b9e9dcfc4b02871757709a11a4ada958da8109146df893d7",
       "pub": "2026-12-29T19:44:43.000Z",
       "sum": "Key TakeawaysTesla (TSLA) and SpaceX (SPCX) terminated merger discussions on December 7, though Gene Munster expects negotiations to resume in 2027. Alphabet (GOOG) and Amazon (AMZN) reported cloud revenue growth of 103% and 39%, respectively, in the third quarter."
+     },
+     {
+      "hd": "Tesla Door Probe Expands to Cover Most US Cars Since 2013",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUxwaFRiWjNDYTh1R0RoellrYWFQbmZmYTVxempkbnlTTnpJZTMxSVJrR0VLMWdUN2F2djN3ZTBLRTUzZGJhNzlXV2t1NkVaWkJxWUdURGlwdXRvUzczcnlNdHVQU0dJa1RsS0hzSkF6aml1dHVwVmQ1NGJtZHg4UGtWMDNRWmtBaTI2NWtkZGgxR1EtNTdyV0VjMTdldEJkLTRBYmY5eGs4UG9IV3NaZW16NA?oc=5",
+      "pub": "2026-12-29T19:18:14.000Z",
+      "sum": ""
      },
      {
       "hd": "Tesla door handles face broader NHTSA engineering analysis",
@@ -16487,25 +16493,32 @@
       "url": "https://finnhub.io/api/news?id=2c8372f7438c7d55d93368ecfeccb90ff96ac79c04406edd389265f114c0124d",
       "pub": "2026-12-25T08:00:06.000Z",
       "sum": "Tesla’s 2026 highlights included a flying Roadster reveal, failed SpaceX merger talks, and plans for a $100B+ Texas chip facility."
-     },
-     {
-      "hd": "Tesla Stock Is Up on Christmas Eve. Why December 2026 Still Broke a Winning Streak.",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1k4cnl0S1lJNjZ2c0pxekVacDlCMWk2MnpCNGh6QmFaSVhjalJ3cFpEeGZTRkxxT2U2RkVJTDZaMEszd0JLWWd1YjR3OGR2dzkxR2plU2FHUVZ3Ry1CWEJncnRtbnhsbVBhbDBMdTl6Mzh2dGZDeTN1ZjNrOHBiZ0xVZHFMZnBNRE5ZdjJ3dkRzQ2dIN1ZFM2hSYjE?oc=5",
-      "pub": "2026-12-24T15:51:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 145,
      "Yahoo": 10,
-     "Google News": 9,
+     "Google News": 10,
      "Nasdaq": 8,
      "Seeking Alpha": 7
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Starlink, Explained: The Engine Behind SpaceX Stock",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=c45ed676312fa3cd15af47e33251570f399eb002b46181d25fffb29a4a9efae9",
+      "pub": "2026-12-30T07:50:02.000Z",
+      "sum": "Although Space Exploration Technologies' AI revenue has gotten much of the attention lately, Starlink is its most profitable business."
+     },
+     {
+      "hd": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
+      "pub": "2026-12-30T07:18:30.000Z",
+      "sum": "SpaceX (NASDAQ: $SPCX) has asked the Federal Communications Commission for permission to launch 605 satellites for..."
+     },
      {
       "hd": "Amazon sends a surprising signal to SpaceX stock investors",
       "src": "Yahoo Finance",
@@ -16568,13 +16581,6 @@
       "url": "https://finnhub.io/api/news?id=8d7510972b28548c190920f7c4be4b92ba89996194cb537cc72dfa0ab45d8a37",
       "pub": "2026-12-29T20:44:25.000Z",
       "sum": "Shares rise 1.93% as the target implies nearly six times the computing power SpaceX had installed at the end of September."
-     },
-     {
-      "hd": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=924a376640b23e8ddd29fd83a33193e12b2bc92f7544890f420ed2f173af5933",
-      "pub": "2026-12-29T20:33:38.000Z",
-      "sum": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 is being tested only inside SpaceX and Tesla and with trusted partners, days after promising at least a beta version shortly after Christmas."
      },
      {
       "hd": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
@@ -16673,17 +16679,10 @@
       "url": "https://finnhub.io/api/news?id=3c5a82eb200fdad91f3cbb102c06ce34da8d74276ceac1477cda9472c4d11600",
       "pub": "2026-12-28T16:04:31.000Z",
       "sum": "Microsoft shares are edging lower Monday. Forecasts cited in a Morgan Stanley research note suggest SpaceX could outspend Microsoft in 2027."
-     },
-     {
-      "hd": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is Worth Nowhere Near Its Current Valuation",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=706c10e8b28508e0fd822b3c4d1bd82c7b6e4fd7bc61d030f895585307059c4a",
-      "pub": "2026-12-28T07:11:41.000Z",
-      "sum": "Jim Chanos is shorting SpaceX, calling its valuation inflated and citing unproven projects, governance risks, debt and capital needs."
      }
     ],
     "fetched": {
-     "Finnhub": 170,
+     "Finnhub": 171,
      "Yahoo": 13,
      "Google News": 20,
      "Nasdaq": 0,
@@ -16695,7 +16694,7 @@
      {
       "hd": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
       "src": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=2b39c05fa7a62131397678676e00e4c45c3da9da1ef34735b4f227df8ed1724a",
       "pub": "2026-12-30T06:00:47.000Z",
       "sum": "Yardeni sees persistent investor pessimism as a contrarian bullish signal and warned that following “perma bears” could leave investors missing market rebounds."
      },
@@ -16869,7 +16868,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 148,
+     "Finnhub": 149,
      "Yahoo": 12,
      "Google News": 15,
      "Nasdaq": 10,
@@ -16877,12 +16876,26 @@
     }
    }
   },
-  "asOf": "2026-12-30T07:30:17.432Z",
-  "lastAttempt": "2026-12-30T07:30:17.432Z",
+  "asOf": "2026-12-30T08:30:20.110Z",
+  "lastAttempt": "2026-12-30T08:30:20.110Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+    "pub": "2026-12-30T08:23:33.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-30T07:34:28.000Z",
+    "sum": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\"."
+   },
    {
     "hd": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
     "src": "The New York Times",
@@ -16912,18 +16925,18 @@
     "sum": "The U.S. envoy to Syria says no date has been set for new U.S.-mediated talks between Syria and Israel"
    },
    {
+    "hd": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+    "pub": "2026-12-30T06:50:01.000Z",
+    "sum": ""
+   },
+   {
     "hd": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
     "pub": "2026-12-30T06:43:12.000Z",
     "sum": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state media says"
-   },
-   {
-    "hd": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-    "pub": "2026-12-30T06:32:38.000Z",
-    "sum": ""
    },
    {
     "hd": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
@@ -16973,13 +16986,6 @@
     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
     "pub": "2026-12-30T03:55:36.000Z",
     "sum": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out."
-   },
-   {
-    "hd": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-    "pub": "2026-12-30T03:48:50.000Z",
-    "sum": ""
    },
    {
     "hd": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
@@ -17085,19 +17091,13 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeC1OTHU0ZDZJMGF1MC1VYjZUZDdIelNjbmo0RDdTQnFkSkg5bjk2LXBuLUx4Q3NBYjlGMWVXRC1QLUY1Y1RQaHdQYl9IamZqYnZTeW8wREZlSTJxbW9fY05KSUw2cURTWVI0Q09Uc1pvRVdvSlF0WkVTcEo1NWt3MVVtNzhhXzZnWjVfRHhSYTV0YjZVSndZRU05dnNwMlR2NkNjQVNLQWQ?oc=5",
     "pub": "2026-12-29T22:54:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Trump’s Cuba strike threatens to stretch an already strained military even thinner",
-    "src": "ABC News - Breaking News, Latest News and Videos",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnhJeWRvYkpnMnZVMjJ0WDBJbzduMHFPUUQ5VUNWeE1SbzkxdWxxS3VEcldUR0h3LUl0TkF3dW9IcWw0M3FINXZlclNXRU1yQnJYRnZ1TzRvTk1xM25hLUhCMkpKWElmVDNGWXBWNkZQQ3hmZVVIRzR2QXBIMngyblE1VzFlQnBlRHMySVJkTTlFNWQ5MVRUWHh4cXoyQXNtSmJsS0U5dWo2MmRKT3Rz0gG0AUFVX3lxTE5HNlEteHIxMjZkMW1yNmNESTF4VHc2SzFRQWxoWjMzY1RfQ3lSclFqNHY3OFFzYUoxSGdMSVVEN05CUjctbDR3M1VEMmpSYXdFV3dQNzZxcXZ3Qmw3ZEt3Z3BwMjVmYUk0YjlOZ2JvbXpHR2w5Z1dwT0s3aDJ3RE5Ra1BqdWtwOFV5YmtHSl9sQ1lGWVJwMVRFM0d2X0NwTm1QMklBSXRMWFBleXFTLWpIc2ZXQQ?oc=5",
-    "pub": "2026-12-29T22:24:44.000Z",
-    "sum": "“If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them,” Trump wrote on Truth Social early Monday."
    }
   ],
   "feeds": [
    "Google News",
    "AP",
    "Reuters",
+   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17108,11 +17108,9 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [
-   "WSJ (Google News): no items"
-  ],
-  "asOf": "2026-12-30T07:30:17.432Z",
-  "lastAttempt": "2026-12-30T07:30:17.432Z",
+  "feedErrors": [],
+  "asOf": "2026-12-30T08:30:20.110Z",
+  "lastAttempt": "2026-12-30T08:30:20.110Z",
   "lastError": null
  },
  "mexicoHomes": {
