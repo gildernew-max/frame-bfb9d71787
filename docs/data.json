@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T03:15:13.499Z",
+ "generatedAt": "2026-12-30T03:30:15.113Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,13 +7626,12 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T03:15:13.499Z",
+  "at": "2026-12-30T03:30:15.113Z",
   "ran": [
-   "weather",
    "alerts",
    "cfbScoreboard",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13992,62 +13991,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T03:15:13.499Z",
-  "lastAttempt": "2026-12-30T03:15:13.499Z",
+  "asOf": "2026-12-30T03:30:15.113Z",
+  "lastAttempt": "2026-12-30T03:30:15.113Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7459.5,
-    "lastTime": 1798599912,
+    "last": 7461.5,
+    "lastTime": 1798600820,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": 4.25,
-    "changePct": 0.05700680728345797,
-    "expectedOpen": 7397.614741289695,
+    "change": 6.25,
+    "changePct": 0.08383354012273231,
+    "expectedOpen": 7399.598148955434,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28075.5,
-    "lastTime": 1798599913,
+    "last": 28085.75,
+    "lastTime": 1798600819,
     "settle": 28020.25,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": 55.25,
-    "changePct": 0.19717882602760503,
-    "expectedOpen": 24985.501166691945,
+    "change": 65.5,
+    "changePct": 0.23375951320919694,
+    "expectedOpen": 24994.623048295423,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50818,
-    "lastTime": 1798599877,
+    "last": 50832,
+    "lastTime": 1798600787,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 5,
-    "changePct": 0.009840001574400252,
-    "expectedOpen": 50460.90486529038,
+    "change": 19,
+    "changePct": 0.03739200598272096,
+    "expectedOpen": 50474.80648810344,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2705.4,
-    "lastTime": 1798599912,
+    "last": 2706,
+    "lastTime": 1798600824,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 0.599951171875091,
-    "changePct": 0.022180980517765975,
+    "change": 1.199951171875,
+    "changePct": 0.044363766275251584,
     "expectedOpen": null,
     "valid": true
    }
@@ -14601,8 +14600,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T03:15:13.499Z",
-  "lastAttempt": "2026-12-30T03:15:13.499Z",
+  "asOf": "2026-12-30T03:30:15.113Z",
+  "lastAttempt": "2026-12-30T03:30:15.113Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15011,16 +15010,16 @@
     "id": "401874426",
     "start": "2026-12-30T02:00Z",
     "state": "in",
-    "status": "Q2 3:56",
+    "status": "Q2 0:12",
     "period": 2,
-    "clock": "3:56",
+    "clock": "0:12",
     "completed": false,
     "away": {
      "name": "Houston Cougars",
      "short": "Houston",
      "id": "248",
      "abbrev": "HOU",
-     "score": "9",
+     "score": "10",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
      "record": "9-3",
      "winner": false,
@@ -15141,8 +15140,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-30T03:15:13.499Z",
-  "lastAttempt": "2026-12-30T03:15:13.499Z",
+  "asOf": "2026-12-30T03:30:15.113Z",
+  "lastAttempt": "2026-12-30T03:30:15.113Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15877,7 +15876,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T03:15:13.499Z",
+  "lastAttempt": "2026-12-30T03:30:15.113Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16136,6 +16135,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Nvidia: A 51% Drop Is Not A Buy Signal",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980974-nvidia-a-51-percent-drop-is-not-a-buy-signal?source=feed_symbol_NVDA",
+      "pub": "2026-12-30T03:23:26.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss",
@@ -16302,25 +16308,25 @@
       "url": "https://finnhub.io/api/news?id=d501cc5b506ea729769f670786d315ee734d834051aedfb9fe78e8dd7b07ebab",
       "pub": "2026-12-28T19:05:30.000Z",
       "sum": "Most-active S&P 500 stocks in today's session: NVIDIA led volume at 85.13M shares while slipping 0.92% to $140.53; SanDisk and Intel ranked next."
-     },
-     {
-      "hd": "Nvidia: The Importance Of Having An Edge In Investing (Rating Downgrade)",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980638-nvidia-the-importance-of-having-an-edge-in-investing-rating-downgrade?source=feed_symbol_NVDA",
-      "pub": "2026-12-28T18:09:07.000Z",
-      "sum": "The bear case on Nvidia Corporation: ASICs threaten shares as customers seek alternatives amid its 75% gross margins; neocloud customers face rising financing costs."
      }
     ],
     "fetched": {
      "Finnhub": 124,
      "Yahoo": 10,
-     "Google News": 21,
+     "Google News": 20,
      "Nasdaq": 11,
-     "Seeking Alpha": 20
+     "Seeking Alpha": 21
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS?.tsrc=rss",
+      "pub": "2026-12-30T02:26:27.000Z",
+      "sum": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock."
+     },
      {
       "hd": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
       "src": "Yahoo Finance",
@@ -16369,13 +16375,6 @@
       "url": "https://finnhub.io/api/news?id=ddec5dc29c6a6555b9e9dcfc4b02871757709a11a4ada958da8109146df893d7",
       "pub": "2026-12-29T19:44:43.000Z",
       "sum": "Key TakeawaysTesla (TSLA) and SpaceX (SPCX) terminated merger discussions on December 7, though Gene Munster expects negotiations to resume in 2027. Alphabet (GOOG) and Amazon (AMZN) reported cloud revenue growth of 103% and 39%, respectively, in the third quarter."
-     },
-     {
-      "hd": "‘People Do Unspeakable Things Sometimes in These Cars’: Tesla’s Cybercab Rollout Has Rocked Uber and Lyft, But Elon Musk Says There’s a ‘Bodily Fluid’ Problem",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1d738cd4ed7ec022ab342fc77dbf6f89e52731fd9e6a51718a4dc4d84c1c1a22",
-      "pub": "2026-12-29T19:30:00.000Z",
-      "sum": "Elon Musk wants to turn the Cybercab into a combination of Airbnb and Uber. But first, he's got to figure out how to make passengers behave in the back seats."
      },
      {
       "hd": "Tesla door handles face broader NHTSA engineering analysis",
@@ -16701,6 +16700,13 @@
       "sum": "The latest update to the Anthropic PBC model lifts the Fair Value Estimate from US$131.09 to US$149.08 per share, pointing to a higher assessed price target for the stock. Analysts link this shift to Anthropic’s position in enterprise AI, its funding access and its mix of bullish and cautious views on long term adoption and execution risks. In the sections that follow, you will see how these factors shape the evolving narrative around Anthropic PBC and what to watch from here. Stay updated as..."
      },
      {
+      "hd": "Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them",
+      "src": "Yahoo Finance",
+      "url": "https://beincrypto.com/arthur-hayes-short-anthropic-openai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "pub": "2026-12-30T01:54:41.000Z",
+      "sum": "Arthur Hayes won't short Anthropic or OpenAI, citing Goldman Sachs fees. See what the bet has cost short sellers so far."
+     },
+     {
       "hd": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=b6a368977f58f4801660a20afedca67df0d139ddfb1cfe81e55be1a3c3ce4a7a",
@@ -16713,6 +16719,13 @@
       "url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
       "pub": "2026-12-29T22:14:31.000Z",
       "sum": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss."
+     },
+     {
+      "hd": "How to Play the Selloff in Anthropic Stock",
+      "src": "Yahoo Finance",
+      "url": "https://www.barchart.com/story/news/9470439/how-to-play-the-selloff-in-anthropic-stock?.tsrc=rss",
+      "pub": "2026-12-29T21:12:47.000Z",
+      "sum": "Anthropic's sharp recovery following its Nasdaq-100 inclusion selloff highlights strong investor appetite, but its trillion-dollar valuation and upcoming share unlocks warrant caution."
      },
      {
       "hd": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
@@ -16734,20 +16747,6 @@
       "url": "https://finnhub.io/api/news?id=a43746e333d0a820d3b5ab76e26ab39c80ec93de9594279a9f52a0f961734efb",
       "pub": "2026-12-29T20:13:00.000Z",
       "sum": "Two massive rookies just joined his Charitable Trust."
-     },
-     {
-      "hd": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=93c8eaebd257ad7d0a0624a1ad2fe7c7bfef33748430292bc2194b71e97e9343",
-      "pub": "2026-12-29T19:59:02.000Z",
-      "sum": "Anthropic is ramping up its purchases of custom AI chips."
-     },
-     {
-      "hd": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=11d9067c87bb79b440cd888b6e228a2b72d720e299b85317bb1fe5e92486dbba",
-      "pub": "2026-12-29T19:03:48.000Z",
-      "sum": "A recent experiment from the fintech company Ramp found that DeepSeek was more efficient at finding code vulnerabilities than the latest ChatGPT and Anthropic models."
      },
      {
       "hd": "Anthropic: The IPO Rally Could End Badly",
@@ -16871,19 +16870,47 @@
     ],
     "fetched": {
      "Finnhub": 148,
-     "Yahoo": 10,
+     "Yahoo": 11,
      "Google News": 15,
      "Nasdaq": 10,
      "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2026-12-30T02:30:20.608Z",
-  "lastAttempt": "2026-12-30T02:30:20.608Z",
+  "asOf": "2026-12-30T03:30:15.113Z",
+  "lastAttempt": "2026-12-30T03:30:15.113Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEtYVUNiSW9FaGlhdDVGN2NHZmg3UVpDQVhIYTdjeUh5aHY2ek8tSXlENXBCYjdyZi1fOVI5b05ENEtMZ2pGdE43UHdlSUZrTVF1endkcUNNeVBYT1EtNVlaSXhMM2tpajRMd1VhSXpqRG4xTTdNZldDUG9Lc1BwZTJPaVo2amxHXzRjdFo0Z2piQTR1ellwZmdqOUxjYlRBUUVWZ2xXRHp3OXVjZnBYdE8zWDliWHBL?oc=5",
+    "pub": "2026-12-30T03:00:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+    "pub": "2026-12-30T02:59:05.000Z",
+    "sum": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words."
+   },
+   {
+    "hd": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+    "pub": "2026-12-30T02:56:31.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5",
+    "pub": "2026-12-30T02:49:03.000Z",
+    "sum": ""
+   },
    {
     "hd": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
     "src": "The Washington Post",
@@ -16904,6 +16931,13 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
     "pub": "2026-12-30T02:02:00.000Z",
     "sum": ""
+   },
+   {
+    "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
+    "pub": "2026-12-30T02:00:00.000Z",
+    "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
    },
    {
     "hd": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
@@ -16941,13 +16975,6 @@
     "sum": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
    },
    {
-    "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
-    "pub": "2026-12-30T01:32:48.000Z",
-    "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
-   },
-   {
     "hd": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
@@ -16969,24 +16996,10 @@
     "sum": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state media says"
    },
    {
-    "hd": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
-    "pub": "2026-12-30T01:09:16.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Russian air attack strikes buildings in Kyiv, mayor says",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
     "pub": "2026-12-30T00:16:16.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5",
-    "pub": "2026-12-30T00:05:48.000Z",
     "sum": ""
    },
    {
@@ -17039,13 +17052,6 @@
     "sum": ""
    },
    {
-    "hd": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-    "pub": "2026-12-29T21:59:24.000Z",
-    "sum": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words."
-   },
-   {
     "hd": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
@@ -17086,13 +17092,6 @@
     "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
     "pub": "2026-12-29T20:01:57.000Z",
     "sum": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba."
-   },
-   {
-    "hd": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGlSSDI2Yi1SX18xQWZVc0pqeVJOV2dQbDhLUVRoZktIVTFaQ3FZMnl2Z3pFNXYtdFUwXzZ3bnIwcnBNRHpraG9ZYW1NZldEd1I1WWx2TVpBb1o5Uk9rdkd3M0xacERTdUhiYk01X3lYVUNVZW1SWnRpWW81WHF6ekxWSks1YmlJbDJobFhkZGtBUTF6ZHZzM2JxMGlkNFJhdFdmTE10RXFpLXBYSnV0dFZn?oc=5",
-    "pub": "2026-12-29T20:01:22.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17111,8 +17110,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T03:00:14.912Z",
-  "lastAttempt": "2026-12-30T03:00:14.912Z",
+  "asOf": "2026-12-30T03:30:15.113Z",
+  "lastAttempt": "2026-12-30T03:30:15.113Z",
   "lastError": null
  },
  "mexicoHomes": {
