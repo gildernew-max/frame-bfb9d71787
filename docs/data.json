@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T20:45:18.520Z",
+ "generatedAt": "2026-12-30T21:00:24.292Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-30T20:45:18.520Z"
+   "checkedAt": "2026-12-30T21:00:24.292Z"
   },
   "quotes": {
    "NVDA": {
@@ -7667,13 +7667,14 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T20:45:18.520Z",
+  "at": "2026-12-30T21:00:24.292Z",
   "ran": [
    "alerts",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14649,8 +14650,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T20:45:18.520Z",
-  "lastAttempt": "2026-12-30T20:45:18.520Z",
+  "asOf": "2026-12-30T21:00:24.292Z",
+  "lastAttempt": "2026-12-30T21:00:24.292Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15925,7 +15926,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T20:45:18.520Z",
+  "lastAttempt": "2026-12-30T21:00:24.292Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15955,95 +15956,95 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-30T20:45:17.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-30T21:00:01.000Z",
   "sessionDate": "2026-12-30",
   "gainers": [
    {
     "s": "RGC",
     "n": "Regencell Bioscience Holdings L",
-    "ch": 14.81,
-    "px": 5.27,
-    "cap": 2613310720,
-    "t": 1798663444
+    "ch": 16.34,
+    "px": 5.34,
+    "cap": 2648022784,
+    "t": 1798664400
    },
    {
     "s": "AVPT",
     "n": "AvePoint, Inc.",
-    "ch": 12.95,
-    "px": 21.935,
-    "cap": 4608032256,
-    "t": 1798663517
+    "ch": 13.49,
+    "px": 22.04,
+    "cap": 4630090240,
+    "t": 1798664401
    },
    {
     "s": "BB",
     "n": "BlackBerry Limited",
-    "ch": 11.47,
-    "px": 14.435,
-    "cap": 8430359040,
-    "t": 1798663514
+    "ch": 11.58,
+    "px": 14.45,
+    "cap": 8439118848,
+    "t": 1798664400
    },
    {
     "s": "RBRK",
     "n": "Rubrik, Inc.",
-    "ch": 9.94,
-    "px": 164.27,
-    "cap": 34360975360,
-    "t": 1798663517
+    "ch": 10.16,
+    "px": 164.595,
+    "cap": 34428956672,
+    "t": 1798664399
    },
    {
-    "s": "S",
-    "n": "SentinelOne, Inc.",
-    "ch": 8.16,
-    "px": 39.56346,
-    "cap": 13725221888,
-    "t": 1798663517
+    "s": "NTSK",
+    "n": "Netskope, Inc.",
+    "ch": 8.17,
+    "px": 44.88,
+    "cap": 18696052736,
+    "t": 1798664400
    }
   ],
   "losers": [
    {
-    "s": "MAAS",
-    "n": "Maase Inc.",
-    "ch": -12.88,
-    "px": 10.515,
-    "cap": 4649476608,
-    "t": 1798663444
-   },
-   {
     "s": "PLBL",
     "n": "Polibeli Group Ltd",
-    "ch": -10.08,
-    "px": 5.98,
-    "cap": 2190996992,
-    "t": 1798663458
+    "ch": -10,
+    "px": 5.985,
+    "cap": 2192828928,
+    "t": 1798664400
+   },
+   {
+    "s": "MAAS",
+    "n": "Maase Inc.",
+    "ch": -9.61,
+    "px": 10.91,
+    "cap": 4824135680,
+    "t": 1798664401
    },
    {
     "s": "AGLT",
     "n": "Agility Robotics, Inc.",
-    "ch": -9.25,
-    "px": 13.35,
-    "cap": 3231900160,
-    "t": 1798663511
+    "ch": -9.59,
+    "px": 13.3,
+    "cap": 3219795456,
+    "t": 1798664401
    },
    {
     "s": "USAR",
     "n": "USA Rare Earth, Inc.",
-    "ch": -7.75,
-    "px": 6.675,
-    "cap": 2505260544,
-    "t": 1798663517
+    "ch": -8.38,
+    "px": 6.63,
+    "cap": 2488371200,
+    "t": 1798664400
    },
    {
-    "s": "ELVN",
-    "n": "Enliven Therapeutics, Inc.",
-    "ch": -7.59,
-    "px": 44.82,
-    "cap": 3298533888,
-    "t": 1798663515
+    "s": "ETSY",
+    "n": "Etsy, Inc.",
+    "ch": -7.94,
+    "px": 68.86,
+    "cap": 5936137728,
+    "t": 1798664397
    }
   ],
-  "asOf": "2026-12-30T20:45:18.520Z",
-  "lastAttempt": "2026-12-30T20:45:18.520Z",
+  "asOf": "2026-12-30T21:00:24.292Z",
+  "lastAttempt": "2026-12-30T21:00:24.292Z",
   "lastError": null
  },
  "sectors": {
@@ -16053,91 +16054,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 165.09,
-    "d": -0.73,
-    "t": 1798663509
+    "px": 165.2,
+    "d": -0.66,
+    "t": 1798664399
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 114.5,
-    "d": -1.31,
-    "t": 1798663513
+    "px": 114.49,
+    "d": -1.32,
+    "t": 1798664399
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 117.6,
-    "d": -0.69,
-    "t": 1798663515
+    "px": 117.73,
+    "d": -0.58,
+    "t": 1798664399
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 55.5,
-    "d": -0.84,
-    "t": 1798663516
+    "px": 55.43,
+    "d": -0.96,
+    "t": 1798664400
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 180.75,
-    "d": -0.53,
-    "t": 1798663516
+    "px": 180.69,
+    "d": -0.56,
+    "t": 1798664399
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 167.85,
-    "d": -0.76,
-    "t": 1798663518
+    "px": 167.91,
+    "d": -0.72,
+    "t": 1798664399
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 88.25,
-    "d": -1.11,
-    "t": 1798663512
+    "px": 88.12,
+    "d": -1.26,
+    "t": 1798664398
    },
    {
     "s": "XLE",
     "n": "Energy",
-    "px": 62.7,
-    "d": -0.65,
-    "t": 1798663513
+    "px": 62.67,
+    "d": -0.7,
+    "t": 1798664400
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 43.05,
-    "d": -1.25,
-    "t": 1798663519
+    "px": 43.02,
+    "d": -1.32,
+    "t": 1798664399
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 44.38,
-    "d": -1.09,
-    "t": 1798663511
+    "px": 44.29,
+    "d": -1.29,
+    "t": 1798664399
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 49.19,
-    "d": -1.58,
-    "t": 1798663508
+    "px": 49.15,
+    "d": -1.66,
+    "t": 1798664399
    }
   ],
-  "sessionTime": "2026-12-30T20:45:19.000Z",
+  "sessionTime": "2026-12-30T21:00:00.000Z",
   "sessionDate": "2026-12-30",
-  "asOf": "2026-12-30T20:45:18.520Z",
-  "lastAttempt": "2026-12-30T20:45:18.520Z",
+  "asOf": "2026-12-30T21:00:24.292Z",
+  "lastAttempt": "2026-12-30T21:00:24.292Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T14:30:17.245Z",
-  "lastAttempt": "2026-12-30T14:30:17.245Z",
+  "asOf": "2026-12-30T21:00:24.292Z",
+  "lastAttempt": "2026-12-30T21:00:24.292Z",
   "items": {
    "NVDA": {
     "session": "pre",
@@ -16184,6 +16185,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Should You Forget Anthropic and Buy Nvidia Instead?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/30/should-you-forget-anthropic-and-buy-nvidia-instead/?.tsrc=rss",
+      "pub": "2026-12-30T20:34:02.000Z",
+      "sum": "The AI lab has been capturing headlines as its stock continues to rally, but the chipmaker looks like the better pick for 2027."
+     },
+     {
       "hd": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
       "src": "Yahoo Finance",
       "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-spacex-my-prediction-is-that-a-usd10-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
@@ -16195,7 +16203,7 @@
       "src": "Yahoo Finance",
       "url": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/?.tsrc=rss",
       "pub": "2026-12-30T20:15:32.000Z",
-      "sum": "Inference is weakening Nvidia’s dominance of the overall AI accelerator market as cloud providers deploy their own specialized chips. Nvidia competes in training with GPUs and in inference with both GPUs and dedicated ASICs; AMD remains GPU-focused, while Broadcom and Marvell benefit from custom silicon. Nvidia can continue to increase its revenue even as its"
+      "sum": "Nvidia's revenue keeps climbing, yet its biggest customers are quietly building chips of their own. As AI shifts from training models to running them, which of four chipmakers stands to gain, and who should worry?"
      },
      {
       "hd": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
@@ -16231,13 +16239,6 @@
       "url": "https://finnhub.io/api/news?id=3780def8918c8d1a498aedf207bcde1084c6d75b49fe4d7cc9d89f9a2d159f25",
       "pub": "2026-12-30T18:24:35.000Z",
       "sum": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump’s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China."
-     },
-     {
-      "hd": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=df403133dc34337f1153a3866e1215026c84439be344911d5348b85ff00886eb",
-      "pub": "2026-12-30T18:16:00.000Z",
-      "sum": "Bitcoin is trending in the wrong direction as 2026 comes to a close. 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre are breaking down some of the reasons for this, and discussing where many investors are opting to put their money instead. Comparing a potential crypto collapse to the dot-com crash, when even giants like Apple, Amazon, and Nvidia fell into the single digits, the two discuss what happens if massive amounts of digital wealth suddenly need a new home. Sharing a Warren Buffett-style skepticism toward digital assets altogether, Lee also explains why losing investor trust…"
      },
      {
       "hd": "Nasdaq 100 Movers: NVDA, CRWD",
@@ -16361,14 +16362,21 @@
     ],
     "fetched": {
      "Finnhub": 124,
-     "Yahoo": 9,
+     "Yahoo": 8,
      "Google News": 17,
-     "Nasdaq": 9,
+     "Nasdaq": 8,
      "Seeking Alpha": 21
     }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Musk: “Tesla Shanghai Is Incredible.” It Built 1 Million Cars in 2026, and a Record Year Is in Reach",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-tesla-shanghai-is-incredible-it-built-1-million-cars-in-2026-and-a-record-year-is-in-reach?ref=yahoofinance&tlnk=yf-261230-68vcx88m&.tsrc=rss",
+      "pub": "2026-12-30T20:44:37.000Z",
+      "sum": "Key TakeawaysTesla’s Giga Shanghai built its 1 millionth vehicle of 2026, and Elon Musk called the plant “incredible. ”Analysts surveyed by Bloomberg expect 1,804,666 Tesla deliveries in 2026, just 3,915 short of the 2023 record."
+     },
      {
       "hd": "Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
       "src": "Yahoo Finance",
@@ -16438,13 +16446,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html?.tsrc=rss",
       "pub": "2026-12-30T16:23:21.000Z",
       "sum": "Investing.com -- SpaceX stock was among the top percentage losers on the Nasdaq Composite on Wednesday after the New York Times reported that Anthropic had blocked the company from using its artificial intelligence models, following allegations that SpaceX engineers used them to train its Grok chatbot."
-     },
-     {
-      "hd": "Tesla Just Broke Below $384—Why the 2027 Autonomy Math Makes Bears Look Foolish",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=afeb73fc42ffc4d42d654a07250883788074b0c34fab51b8f3235ba61a27b259",
-      "pub": "2026-12-30T15:56:39.000Z",
-      "sum": "Tesla trades at a valuation that makes skeptics wince, yet FSD subscriptions are surging and robotaxis are rolling out. What would have to go right for the stock to climb 30% in 2027, and which obstacles could still derail it?"
      },
      {
       "hd": "Tesla Stock Faces Rare Yearly Drop as AI, Merger Hopes Atrophy",
@@ -16547,7 +16548,7 @@
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 8,
+     "Yahoo": 7,
      "Google News": 9,
      "Nasdaq": 9,
      "Seeking Alpha": 7
@@ -16555,6 +16556,20 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-clarifies-that-he-cut-off-anthropic-usage-at-space-x-over-tainted-data/cNdzOLtRaXG?.tsrc=rss",
+      "pub": "2026-12-30T20:38:57.000Z",
+      "sum": "Elon Musk wrote in a post on X that he cut off Claude usage at SpaceX, not Anthropic."
+     },
+     {
+      "hd": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4&.tsrc=rss",
+      "pub": "2026-12-30T20:20:30.000Z",
+      "sum": "Key TakeawaysElon Musk called SpaceX’s smaller, 500-billion-parameter Grok very fast on Dec. 27, after an X user asked him to release it against Anthropic’s Sonnet."
+     },
      {
       "hd": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
       "src": "Yahoo Finance",
@@ -16568,13 +16583,6 @@
       "url": "https://finnhub.io/api/news?id=706baa8562150186a1784180af9b23691ef69b2bd644be0a96e5cd6c987cecfa",
       "pub": "2026-12-30T19:48:53.000Z",
       "sum": "A New York Times investigation says engineers circumvented access limits, prompting Anthropic to tighten controls and audit SpaceX's use of its AI models."
-     },
-     {
-      "hd": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-      "pub": "2026-12-30T19:48:36.000Z",
-      "sum": ""
      },
      {
       "hd": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
@@ -16633,18 +16641,11 @@
       "sum": "Two versions of a SpaceX access shutdown are colliding, and one involves accusations of tainted data and Grok training. As Anthropic's rally meets a billion-dollar compute deal, the real question is who benefits from the fight."
      },
      {
-      "hd": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=90009896d6321243ad02cf1d5f1298c1ffcbec3d87ccf850da871c547db4850c",
-      "pub": "2026-12-30T18:35:12.000Z",
-      "sum": "(Updates with a statement from Elon Musk in the penultimate paragraph.) SpaceX (SPCX) engineers c"
-     },
-     {
-      "hd": "Texas Gov.-Elect Gina Hinojosa Will Take Office in 3 Weeks. Here's Why That's Good News for SpaceX Stock.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=5ba5ba147bdad7e7071f086e0674f10abca271724255b488a2ed1db1410ff07b",
-      "pub": "2026-12-30T18:20:02.000Z",
-      "sum": "The changing political landscape in Texas may not be as problematic for Elon Musk's AI ambitions as investors think."
+      "hd": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+      "pub": "2026-12-30T15:58:50.000Z",
+      "sum": ""
      },
      {
       "hd": "SpaceX seeks US approval for Lunarlink satellite network around moon",
@@ -16742,11 +16743,32 @@
    "ANT": {
     "items": [
      {
+      "hd": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-clarifies-that-he-cut-off-anthropic-usage-at-space-x-over-tainted-data/cNdzOLtRaXG?.tsrc=rss",
+      "pub": "2026-12-30T20:38:57.000Z",
+      "sum": "Elon Musk wrote in a post on X that he cut off Claude usage at SpaceX, not Anthropic."
+     },
+     {
+      "hd": "Should You Forget Anthropic and Buy Nvidia Instead?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/30/should-you-forget-anthropic-and-buy-nvidia-instead/?.tsrc=rss",
+      "pub": "2026-12-30T20:34:02.000Z",
+      "sum": "The AI lab has been capturing headlines as its stock continues to rally, but the chipmaker looks like the better pick for 2027."
+     },
+     {
+      "hd": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4&.tsrc=rss",
+      "pub": "2026-12-30T20:20:30.000Z",
+      "sum": "Key TakeawaysElon Musk called SpaceX’s smaller, 500-billion-parameter Grok very fast on Dec. 27, after an X user asked him to release it against Anthropic’s Sonnet."
+     },
+     {
       "hd": "Anthropic Just Joined Nasdaq-100: Implications For 2027",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4981159-anthropic-just-joined-nasdaq-100-implications-for-2027?source=feed_symbol_ANT",
       "pub": "2026-12-30T20:19:32.000Z",
-      "sum": ""
+      "sum": "Anthropic, PBC's ~5% Nasdaq-100 weight could drive $19 billion-$30 billion in passive demand, raising entry prices and enabling trades."
      },
      {
       "hd": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
@@ -16761,13 +16783,6 @@
       "url": "https://finnhub.io/api/news?id=706baa8562150186a1784180af9b23691ef69b2bd644be0a96e5cd6c987cecfa",
       "pub": "2026-12-30T19:48:53.000Z",
       "sum": "A New York Times investigation says engineers circumvented access limits, prompting Anthropic to tighten controls and audit SpaceX's use of its AI models."
-     },
-     {
-      "hd": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-      "pub": "2026-12-30T19:48:36.000Z",
-      "sum": ""
      },
      {
       "hd": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says",
@@ -16812,13 +16827,6 @@
       "sum": "In this market breakdown, 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre discuss what is next for Nvidia heading into 2027. Despite fresh headlines such as Elon Musk’s claim regarding over 1.2 million operational Blackwell chips, both contend that Nvidia’s supercharged multi-year run is likely cooling. Lee pushes back on triple-digit or $1,000-style moonshot expectations, comparing the setup to past mega-winners like Netflix which eventually moderated. They also examine circular AI financing tied to players like OpenAI and Anthropic, noting why shareholders might actually welcome…"
      },
      {
-      "hd": "SpaceX shares fall over 3% after Anthropic blocks access to AI models",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2779c7df874c121f57759ee31d6a08c8a00ef440c4cd88eea5c1c68aa1dc5d4e",
-      "pub": "2026-12-30T18:17:00.000Z",
-      "sum": "SpaceX Corp (NASDAQ:SPCX) shares dropped over 3% to $149.19 on Wednesday afternoon after a report that Anthropic (NASDAQ:ANT) had blocked the company's employees from using its artificial intelligence (AI) models following allegations they were used to train Grok. The New York Times reported..."
-     },
-     {
       "hd": "Anthropic Pulls Hidden Tracking Code After User Backlash",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZEcxYmRjTUI2cG43bVV0d1dZdDBpeHAtbTF1T3MzOW1aWTB4d2pQeTJqZUdJXzlGaTFIWldOMnVGREt2MUN6QUNpZ3cyWXc2WS00ZDJXeTI4NjJNOXhRVE1tbkk1aG9jR1owQ3hWRXVSakZVMmJWN2RONXl0M1NpaUFKN2Vma1cyd1M0TWF3RGxVdmdVakN5cWR2NFhJTWtNa3ozS2FzNGRrZTA?oc=5",
@@ -16826,18 +16834,11 @@
       "sum": ""
      },
      {
-      "hd": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=bacc8aa6b338108444e330d936405f97d8cba0451bbb9cac33c14cc8b824a104",
-      "pub": "2026-12-30T17:46:32.000Z",
-      "sum": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
-     },
-     {
-      "hd": "Akamai's $14 Billion In AI Deals Hinges On Timing",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6f73cee4f801c3c3d129ac53aa5a2e26c1072233452368871a94ce6e2d5e4cac",
-      "pub": "2026-12-30T17:45:04.000Z",
-      "sum": "The case for owning Akamai Technologies right now starts with its AI cloud business, where it signed more than $14 billion of multiyear contracts in 2026, led by Anthropic. The demand is in hand. What is still open is whether the revenue from those deals arrives on time, because Akamai is already paying for the data center space and equipment to serve them."
+      "hd": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+      "pub": "2026-12-30T15:58:50.000Z",
+      "sum": ""
      },
      {
       "hd": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -16919,15 +16920,15 @@
     ],
     "fetched": {
      "Finnhub": 152,
-     "Yahoo": 13,
+     "Yahoo": 15,
      "Google News": 13,
-     "Nasdaq": 10,
+     "Nasdaq": 11,
      "Seeking Alpha": 13
     }
    }
   },
-  "asOf": "2026-12-30T20:30:21.344Z",
-  "lastAttempt": "2026-12-30T20:30:21.344Z",
+  "asOf": "2026-12-30T21:00:24.292Z",
+  "lastAttempt": "2026-12-30T21:00:24.292Z",
   "lastError": null
  },
  "worldNews": {
@@ -16968,6 +16969,13 @@
     "sum": ""
    },
    {
+    "hd": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+    "pub": "2026-12-30T18:54:00.000Z",
+    "sum": "From missile strikes to an escalating hybrid war, these were the year’s key developments."
+   },
+   {
     "hd": "MAGA Host Dramatically Turns on Trump Over Pointless War",
     "src": "The Daily Beast",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcTNEOUxSUzc2dGVoSWV6elJfMzZ1VmE1cGxfX0xIcE5YWDl5eEVJU1hxOHBfTFNPb21wS195TXNJLXhRMThITzJzQUpDcGJVVkstc2VRdUM0MmpPcENJQ0pTTldNODJIc3Zya0JJbURKVi1PTG4yNHpjTTBqampDeE53NFhjSWlEUzhfX3ROSVN4bldZbEpOZE81Qkg5UXY4VnYwY0hCeHZGQQ?oc=5",
@@ -16979,13 +16987,6 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
     "pub": "2026-12-30T18:08:15.000Z",
-    "sum": "From missile strikes to an escalating hybrid war, these were the year’s key developments."
-   },
-   {
-    "hd": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-    "pub": "2026-12-30T17:55:00.000Z",
     "sum": "From missile strikes to an escalating hybrid war, these were the year’s key developments."
    },
    {
@@ -17066,6 +17067,13 @@
     "sum": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
    },
    {
+    "hd": "Nicola Jennings on Donald Trump and the attack on Cuba – cartoon",
+    "src": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWxjQXo2dGVuSmtyNGE1NjBhVGlmTGphYkNZaW5QNjNyck1rSGRScVl3elRqSkJtRmxpb0NTZU5FZUlJY1NEbmgyUzZyQnNBbW1KRzJacFZLX2lBMFFSS2Y2cDk3X2lLREsyYXVCbVRSbjdMRnRYLWEwWFppU1R3NmVhQ1VCMTlYTjJjYnFJMmE3UjRTSzBBeWZMY28xU3EyaVp0TlZqMU9WTXFLdnV3?oc=5",
+    "pub": "2026-12-30T16:02:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Trump and Putin discuss final steps of fragile holiday truce",
     "src": "Axios",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1abTZxN0ZvWXVFcV80dzRwTmZmb1NxVTE2YTVXallmSW5USU11R1I5bGdPc29WcjdFQk1sdWJlbmo1NHZGT180WkJaOTREaXE1am5HUURhNFYwQWVYUnZBRHZ5UHIyd01XclZFWXZQVDlXMEhVb0hCdVB0WWg?oc=5",
@@ -17101,6 +17109,13 @@
     "sum": ""
    },
    {
+    "hd": "Ukraine’s New Active Protection System Intercepts Russian Drones in First Combat Test",
+    "src": "UNITED24 Media",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGdSZzVwaDV2VFBiS05FUm95Rlo1aXdGamplUjI5WUJFMU1nZFJPcFY2dGt6ZVRtcFM3YldZVk9CRmg3eG9HbVF1RDJTcXU0ZGU0X296bUk2aEU5VWJUNDRycF9fX3BhYXBlQ1lyWEFKMkRYY1YwY2ZNbGw5bVlUajdwOFB1bnpsdXBUZXZPMGtja0xSTG5OUkpGejBERWZIQ0lfTFVPNkxBb3FUMlpXTEgtczh4a2hwNDY5bjR4VVc4VGxwbzJQUE9pQQ?oc=5",
+    "pub": "2026-12-30T14:00:02.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Trump defies midterm lessons, 2028 risks with strikes on Cuba",
     "src": "USA Today",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYjNkT0dJcE9JLVZJSXhnYzVWSnNBelJvb1VkUkpZQ2hJaGdqMHBfZFFzSHZ3a1hGdE9OLTVDdm1abDU4R0praVRSck10Sk1Kcm1oRmh5RTZtbWNsb0ZlUUwtTTZ1eFZLZlp3QS1XT3VVUWUxa0dJVVB3VWNFaHpfbXJ5SklpQXJTOW80SDBEN1hIbktPaWFRVnB2WXJ0VmZtcS1fcDIxVzlHZFNKWkRGRkYtMl9rTkU?oc=5",
@@ -17127,20 +17142,6 @@
     "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
     "pub": "2026-12-30T13:30:30.000Z",
     "sum": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025"
-   },
-   {
-    "hd": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
-    "pub": "2026-12-30T13:30:27.000Z",
-    "sum": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies"
-   },
-   {
-    "hd": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-    "pub": "2026-12-30T13:05:19.000Z",
-    "sum": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words."
    }
   ],
   "feeds": [
@@ -17159,8 +17160,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T20:30:21.344Z",
-  "lastAttempt": "2026-12-30T20:30:21.344Z",
+  "asOf": "2026-12-30T21:00:24.292Z",
+  "lastAttempt": "2026-12-30T21:00:24.292Z",
   "lastError": null
  },
  "mexicoHomes": {
