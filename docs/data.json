@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T21:15:17.469Z",
+ "generatedAt": "2026-12-30T21:30:14.862Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7667,16 +7667,11 @@
   "closeFetchedFor": "2026-12-30"
  },
  "lastRun": {
-  "at": "2026-12-30T21:15:17.469Z",
+  "at": "2026-12-30T21:30:14.862Z",
   "ran": [
-   "weather",
    "alerts",
-   "news",
-   "world",
-   "movers",
-   "sectors",
-   "stocks:close",
-   "series",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -14045,8 +14040,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T21:15:17.469Z",
-  "lastAttempt": "2026-12-30T21:15:17.469Z",
+  "asOf": "2026-12-30T21:30:14.862Z",
+  "lastAttempt": "2026-12-30T21:30:14.862Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14603,8 +14598,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T21:15:17.469Z",
-  "lastAttempt": "2026-12-30T21:15:17.469Z",
+  "asOf": "2026-12-30T21:30:14.862Z",
+  "lastAttempt": "2026-12-30T21:30:14.862Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15879,7 +15874,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T21:15:17.469Z",
+  "lastAttempt": "2026-12-30T21:30:14.862Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16090,44 +16085,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T21:15:17.469Z",
-  "lastAttempt": "2026-12-30T21:15:17.469Z",
+  "asOf": "2026-12-30T21:30:14.862Z",
+  "lastAttempt": "2026-12-30T21:30:14.862Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 136.4406,
-    "time": 1798665318,
+    "price": 136.423,
+    "time": 1798666225,
     "ref": 136.67,
     "refTime": 1798664400,
-    "change": -0.22939999999999827,
-    "changePct": -0.1678495646447635
+    "change": -0.24699999999998568,
+    "changePct": -0.18072729933415213
    },
    "TSLA": {
     "session": "post",
-    "price": 387.2507,
-    "time": 1798665268,
+    "price": 387.5419,
+    "time": 1798666223,
     "ref": 387.54,
     "refTime": 1798664400,
-    "change": -0.28930000000002565,
-    "changePct": -0.07465035867265976
+    "change": 0.0018999999999778083,
+    "changePct": 0.0004902719719197524
    },
    "SPCX": {
     "session": "post",
-    "price": 150.9083,
-    "time": 1798665317,
+    "price": 150.99,
+    "time": 1798666219,
     "ref": 151,
     "refTime": 1798664400,
-    "change": -0.091700000000003,
-    "changePct": -0.06072847682119404
+    "change": -0.009999999999990905,
+    "changePct": -0.006622516556285368
    },
    "ANT": {
     "session": "post",
-    "price": 153.2833,
-    "time": 1798665314,
+    "price": 153.4787,
+    "time": 1798666220,
     "ref": 153.37,
     "refTime": 1798664401,
-    "change": -0.08670000000000755,
-    "changePct": -0.056529960226907185
+    "change": 0.10869999999999891,
+    "changePct": 0.07087435613222853
    }
   }
  },
@@ -16137,6 +16132,13 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Musk: SpaceX Now Runs “Over 1.2M Blackwells.” Nvidia’s Would-Be Biggest Buyer Isn’t Slowing",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-spacex-now-runs-over-1-2m-blackwells-nvidias-would-be-biggest-buyer-isnt-slowing?ref=yahoofinance&tlnk=yf-261230-h2cxv4hp&.tsrc=rss",
+      "pub": "2026-12-30T20:48:28.000Z",
+      "sum": "Key TakeawaysElon Musk says SpaceX now runs more than 1. 2 million Nvidia Blackwell GPUs, more than double its count in September."
+     },
      {
       "hd": "Should You Forget Anthropic and Buy Nvidia Instead?",
       "src": "Yahoo Finance",
@@ -16185,13 +16187,6 @@
       "url": "https://finnhub.io/api/news?id=73214509e8edbafc30569344c43f30f364b939e387c6c9c5b5d72c75b9015443",
       "pub": "2026-12-30T18:25:37.000Z",
       "sum": "In this market breakdown, 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre discuss what is next for Nvidia heading into 2027. Despite fresh headlines such as Elon Musk’s claim regarding over 1.2 million operational Blackwell chips, both contend that Nvidia’s supercharged multi-year run is likely cooling. Lee pushes back on triple-digit or $1,000-style moonshot expectations, comparing the setup to past mega-winners like Netflix which eventually moderated. They also examine circular AI financing tied to players like OpenAI and Anthropic, noting why shareholders might actually welcome…"
-     },
-     {
-      "hd": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=3780def8918c8d1a498aedf207bcde1084c6d75b49fe4d7cc9d89f9a2d159f25",
-      "pub": "2026-12-30T18:24:35.000Z",
-      "sum": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump’s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China."
      },
      {
       "hd": "Nasdaq 100 Movers: NVDA, CRWD",
@@ -16315,7 +16310,7 @@
     ],
     "fetched": {
      "Finnhub": 124,
-     "Yahoo": 8,
+     "Yahoo": 7,
      "Google News": 17,
      "Nasdaq": 8,
      "Seeking Alpha": 21
@@ -16323,6 +16318,13 @@
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Musk: Tesla vs Other Cars Is “Like Smartphone vs Flip Phone.” Near-Record Sales Say Tesla’s Car Business Is Back",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-tesla-vs-other-cars-is-like-smartphone-vs-flip-phone-near-record-sales-say-teslas-car-business-is-back?ref=yahoofinance&tlnk=yf-261230-xcgg6wr8&.tsrc=rss",
+      "pub": "2026-12-30T20:55:16.000Z",
+      "sum": "Key TakeawaysAnalysts surveyed by Bloomberg expect Tesla to deliver 481,711 vehicles in the fourth quarter, which would leave 2026 just below the 2023 record of 1,808,581. Tesla’s car business is growing again, and the stock’s worst year since 2022 came from a falling multiple while demand recovered."
+     },
      {
       "hd": "Musk: “Tesla Shanghai Is Incredible.” It Built 1 Million Cars in 2026, and a Record Year Is in Reach",
       "src": "Yahoo Finance",
@@ -16392,13 +16394,6 @@
       "url": "https://finnhub.io/api/news?id=215307db48aaf3effd3dcaf366b6730058238b092311397d7d7d48cbb26a9ce8",
       "pub": "2026-12-30T16:40:29.000Z",
       "sum": "SpaceX and Tesla engineers were told last month they could no longer use Anthropic's AI after the Claude maker discovered that SpaceX employees had been secretly using its models to train rival chatbot Grok, the New York Times reported Wednesday."
-     },
-     {
-      "hd": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
-      "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html?.tsrc=rss",
-      "pub": "2026-12-30T16:23:21.000Z",
-      "sum": "Investing.com -- SpaceX stock was among the top percentage losers on the Nasdaq Composite on Wednesday after the New York Times reported that Anthropic had blocked the company from using its artificial intelligence models, following allegations that SpaceX engineers used them to train its Grok chatbot."
      },
      {
       "hd": "Tesla Stock Faces Rare Yearly Drop as AI, Merger Hopes Atrophy",
@@ -16501,14 +16496,21 @@
     ],
     "fetched": {
      "Finnhub": 146,
-     "Yahoo": 7,
-     "Google News": 9,
+     "Yahoo": 8,
+     "Google News": 8,
      "Nasdaq": 9,
      "Seeking Alpha": 7
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Musk: SpaceX Now Runs “Over 1.2M Blackwells.” Nvidia’s Would-Be Biggest Buyer Isn’t Slowing",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-spacex-now-runs-over-1-2m-blackwells-nvidias-would-be-biggest-buyer-isnt-slowing?ref=yahoofinance&tlnk=yf-261230-h2cxv4hp&.tsrc=rss",
+      "pub": "2026-12-30T20:48:28.000Z",
+      "sum": "Key TakeawaysElon Musk says SpaceX now runs more than 1. 2 million Nvidia Blackwell GPUs, more than double its count in September."
+     },
      {
       "hd": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
       "src": "Yahoo Finance",
@@ -16585,13 +16587,6 @@
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
       "pub": "2026-12-30T18:58:36.000Z",
       "sum": ""
-     },
-     {
-      "hd": "‘To Be Clear, They Did Not Cut Us Off, I Cut Them Off,’ Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=48a7896d733deff8b8cc66e6a6664dff6bc2f443cea2545f2e57e3b7a5ae98d3",
-      "pub": "2026-12-30T18:55:15.000Z",
-      "sum": "Two versions of a SpaceX access shutdown are colliding, and one involves accusations of tainted data and Grok training. As Anthropic's rally meets a billion-dollar compute deal, the real question is who benefits from the fight."
      },
      {
       "hd": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
@@ -16688,13 +16683,20 @@
     "fetched": {
      "Finnhub": 173,
      "Yahoo": 15,
-     "Google News": 16,
+     "Google News": 17,
      "Nasdaq": 0,
      "Seeking Alpha": 11
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Could custom AI chips create more value than a frontier model?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/could-custom-ai-chips-create-more-value-than-a-frontier-model-212701587.html?.tsrc=rss",
+      "pub": "2026-12-30T21:27:01.000Z",
+      "sum": "Futurum Group CEO Daniel Newman sits down with Deirdre Bosa to discuss how the prospects of custom AI chips from companies such as OpenAI (OPAI.PVT) and Anthropic (ANT) could disrupt the broader ecosystem and deliver more value than frontier models."
+     },
      {
       "hd": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
       "src": "Yahoo Finance",
@@ -16773,18 +16775,18 @@
       "sum": "I already have two ways to profit from Anthropic's growth without buying the company's shares directly."
      },
      {
-      "hd": "Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=73214509e8edbafc30569344c43f30f364b939e387c6c9c5b5d72c75b9015443",
-      "pub": "2026-12-30T18:25:37.000Z",
-      "sum": "In this market breakdown, 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre discuss what is next for Nvidia heading into 2027. Despite fresh headlines such as Elon Musk’s claim regarding over 1.2 million operational Blackwell chips, both contend that Nvidia’s supercharged multi-year run is likely cooling. Lee pushes back on triple-digit or $1,000-style moonshot expectations, comparing the setup to past mega-winners like Netflix which eventually moderated. They also examine circular AI financing tied to players like OpenAI and Anthropic, noting why shareholders might actually welcome…"
-     },
-     {
       "hd": "Anthropic Pulls Hidden Tracking Code After User Backlash",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZEcxYmRjTUI2cG43bVV0d1dZdDBpeHAtbTF1T3MzOW1aWTB4d2pQeTJqZUdJXzlGaTFIWldOMnVGREt2MUN6QUNpZ3cyWXc2WS00ZDJXeTI4NjJNOXhRVE1tbkk1aG9jR1owQ3hWRXVSakZVMmJWN2RONXl0M1NpaUFKN2Vma1cyd1M0TWF3RGxVdmdVakN5cWR2NFhJTWtNa3ozS2FzNGRrZTA?oc=5",
       "pub": "2026-12-30T18:08:49.000Z",
       "sum": ""
+     },
+     {
+      "hd": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5",
+      "pub": "2026-12-30T16:03:00.000Z",
+      "sum": "Dan Ives never ruled out a four-figure Anthropic share price, but the math behind that number gets stranger the closer you look. Share count, a cooling growth rate, and a looming lockup all shape what the stock would have to become."
      },
      {
       "hd": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
@@ -16862,30 +16864,51 @@
       "url": "https://finnhub.io/api/news?id=41a6ec4ead5a35168e0cc123bf411ea51555eb3bad5d9f526c83de8de57d9236",
       "pub": "2026-12-29T05:06:36.000Z",
       "sum": "OpenAI mocked Anthropic after Claude faced backlash for secretly collecting device data from select users in a fraud-detection experiment."
-     },
-     {
-      "hd": "Open-Source AI Won't Win on Economics but Sets the 'Pace' for Anthropic and OpenAI, Says Daniel Newman, Calls Frontier Labs 'Arsonists' and 'Fire Department'",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=9e660614f3a45c5bb844e725dd149d94e9b36d623b736d98d5a32a4b44fd0a17",
-      "pub": "2026-12-29T04:34:04.000Z",
-      "sum": "Open-source models will never dominate the economics of AI, but the industry should not be left to police itself, Daniel Newman said."
      }
     ],
     "fetched": {
      "Finnhub": 152,
-     "Yahoo": 15,
-     "Google News": 13,
+     "Yahoo": 12,
+     "Google News": 14,
      "Nasdaq": 11,
-     "Seeking Alpha": 13
+     "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2026-12-30T21:00:24.292Z",
-  "lastAttempt": "2026-12-30T21:00:24.292Z",
+  "asOf": "2026-12-30T21:30:14.862Z",
+  "lastAttempt": "2026-12-30T21:30:14.862Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+    "pub": "2026-12-30T21:25:28.000Z",
+    "sum": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”"
+   },
+   {
+    "hd": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+    "pub": "2026-12-30T21:07:09.000Z",
+    "sum": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
+   },
+   {
+    "hd": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-30T21:03:27.000Z",
+    "sum": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+   },
+   {
+    "hd": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+    "pub": "2026-12-30T20:19:19.000Z",
+    "sum": ""
+   },
    {
     "hd": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
     "src": "The New York Times",
@@ -16906,6 +16929,20 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
     "pub": "2026-12-30T19:21:52.000Z",
     "sum": ""
+   },
+   {
+    "hd": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+    "src": "NBC News",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaklHcnhjWFp5aXZBZkMzOC1ac3k1SS00RzZfT09vcTRQVm05cmdNdkk2ci1TUDBiMjcwTW9uR01DX2VHUGV3Qk9uRzZSYnRzSkZXN3lvN0Q4c0tMNnBjVWhocGVsOENIQTVRQVp0ZGF1TGtNcUpYVnN6VllyWjdveFMtSXZIQWcyb2JkdDZRenhlR09kMUZkWV91RTRBMGQ3YVJzMDJxWE96WlBuTVZmWGxrZzdfMFJSNi13?oc=5",
+    "pub": "2026-12-30T19:20:16.000Z",
+    "sum": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins."
+   },
+   {
+    "hd": "Cuba’s president faces starkest test any leader there has confronted in decades",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/30/cuba-heir-castros-weighs-cost-appeasing-trump/",
+    "pub": "2026-12-30T19:01:28.000Z",
+    "sum": "President Miguel Díaz-Canel, the heir of the Castros, must decide whether to reform Cuba or risk more U.S. strikes."
    },
    {
     "hd": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
@@ -16971,13 +17008,6 @@
     "sum": ""
    },
    {
-    "hd": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-    "pub": "2026-12-30T17:20:10.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
     "src": "The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHVFMkZlMFEtb2Zod3AwamdBUms0THZUM0h4MHBtUWdJcEpzdXY1VnZmNUJpa2NMMldmYUQ3X1BUM2o1TEp3aUlaWXBlaGFXY2oyOTAyWnl2Q05kdVJEZGxoYWh0THFFdHJsNmpBNVZaYjQxdThCcnlUQlFRZkxNYVg1QVJRN3ROS0EwUTdLODU4V0lvQVdxMThhRWs5MFloNHlCS05jNFpmNm03cVd0emhhaG8wUVM3TE54ZUhR?oc=5",
@@ -16990,13 +17020,6 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
     "pub": "2026-12-30T16:28:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-    "pub": "2026-12-30T16:27:15.000Z",
-    "sum": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
    },
    {
     "hd": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
@@ -17041,7 +17064,7 @@
     "sum": ""
    },
    {
-    "hd": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
+    "hd": "Israel’s new PM is living in a hotel because Netanyahu won’t leave the apartment serving as the premier’s residence: sources",
     "src": "CNN",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWdTYWFuNzZ3VEVoRi1iNzBNcnhHNkN4UElHSTNwZDVFM1ZqNHFkVWd5a2ZTTm5IdnZLS3RjRElhRGRmTThJeEwyakhOWFF3dFQ1ckFfNVJlMjlta2tqMGE3MlVWT0lHQmZHRnB3MThTOHQyZGRJeWxxMTkwQ08wcHpxaW85NS1CU2t0aUJ6a1A0Zw?oc=5",
     "pub": "2026-12-30T15:03:22.000Z",
@@ -17067,34 +17090,6 @@
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGdSZzVwaDV2VFBiS05FUm95Rlo1aXdGamplUjI5WUJFMU1nZFJPcFY2dGt6ZVRtcFM3YldZVk9CRmg3eG9HbVF1RDJTcXU0ZGU0X296bUk2aEU5VWJUNDRycF9fX3BhYXBlQ1lyWEFKMkRYY1YwY2ZNbGw5bVlUajdwOFB1bnpsdXBUZXZPMGtja0xSTG5OUkpGejBERWZIQ0lfTFVPNkxBb3FUMlpXTEgtczh4a2hwNDY5bjR4VVc4VGxwbzJQUE9pQQ?oc=5",
     "pub": "2026-12-30T14:00:02.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Trump defies midterm lessons, 2028 risks with strikes on Cuba",
-    "src": "USA Today",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYjNkT0dJcE9JLVZJSXhnYzVWSnNBelJvb1VkUkpZQ2hJaGdqMHBfZFFzSHZ3a1hGdE9OLTVDdm1abDU4R0praVRSck10Sk1Kcm1oRmh5RTZtbWNsb0ZlUUwtTTZ1eFZLZlp3QS1XT3VVUWUxa0dJVVB3VWNFaHpfbXJ5SklpQXJTOW80SDBEN1hIbktPaWFRVnB2WXJ0VmZtcS1fcDIxVzlHZFNKWkRGRkYtMl9rTkU?oc=5",
-    "pub": "2026-12-30T13:45:00.000Z",
-    "sum": "Most governments were quick to condemn the military action—with a few notable exceptions."
-   },
-   {
-    "hd": "From Venezuela to Cuba, Trump promised change. Now, people wait",
-    "src": "USA Today",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBYWjdJQkQ0Q0tGNFJodkhCVGVWUHdvakN5ZkpvbnhrckdtUlFXSnhadFhmYTNacGkyNW5TWnNxdlV1LWdkRERDdmVIUkw4SVVsRUJqVENBeTk2ZGV0NHBPVUdkWkN6c2p4Q2xkaU1Ua3B4X05ncTJnX3F1MENHQzJvT0ZOc2hGdTFOQ2hQcmpVZW1sS0RKUHh1cjVtZw?oc=5",
-    "pub": "2026-12-30T13:44:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-    "pub": "2026-12-30T13:33:52.000Z",
-    "sum": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”"
-   },
-   {
-    "hd": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
-    "pub": "2026-12-30T13:30:30.000Z",
-    "sum": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025"
    }
   ],
   "feeds": [
@@ -17113,8 +17108,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T21:00:24.292Z",
-  "lastAttempt": "2026-12-30T21:00:24.292Z",
+  "asOf": "2026-12-30T21:30:14.862Z",
+  "lastAttempt": "2026-12-30T21:30:14.862Z",
   "lastError": null
  },
  "mexicoHomes": {
