@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T09:45:16.389Z",
+ "generatedAt": "2026-12-30T10:00:18.226Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,12 +7626,13 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T09:45:16.389Z",
+  "at": "2026-12-30T10:00:18.226Z",
   "ran": [
    "alerts",
    "extended",
    "futures",
-   "usTempGrid"
+   "usTempGrid",
+   "mexicoHomes"
   ]
  },
  "rates": {
@@ -13989,62 +13990,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T09:45:16.389Z",
-  "lastAttempt": "2026-12-30T09:45:16.389Z",
+  "asOf": "2026-12-30T10:00:18.226Z",
+  "lastAttempt": "2026-12-30T10:00:18.226Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7458.75,
-    "lastTime": 1798623314,
+    "last": 7460.25,
+    "lastTime": 1798624217,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": 3.5,
-    "changePct": 0.04694678246873009,
-    "expectedOpen": 7396.870963415043,
+    "change": 5,
+    "changePct": 0.06706683209818584,
+    "expectedOpen": 7398.358519164347,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28101,
-    "lastTime": 1798623313,
-    "settle": 28020.25,
+    "last": 28115.75,
+    "lastTime": 1798624212,
+    "settle": 28020.5,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": 80.75,
-    "changePct": 0.2881844380403458,
-    "expectedOpen": 25008.194628242076,
+    "change": 95.25,
+    "changePct": 0.3399296943309363,
+    "expectedOpen": 25021.09799714495,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50821,
-    "lastTime": 1798623314,
+    "last": 50808,
+    "lastTime": 1798624210,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 8,
-    "changePct": 0.0157440025190404,
-    "expectedOpen": 50463.88378446461,
+    "change": -5,
+    "changePct": -0.009840001574400252,
+    "expectedOpen": 50450.975134709624,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2706.4,
-    "lastTime": 1798623313,
+    "last": 2706.3,
+    "lastTime": 1798624212,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 1.599951171875091,
-    "changePct": 0.059152290113580926,
+    "change": 1.499951171875182,
+    "changePct": 0.055455159154002794,
     "expectedOpen": null,
     "valid": true
    }
@@ -14598,8 +14599,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T09:45:16.389Z",
-  "lastAttempt": "2026-12-30T09:45:16.389Z",
+  "asOf": "2026-12-30T10:00:18.226Z",
+  "lastAttempt": "2026-12-30T10:00:18.226Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15874,8 +15875,8 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T09:45:16.389Z",
-  "lastError": "Open-Meteo: Open-Meteo grid 429"
+  "lastAttempt": "2026-12-30T10:00:18.226Z",
+  "lastError": "Open-Meteo: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
  },
  "world": {
   "items": [
@@ -16085,44 +16086,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T09:45:16.389Z",
-  "lastAttempt": "2026-12-30T09:45:16.389Z",
+  "asOf": "2026-12-30T10:00:18.226Z",
+  "lastAttempt": "2026-12-30T10:00:18.226Z",
   "items": {
    "NVDA": {
     "session": "pre",
-    "price": 140.57,
-    "time": 1798623911,
+    "price": 140.3724,
+    "time": 1798624814,
     "ref": 140.11,
     "refTime": 1798578000,
-    "change": 0.45999999999997954,
-    "changePct": 0.32831346798942224
+    "change": 0.2623999999999853,
+    "changePct": 0.18728142174005089
    },
    "TSLA": {
     "session": "pre",
-    "price": 385.09,
-    "time": 1798623899,
+    "price": 385.2,
+    "time": 1798624682,
     "ref": 384.24,
     "refTime": 1798578000,
-    "change": 0.8499999999999659,
-    "changePct": 0.22121590672495467
+    "change": 0.9599999999999795,
+    "changePct": 0.2498438475952476
    },
    "SPCX": {
     "session": "pre",
-    "price": 155.4,
-    "time": 1798623914,
+    "price": 155.39,
+    "time": 1798624784,
     "ref": 154.5,
     "refTime": 1798578000,
-    "change": 0.9000000000000057,
-    "changePct": 0.5825242718446638
+    "change": 0.8899999999999864,
+    "changePct": 0.5760517799352662
    },
    "ANT": {
     "session": "pre",
-    "price": 152.9813,
-    "time": 1798623899,
+    "price": 152.9379,
+    "time": 1798624805,
     "ref": 150.34,
     "refTime": 1798578001,
-    "change": 2.641300000000001,
-    "changePct": 1.7568843953704942
+    "change": 2.59790000000001,
+    "changePct": 1.7280164959425366
    }
   }
  },
@@ -17115,7 +17116,7 @@
  "mexicoHomes": {
   "cities": {
    "ajijic": {
-    "scanned": 478,
+    "scanned": 479,
     "matches": 8,
     "area": "Raquet Club",
     "areaCount": 15,
@@ -17149,7 +17150,7 @@
       "updated": null,
       "off": false,
       "usd": 689000,
-      "mxn": 13715663,
+      "mxn": 13710599,
       "photoCount": 18,
       "firstSeen": null
      },
@@ -17182,7 +17183,7 @@
       "updated": null,
       "off": false,
       "usd": 565000,
-      "mxn": 11247242,
+      "mxn": 11243089,
       "photoCount": 17,
       "firstSeen": null
      }
@@ -17216,7 +17217,7 @@
       "lang": "en",
       "updated": null,
       "off": false,
-      "usd": 550068,
+      "usd": 550271,
       "mxn": 10950000,
       "photoCount": 18
      },
@@ -17249,7 +17250,7 @@
       "updated": null,
       "off": false,
       "usd": 635000,
-      "mxn": 12640706,
+      "mxn": 12636038,
       "photoCount": 18
      },
      {
@@ -17281,7 +17282,7 @@
       "updated": null,
       "off": false,
       "usd": 699000,
-      "mxn": 13914729,
+      "mxn": 13909592,
       "photoCount": 18
      },
      {
@@ -17312,7 +17313,7 @@
       "lang": "en",
       "updated": null,
       "off": false,
-      "usd": 537510,
+      "usd": 537708,
       "mxn": 10700000,
       "photoCount": 16
      },
@@ -17345,7 +17346,7 @@
       "updated": null,
       "off": false,
       "usd": 575000,
-      "mxn": 11446308,
+      "mxn": 11442082,
       "photoCount": 18
      },
      {
@@ -17376,13 +17377,13 @@
       "lang": "en",
       "updated": null,
       "off": false,
-      "usd": 447087,
+      "usd": 447253,
       "mxn": 8900000,
       "photoCount": 17
      }
     ],
-    "checked": "2026-12-29",
-    "checkedAt": "2026-12-29T10:00:34.211Z"
+    "checked": "2026-12-30",
+    "checkedAt": "2026-12-30T10:00:30.368Z"
    },
    "sma": {
     "scanned": 48,
@@ -17416,7 +17417,7 @@
       "presale": false,
       "miles": 0.14,
       "usd": 625000,
-      "mxn": 12441639,
+      "mxn": 12437046,
       "photoCount": 10,
       "firstSeen": null
      },
@@ -17447,7 +17448,7 @@
       "thermal": false,
       "presale": false,
       "miles": 0.97,
-      "usd": 552580,
+      "usd": 552784,
       "mxn": 11000000,
       "photoCount": 10,
       "firstSeen": null
@@ -17481,7 +17482,7 @@
       "thermal": false,
       "presale": false,
       "miles": 0.65,
-      "usd": 306431,
+      "usd": 306544,
       "mxn": 6100000,
       "photoCount": 10
      },
@@ -17512,7 +17513,7 @@
       "thermal": false,
       "presale": false,
       "miles": 0.99,
-      "usd": 316478,
+      "usd": 316594,
       "mxn": 6300000,
       "photoCount": 10
      },
@@ -17543,7 +17544,7 @@
       "thermal": false,
       "presale": false,
       "miles": 0.37,
-      "usd": 452111,
+      "usd": 452278,
       "mxn": 9000000,
       "photoCount": 10
      },
@@ -17574,7 +17575,7 @@
       "thermal": false,
       "presale": false,
       "miles": 0.31,
-      "usd": 444576,
+      "usd": 444740,
       "mxn": 8850000,
       "photoCount": 10
      },
@@ -17606,7 +17607,7 @@
       "presale": false,
       "miles": 0.85,
       "usd": 655000,
-      "mxn": 13038838,
+      "mxn": 13034024,
       "photoCount": 10
      },
      {
@@ -17637,12 +17638,12 @@
       "presale": false,
       "miles": 0.37,
       "usd": 500000,
-      "mxn": 9953312,
+      "mxn": 9949637,
       "photoCount": 10
      }
     ],
-    "checked": "2026-12-29",
-    "checkedAt": "2026-12-29T10:00:34.211Z"
+    "checked": "2026-12-30",
+    "checkedAt": "2026-12-30T10:00:30.368Z"
    },
    "cdmx": {
     "scanned": 100,
@@ -17675,7 +17676,7 @@
       "thermal": false,
       "presale": false,
       "miles": 0.21,
-      "usd": 676619,
+      "usd": 676869,
       "mxn": 13469192,
       "photoCount": 8,
       "firstSeen": null
@@ -17707,7 +17708,7 @@
       "thermal": false,
       "presale": false,
       "miles": 0.29,
-      "usd": 428757,
+      "usd": 428915,
       "mxn": 8535100,
       "photoCount": 10,
       "firstSeen": null
@@ -17741,13 +17742,13 @@
       "thermal": false,
       "presale": true,
       "miles": 0.27,
-      "usd": 382832,
+      "usd": 382973,
       "mxn": 7620889,
       "photoCount": 10
      }
     ],
-    "checked": "2026-12-29",
-    "checkedAt": "2026-12-29T10:00:34.211Z"
+    "checked": "2026-12-30",
+    "checkedAt": "2026-12-30T10:00:30.368Z"
    }
   },
   "seen": {
@@ -17755,13 +17756,13 @@
     "first": null,
     "price": 689000,
     "cur": "USD",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
    },
    "car13001": {
     "first": null,
     "price": 565000,
     "cur": "USD",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
    },
    "heu952": {
     "first": null,
@@ -17773,13 +17774,13 @@
     "first": null,
     "price": 625000,
     "cur": "USD",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
    },
    "hki081": {
     "first": null,
     "price": 13469192,
     "cur": "MXN",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
    },
    "hki073": {
     "first": null,
@@ -17791,17 +17792,17 @@
     "first": null,
     "price": 11000000,
     "cur": "MXN",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
    },
    "hhf652": {
     "first": null,
     "price": 8535100,
     "cur": "MXN",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
    }
   },
-  "rate": 19.906623,
-  "lastAttempt": "2026-12-29T10:00:34.211Z",
+  "rate": 19.899273,
+  "lastAttempt": "2026-12-30T10:00:30.368Z",
   "version": 3
  }
 }
