@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T05:15:16.268Z",
+ "generatedAt": "2026-12-30T05:30:15.829Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,13 +7626,12 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T05:15:16.268Z",
+  "at": "2026-12-30T05:30:15.829Z",
   "ran": [
-   "weather",
    "alerts",
    "cfbScoreboard",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -13992,62 +13991,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T05:15:16.268Z",
-  "lastAttempt": "2026-12-30T05:15:16.268Z",
+  "asOf": "2026-12-30T05:30:15.829Z",
+  "lastAttempt": "2026-12-30T05:30:15.829Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7458.25,
-    "lastTime": 1798606798,
+    "last": 7465.5,
+    "lastTime": 1798608019,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": 3,
-    "changePct": 0.040240099258911505,
-    "expectedOpen": 7396.375111498608,
+    "change": 10.25,
+    "changePct": 0.13748700580128095,
+    "expectedOpen": 7403.564964286911,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28056,
-    "lastTime": 1798606796,
+    "last": 28135.25,
+    "lastTime": 1798608020,
     "settle": 28020.5,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": 35.5,
-    "changePct": 0.12669295694223873,
-    "expectedOpen": 24967.92457636373,
+    "change": 114.75,
+    "changePct": 0.4095216002569547,
+    "expectedOpen": 25038.451665851786,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50862,
-    "lastTime": 1798607105,
+    "last": 50834,
+    "lastTime": 1798608025,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 49,
-    "changePct": 0.09643201542912247,
-    "expectedOpen": 50504.59567984571,
+    "change": 21,
+    "changePct": 0.04132800661248106,
+    "expectedOpen": 50476.79243421959,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2706.1,
-    "lastTime": 1798606771,
+    "last": 2706.9,
+    "lastTime": 1798608014,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 1.299951171874909,
-    "changePct": 0.048060897234829716,
+    "change": 2.099951171875091,
+    "changePct": 0.0776379449114884,
     "expectedOpen": null,
     "valid": true
    }
@@ -14601,8 +14600,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T05:15:16.268Z",
-  "lastAttempt": "2026-12-30T05:15:16.268Z",
+  "asOf": "2026-12-30T05:30:15.829Z",
+  "lastAttempt": "2026-12-30T05:30:15.829Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15011,9 +15010,9 @@
     "id": "401874426",
     "start": "2026-12-30T02:00Z",
     "state": "in",
-    "status": "Q4 4:56",
+    "status": "Q4 1:57",
     "period": 4,
-    "clock": "4:56",
+    "clock": "1:57",
     "completed": false,
     "away": {
      "name": "Houston Cougars",
@@ -15032,7 +15031,7 @@
      "short": "Oregon",
      "id": "2483",
      "abbrev": "ORE",
-     "score": "31",
+     "score": "37",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
      "record": "8-4",
      "winner": false,
@@ -15141,8 +15140,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-30T05:15:16.268Z",
-  "lastAttempt": "2026-12-30T05:15:16.268Z",
+  "asOf": "2026-12-30T05:30:15.829Z",
+  "lastAttempt": "2026-12-30T05:30:15.829Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15877,7 +15876,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T05:15:16.268Z",
+  "lastAttempt": "2026-12-30T05:30:15.829Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16136,6 +16135,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-black-cloud-nvda-stock-ces-2027-probes-blackwell-path-china/cNdynW5Rafo?.tsrc=rss",
+      "pub": "2026-12-30T04:22:43.000Z",
+      "sum": "Ives called Megaspeed the “elephant in the room” as Jensen Huang prepares to demonstrate his leadership of Nvidia and the broader tech industry heading into 2027."
+     },
+     {
       "hd": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=d00d9de23f150d39aff7155c65bec58f3672411c7e0670e2f3c8d9a1d405aaa3",
@@ -16197,13 +16203,6 @@
       "url": "https://finnhub.io/api/news?id=aa433dac53d0e45b9d02403ef65d020b4866aa189f42e0534dcc08a41b88ee14",
       "pub": "2026-12-29T22:53:25.000Z",
       "sum": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes."
-     },
-     {
-      "hd": "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cbc708ba43931df810cb23b4e9369892fcb48273f3d54804bcba491346fea2ec",
-      "pub": "2026-12-29T22:51:06.000Z",
-      "sum": "Key TakeawaysNvidia (NVDA) could shift toward renting chips while continuing to sell hardware to trusted American partners, according to Brad Gerstner. Hyperscalers accounted for approximately 56% of Nvidia’s October-quarter data center revenue."
      },
      {
       "hd": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade)",
@@ -16313,8 +16312,8 @@
     ],
     "fetched": {
      "Finnhub": 127,
-     "Yahoo": 10,
-     "Google News": 20,
+     "Yahoo": 9,
+     "Google News": 18,
      "Nasdaq": 10,
      "Seeking Alpha": 21
     }
@@ -16500,13 +16499,20 @@
     "fetched": {
      "Finnhub": 145,
      "Yahoo": 10,
-     "Google News": 10,
+     "Google News": 9,
      "Nasdaq": 8,
      "Seeking Alpha": 7
     }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Amazon sends a surprising signal to SpaceX stock investors",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/technology/amazon-leo-falls-behind-spacex-starlink?.tsrc=rss",
+      "pub": "2026-12-30T05:03:00.000Z",
+      "sum": "A bottleneck at Amazon has investors weighing what it means for Elon Musk’s firm."
+     },
      {
       "hd": "Elon Musk sends Trump Account parents a $310 SpaceX message",
       "src": "Yahoo Finance",
@@ -16569,13 +16575,6 @@
       "url": "https://finnhub.io/api/news?id=1d9c3758c24a93ac0538d76537931904cf815277874a113d1980e2086b7e2b80",
       "pub": "2026-12-29T20:17:00.000Z",
       "sum": "SpaceX (NASDAQ: $SPCX) has asked the Federal Communications Commission for permission to launch 605 satellites for..."
-     },
-     {
-      "hd": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=a43746e333d0a820d3b5ab76e26ab39c80ec93de9594279a9f52a0f961734efb",
-      "pub": "2026-12-29T20:13:00.000Z",
-      "sum": "Two massive rookies just joined his Charitable Trust."
      },
      {
       "hd": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
@@ -16685,7 +16684,7 @@
     ],
     "fetched": {
      "Finnhub": 170,
-     "Yahoo": 12,
+     "Yahoo": 13,
      "Google News": 20,
      "Nasdaq": 0,
      "Seeking Alpha": 14
@@ -16878,12 +16877,40 @@
     }
    }
   },
-  "asOf": "2026-12-30T04:30:17.770Z",
-  "lastAttempt": "2026-12-30T04:30:17.770Z",
+  "asOf": "2026-12-30T05:30:15.829Z",
+  "lastAttempt": "2026-12-30T05:30:15.829Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+    "pub": "2026-12-30T05:12:18.000Z",
+    "sum": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club."
+   },
+   {
+    "hd": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-30T05:08:30.000Z",
+    "sum": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law."
+   },
+   {
+    "hd": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "pub": "2026-12-30T05:01:05.000Z",
+    "sum": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”"
+   },
+   {
+    "hd": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
+    "pub": "2026-12-30T04:09:00.000Z",
+    "sum": ""
+   },
    {
     "hd": "US and Cuban diplomats spar at United Nations over airstrikes",
     "src": "AP News",
@@ -16904,13 +16931,6 @@
     "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
     "pub": "2026-12-30T03:59:05.000Z",
     "sum": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”"
-   },
-   {
-    "hd": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-    "pub": "2026-12-30T03:57:27.000Z",
-    "sum": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club."
    },
    {
     "hd": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
@@ -16955,6 +16975,27 @@
     "sum": ""
    },
    {
+    "hd": "Key points from North Korean leader Kim Jong Un's year-end policy speech",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5",
+    "pub": "2026-12-30T02:47:43.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump defends Cuba attack before Latin American group",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XN3NqRnJqUXViYTVfTHBXY2lSNUJ6S1d5S21jN2Y3TE5SOHFtaW1iRTlfOTV1T3J3XzEyaG93ZWFOLUphaVl0WkdkTGd5OVdhVy1aR0dpUExsRXM2a3RIdzNKT0I2S21yT3hTalk0TkxuM1JpdzBQUS15cw?oc=5",
+    "pub": "2026-12-30T02:04:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
+    "pub": "2026-12-30T02:00:00.000Z",
+    "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
+   },
+   {
     "hd": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5",
@@ -16967,13 +17008,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWhaSHdWNHZKSFczX1BIQnZvS2dUQmNIc3M3X3cxcHh1YV9VeV9FOHdRRmZ6TnNpckd3RW1HTGhUMHZ1Vjk1S21XcVZLSzJtSTF4RUdJQjdYTUFieU5WWTVKOU9fOV9sd3czWC1wSlVKNmRLRXM0bGprTklTZ09fR1l6WHdKWmZRRlFIV1NmQnlHTHFOYTFoMVNhY2dhbEtyU0twbGtrREtYZw?oc=5",
     "pub": "2026-12-30T02:00:00.000Z",
     "sum": "“If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them,” Trump wrote on Truth Social early Monday."
-   },
-   {
-    "hd": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-    "src": "The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
-    "pub": "2026-12-30T02:00:00.000Z",
-    "sum": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus."
    },
    {
     "hd": "Cubans shaken by U.S. strikes fear getting caught up in a wider war",
@@ -17002,13 +17036,6 @@
     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-30T01:21:28.000Z",
     "sum": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
-   },
-   {
-    "hd": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-    "pub": "2026-12-30T01:13:03.000Z",
-    "sum": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks."
    },
    {
     "hd": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
@@ -17053,13 +17080,6 @@
     "sum": ""
    },
    {
-    "hd": "Cuba arrests dissident hours after US attack, activist group says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
-    "pub": "2026-12-29T22:37:57.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Trump’s Cuba strike threatens to stretch an already strained military even thinner",
     "src": "ABC News - Breaking News, Latest News and Videos",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnhJeWRvYkpnMnZVMjJ0WDBJbzduMHFPUUQ5VUNWeE1SbzkxdWxxS3VEcldUR0h3LUl0TkF3dW9IcWw0M3FINXZlclNXRU1yQnJYRnZ1TzRvTk1xM25hLUhCMkpKWElmVDNGWXBWNkZQQ3hmZVVIRzR2QXBIMngyblE1VzFlQnBlRHMySVJkTTlFNWQ5MVRUWHh4cXoyQXNtSmJsS0U5dWo2MmRKT3Rz0gG0AUFVX3lxTE5HNlEteHIxMjZkMW1yNmNESTF4VHc2SzFRQWxoWjMzY1RfQ3lSclFqNHY3OFFzYUoxSGdMSVVEN05CUjctbDR3M1VEMmpSYXdFV3dQNzZxcXZ3Qmw3ZEt3Z3BwMjVmYUk0YjlOZ2JvbXpHR2w5Z1dwT0s3aDJ3RE5Ra1BqdWtwOFV5YmtHSl9sQ1lGWVJwMVRFM0d2X0NwTm1QMklBSXRMWFBleXFTLWpIc2ZXQQ?oc=5",
@@ -17071,27 +17091,6 @@
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5",
     "pub": "2026-12-29T22:05:11.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "src": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
-    "pub": "2026-12-29T21:47:09.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-    "src": "CNBC",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
-    "pub": "2026-12-29T21:31:47.000Z",
-    "sum": "The attack comes at a delicate moment."
-   },
-   {
-    "hd": "Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFdISjdMVXBLdUROLXctMW9XMHVPLXViWS1UZVpvV2tpcFBPT0RoRm5haUFFdnBNZ01xckd6U2t5TTV5ODczTmpBekU4VldsVVhreVJ6ZnF2cGJkWlZ4MXRrcC1JRUQ0QXFGX1l5V3M2bjVwWmM1ZDF2QVI4RUNHOWNXY0JrWTR3Sk9FV1dXaWtNa2NnM3pWVktjRjcxc1o2VXZaQw?oc=5",
-    "pub": "2026-12-29T20:53:00.000Z",
     "sum": ""
    }
   ],
@@ -17111,8 +17110,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-30T04:30:17.770Z",
-  "lastAttempt": "2026-12-30T04:30:17.770Z",
+  "asOf": "2026-12-30T05:30:15.829Z",
+  "lastAttempt": "2026-12-30T05:30:15.829Z",
   "lastError": null
  },
  "mexicoHomes": {
