@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T05:37:01.571Z",
+ "generatedAt": "2026-12-30T05:45:15.675Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7626,8 +7626,11 @@
   "closeFetchedFor": "2026-12-29"
  },
  "lastRun": {
-  "at": "2026-12-30T05:37:01.571Z",
+  "at": "2026-12-30T05:45:15.675Z",
   "ran": [
+   "alerts",
+   "cfbScoreboard",
+   "futures",
    "usTempGrid"
   ]
  },
@@ -13986,62 +13989,62 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-30T05:30:15.829Z",
-  "lastAttempt": "2026-12-30T05:30:15.829Z",
+  "asOf": "2026-12-30T05:45:15.675Z",
+  "lastAttempt": "2026-12-30T05:45:15.675Z",
   "items": {
    "SPX": {
     "symbol": "ES=F",
     "label": "ES",
     "name": "S&P 500",
-    "last": 7465.5,
-    "lastTime": 1798608019,
+    "last": 7468,
+    "lastTime": 1798608914,
     "settle": 7455.25,
     "settleDate": "2026-12-29",
     "indexClose": 7393.4,
-    "change": 10.25,
-    "changePct": 0.13748700580128095,
-    "expectedOpen": 7403.564964286911,
+    "change": 12.75,
+    "changePct": 0.17102042185037392,
+    "expectedOpen": 7406.044223869086,
     "valid": true
    },
    "NASDAQ": {
     "symbol": "NQ=F",
     "label": "NQ",
     "name": "Nasdaq 100",
-    "last": 28135.25,
-    "lastTime": 1798608020,
-    "settle": 28020.5,
+    "last": 28158.25,
+    "lastTime": 1798608906,
+    "settle": 28020.25,
     "settleDate": "2026-12-29",
     "indexClose": 24936.332,
-    "change": 114.75,
-    "changePct": 0.4095216002569547,
-    "expectedOpen": 25038.451665851786,
+    "change": 138,
+    "changePct": 0.4925009591277737,
+    "expectedOpen": 25059.143674271287,
     "valid": true
    },
    "DOW": {
     "symbol": "YM=F",
     "label": "YM",
     "name": "Dow",
-    "last": 50834,
-    "lastTime": 1798608025,
+    "last": 50845,
+    "lastTime": 1798608911,
     "settle": 50813,
     "settleDate": "2026-12-29",
     "indexClose": 50455.94,
-    "change": 21,
-    "changePct": 0.04132800661248106,
-    "expectedOpen": 50476.79243421959,
+    "change": 32,
+    "changePct": 0.0629760100761616,
+    "expectedOpen": 50487.715137858424,
     "valid": true
    },
    "RUT": {
     "symbol": "RTY=F",
     "label": "RTY",
     "name": "Russell 2000",
-    "last": 2706.9,
-    "lastTime": 1798608014,
+    "last": 2707.9,
+    "lastTime": 1798608904,
     "settle": 2704.800048828125,
     "settleDate": "2026-12-29",
     "indexClose": null,
-    "change": 2.099951171875091,
-    "changePct": 0.0776379449114884,
+    "change": 3.099951171875091,
+    "changePct": 0.11460925450730335,
     "expectedOpen": null,
     "valid": true
    }
@@ -14595,8 +14598,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-30T05:30:15.829Z",
-  "lastAttempt": "2026-12-30T05:30:15.829Z",
+  "asOf": "2026-12-30T05:45:15.675Z",
+  "lastAttempt": "2026-12-30T05:45:15.675Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15004,11 +15007,11 @@
    {
     "id": "401874426",
     "start": "2026-12-30T02:00Z",
-    "state": "in",
-    "status": "Q4 1:57",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "1:57",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "Houston Cougars",
      "short": "Houston",
@@ -15016,7 +15019,7 @@
      "abbrev": "HOU",
      "score": "16",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-     "record": "9-3",
+     "record": "9-4",
      "winner": false,
      "color": "#c8102e",
      "rank": 16
@@ -15026,10 +15029,10 @@
      "short": "Oregon",
      "id": "2483",
      "abbrev": "ORE",
-     "score": "37",
+     "score": "38",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-     "record": "8-4",
-     "winner": false,
+     "record": "9-4",
+     "winner": true,
      "color": "#00934b",
      "rank": 20
     }
@@ -15135,8 +15138,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-30T05:30:15.829Z",
-  "lastAttempt": "2026-12-30T05:30:15.829Z",
+  "asOf": "2026-12-30T05:45:15.675Z",
+  "lastAttempt": "2026-12-30T05:45:15.675Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15871,7 +15874,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-30T05:37:01.571Z",
+  "lastAttempt": "2026-12-30T05:45:15.675Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
