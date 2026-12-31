@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T22:15:10.172Z",
+ "generatedAt": "2026-12-31T22:30:10.907Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,11 +7672,12 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2026-12-31T22:15:10.172Z",
+  "at": "2026-12-31T22:30:10.907Z",
   "ran": [
-   "weather",
    "alerts",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "extended",
    "usTempGrid"
   ]
@@ -14602,8 +14603,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-31T22:15:10.172Z",
-  "lastAttempt": "2026-12-31T22:15:10.172Z",
+  "asOf": "2026-12-31T22:30:10.907Z",
+  "lastAttempt": "2026-12-31T22:30:10.907Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14880,16 +14881,16 @@
     "id": "401874430",
     "start": "2026-12-31T20:45Z",
     "state": "in",
-    "status": "Q2 1:13",
+    "status": "Halftime",
     "period": 2,
-    "clock": "1:13",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "USC Trojans",
      "short": "USC",
      "id": "30",
      "abbrev": "USC",
-     "score": "10",
+     "score": "17",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
      "record": "9-3",
      "winner": false,
@@ -14901,7 +14902,7 @@
      "short": "Ole Miss",
      "id": "145",
      "abbrev": "MISS",
-     "score": "7",
+     "score": "14",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
      "record": "8-4",
      "winner": false,
@@ -14978,11 +14979,11 @@
    {
     "id": "401874396",
     "start": "2026-12-31T19:00Z",
-    "state": "in",
-    "status": "Q4 7:28",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "7:28",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "SMU Mustangs",
      "short": "SMU",
@@ -14990,7 +14991,7 @@
      "abbrev": "SMU",
      "score": "0",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
-     "record": "7-5",
+     "record": "7-6",
      "winner": false,
      "color": "#a80000",
      "rank": null
@@ -15002,8 +15003,8 @@
      "abbrev": "UCLA",
      "score": "30",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-     "record": "10-3",
-     "winner": false,
+     "record": "11-3",
+     "winner": true,
      "color": "#2774ae",
      "rank": 15
     }
@@ -15142,8 +15143,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-31T22:15:10.172Z",
-  "lastAttempt": "2026-12-31T22:15:10.172Z",
+  "asOf": "2026-12-31T22:30:10.907Z",
+  "lastAttempt": "2026-12-31T22:30:10.907Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15878,7 +15879,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-31T22:15:10.172Z",
+  "lastAttempt": "2026-12-31T22:30:10.907Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16089,44 +16090,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T22:15:10.172Z",
-  "lastAttempt": "2026-12-31T22:15:10.172Z",
+  "asOf": "2026-12-31T22:30:10.907Z",
+  "lastAttempt": "2026-12-31T22:30:10.907Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 134.97,
-    "time": 1798755302,
+    "price": 134.95,
+    "time": 1798756198,
     "ref": 134.85,
     "refTime": 1798750800,
-    "change": 0.12000000000000455,
-    "changePct": 0.08898776418242829
+    "change": 0.09999999999999432,
+    "changePct": 0.07415647015201655
    },
    "TSLA": {
     "session": "post",
-    "price": 390.05,
-    "time": 1798755308,
+    "price": 390.08,
+    "time": 1798756208,
     "ref": 389.99,
     "refTime": 1798750801,
-    "change": 0.060000000000002274,
-    "changePct": 0.015385009872048582
+    "change": 0.08999999999997499,
+    "changePct": 0.023077514808065587
    },
    "SPCX": {
     "session": "post",
-    "price": 152.6383,
-    "time": 1798755308,
+    "price": 152.5,
+    "time": 1798756222,
     "ref": 152.34,
     "refTime": 1798750800,
-    "change": 0.29829999999998336,
-    "changePct": 0.19581199947484793
+    "change": 0.1599999999999966,
+    "changePct": 0.10502822633582552
    },
    "ANT": {
     "session": "post",
-    "price": 144.45,
-    "time": 1798755260,
+    "price": 144.0001,
+    "time": 1798756213,
     "ref": 144.7,
     "refTime": 1798750801,
-    "change": -0.25,
-    "changePct": -0.17277125086385625
+    "change": -0.6998999999999853,
+    "changePct": -0.4836903939184419
    }
   }
  },
@@ -16139,35 +16140,35 @@
      {
       "hd": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=928f77a14402fd84c7ae822a7cd85b50cacd9439f3df8defe47321cbac1a63d6",
       "pub": "2026-12-31T21:38:14.000Z",
       "sum": "Investing.com – Nvidia on Thursday closed out 2026 with a roughly 28% annual loss, wiping out $1.3 trillion in market capitalization and marking its worst year since 2022."
      },
      {
       "hd": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=18c6b8e16d6e88466d57f6a6867c6fbd5dbe1da9de0bdd8368dee9e912979af9",
       "pub": "2026-12-31T21:20:25.000Z",
       "sum": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend Oracle (ORCL) up to $15. 7 billion at a fixed 5."
      },
      {
       "hd": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3fa4157ce42dc74cb44c4b0f8889ae2ff4b6a3e68f0060f08436b7fd35188dfd",
       "pub": "2026-12-31T21:07:45.000Z",
       "sum": "T. Rowe Price Group (TROW) is back in focus after its flagship Growth Stock Fund shifted capital within its tech holdings, trimming Alphabet and adding to NVIDIA to reflect evolving AI convictions. Recent trading tells a more cautious story. T. Rowe Price Group’s shares closed at US$92.60 after a 30 day share price return that declined 12.02%, while the year to date move is down 11.50% and the 1 year total shareholder return has slipped 4.60%, pointing to fading momentum despite a slightly..."
      },
      {
       "hd": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=d09dec551db2acfdcf56c83b1d5397a6a926eb53a4761446d884dde52a52f89e",
       "pub": "2026-12-31T21:07:14.000Z",
       "sum": "Key TakeawaysNvidia (NVDA) generated $96. 7 billion in free cash flow in fiscal 2026, while Microsoft (MSFT) generated $67 billion."
      },
      {
       "hd": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
       "src": "Yahoo Finance",
-      "url": "https://beincrypto.com/nvidia-stock-worst-year-95-warning/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=55670994f3cd72d0b41039bfd21aa1c4e672b9df44db966f3a402734405946bf",
       "pub": "2026-12-31T21:00:40.000Z",
       "sum": "Nvidia stock lost about 28% in 2026 as sales doubled. See why one analyst warns of $95 and why Nvidia disagrees."
      },
@@ -16181,7 +16182,7 @@
      {
       "hd": "/C O R R E C T I O N - SimForge, Inc/",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tum-simforge-open-source-munich-135800976.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=b0df5c3d37f22f72f9512613c3833b092f972935462f506b87d006682392f718",
       "pub": "2026-12-31T20:42:00.000Z",
       "sum": "The Technical University of Munich (TUM) Autonomous Vehicle Systems (AVS) Lab and SimForge, a member of the NVIDIA Inception program for startups, today announced plans to open-source a digital twin covering 20 square kilometers of Munich, its high-definition semantic map and 10,000 corner-case driving scenarios. The release will give researchers a shared environment for replaying real-world encounters, varying how they unfold, and comparing how autonomous driving models respond. Watch the demon"
      },
@@ -16195,7 +16196,7 @@
      {
       "hd": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She’s Only Just Now Sharing What She Traded",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/congresswoman-bought-sold-millions-stocks-193008474.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=9b20b76f3f9eca2a1408fe055e8c927bdf4069118f73d27ce0b4d3ce6592c526",
       "pub": "2026-12-31T19:30:08.000Z",
       "sum": "Quick Read Rep. Lucy McBath (D-Ga.) disclosed 3,013 stock trades dating back to 2019, with transactions involving companies including Nvidia, Apple, Amazon and other major technology firms. The trades in accounts belonging to McBath and her husband totaled an estimated..."
      },
@@ -16313,7 +16314,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 116,
+     "Finnhub": 123,
      "Yahoo": 12,
      "Google News": 19,
      "Nasdaq": 9,
@@ -16323,23 +16324,30 @@
    "TSLA": {
     "items": [
      {
+      "hd": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html?.tsrc=rss",
+      "pub": "2026-12-31T22:22:09.000Z",
+      "sum": "Gary Marcus, founder of Robust.AI and Geometric Intelligence, joins Yahoo Finance's Deirdre Bosa to discuss how AI is not yet smarter than the smartest human, despite talk that AGI could arrive in 2027."
+     },
+     {
       "hd": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=8dc8fd1730362f0f02980f078019e6624320c70dc8feafbe43ef61676864e8eb",
       "pub": "2026-12-31T21:46:08.000Z",
       "sum": "Investing.com -- Tesla gave its newest humanoid robot a chance to show off its footwork Thursday. A better clue to how Optimus might earn its keep came when it reached for something and missed."
      },
      {
       "hd": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=0a95e32f520c86e3fcaedb2b5a19b568092ff16e70eb18fa0b8f0a8189e0b4b3",
       "pub": "2026-12-31T20:26:08.000Z",
       "sum": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn’t disclose Robotaxi revenue separately. Alphabet (GOOGL) reports Waymo within its Other Bets segment, which recorded a $2."
      },
      {
       "hd": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=cde9dcff932aa8210b8ba558c53a7f3be17800f5428539b778518b11364f2def",
       "pub": "2026-12-31T20:20:56.000Z",
       "sum": "Key TakeawaysOn Dec. 30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks."
      },
@@ -16370,13 +16378,6 @@
       "url": "https://finnhub.io/api/news?id=202681e3e180b4a888f4de29453573aae0162ed83f51e5d9861274ec60e2bc42",
       "pub": "2026-12-31T17:58:13.000Z",
       "sum": "Tesla (TSLA) released a new video showing Optimus Gen 3 humanoid robots matched up against each other in a soccer match that the company said was fully autonomous."
-     },
-     {
-      "hd": "Musk: “Next Few Years Will Be Big for Giga Berlin.” Tesla’s European Rebound Has to Fill It",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=51be2147a6174e3216692be77ef29a7397e3fdfdcbbf4fb9788a2bb45082557d",
-      "pub": "2026-12-31T16:42:07.000Z",
-      "sum": "Key TakeawaysElon Musk replied on X that the “next few years will be big for Giga Berlin,” but gave no figures or dates. Giga Berlin already runs at the full rate of its current stage, 375,000 Model Ys a year, so any big years ahead mean a bigger factory that Europe has to fill."
      },
      {
       "hd": "Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe",
@@ -16499,7 +16500,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 135,
+     "Finnhub": 136,
      "Yahoo": 11,
      "Google News": 12,
      "Nasdaq": 8,
@@ -16518,14 +16519,21 @@
      {
       "hd": "Gary Gensler on IPO Market Outlook for 2027",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/gary-gensler-ipo-market-outlook-205319926.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=e5b0879c49852281dd716e01ede26edcad0d6fb8a9fdd216fca94aaca210d368",
       "pub": "2026-12-31T20:53:19.000Z",
       "sum": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea's SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He speaks with Carol Massar & Romaine Bostick on \"Bloomberg Markets.\""
      },
      {
+      "hd": "SPCX Stock Price | Space Exploration Technologies Corp. Stock Quote (U.S.: Nasdaq)",
+      "src": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Wkl4bFZCeGQzZ0pyMnlZa19JNkROS3dpaVg1MXp2U09URDRmeUxlRGducV9oVXdQOExKVFhTWF8tY2JsM3pHZjRJUU5meXVyVlhyY1EzYVFVczZ4?oc=5",
+      "pub": "2026-12-31T20:30:21.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=cde9dcff932aa8210b8ba558c53a7f3be17800f5428539b778518b11364f2def",
       "pub": "2026-12-31T20:20:56.000Z",
       "sum": "Key TakeawaysOn Dec. 30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks."
      },
@@ -16675,19 +16683,12 @@
       "url": "https://seekingalpha.com/article/4980834-spacex-four-powerful-moats-but-my-2-75-tn-valuation-explains-why-im-holding?source=feed_symbol_SPCX",
       "pub": "2026-12-29T14:41:46.000Z",
       "sum": "SpaceX's rocket and satellite moats support growth, set against dilution and financing risks; its 2030 case assumes 20 GW of capacity."
-     },
-     {
-      "hd": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=00f2b7e3266d175828e4198969c04f89eb3fa548f0dd2716bf9feb73ef6130f0",
-      "pub": "2026-12-29T05:49:15.000Z",
-      "sum": "Former SpaceX executive Bryon Hargis says Earth-based nuclear-powered data centers are cheaper than Musk’s proposed orbital AI facilities."
      }
     ],
     "fetched": {
      "Finnhub": 172,
      "Yahoo": 14,
-     "Google News": 15,
+     "Google News": 16,
      "Nasdaq": 0,
      "Seeking Alpha": 13
     }
@@ -16695,16 +16696,23 @@
    "ANT": {
     "items": [
      {
+      "hd": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=2b421796cc3d7f819e4827445ca538aba248792f66024b1d0edd54ef0b06afb0",
+      "pub": "2026-12-31T22:02:58.000Z",
+      "sum": "Bijan Koohmarale, policy director for House Majority Leader Steve Scalise (R-La.), joins Yahoo Finance's Deirdre Bosa to discuss the Democrats' House majority and its plans for AI regulation, and the chip export package being a \"major victory\" for Anthropic (ANT)."
+     },
+     {
       "hd": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=df7d4978e785ad9cc2b183b85a785815d7d7de16f7557dacbe78f0658f260a93",
       "pub": "2026-12-31T21:12:29.000Z",
       "sum": "Anthropic (ANT) shares fell 5% on the final trading day of 2026, wiping roughly $144 billion off the AI giant's market value amid renewed privacy concerns. Despite the year-end sell-off, Deirdre Bosa breaks down why she sees Anthropic as the biggest winner of the AI race in 2026 and the company everyone else is chasing heading into 2027."
      },
      {
       "hd": "Gary Gensler on IPO Market Outlook for 2027",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/gary-gensler-ipo-market-outlook-205319926.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=e5b0879c49852281dd716e01ede26edcad0d6fb8a9fdd216fca94aaca210d368",
       "pub": "2026-12-31T20:53:19.000Z",
       "sum": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea's SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He speaks with Carol Massar & Romaine Bostick on \"Bloomberg Markets.\""
      },
@@ -16749,13 +16757,6 @@
       "url": "https://seekingalpha.com/article/4981345-anthropic-is-crushing-openai?source=feed_symbol_ANT",
       "pub": "2026-12-31T17:22:32.000Z",
       "sum": "OpenAI had nearly a billion more monthly active users than Anthropic (NASDAQ:ANT) in the third quarter of 2026, but Anthropic brought in nearly $7 billion more in sales. On Wednesday’s All-In podcast, investor Chamath Palihapitiya called Anthropic overtaking OpenAI his..."
-     },
-     {
-      "hd": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=bfe29dd508665ed8a59773c69418858c95e88d2974999c6d4e3c774e0f20e8c4",
-      "pub": "2026-12-31T16:57:58.000Z",
-      "sum": "Anthropic is SpaceX's biggest customer, Grok's direct rival, and now a paid supplier behind its flagship assistant. When one company sits on both sides of the ledger, who really holds the leverage?"
      },
      {
       "hd": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment",
@@ -16871,16 +16872,16 @@
      }
     ],
     "fetched": {
-     "Finnhub": 145,
-     "Yahoo": 10,
+     "Finnhub": 144,
+     "Yahoo": 11,
      "Google News": 13,
      "Nasdaq": 12,
      "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2026-12-31T22:00:35.013Z",
-  "lastAttempt": "2026-12-31T22:00:35.013Z",
+  "asOf": "2026-12-31T22:30:10.907Z",
+  "lastAttempt": "2026-12-31T22:30:10.907Z",
   "lastError": null
  },
  "worldNews": {
@@ -16898,6 +16899,13 @@
     "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285",
     "pub": "2026-12-31T21:45:44.000Z",
     "sum": "Environmental Protection Agency head Lee Zeldin will become acting U.S. ambassador to the United Nations, President Donald Trump announced on social media Thursday."
+   },
+   {
+    "hd": "Cuban military increases Havana presence days after Trump ordered strikes",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5",
+    "pub": "2026-12-31T21:35:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
@@ -16919,6 +16927,13 @@
     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
     "pub": "2026-12-31T20:51:03.000Z",
     "sum": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
+   },
+   {
+    "hd": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
+    "pub": "2026-12-31T20:32:53.000Z",
+    "sum": "The Pickaxe Mountain site is under granite that could protect it from the biggest conventional weapons in the U.S. arsenal, analysts say."
    },
    {
     "hd": "See why even the biggest U.S. bombs might not destroy Iran’s hardened nuclear site",
@@ -17012,6 +17027,13 @@
     "sum": "Security cameras at a gym captured the explosions in Havana Bay"
    },
    {
+    "hd": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+    "src": "NBC News",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
+    "pub": "2026-12-31T18:35:02.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
@@ -17073,27 +17095,6 @@
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
     "pub": "2026-12-31T16:18:46.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Iran’s foreign minister says country is primed for more war in 2027",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
-    "pub": "2026-12-31T15:30:00.000Z",
-    "sum": "President Donald Trump is reportedly weighing a fresh round of military strikes on Iran after 10 months of conflict."
-   },
-   {
-    "hd": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdweXhzbVlnelpxbE5OSkIyMmhfNVZManFkSThaRkpveEdadEdSS05qajJnOHFWeUR3VmRwd3VfT0lRM0RjZFNHMFc1ZEVDWGNNSGxId2x3ZXplazZ1c3F4U2IxODctaTBDdDRDMWl3Tk1JUkhzdGZPeFZtMnVoUnFWMW1EdEF1Qm44V2JjV0dtTGdnWldQM3dnVGZuNjZXTXE4eDFSd2hOQQ?oc=5",
-    "pub": "2026-12-31T15:21:58.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Trump’s wars could reshape US power for years",
-    "src": "Politico",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDZidEp2cXJoRjJCa0NIYzVpcW5nTTc5WFJWcWt5bVljTEFHYzFBSm90dlQ0WnZJOXRlQkoyYWFJUmMzdWhTaktmS0VKSDFaYWt6aWhkcDVWSllGeWt1RzRyVjRxdTJRamxORDVROFF4SURhRHh5d1dHUHp6UWJGQVcwMXpySmxfNUNNOXpucnpsQQ?oc=5",
-    "pub": "2026-12-31T15:00:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17112,8 +17113,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-31T22:00:35.013Z",
-  "lastAttempt": "2026-12-31T22:00:35.013Z",
+  "asOf": "2026-12-31T22:30:10.907Z",
+  "lastAttempt": "2026-12-31T22:30:10.907Z",
   "lastError": null
  },
  "mexicoHomes": {
