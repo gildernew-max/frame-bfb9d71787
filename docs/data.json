@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T20:45:33.502Z",
+ "generatedAt": "2026-12-31T21:00:14.238Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -709,10 +709,10 @@
   "status": "live",
   "lastError": null,
   "market": {
-   "isOpen": true,
-   "session": "regular",
+   "isOpen": false,
+   "session": "post-market",
    "holiday": null,
-   "checkedAt": "2026-12-31T20:45:33.502Z"
+   "checkedAt": "2026-12-31T21:00:14.238Z"
   },
   "quotes": {
    "NVDA": {
@@ -7708,14 +7708,15 @@
   "closeFetchedFor": "2026-12-30"
  },
  "lastRun": {
-  "at": "2026-12-31T20:45:33.502Z",
+  "at": "2026-12-31T21:00:14.238Z",
   "ran": [
    "alerts",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "movers",
    "sectors",
-   "stocks:session",
-   "series",
+   "extended",
    "usTempGrid"
   ]
  },
@@ -14640,8 +14641,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-31T20:45:33.502Z",
-  "lastAttempt": "2026-12-31T20:45:33.502Z",
+  "asOf": "2026-12-31T21:00:14.238Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14917,10 +14918,10 @@
    {
     "id": "401874430",
     "start": "2026-12-31T20:45Z",
-    "state": "pre",
-    "status": "Thu 3:45 PM ET",
-    "period": 0,
-    "clock": "0:00",
+    "state": "in",
+    "status": "Q1 9:10",
+    "period": 1,
+    "clock": "9:10",
     "completed": false,
     "away": {
      "name": "USC Trojans",
@@ -15180,8 +15181,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-31T20:45:33.502Z",
-  "lastAttempt": "2026-12-31T20:45:33.502Z",
+  "asOf": "2026-12-31T21:00:14.238Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15916,7 +15917,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-31T20:45:33.502Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15946,95 +15947,95 @@
   "provider": "Yahoo Finance",
   "credit": "Movers: Yahoo Finance",
   "minCap": 2000000000,
-  "marketState": "REGULAR",
-  "sessionTime": "2026-12-31T20:45:34.000Z",
+  "marketState": "POST",
+  "sessionTime": "2026-12-31T21:00:01.000Z",
   "sessionDate": "2026-12-31",
   "gainers": [
    {
     "s": "TGB",
     "n": "Trekor Metals Limited",
-    "ch": 23.92,
-    "px": 7.175,
-    "cap": 2631615488,
-    "t": 1798749930
-   },
-   {
-    "s": "FCX",
-    "n": "Freeport-McMoRan, Inc.",
-    "ch": 13.41,
-    "px": 56.74,
-    "cap": 81418272768,
-    "t": 1798749933
+    "ch": 24.07,
+    "px": 7.185,
+    "cap": 2635283200,
+    "t": 1798750785
    },
    {
     "s": "HBM",
     "n": "Hudbay Minerals Inc.",
-    "ch": 13,
-    "px": 20.43,
-    "cap": 9074000896,
-    "t": 1798749930
+    "ch": 13.08,
+    "px": 20.445,
+    "cap": 9080663040,
+    "t": 1798750785
+   },
+   {
+    "s": "FCX",
+    "n": "Freeport-McMoRan, Inc.",
+    "ch": 12.38,
+    "px": 56.2225,
+    "cap": 80675692544,
+    "t": 1798750785
    },
    {
     "s": "SLS",
     "n": "SELLAS Life Sciences Group, Inc",
-    "ch": 8.03,
-    "px": 10.295,
-    "cap": 2235336704,
-    "t": 1798749933
+    "ch": 7.45,
+    "px": 10.24,
+    "cap": 2223394560,
+    "t": 1798750799
    },
    {
     "s": "KC",
     "n": "Kingsoft Cloud Holdings Limited",
-    "ch": 5.92,
-    "px": 6.705,
-    "cap": 2061499136,
-    "t": 1798749932
+    "ch": 5.53,
+    "px": 6.68,
+    "cap": 2053812608,
+    "t": 1798750800
    }
   ],
   "losers": [
    {
     "s": "LYCA",
     "n": "Lycia Therapeutics, Inc.",
-    "ch": -8.42,
-    "px": 41.13,
-    "cap": 2373354496,
-    "t": 1798749887
+    "ch": -8.26,
+    "px": 41.2,
+    "cap": 2377393920,
+    "t": 1798750799
    },
    {
     "s": "ALK",
     "n": "Alaska Air Group, Inc.",
-    "ch": -6.79,
-    "px": 34.2,
-    "cap": 3856953088,
-    "t": 1798749932
+    "ch": -6.73,
+    "px": 34.22,
+    "cap": 3859208448,
+    "t": 1798750785
    },
    {
     "s": "FTAI",
     "n": "FTAI Aviation Ltd.",
-    "ch": -6.78,
-    "px": 180.21,
-    "cap": 18428561408,
-    "t": 1798749933
+    "ch": -6.2,
+    "px": 181.34,
+    "cap": 18544115712,
+    "t": 1798750801
    },
    {
     "s": "ANT",
     "n": "Anthropic, PBC",
-    "ch": -6.74,
-    "px": 143.03,
-    "cap": 1911830872064,
-    "t": 1798749934
+    "ch": -5.65,
+    "px": 144.7,
+    "cap": 1934153220096,
+    "t": 1798750800
    },
    {
     "s": "RGTI",
     "n": "Rigetti Computing, Inc.",
-    "ch": -5.87,
-    "px": 9.855,
-    "cap": 3378126336,
-    "t": 1798749932
+    "ch": -5.44,
+    "px": 9.9,
+    "cap": 3393551616,
+    "t": 1798750799
    }
   ],
-  "asOf": "2026-12-31T20:45:33.502Z",
-  "lastAttempt": "2026-12-31T20:45:33.502Z",
+  "asOf": "2026-12-31T21:00:14.238Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "lastError": null
  },
  "sectors": {
@@ -16044,91 +16045,91 @@
    {
     "s": "XLK",
     "n": "Technology",
-    "px": 162.94,
-    "d": -1.4,
-    "t": 1798749933
+    "px": 162.9,
+    "d": -1.42,
+    "t": 1798750785
    },
    {
     "s": "XLC",
     "n": "Communication",
-    "px": 113.7,
-    "d": -0.7,
-    "t": 1798749932
+    "px": 113.84,
+    "d": -0.58,
+    "t": 1798750783
    },
    {
     "s": "XLY",
     "n": "Cons. Discretionary",
-    "px": 116.93,
-    "d": -0.64,
-    "t": 1798749928
+    "px": 116.74,
+    "d": -0.8,
+    "t": 1798750785
    },
    {
     "s": "XLF",
     "n": "Financials",
-    "px": 54.93,
-    "d": -0.91,
-    "t": 1798749933
+    "px": 54.87,
+    "d": -1,
+    "t": 1798750783
    },
    {
     "s": "XLV",
     "n": "Health Care",
-    "px": 179.47,
-    "d": -0.68,
-    "t": 1798749930
+    "px": 179.53,
+    "d": -0.65,
+    "t": 1798750785
    },
    {
     "s": "XLI",
     "n": "Industrials",
-    "px": 165.22,
-    "d": -1.59,
-    "t": 1798749933
+    "px": 165.28,
+    "d": -1.55,
+    "t": 1798750785
    },
    {
     "s": "XLP",
     "n": "Cons. Staples",
-    "px": 87.87,
-    "d": -0.26,
-    "t": 1798749933
+    "px": 87.79,
+    "d": -0.36,
+    "t": 1798750785
    },
    {
     "s": "XLE",
     "n": "Energy",
     "px": 62.74,
-    "d": 0.1,
-    "t": 1798749933
+    "d": 0.11,
+    "t": 1798750785
    },
    {
     "s": "XLU",
     "n": "Utilities",
-    "px": 42.57,
-    "d": -1.01,
-    "t": 1798749933
+    "px": 42.58,
+    "d": -0.98,
+    "t": 1798750786
    },
    {
     "s": "XLRE",
     "n": "Real Estate",
-    "px": 43.69,
-    "d": -1.37,
-    "t": 1798749933
+    "px": 43.64,
+    "d": -1.47,
+    "t": 1798750785
    },
    {
     "s": "XLB",
     "n": "Materials",
-    "px": 48.93,
-    "d": -0.42,
-    "t": 1798749933
+    "px": 48.89,
+    "d": -0.5,
+    "t": 1798750785
    }
   ],
-  "sessionTime": "2026-12-31T20:45:33.000Z",
+  "sessionTime": "2026-12-31T20:59:46.000Z",
   "sessionDate": "2026-12-31",
-  "asOf": "2026-12-31T20:45:33.502Z",
-  "lastAttempt": "2026-12-31T20:45:33.502Z",
+  "asOf": "2026-12-31T21:00:14.238Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T14:30:16.016Z",
-  "lastAttempt": "2026-12-31T14:30:16.016Z",
+  "asOf": "2026-12-31T21:00:14.238Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "items": {
    "NVDA": {
     "session": "pre",
@@ -16175,11 +16176,25 @@
    "NVDA": {
     "items": [
      {
+      "hd": "/C O R R E C T I O N - SimForge, Inc/",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tum-simforge-open-source-munich-135800976.html?.tsrc=rss",
+      "pub": "2026-12-31T20:42:00.000Z",
+      "sum": "The Technical University of Munich (TUM) Autonomous Vehicle Systems (AVS) Lab and SimForge, a member of the NVIDIA Inception program for startups, today announced plans to open-source a digital twin covering 20 square kilometers of Munich, its high-definition semantic map and 10,000 corner-case driving scenarios. The release will give researchers a shared environment for replaying real-world encounters, varying how they unfold, and comparing how autonomous driving models respond. Watch the demon"
+     },
+     {
       "hd": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-31T19:37:07.000Z",
       "sum": ""
+     },
+     {
+      "hd": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She’s Only Just Now Sharing What She Traded",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/congresswoman-bought-sold-millions-stocks-193008474.html?.tsrc=rss",
+      "pub": "2026-12-31T19:30:08.000Z",
+      "sum": "Quick Read Rep. Lucy McBath (D-Ga.) disclosed 3,013 stock trades dating back to 2019, with transactions involving companies including Nvidia, Apple, Amazon and other major technology firms. The trades in accounts belonging to McBath and her husband totaled an estimated..."
      },
      {
       "hd": "Wall Street veteran warns Anthropic stock investors about Nvidia",
@@ -16236,20 +16251,6 @@
       "url": "https://finnhub.io/api/news?id=4e4212b2dbc7e2c9ecf8e92dfd8905cd24fdd2a4a4a5c69fa7a1bf48578ad3d7",
       "pub": "2026-12-31T16:37:42.000Z",
       "sum": "U.S. equities could gain momentum in 2027, led by a shift toward growth stocks, according to an Evercore note. The analyst sees potential upside of 18% for the S&P 500 (SPX), taking the index to 8,800. “The outlook for US equities in 2027 is set to accelerate, with potential upside of +18% to 8,800 on the S&P,” the note said. Nvidia (NVDA) also features prominently in the outlook, despite falling 26.7% year to date. Evercore calls the chipmaker a “pivotal stock” for 2027, pointing to “strong bul"
-     },
-     {
-      "hd": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4868806357000a41bea02ecc598652cbd9dc4bab99838e5a13af7f5cdc81a0e2",
-      "pub": "2026-12-31T16:30:52.000Z",
-      "sum": "T. Rowe Price, a major global investment management company, released its Q3 2026 investor letter for “T. Rowe Price Growth Stock Fund.” The letter can be downloaded here. The portfolio outperformed the Russell 1000 Growth Index for the three months ending September 30, 2026, returning 1.64% vs. 0.92%. Strong stock selection in Consumer Discretionary and"
-     },
-     {
-      "hd": "Ken Fisher and 12 Other Big Funds Bought Quanta Services Last Quarter, While 5 Sold. Who’s Right?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2ce30758f07899a2a415b4a193fcc099b7c7094f2b50ce6822cdb9f9ea97d9e4",
-      "pub": "2026-12-31T16:21:40.000Z",
-      "sum": "Key TakeawaysOf 482 big funds that filed 13Fs for the third quarter, 13 bought Quanta Services and 5 sold, with Ken Fisher’s Fisher Investments among the buyers. The biggest buy, about $142 million, was more than twice the biggest sale, and three of the five sellers added Nvidia in the same quarter."
      },
      {
       "hd": "Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027.",
@@ -16352,7 +16353,7 @@
     ],
     "fetched": {
      "Finnhub": 116,
-     "Yahoo": 6,
+     "Yahoo": 8,
      "Google News": 18,
      "Nasdaq": 7,
      "Seeking Alpha": 19
@@ -16360,6 +16361,20 @@
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss",
+      "pub": "2026-12-31T20:26:08.000Z",
+      "sum": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn’t disclose Robotaxi revenue separately. Alphabet (GOOGL) reports Waymo within its Other Bets segment, which recorded a $2."
+     },
+     {
+      "hd": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
+      "pub": "2026-12-31T20:20:56.000Z",
+      "sum": "Key TakeawaysOn Dec. 30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks."
+     },
      {
       "hd": "Tesla debuts Optimus V3 in action",
       "src": "Yahoo Finance",
@@ -16401,20 +16416,6 @@
       "url": "https://finnhub.io/api/news?id=3c8844e754e66cb762410e52d51631a2561002134839f407fc9e91f005328799",
       "pub": "2026-12-31T16:35:02.000Z",
       "sum": "Investors have occasionally questioned Tesla's preference for a camera-only system, but younger Rivian isn't making the same move."
-     },
-     {
-      "hd": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2d26f4a7c3d6c5422761082e8f1da80c8c82079ba5107cbe0880122795265d11",
-      "pub": "2026-12-31T16:33:04.000Z",
-      "sum": "Tesla is heading toward a losing year, yet robotaxis, Megapacks and humanoid robots are starting to reshape the business. What would it take for investors to value the company very differently in 2027, and is the math even plausible?"
-     },
-     {
-      "hd": "Tesla Stock Has Fallen 16% From Its High. History Offers a Warning for 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=18666040e8ce0482f2eb5651f9a4ba8fb22832d12a84a57ecdf21cb8d97132bf",
-      "pub": "2026-12-31T15:42:41.000Z",
-      "sum": "Tesla Stock Faces Fresh Test as Profit Margin Shrinks to 3.5%"
      },
      {
       "hd": "Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe",
@@ -16538,7 +16539,7 @@
     ],
     "fetched": {
      "Finnhub": 135,
-     "Yahoo": 8,
+     "Yahoo": 10,
      "Google News": 12,
      "Nasdaq": 8,
      "Seeking Alpha": 6
@@ -16546,6 +16547,13 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
+      "pub": "2026-12-31T20:20:56.000Z",
+      "sum": "Key TakeawaysOn Dec. 30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks."
+     },
      {
       "hd": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next.",
       "src": "Yahoo Finance",
@@ -16594,13 +16602,6 @@
       "url": "https://finnhub.io/api/news?id=d3438ee9791ee16d4c46f7c445c3e1d5a0dbf6e50eb0c48216b6da3048e7c1ac",
       "pub": "2026-12-31T18:36:39.000Z",
       "sum": "Key TakeawaysTexas Gov. -elect Gina Hinojosa has pledged to block data center permits unless they’re a good deal for Texans, and nearly 70 gas-plant air permits have been filed since the election."
-     },
-     {
-      "hd": "House Democrat has 3 blunt words for SpaceX and Anthropic",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c788435e88686e02fde45b104f5ce9b2e0cb51a9ca0da1a02a594d7c996278b6",
-      "pub": "2026-12-31T18:33:00.000Z",
-      "sum": "SpaceX and Anthropic just picked up a February date that no earnings calendar shows. The wording hints at what comes next."
      },
      {
       "hd": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment",
@@ -16724,7 +16725,7 @@
     ],
     "fetched": {
      "Finnhub": 172,
-     "Yahoo": 13,
+     "Yahoo": 14,
      "Google News": 15,
      "Nasdaq": 0,
      "Seeking Alpha": 12
@@ -16910,19 +16911,40 @@
     ],
     "fetched": {
      "Finnhub": 145,
-     "Yahoo": 10,
+     "Yahoo": 9,
      "Google News": 13,
      "Nasdaq": 12,
      "Seeking Alpha": 13
     }
    }
   },
-  "asOf": "2026-12-31T20:30:31.605Z",
-  "lastAttempt": "2026-12-31T20:30:31.605Z",
+  "asOf": "2026-12-31T21:00:14.238Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "pub": "2026-12-31T20:51:03.000Z",
+    "sum": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
+   },
+   {
+    "hd": "Islamic State Militants Behead 34 Catholics in Mozambique",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+    "pub": "2026-12-31T20:50:13.000Z",
+    "sum": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders."
+   },
+   {
+    "hd": "See why even the biggest U.S. bombs might not destroy Iran’s hardened nuclear site",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
+    "pub": "2026-12-31T20:32:53.000Z",
+    "sum": "The Pickaxe Mountain site is under granite that could protect it from the biggest conventional weapons in the U.S. arsenal, analysts say."
+   },
    {
     "hd": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
     "src": "Reuters",
@@ -16935,7 +16957,7 @@
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
     "pub": "2026-12-31T20:15:31.000Z",
-    "sum": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+    "sum": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect."
    },
    {
     "hd": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
@@ -16945,11 +16967,32 @@
     "sum": "Chinese automakers were already limited by U.S. tariffs and Biden-era regulations, but the new law is more expansive and can be extended."
    },
    {
+    "hd": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+    "pub": "2026-12-31T19:43:39.000Z",
+    "sum": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action."
+   },
+   {
+    "hd": "Cuba releases opposition activist detained after US strike but places him under house arrest",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
+    "pub": "2026-12-31T19:30:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
     "pub": "2026-12-31T19:18:08.000Z",
     "sum": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
+   },
+   {
+    "hd": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5",
+    "pub": "2026-12-31T19:17:32.000Z",
+    "sum": "Most governments were quick to condemn the military action—with a few notable exceptions."
    },
    {
     "hd": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
@@ -16971,13 +17014,6 @@
     "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
     "pub": "2026-12-31T19:00:00.000Z",
     "sum": "Eleven U.S. service members were killed in hostile action in connection with the ongoing Iran war, Pentagon data shows."
-   },
-   {
-    "hd": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-    "pub": "2026-12-31T18:49:11.000Z",
-    "sum": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action."
    },
    {
     "hd": "Home security footage captures US strike on Cuba",
@@ -17029,13 +17065,6 @@
     "sum": ""
    },
    {
-    "hd": "Sudan denies Ethiopian charge of killing civilians by shelling border town",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlpvSmE1ZWJFRW1faXV2Rm9kZWF5d2tBS1FVX181OXNVbmt5OXY2RnZ1dlZ6VmQtRndvSzgxRzJUcm9xN3ZqSmx6Z1YxeGtqNkRyUjIyMXVhbG1iUEFRYU80dGRHaGMzLVRXaFVuVDAyWGNoVURWamExMG9YMTZpeUtjZ2MwS1luT2RmbHZXdmE4WjhfcUdSNjZnVTg1NVBULVdVQ1dNdmwyX25BR01PS3NEcw?oc=5",
-    "pub": "2026-12-31T17:08:59.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
     "src": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
@@ -17055,6 +17084,13 @@
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wc29YWG4yUEpRcVpDTWpDdkhLNDgzUlpHNWV6OW5jd2k2UGV5MXktMV9yUzZBekRsbmVGWnJsbUNuYXJfU2JUajdYQ1R2Yzl0VTZHSWR5RmJ6Y0JyRkZlQ253SDVZU3lITzB5VHFPeGl2ZTk3SEc0V2VlLXNsUnM?oc=5",
     "pub": "2026-12-31T16:21:34.000Z",
     "sum": "Security footage shows the plane veering off the runway, crashing through the perimeter wall and striking a business zone."
+   },
+   {
+    "hd": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "src": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+    "pub": "2026-12-31T16:18:46.000Z",
+    "sum": ""
    },
    {
     "hd": "Iran’s foreign minister says country is primed for more war in 2027",
@@ -17097,41 +17133,6 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDBBUUZmWUNzbFZqbjJScDliSW94T0drX0JFeExCR1pROV81UEJvZzhjdTc5Z3F1TTR3aFY2Y3V2bGhwak9ELTFuRUhWblNvb0JLZlpRb2drS1p5TE9CX0tuWGRsaWp6aWcxcnlQVkdkZzcyb1l5UGg3VmhZelkwUlJKYndYamVabzNnSm52SUpvTGN3dFFB?oc=5",
     "pub": "2026-12-31T13:17:02.000Z",
     "sum": "But only if he’s willing to give up on toppling the government."
-   },
-   {
-    "hd": "Russia moves to restore World War II-era airfields near Estonian border, minister says",
-    "src": "The Kyiv Independent",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnBHelNlNHhQd3AzTnVKNmxtNmVYdFBfdGxURWE1UWhiaWlHcHA0dDRTLWoxRXdWSXZubWhNTUoxOHpCdVZzS0I3amd4X2hYMTJDWFR2aExobDhNVDZIMC1yRk9NUGJkVDROZzdvUkxTUkdNdzJfb1UzbUpONUo0OVNsR3VuYkVNNmlJYTFlTWM2dnIyei1DT2p1NDlOQWJ6RlNnZGl6NTMzNDdqbXROR19Sejc?oc=5",
-    "pub": "2026-12-31T12:59:08.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-31T12:33:17.000Z",
-    "sum": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-   },
-   {
-    "hd": "Al Jazeera cameraman killed in a drone strike, and other Mideast news",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
-    "pub": "2026-12-31T12:19:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-    "pub": "2026-12-31T12:00:50.000Z",
-    "sum": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares."
-   },
-   {
-    "hd": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5",
-    "pub": "2026-12-31T11:55:13.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17150,8 +17151,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-31T20:30:31.605Z",
-  "lastAttempt": "2026-12-31T20:30:31.605Z",
+  "asOf": "2026-12-31T21:00:14.238Z",
+  "lastAttempt": "2026-12-31T21:00:14.238Z",
   "lastError": null
  },
  "mexicoHomes": {
