@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T23:15:10.142Z",
+ "generatedAt": "2026-12-31T23:30:13.065Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,12 +7672,13 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2026-12-31T23:15:10.142Z",
+  "at": "2026-12-31T23:30:13.065Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -14046,8 +14047,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T23:15:10.142Z",
-  "lastAttempt": "2026-12-31T23:15:10.142Z",
+  "asOf": "2026-12-31T23:30:13.065Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14592,8 +14593,8 @@
     }
    }
   ],
-  "asOf": "2026-12-31T23:15:10.142Z",
-  "lastAttempt": "2026-12-31T23:15:10.142Z",
+  "asOf": "2026-12-31T23:30:13.065Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "lastError": null
  },
  "alerts": {
@@ -14604,8 +14605,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-31T23:15:10.142Z",
-  "lastAttempt": "2026-12-31T23:15:10.142Z",
+  "asOf": "2026-12-31T23:30:13.065Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14882,9 +14883,9 @@
     "id": "401874430",
     "start": "2026-12-31T20:45Z",
     "state": "in",
-    "status": "Q3 6:43",
+    "status": "End Q3",
     "period": 3,
-    "clock": "6:43",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "USC Trojans",
@@ -14903,7 +14904,7 @@
      "short": "Ole Miss",
      "id": "145",
      "abbrev": "MISS",
-     "score": "27",
+     "score": "28",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
      "record": "8-4",
      "winner": false,
@@ -15144,8 +15145,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-31T23:15:10.142Z",
-  "lastAttempt": "2026-12-31T23:15:10.142Z",
+  "asOf": "2026-12-31T23:30:13.065Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15880,7 +15881,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-31T23:15:10.142Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16091,44 +16092,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T23:15:10.142Z",
-  "lastAttempt": "2026-12-31T23:15:10.142Z",
+  "asOf": "2026-12-31T23:30:13.065Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 134.8033,
-    "time": 1798758894,
+    "price": 134.85,
+    "time": 1798759823,
     "ref": 134.85,
     "refTime": 1798750800,
-    "change": -0.046699999999987085,
-    "changePct": -0.03463107156098412
+    "change": 0,
+    "changePct": 0
    },
    "TSLA": {
     "session": "post",
-    "price": 390.4099,
-    "time": 1798758860,
+    "price": 390.42,
+    "time": 1798759792,
     "ref": 389.99,
     "refTime": 1798750801,
-    "change": 0.4198999999999842,
-    "changePct": 0.10766942742121187
+    "change": 0.4300000000000068,
+    "changePct": 0.11025923741634575
    },
    "SPCX": {
     "session": "post",
-    "price": 152.8202,
-    "time": 1798758906,
+    "price": 152.66,
+    "time": 1798759807,
     "ref": 152.34,
     "refTime": 1798750800,
-    "change": 0.4801999999999964,
-    "changePct": 0.31521596429040066
+    "change": 0.3199999999999932,
+    "changePct": 0.21005645267165104
    },
    "ANT": {
     "session": "post",
-    "price": 143.5039,
-    "time": 1798758901,
+    "price": 143.3,
+    "time": 1798759793,
     "ref": 144.7,
     "refTime": 1798750801,
-    "change": -1.1961000000000013,
-    "changePct": -0.8266067726330348
+    "change": -1.3999999999999773,
+    "changePct": -0.9675190048375794
    }
   }
  },
@@ -16317,7 +16318,7 @@
     "fetched": {
      "Finnhub": 123,
      "Yahoo": 11,
-     "Google News": 18,
+     "Google News": 19,
      "Nasdaq": 9,
      "Seeking Alpha": 19
     }
@@ -16511,6 +16512,20 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Elon Musk has a lot riding on Anthropic, and now it shows",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/elon-musk-spacex-used-anthropic-claude-to-train-grok?.tsrc=rss",
+      "pub": "2026-12-31T23:17:00.000Z",
+      "sum": "Musk answered allegations that SpaceX used Claude models to train Grok."
+     },
+     {
+      "hd": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss",
+      "pub": "2026-12-31T22:53:01.000Z",
+      "sum": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far."
+     },
+     {
       "hd": "Musk: “Dynamic Looping Is Next” for Grok. That’s Good News for SpaceX’s Serving Bill",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss",
@@ -16567,20 +16582,6 @@
       "sum": "SpaceX's launch business isn't a big moneymaker, but it's still a crucial part of the company's long-term growth."
      },
      {
-      "hd": "Elon Musk Says SpaceX’s Starship Could Outlaunch the Entire World in Just One Day by 2030",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e81ff0dd8466e2851c803554198cee3eaca40a8a95e3caee5107f4c56d28bfdb",
-      "pub": "2026-12-31T19:00:04.000Z",
-      "sum": "Quick Read Elon Musk predicts SpaceX’s Starship could deliver more cargo to orbit in a single day by 2030 than all other launch providers combined deliver in an entire year. The forecast follows Starship’s successful recovery of both its booster..."
-     },
-     {
-      "hd": "Epoch AI Ranks SpaceX’s Colossus 2 No. 1, 45% Ahead of OpenAI’s Stargate. Musk Says the Count Is Too Low",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=19e73e196e2ed8bf964540ffcbda4d425135df715d64b0f0c969df02c2331899",
-      "pub": "2026-12-31T18:45:34.000Z",
-      "sum": "Key TakeawaysEpoch AI estimates SpaceX’s Colossus 2 site at about 1. 475 million H100 equivalents, first in its data and about 45% ahead of OpenAI’s Stargate site in Abilene, Texas."
-     },
-     {
       "hd": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
@@ -16592,6 +16593,13 @@
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
       "pub": "2026-12-30T21:25:50.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+      "pub": "2026-12-30T19:48:36.000Z",
       "sum": ""
      },
      {
@@ -16677,18 +16685,11 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mQU1CdkdHMWNCbUpjTVVVZGFqLW5vQXlrMnBmLXNKZjhRbW4yNnZQSWZHSXJRZkNfbHFlX25wdWw2TVN2VnhqSmxteUF4V01mMnNkS3diZDNFTjUtZTdUaXRyLUJDdG44c1c2LV9tZTNrVDdNUFNqV3ZFdw?oc=5",
       "pub": "2026-12-29T14:56:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "SpaceX: Four Powerful Moats, But My $2.75Tn Valuation Explains Why I'm Holding",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980834-spacex-four-powerful-moats-but-my-2-75-tn-valuation-explains-why-im-holding?source=feed_symbol_SPCX",
-      "pub": "2026-12-29T14:41:46.000Z",
-      "sum": "SpaceX's rocket and satellite moats support growth, set against dilution and financing risks; its 2030 case assumes 20 GW of capacity."
      }
     ],
     "fetched": {
      "Finnhub": 172,
-     "Yahoo": 14,
+     "Yahoo": 15,
      "Google News": 16,
      "Nasdaq": 0,
      "Seeking Alpha": 13
@@ -16696,6 +16697,27 @@
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Elon Musk has a lot riding on Anthropic, and now it shows",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/investing/elon-musk-spacex-used-anthropic-claude-to-train-grok?.tsrc=rss",
+      "pub": "2026-12-31T23:17:00.000Z",
+      "sum": "Musk answered allegations that SpaceX used Claude models to train Grok."
+     },
+     {
+      "hd": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss",
+      "pub": "2026-12-31T22:53:01.000Z",
+      "sum": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far."
+     },
+     {
+      "hd": "Anthropic's privacy problem just hit Wall Street",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
+      "pub": "2026-12-31T22:07:29.000Z",
+      "sum": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing."
+     },
      {
       "hd": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
       "src": "Yahoo Finance",
@@ -16730,27 +16752,6 @@
       "url": "https://finnhub.io/api/news?id=bc713da0e9708db770d39ba888fb3f7e69833d923b802974d2206a8077fda961",
       "pub": "2026-12-31T19:03:00.000Z",
       "sum": "The veteran strategist sees a shift taking shape among the industry’s biggest companies, with implications beyond Nvidia."
-     },
-     {
-      "hd": "House Democrat has 3 blunt words for SpaceX and Anthropic",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=c788435e88686e02fde45b104f5ce9b2e0cb51a9ca0da1a02a594d7c996278b6",
-      "pub": "2026-12-31T18:33:00.000Z",
-      "sum": "SpaceX and Anthropic just picked up a February date that no earnings calendar shows. The wording hints at what comes next."
-     },
-     {
-      "hd": "In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=06ce90dd5aa3cf40dbc884f67fbc1fd4170f1506c908474797e9f625179bffc1",
-      "pub": "2026-12-31T18:26:59.000Z",
-      "sum": "Key TakeawaysOracle lined up a secured loan of up to $15. 7 billion at a fixed 5."
-     },
-     {
-      "hd": "Cathie Wood’s ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=566608008791cd55258b88012c480034e5764fa8f7bc25f541bb0483e202c446",
-      "pub": "2026-12-31T17:54:08.000Z",
-      "sum": "A red-hot December run has handed Cathie Wood's funds a paper gain, and now a $24 million bearish bet and a trillion-dollar price tag raise a nagging question. Can Anthropic hold its gains once 2027 trading begins?"
      },
      {
       "hd": "Anthropic Is Crushing OpenAI",
@@ -16816,6 +16817,13 @@
       "sum": ""
      },
      {
+      "hd": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+      "pub": "2026-12-30T19:48:36.000Z",
+      "sum": ""
+     },
+     {
       "hd": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
@@ -16863,30 +16871,44 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
       "pub": "2026-12-29T16:16:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Anthropic Stock Can Gain Another 30%, According to Citi",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN082SWs1OXdlNkZhMEVrTnhFakx0TnRKR25ZQ19rRlVVV2VkaktKY2VrbXBFZEFFamo4SU5MLU5Eek1fM09XcUlpczdNTzJYbi0xTWxMWEtOdVNtTldxd0dRdHJDZFNoMnE2ZzFFODAtYjBNYTI1OUFxTTFTZU4yNE1scHVjUQ?oc=5",
-      "pub": "2026-12-29T15:02:58.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 144,
-     "Yahoo": 10,
+     "Yahoo": 11,
      "Google News": 13,
      "Nasdaq": 12,
      "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2026-12-31T23:00:13.487Z",
-  "lastAttempt": "2026-12-31T23:00:13.487Z",
+  "asOf": "2026-12-31T23:30:13.065Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-31T23:26:28.000Z",
+    "sum": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+   },
+   {
+    "hd": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+    "pub": "2026-12-31T23:25:46.000Z",
+    "sum": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
+   },
+   {
+    "hd": "Venezuela’s most popular politician angles to lead Trump’s neo-colony",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/31/venezuelas-most-popular-politician-angles-lead-trumps-neo-colony/",
+    "pub": "2026-12-31T23:20:32.000Z",
+    "sum": "A resurgent María Corina Machado, packing a fervent base of support and a detailed plan, seeks relevance on a path to a new government."
+   },
    {
     "hd": "Trump names Lee Zeldin acting United Nations ambassador",
     "src": "The Washington Post",
@@ -16895,18 +16917,18 @@
     "sum": "Mike Waltz served as United Nations ambassador, but he is scheduled to begin his new job as press secretary in the new year."
    },
    {
+    "hd": "US raises tariff on Canadian passenger vehicles to 35% from 25%",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+    "pub": "2026-12-31T22:29:23.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
     "pub": "2026-12-31T22:26:03.000Z",
     "sum": "Fidel Castro’s heirs say they won’t betray his legacy, even under pressure from their northern neighbor."
-   },
-   {
-    "hd": "US raises tariff on Canadian passenger vehicles to 35% from 25%",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-    "pub": "2026-12-31T22:05:44.000Z",
-    "sum": ""
    },
    {
     "hd": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
@@ -16979,6 +17001,13 @@
     "sum": "The Pickaxe Mountain site is under granite that could protect it from the biggest conventional weapons in the U.S. arsenal, analysts say."
    },
    {
+    "hd": "Congo and rebel groups agree to one-month ceasefire for delivery of humanitarian aid",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5",
+    "pub": "2026-12-31T20:29:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Cuba releases opposition activist detained after US strike but places him under house arrest",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
@@ -17028,13 +17057,6 @@
     "sum": "Eleven U.S. service members were killed in hostile action in connection with the ongoing Iran war, Pentagon data shows."
    },
    {
-    "hd": "More U.S. troops died in hostile action this year than double last four combined",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
-    "pub": "2026-12-31T19:00:00.000Z",
-    "sum": "Eleven U.S. service members were killed in hostile action in connection with the ongoing Iran war, Pentagon data shows."
-   },
-   {
     "hd": "Home security footage captures US strike on Cuba",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
@@ -17056,24 +17078,10 @@
     "sum": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot."
    },
    {
-    "hd": "Netanyahu Isn’t Going Quietly, Including From Prime Minister’s Home",
-    "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemZLQ3pQOGVwNkxhWGZKaklENXJySWwxZkY2N3hiTnhvN3pRNmdDTTRoOGE4MFFEVGUtaENGaU5vOXFWYXNza0RUYm1WNEZ1bjhYNGVyV0xGb19INUJFaGdyWlFrdGF2dkR6WGdJVnVJWllHb0w1eUlRNHRGLUZWUlVCQkVLNnVyam5KWkFKQkJSa1pWZ3R4RGYtMFNXRTlJU2c?oc=5",
-    "pub": "2026-12-31T18:00:41.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
     "pub": "2026-12-31T17:51:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzdTQ1Yxa054M3lJZHpuMmhCZzhheHNKcXhjZ1pMWEtKYXpYdWc3Rzk5U2Ryem5feDNhWjZjNHFUMWRITE9pN1FGUjBleHpCa0l4R0xSeWtHTjNhalJqcXkwVVo5Tk00TmktbUFuaTNYTWNYY0RxN0hBSnNRVExwSTVaZXlRLVZZbVM4QVZEVVRRYVNWQXFjU29DYlFHZ0t0d0FJMXhyRVNlR2tlWTd2aEFqZ3daOExHX2JRUU1R?oc=5",
-    "pub": "2026-12-31T17:44:00.000Z",
     "sum": ""
    },
    {
@@ -17088,13 +17096,6 @@
     "src": "Meduza",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG52RnJUcDJvUE9ZUzdGVU4zVjI2Q0R4WkloYlh4eUM5QjR1aGJkbDYtT0hEbWNiRzBLR3F2ZnFYYjRiUXl0bXAtaVk5MDYzVXdzbmxFQ19ldHZnLVA3ODRQSFVHaVU2RF9ZcFlRSDZYYkEzVHFfc0JHTGI5UWMyTWtEdXJGbUQxUDdid0VzMTdDMU9naHFyV2xiZnNnRVR6bHpvMm96akp2QzMwa3plQzNHLTZWVnNMY0k0WHE5Q1dCOF84YkJfZjQ2RDnSAdIBQVVfeXFMUDkwSDgtUDRIVjNVN1pYYXU4WFJpdkJCSlFtX2x2Vnhfa3NsUTZ3WDNvdlZpSklXYXdzNGFKRVJ6bV91SXhaSEV2Rno1dUJsTG93aWZXS1ExS0I2ZzhWV1BsajhKUjVZZGJtbVNxSE5RS0tvU2FmU1ZRS2EwX1o5YTNQMXc5VEg2b0xZa185ZVBNdGpObk5iTWdPUnpBdnEtdmFYZ091dkFjQjJqa0F6aWhiaUlVSjQxQnB6RFBDMXc5MHg2d0dJZ2pNM3pLOTVKTnRn?oc=5",
     "pub": "2026-12-31T16:34:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-    "src": "France 24",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNpY3NoMURZbFpWekhkZ0ZyTk9kdEdjcFJmUDJ2RVIxdFg2OF92ekRQSWp1SEJ5eVpCdjJVRkR0dzBFWW52ZlE1WEZ3UTB5WkZxeXhxbW9oemhiaGRlUjRwMDlyZkxEQThaWXp2TkVJcEN1WjRBYmxyNEtoSnpJRjh4dTlfUWNiOE4xYXFTRmJWMU1fZUdiOVFqR21hY19vbi1takREVUZ0dlEzMVRCWWd0Sl96MEI4a1YteG9WSm0?oc=5",
-    "pub": "2026-12-31T16:26:03.000Z",
     "sum": ""
    }
   ],
@@ -17114,8 +17115,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-31T23:00:13.487Z",
-  "lastAttempt": "2026-12-31T23:00:13.487Z",
+  "asOf": "2026-12-31T23:30:13.065Z",
+  "lastAttempt": "2026-12-31T23:30:13.065Z",
   "lastError": null
  },
  "mexicoHomes": {
