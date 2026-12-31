@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T04:15:14.681Z",
+ "generatedAt": "2026-12-31T04:30:17.410Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7667,13 +7667,11 @@
   "closeFetchedFor": "2026-12-30"
  },
  "lastRun": {
-  "at": "2026-12-31T04:15:14.681Z",
+  "at": "2026-12-31T04:30:17.410Z",
   "ran": [
-   "weather",
    "alerts",
-   "cfbScoreboard",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14041,8 +14039,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T04:15:14.681Z",
-  "lastAttempt": "2026-12-31T04:15:14.681Z",
+  "asOf": "2026-12-31T04:30:17.410Z",
+  "lastAttempt": "2026-12-31T04:30:17.410Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14599,8 +14597,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-31T04:15:14.681Z",
-  "lastAttempt": "2026-12-31T04:15:14.681Z",
+  "asOf": "2026-12-31T04:30:17.410Z",
+  "lastAttempt": "2026-12-31T04:30:17.410Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15875,7 +15873,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-31T04:15:14.681Z",
+  "lastAttempt": "2026-12-31T04:30:17.410Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16136,7 +16134,7 @@
      {
       "hd": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=25ec7cd0e5e1db9d604d5ee3c26b402fdc8192acd0203d16c3c784574aea5fc5",
       "pub": "2026-12-31T02:33:02.000Z",
       "sum": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027."
      },
@@ -16310,7 +16308,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 121,
+     "Finnhub": 123,
      "Yahoo": 11,
      "Google News": 17,
      "Nasdaq": 10,
@@ -16319,6 +16317,13 @@
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861",
+      "pub": "2026-12-31T02:44:01.000Z",
+      "sum": "Space Exploration Technologies Corp. (NASDAQ:SPCX) and Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk said Wednesday that he cut off access to Anthropic PBC (NASDAQ:ANT) models, not the other way around, in response to a report that his company’s engineers lost access after using them to help train Grok. ‘Tainted Data’ In a post on X, Musk said he briefly cut off access over what he described as “tainted data.” “To be clear, they did not cut us off; I cut them off.” Musk added that the dispute was resol"
+     },
      {
       "hd": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
       "src": "Yahoo Finance",
@@ -16367,20 +16372,6 @@
       "url": "https://finnhub.io/api/news?id=e400cbd0a29a43c27b8c7e474d246128d57f0a187043fc1192f52646a0a85dac",
       "pub": "2026-12-30T20:55:16.000Z",
       "sum": "Key TakeawaysAnalysts surveyed by Bloomberg expect Tesla to deliver 481,711 vehicles in the fourth quarter, which would leave 2026 just below the 2023 record of 1,808,581. Tesla’s car business is growing again, and the stock’s worst year since 2022 came from a falling multiple while demand recovered."
-     },
-     {
-      "hd": "Musk: “Tesla Shanghai Is Incredible.” It Built 1 Million Cars in 2026, and a Record Year Is in Reach",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=169f7bf5461e1003e687cbb01ce51e04124911bd64841f5df132f3078dc3e007",
-      "pub": "2026-12-30T20:44:37.000Z",
-      "sum": "Key TakeawaysTesla’s Giga Shanghai built its 1 millionth vehicle of 2026, and Elon Musk called the plant “incredible. ”Analysts surveyed by Bloomberg expect 1,804,666 Tesla deliveries in 2026, just 3,915 short of the 2023 record."
-     },
-     {
-      "hd": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
-      "pub": "2026-12-30T19:48:36.000Z",
-      "sum": ""
      },
      {
       "hd": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says",
@@ -16493,11 +16484,18 @@
       "url": "https://finnhub.io/api/news?id=0d25ea4d7be10df7673c0b68e024fd12b57f8cf8cb74559a45a6d0b12a3d756a",
       "pub": "2026-12-28T11:10:34.000Z",
       "sum": "Tesla fits a strong-growth screen with 8/10 growth and profitability plus a 7/10 technical setup, consolidating ahead of a potential breakout."
+     },
+     {
+      "hd": "'Every Market Moniker Has a Half-Life': Top Strategist Says the Magnificent 7 May Have 'Run Its Course' as Nvidia, Tesla, Alphabet and Microsoft Slide and Only 3 Stocks Stay in the Green",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=0b8523bfc05891039d8470a854212b4624e36e11b7864e8edd6e3ac8d01188aa",
+      "pub": "2026-12-28T09:25:25.000Z",
+      "sum": "Steve Sosnick says the Magnificent 7 label has “run its course” as Apple gains 28% and Nvidia falls 24% in 2026."
      }
     ],
     "fetched": {
      "Finnhub": 147,
-     "Yahoo": 10,
+     "Yahoo": 11,
      "Google News": 9,
      "Nasdaq": 8,
      "Seeking Alpha": 7
@@ -16506,9 +16504,23 @@
    "SPCX": {
     "items": [
      {
+      "hd": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW?.tsrc=rss",
+      "pub": "2026-12-31T04:17:04.000Z",
+      "sum": "Daniel Newman said SpaceX and Anthropic remain commercially intertwined despite AI training tensions."
+     },
+     {
+      "hd": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861",
+      "pub": "2026-12-31T02:44:01.000Z",
+      "sum": "Space Exploration Technologies Corp. (NASDAQ:SPCX) and Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk said Wednesday that he cut off access to Anthropic PBC (NASDAQ:ANT) models, not the other way around, in response to a report that his company’s engineers lost access after using them to help train Grok. ‘Tainted Data’ In a post on X, Musk said he briefly cut off access over what he described as “tainted data.” “To be clear, they did not cut us off; I cut them off.” Musk added that the dispute was resol"
+     },
+     {
       "hd": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=25ec7cd0e5e1db9d604d5ee3c26b402fdc8192acd0203d16c3c784574aea5fc5",
       "pub": "2026-12-31T02:33:02.000Z",
       "sum": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027."
      },
@@ -16534,6 +16546,13 @@
       "sum": "Key TakeawaysElon Musk said AI running on a meaningful share of the sun’s power could be “quadrillions more than human,” and SpaceX plans its first data-center satellite launch for late 2027. Analysts expect SpaceX’s revenue to rise about 7x from 2026 to 2028 on compute it runs on the ground, so orbit sits beyond those estimates."
      },
      {
+      "hd": "SPCX Stock Alert: Why Anthropic Just Blocked SpaceX from Using Its AI Models",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=599c165ba7f4a263adb0068b323172cf70ab98fb4373796a2514e345d0df6e87",
+      "pub": "2026-12-30T21:53:22.000Z",
+      "sum": "SpaceX stock sinks on reports that some of its employees are permanently barred from using Anthropic AI models. Here’s what that really means for SPCX shares."
+     },
+     {
       "hd": "SpaceX Falls 2% on Report It Trained Grok on Claude: Musk Slams “Half-Truths and Outright Lies”",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=bd98a11876e5f25dcdcad80da518d6a232f06192ddf1d4675c4883b6ea22ddae",
@@ -16541,39 +16560,11 @@
       "sum": "Key TakeawaysSpaceX stock fell 2% after The New York Times reported its engineers used Anthropic’s Claude to help train Grok until Anthropic cut off access at SpaceX. Elon Musk disputed the report and said his other company signed a long-term agreement with Anthropic last week."
      },
      {
-      "hd": "Musk Says Grok 4.8 Beats Neon on “Several Benchmarks.” Alphabet’s AI Lead Looks Thinner Than It Did",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=5c4ba5f96c0aef6ae750f0b7e7424a78643ee01d52855cc90b2f85a6851dd0f4",
-      "pub": "2026-12-30T21:36:30.000Z",
-      "sum": "Key TakeawaysElon Musk says SpaceX’s Grok 4. 8 is beating Google’s Gemini Neon on several benchmarks, and a beta is due shortly after Christmas."
-     },
-     {
       "hd": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
       "pub": "2026-12-30T21:25:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cc0cd8683f5b8fba9b3859d54bf6f4379ac99acd3034d2f0303923d5d2174908",
-      "pub": "2026-12-30T21:24:36.000Z",
-      "sum": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%. SpaceX retreated 2.3% after the New York Times reported engineers at the company covertly used Anthropic PBC's artificial intelligence models to train its Grok chatbot, pushing…"
-     },
-     {
-      "hd": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-      "pub": "2026-12-30T20:49:05.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "Musk: SpaceX Now Runs “Over 1.2M Blackwells.” Nvidia’s Would-Be Biggest Buyer Isn’t Slowing",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=5c167be0b8e0293449dd0701172612400c1c47495235d7e95a97c40c8e74c32e",
-      "pub": "2026-12-30T20:48:28.000Z",
-      "sum": "Key TakeawaysElon Musk says SpaceX now runs more than 1. 2 million Nvidia Blackwell GPUs, more than double its count in September."
      },
      {
       "hd": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
@@ -16679,36 +16670,80 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRjFBOUpGbTFzbjVONEhUQ1dwcjFwTWxHTDg4ZHZaOG8zVVZFR2NPMzFEcnU0bDdrbzRvMjZQMVdTNHJPUmdac2NLbFd6QWxOWFk5WXZlY1RucmVOeVU0WTI1NDR6NVZXLVlTUXJwSkRjMlNQRndrbm5pZ2VVamdYWTdacHJrTHJMd3hxOVNYSXI?oc=5",
       "pub": "2026-12-29T16:11:08.000Z",
       "sum": ""
+     },
+     {
+      "hd": "SpaceX: Four Powerful Moats, But My $2.75Tn Valuation Explains Why I'm Holding",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980834-spacex-four-powerful-moats-but-my-2-75-tn-valuation-explains-why-im-holding?source=feed_symbol_SPCX",
+      "pub": "2026-12-29T14:41:46.000Z",
+      "sum": "SpaceX's rocket and satellite moats support growth, set against dilution and financing risks; its 2030 case assumes 20 GW of capacity."
      }
     ],
     "fetched": {
      "Finnhub": 173,
-     "Yahoo": 13,
-     "Google News": 19,
+     "Yahoo": 14,
      "Nasdaq": 0,
      "Seeking Alpha": 11
-    }
+    },
+    "errors": [
+     "Google News: HTTP 429 from news.google.com"
+    ]
    },
    "ANT": {
     "items": [
      {
+      "hd": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
+      "src": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW?.tsrc=rss",
+      "pub": "2026-12-31T04:17:04.000Z",
+      "sum": "Daniel Newman said SpaceX and Anthropic remain commercially intertwined despite AI training tensions."
+     },
+     {
+      "hd": "Wall Street Is Betting Big on Netskope (NTSK). Here’s Why",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=d44676647a97e83fc2418cfc9cabd023bae1e469c650ed91dd32fe8c4b75b0b6",
+      "pub": "2026-12-31T03:53:34.000Z",
+      "sum": "Netskope Inc. (NASDAQ:NTSK) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. Netskope soared to a new all-time high on Thursday, as investors gobbled up its shares following hacking incidents involving Anthropic and Google Gemini. In intraday trading, the stock climbed to its highest price of $45.36 before trimming gains"
+     },
+     {
+      "hd": "Why Are Investors Rushing Into Rubrik (RBRK) Ahead of 2027?",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=a5e9f1ba907a770b5842cda176201d6d95b88bb33eaa237df5487da254d10fcf",
+      "pub": "2026-12-31T03:51:24.000Z",
+      "sum": "Rubrik Inc. (NYSE:RBRK) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. Rubrik surged to a fresh all-time high on Wednesday, over optimism for cybersecurity names following a breach involving Anthropic and Google Gemini. In intraday trading, the stock rose to its highest price of $167.15 before trimming gains to"
+     },
+     {
+      "hd": "Hackers Are Coming for AI’s Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss",
+      "pub": "2026-12-31T03:27:04.000Z",
+      "sum": "Anthropic PBC (NASDAQ:ANT) reportedly thwarted attempts to infiltrate its systems around the same time Alphabet Inc.’s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google disclosed the theft of proprietary code from two Gemini AI models. Anthropic Foils Attempts to Breach Its Systems Anthropic detected and stopped hacking attempts resembling those recently disclosed by Google, Reuters reported on Wednesday, citing a source familiar with the matter. The company has found no evidence that the attackers successful"
+     },
+     {
       "hd": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-      "pub": "2026-12-31T02:36:53.000Z",
+      "pub": "2026-12-31T03:16:54.000Z",
       "sum": ""
+     },
+     {
+      "hd": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861",
+      "pub": "2026-12-31T02:44:01.000Z",
+      "sum": "Space Exploration Technologies Corp. (NASDAQ:SPCX) and Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk said Wednesday that he cut off access to Anthropic PBC (NASDAQ:ANT) models, not the other way around, in response to a report that his company’s engineers lost access after using them to help train Grok. ‘Tainted Data’ In a post on X, Musk said he briefly cut off access over what he described as “tainted data.” “To be clear, they did not cut us off; I cut them off.” Musk added that the dispute was resol"
      },
      {
       "hd": "Box (BOX) Has The Market Watching, But What Is Behind The Attention?",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/box-box-market-watching-behind-020818773.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a00f08d4b0f59b6675f70ffe62ff40d7ad2a056ead02b6bb6ce39c468ac5b2db",
       "pub": "2026-12-31T02:08:18.000Z",
       "sum": "Box (BOX) just widened its relationship with Anthropic, tying its content platform more tightly into Claude via an upgraded plugin and new sector specific AI skills for financial services, life sciences, and legal workflows. Investors have been rewarding Box for its push into AI partnerships like Anthropic, with a 34.5% 3 month share price return and a 61.4% year to date move, while the 1 year total shareholder return of 55.6% points to momentum that has persisted beyond a short term news..."
      },
      {
       "hd": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=8799da711585a38584a80e9d87e01905640bd866ddd8c70355f77ff04ea50bc6",
       "pub": "2026-12-31T01:35:11.000Z",
       "sum": "Anthropic PBC (NASDAQ:ANT) avoided being compromised by this week’s attacks and is making security its top priority in the new year, even if it slows model development, CEO Dario Amodei said Wednesday. Anthropic Dodges Hackers In a post on X, Amodei said the company has moved some of its best capabilities staff to security over the last few months and plans to step that up further in January. “Anthropic is making security its top priority in the new year,” Amodei added. The company “avoided bein"
      },
@@ -16720,27 +16755,6 @@
       "sum": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts."
      },
      {
-      "hd": "Anthropic scrambles to win back trust after Claude app test",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2e0ea9aa51f0c92fdc94522d07cef5d57f2060e27eaeb8d55c8514a7a69335a4",
-      "pub": "2026-12-30T23:17:00.000Z",
-      "sum": "Some paying users are already canceling, and the fallout could reach Anthropic stock."
-     },
-     {
-      "hd": "Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=52fcc83138300bcb616fbbe4db99abdb0fa519901302ac09d167d46c52fa3458",
-      "pub": "2026-12-30T22:50:29.000Z",
-      "sum": "Key TakeawaysAnthropic (ANT) reached a market value of roughly $2 trillion on December 29, above OpenAI’s last reported private valuation of $1. 25 trillion."
-     },
-     {
-      "hd": "SpaceX Falls 2% on Report It Trained Grok on Claude: Musk Slams “Half-Truths and Outright Lies”",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=bd98a11876e5f25dcdcad80da518d6a232f06192ddf1d4675c4883b6ea22ddae",
-      "pub": "2026-12-30T21:48:11.000Z",
-      "sum": "Key TakeawaysSpaceX stock fell 2% after The New York Times reported its engineers used Anthropic’s Claude to help train Grok until Anthropic cut off access at SpaceX. Elon Musk disputed the report and said his other company signed a long-term agreement with Anthropic last week."
-     },
-     {
       "hd": "SpaceX Reportedly Tapped Anthropic's AI Models To Train Grok",
       "src": "Nasdaq",
       "url": "https://www.nasdaq.com/articles/spacex-reportedly-tapped-anthropics-ai-models-train-grok",
@@ -16748,32 +16762,11 @@
       "sum": "(RTTNews) - SpaceX, the aerospace and artificial intelligence company founded by Elon Musk, reportedly used Anthropic's Claude AI models to train its Grok chatbot, according to a report."
      },
      {
-      "hd": "Anthropic Is Betting Nearly $901 Billion On AI Demand. But Its Own Tracking Tool Could Give Banks A Reason To Think Twice.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e6e667cfc03ec0494ec82a20be3dbdc1e33df99d7d5e58d87257e5bd0a7abc32",
-      "pub": "2026-12-30T21:43:02.000Z",
-      "sum": "Experts say Anthropic's undisclosed Claude tracking tool could hurt future enterprise sales and customer usage, creating financial pressure as the AI company manages substantial infrastructure commitments."
-     },
-     {
-      "hd": "Could custom AI chips create more value than a frontier model?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=6316dbfaf5743aac754e5a1d47ef2f9c8a9f77e0f1f340b681089eb0f5ab4921",
-      "pub": "2026-12-30T21:27:01.000Z",
-      "sum": "Futurum Group CEO Daniel Newman sits down with Deirdre Bosa to discuss how the prospects of custom AI chips from companies such as OpenAI (OPAI.PVT) and Anthropic (ANT) could disrupt the broader ecosystem and deliver more value than frontier models."
-     },
-     {
       "hd": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
       "pub": "2026-12-30T21:25:00.000Z",
       "sum": "Today's biggest winners and losers in the stock market. On this episode of Stock Movers: - Palo Alto Networks (PANW) shares are moving after they were cut to hold at StoneX, citing valuation and acquisitions. - Anthropic (ANT) shares are among AI stocks edging higher this morning despite concerns over a major AI hack at Google. - NRG Energy (NRG) is rising after it signed a 15-year power purchase agreement with a \"leading, investment-grade\" hyperscaler for about one gigawatt of power generation supported by its 1.2 gigawatt Texas natural gas project."
-     },
-     {
-      "hd": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-      "src": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-      "pub": "2026-12-30T20:49:05.000Z",
-      "sum": ""
      },
      {
       "hd": "Anthropic Just Joined Nasdaq-100: Implications For 2027",
@@ -16865,42 +16858,77 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5",
       "pub": "2026-12-29T11:11:29.000Z",
       "sum": ""
+     },
+     {
+      "hd": "OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data: 'We Thought About...'",
+      "src": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=41a6ec4ead5a35168e0cc123bf411ea51555eb3bad5d9f526c83de8de57d9236",
+      "pub": "2026-12-29T05:06:36.000Z",
+      "sum": "OpenAI mocked Anthropic after Claude faced backlash for secretly collecting device data from select users in a fraud-detection experiment."
      }
     ],
     "fetched": {
-     "Finnhub": 151,
-     "Yahoo": 11,
+     "Finnhub": 148,
+     "Yahoo": 10,
      "Google News": 13,
      "Nasdaq": 11,
      "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2026-12-31T03:30:17.878Z",
-  "lastAttempt": "2026-12-31T03:30:17.878Z",
+  "asOf": "2026-12-31T04:30:17.410Z",
+  "lastAttempt": "2026-12-31T04:30:17.410Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
    {
-    "hd": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+    "hd": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDBBUUZmWUNzbFZqbjJScDliSW94T0drX0JFeExCR1pROV81UEJvZzhjdTc5Z3F1TTR3aFY2Y3V2bGhwak9ELTFuRUhWblNvb0JLZlpRb2drS1p5TE9CX0tuWGRsaWp6aWcxcnlQVkdkZzcyb1l5UGg3VmhZelkwUlJKYndYamVabzNnSm52SUpvTGN3dFFB?oc=5",
+    "pub": "2026-12-31T04:17:02.000Z",
+    "sum": "But only if he’s willing to give up on toppling the government."
+   },
+   {
+    "hd": "Panama’s ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589",
+    "pub": "2026-12-31T04:04:12.000Z",
+    "sum": "A Panamanian court has convicted former President Ricardo Martinelli of money laundering and sentenced him to 10 years in prison"
+   },
+   {
+    "hd": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "pub": "2026-12-31T04:03:45.000Z",
+    "sum": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+   },
+   {
+    "hd": "Trump signs legislation to ban Chinese cars through at least 2042",
     "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-    "pub": "2026-12-31T02:36:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+    "pub": "2026-12-31T03:42:32.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+    "pub": "2026-12-31T03:10:10.000Z",
     "sum": ""
    },
    {
     "hd": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
     "src": "WSJ",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEZFVFpWZEhFSmdWVHBXMjN2NUloc09GMmhQcmU4NFhYS0U0RjhpRnNpMGVTdjJtZHh5ZnBjS1VYNm5MS1JqSEZHSmxfR1dPaXg4WWlfRDU4dWlHUTN5N0tPWWFMODZUMWxaX2xGVHJqS2x2QkNSN2RRQmRteldVVERSTGJGUVhOX29SR3pWY2RSVjRGc0pzWEtaWVR2ZGRibHhWX3pDMEZzemc?oc=5",
-    "pub": "2026-12-31T02:00:00.000Z",
+    "pub": "2026-12-31T03:03:00.000Z",
     "sum": ""
    },
    {
-    "hd": "Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case",
+    "hd": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
     "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhiYWV2VWNKcDZmRkZDQjgxWm9VY1ZxZzBELTBkaVk1ZFVNR1JUQUlDejFUTXVqRUlUSFhGSHVfZGNZN0hUb1U0dGZ6cnZlWHUxSWpVNlZlTXhOcWtjQ194My1wRXFlZWwtTGx3YmRpRFNSYU4tSkhnbzBxRnZrTTM2VmhqcGI2Zm5qaWFHSjdUUTJZMXkxS0hDTHM1dDZES01hQUdpcWlFNDZNWFhHUkc1Qmp2cm8?oc=5",
-    "pub": "2026-12-31T01:53:23.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+    "pub": "2026-12-31T02:36:49.000Z",
     "sum": ""
    },
    {
@@ -16939,7 +16967,7 @@
     "sum": "Brazil's President Luiz In&aacute;cio Lula da Silva has appointed Jorge Viana as Environment Minister in his fourth term"
    },
    {
-    "hd": "Xi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning",
+    "hd": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning",
     "src": "Bloomberg",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
     "pub": "2026-12-30T23:20:40.000Z",
@@ -16965,13 +16993,6 @@
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
     "pub": "2026-12-30T22:35:02.000Z",
     "sum": "From missile strikes to an escalating hybrid war, these were the year’s key developments."
-   },
-   {
-    "hd": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-    "pub": "2026-12-30T22:33:13.000Z",
-    "sum": ""
    },
    {
     "hd": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
@@ -17070,27 +17091,6 @@
     "url": "https://www.washingtonpost.com/world/2026/12/30/cuba-heir-castros-weighs-cost-appeasing-trump/",
     "pub": "2026-12-30T19:01:28.000Z",
     "sum": "President Miguel Díaz-Canel, the heir of the Castros, must decide whether to reform Cuba or risk more U.S. strikes."
-   },
-   {
-    "hd": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-    "pub": "2026-12-30T18:54:00.000Z",
-    "sum": "From missile strikes to an escalating hybrid war, these were the year’s key developments."
-   },
-   {
-    "hd": "MAGA Host Dramatically Turns on Trump Over Pointless War",
-    "src": "The Daily Beast",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcTNEOUxSUzc2dGVoSWV6elJfMzZ1VmE1cGxfX0xIcE5YWDl5eEVJU1hxOHBfTFNPb21wS195TXNJLXhRMThITzJzQUpDcGJVVkstc2VRdUM0MmpPcENJQ0pTTldNODJIc3Zya0JJbURKVi1PTG4yNHpjTTBqampDeE53NFhjSWlEUzhfX3ROSVN4bldZbEpOZE81Qkg5UXY4VnYwY0hCeHZGQQ?oc=5",
-    "pub": "2026-12-30T18:18:10.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E0NUp4ZTFYZ01DdzBGRlk2UkM5eG4ybExDcnlxWDVBdXI3ZDlKcVdMTlhfZkVsWlhRRXhJYWl5UV9vN3NLc3d3MmhWaTZ4XzdMbnRPQW9URWM1bFJDNXd0MDNlLUpZWFBlMVNOVmp5emw2MGpWVllvYjBaS1NxVmZKR1pNdlFiQXRxQTNhcTNtbTJnNEJkRHM1OTdpT1VNOHlfeXJ4MENCcUNKc3M?oc=5",
-    "pub": "2026-12-30T17:49:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17109,8 +17109,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-31T03:30:17.878Z",
-  "lastAttempt": "2026-12-31T03:30:17.878Z",
+  "asOf": "2026-12-31T04:30:17.410Z",
+  "lastAttempt": "2026-12-31T04:30:17.410Z",
   "lastError": null
  },
  "mexicoHomes": {
