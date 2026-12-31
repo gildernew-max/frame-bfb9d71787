@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T03:15:11.448Z",
+ "generatedAt": "2026-12-31T03:30:17.878Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7667,13 +7667,12 @@
   "closeFetchedFor": "2026-12-30"
  },
  "lastRun": {
-  "at": "2026-12-31T03:15:11.448Z",
+  "at": "2026-12-31T03:30:17.878Z",
   "ran": [
-   "weather",
    "alerts",
    "cfbScoreboard",
-   "news",
-   "world",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14041,8 +14040,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T03:15:11.448Z",
-  "lastAttempt": "2026-12-31T03:15:11.448Z",
+  "asOf": "2026-12-31T03:30:17.878Z",
+  "lastAttempt": "2026-12-31T03:30:17.878Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14599,8 +14598,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-31T03:15:11.448Z",
-  "lastAttempt": "2026-12-31T03:15:11.448Z",
+  "asOf": "2026-12-31T03:30:17.878Z",
+  "lastAttempt": "2026-12-31T03:30:17.878Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14646,16 +14645,16 @@
     "id": "401874299",
     "start": "2026-12-31T00:30Z",
     "state": "in",
-    "status": "Q3 0:50",
-    "period": 3,
-    "clock": "0:50",
+    "status": "Q4 12:38",
+    "period": 4,
+    "clock": "12:38",
     "completed": false,
     "away": {
      "name": "Miami Hurricanes",
      "short": "Miami",
      "id": "2390",
      "abbrev": "MIA",
-     "score": "10",
+     "score": "18",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
      "record": "12-2",
      "winner": false,
@@ -15139,8 +15138,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-31T03:15:11.448Z",
-  "lastAttempt": "2026-12-31T03:15:11.448Z",
+  "asOf": "2026-12-31T03:30:17.878Z",
+  "lastAttempt": "2026-12-31T03:30:17.878Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15875,7 +15874,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-31T03:15:11.448Z",
+  "lastAttempt": "2026-12-31T03:30:17.878Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16134,6 +16133,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "pub": "2026-12-31T02:33:02.000Z",
+      "sum": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027."
+     },
+     {
       "hd": "Nvidia-linked stock hits 52-week high despite declining revenue",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=7a6e31575d27b2d6681cc37190fe4c336f4ed22c17bda87c1018000b2d59a7de",
@@ -16181,13 +16187,6 @@
       "url": "https://finnhub.io/api/news?id=47f5989e64997e2f4bd63972fdc4ed2d1f9c7c741fdfa0b77c9a5e7fc03de7f3",
       "pub": "2026-12-30T23:10:16.000Z",
       "sum": "Google's expanding chip business could reshape Nvidia's pricing power."
-     },
-     {
-      "hd": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f5c86a6af7309e824443649c828a09830b6cfe5a197d21a808667d54c7606c88",
-      "pub": "2026-12-30T22:57:02.000Z",
-      "sum": "Nvidia stock could face a new round of tests early in 2027."
      },
      {
       "hd": "Nvidia: Setting Out My Top Pick For 2027 (Rating Upgrade)",
@@ -16312,12 +16311,10 @@
     "fetched": {
      "Finnhub": 121,
      "Yahoo": 11,
+     "Google News": 17,
+     "Nasdaq": 10,
      "Seeking Alpha": 22
-    },
-    "errors": [
-     "Google News: HTTP 503 from news.google.com",
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "TSLA": {
     "items": [
@@ -16500,15 +16497,20 @@
     "fetched": {
      "Finnhub": 147,
      "Yahoo": 10,
+     "Google News": 9,
+     "Nasdaq": 8,
      "Seeking Alpha": 7
-    },
-    "errors": [
-     "Google News: HTTP 429 from news.google.com",
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "pub": "2026-12-31T02:33:02.000Z",
+      "sum": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027."
+     },
      {
       "hd": "Is SpaceX the Best Space Stock for 2027? Not So Fast.",
       "src": "Yahoo Finance",
@@ -16573,18 +16575,18 @@
       "sum": "Key TakeawaysElon Musk says SpaceX now runs more than 1. 2 million Nvidia Blackwell GPUs, more than double its count in September."
      },
      {
-      "hd": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=85c82edb9466948cb2039367ccbfa15bdd29e70b7ad49e796fa338306fb64a9b",
-      "pub": "2026-12-30T20:38:57.000Z",
-      "sum": "Elon Musk wrote in a post on X that he cut off Claude usage at SpaceX, not Anthropic."
-     },
-     {
       "hd": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
       "src": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzBNVGFwQW5MZE5DQ0xwUGpTdG9yN0w2T1N1UU9MX1hpSUxuVU93cXYwVEdJcy1hSW0yQXZVVlNoelhKN1lGcG5yLW5CNlYxRm9yM2xLbG4zaElUbTgzaktESHdvVl9RZ2d3cHJ6T0txNGlkWjhnLUNjMTZFSVJxbzNrMVZoaTA0Z3JvOFFzZnQxSVhSeGVoSEwtTER4a1NZNHQtZ0RELUY3S0ZtbDUtdVBKRjBsT2ZsYWtvdExhWmw4UQ?oc=5",
       "pub": "2026-12-30T19:38:30.000Z",
       "sum": ""
+     },
+     {
+      "hd": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeEFoV3VsWTRNRmpjeXUzVEpQRHBkZjhoT2EzYm9HQU1pdVJoc1hDcEhTVTdiVlo5YVBSaUc5emhDQnNsT19vVWVxNFZOdlEwRjhPaEdGU0ZVR2ZObVloWklmVjRxRkdKMF9xajRMeDZPdXA0NlVpRjVvazM4bXRNdkgzNFR2dw?oc=5",
+      "pub": "2026-12-30T19:04:00.000Z",
+      "sum": "Access to Anthropic AI models at Tesla and SpaceX was “disabled effective immediately” last month, according to a report from The New York Times."
      },
      {
       "hd": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says",
@@ -16676,33 +16678,38 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRjFBOUpGbTFzbjVONEhUQ1dwcjFwTWxHTDg4ZHZaOG8zVVZFR2NPMzFEcnU0bDdrbzRvMjZQMVdTNHJPUmdac2NLbFd6QWxOWFk5WXZlY1RucmVOeVU0WTI1NDR6NVZXLVlTUXJwSkRjMlNQRndrbm5pZ2VVamdYWTdacHJrTHJMd3hxOVNYSXI?oc=5",
       "pub": "2026-12-29T16:11:08.000Z",
       "sum": ""
-     },
-     {
-      "hd": "SpaceX Isn’t Getting Nvidia Discounts, Musk Says. Why They Could Soon Be Rivals.",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mQU1CdkdHMWNCbUpjTVVVZGFqLW5vQXlrMnBmLXNKZjhRbW4yNnZQSWZHSXJRZkNfbHFlX25wdWw2TVN2VnhqSmxteUF4V01mMnNkS3diZDNFTjUtZTdUaXRyLUJDdG44c1c2LV9tZTNrVDdNUFNqV3ZFdw?oc=5",
-      "pub": "2026-12-29T14:56:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 173,
-     "Yahoo": 14,
+     "Yahoo": 13,
+     "Google News": 19,
+     "Nasdaq": 0,
      "Seeking Alpha": 11
-    },
-    "errors": [
-     "Google News: HTTP 503 from news.google.com",
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "pub": "2026-12-31T02:36:53.000Z",
+      "sum": ""
+     },
      {
       "hd": "Box (BOX) Has The Market Watching, But What Is Behind The Attention?",
       "src": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/box-box-market-watching-behind-020818773.html?.tsrc=rss",
       "pub": "2026-12-31T02:08:18.000Z",
       "sum": "Box (BOX) just widened its relationship with Anthropic, tying its content platform more tightly into Claude via an upgraded plugin and new sector specific AI skills for financial services, life sciences, and legal workflows. Investors have been rewarding Box for its push into AI partnerships like Anthropic, with a 34.5% 3 month share price return and a 61.4% year to date move, while the 1 year total shareholder return of 55.6% points to momentum that has persisted beyond a short term news..."
+     },
+     {
+      "hd": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html?.tsrc=rss",
+      "pub": "2026-12-31T01:35:11.000Z",
+      "sum": "Anthropic PBC (NASDAQ:ANT) avoided being compromised by this week’s attacks and is making security its top priority in the new year, even if it slows model development, CEO Dario Amodei said Wednesday. Anthropic Dodges Hackers In a post on X, Amodei said the company has moved some of its best capabilities staff to security over the last few months and plans to step that up further in January. “Anthropic is making security its top priority in the new year,” Amodei added. The company “avoided bein"
      },
      {
       "hd": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
@@ -16761,13 +16768,6 @@
       "sum": "Today's biggest winners and losers in the stock market. On this episode of Stock Movers: - Palo Alto Networks (PANW) shares are moving after they were cut to hold at StoneX, citing valuation and acquisitions. - Anthropic (ANT) shares are among AI stocks edging higher this morning despite concerns over a major AI hack at Google. - NRG Energy (NRG) is rising after it signed a 15-year power purchase agreement with a \"leading, investment-grade\" hyperscaler for about one gigawatt of power generation supported by its 1.2 gigawatt Texas natural gas project."
      },
      {
-      "hd": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cc0cd8683f5b8fba9b3859d54bf6f4379ac99acd3034d2f0303923d5d2174908",
-      "pub": "2026-12-30T21:24:36.000Z",
-      "sum": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%. SpaceX retreated 2.3% after the New York Times reported engineers at the company covertly used Anthropic PBC's artificial intelligence models to train its Grok chatbot, pushing…"
-     },
-     {
       "hd": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
       "src": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
@@ -16780,13 +16780,6 @@
       "url": "https://seekingalpha.com/article/4981159-anthropic-just-joined-nasdaq-100-implications-for-2027?source=feed_symbol_ANT",
       "pub": "2026-12-30T20:19:32.000Z",
       "sum": "Anthropic, PBC's ~5% Nasdaq-100 weight could drive $19 billion-$30 billion in passive demand, raising entry prices and enabling trades."
-     },
-     {
-      "hd": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-      "pub": "2026-12-30T19:59:09.000Z",
-      "sum": ""
      },
      {
       "hd": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says",
@@ -16810,7 +16803,7 @@
       "sum": ""
      },
      {
-      "hd": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
+      "hd": "How Anthropic’s Earnings Could Be an Issue for Amazon Stock",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5",
       "pub": "2026-12-30T16:03:00.000Z",
@@ -16875,17 +16868,15 @@
     ],
     "fetched": {
      "Finnhub": 151,
-     "Yahoo": 12,
+     "Yahoo": 11,
+     "Google News": 13,
+     "Nasdaq": 11,
      "Seeking Alpha": 12
-    },
-    "errors": [
-     "Google News: HTTP 503 from news.google.com",
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    }
   },
-  "asOf": "2026-12-31T02:30:24.870Z",
-  "lastAttempt": "2026-12-31T02:30:24.870Z",
+  "asOf": "2026-12-31T03:30:17.878Z",
+  "lastAttempt": "2026-12-31T03:30:17.878Z",
   "lastError": null
  },
  "worldNews": {
@@ -16947,7 +16938,7 @@
     "sum": "Brazil's President Luiz In&aacute;cio Lula da Silva has appointed Jorge Viana as Environment Minister in his fourth term"
    },
    {
-    "hd": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning",
+    "hd": "Xi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning",
     "src": "Bloomberg",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
     "pub": "2026-12-30T23:20:40.000Z",
@@ -17066,6 +17057,13 @@
     "sum": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil."
    },
    {
+    "hd": "Latin Americans Fighting for Ukraine Reach Russian Border",
+    "src": "Kyiv Post",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aOUQ5YWNaTHlwOUZRVDRWVTRrel84TG9kTzdwcU9yQmZLbmxhMUZrdHhrMkItV29YT0VEV0xWQktVbi04eTFmM1ZiZw?oc=5",
+    "pub": "2026-12-30T19:37:46.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Cuba’s president faces starkest test any leader there has confronted in decades",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/30/cuba-heir-castros-weighs-cost-appeasing-trump/",
@@ -17092,13 +17090,6 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E0NUp4ZTFYZ01DdzBGRlk2UkM5eG4ybExDcnlxWDVBdXI3ZDlKcVdMTlhfZkVsWlhRRXhJYWl5UV9vN3NLc3d3MmhWaTZ4XzdMbnRPQW9URWM1bFJDNXd0MDNlLUpZWFBlMVNOVmp5emw2MGpWVllvYjBaS1NxVmZKR1pNdlFiQXRxQTNhcTNtbTJnNEJkRHM1OTdpT1VNOHlfeXJ4MENCcUNKc3M?oc=5",
     "pub": "2026-12-30T17:49:00.000Z",
     "sum": ""
-   },
-   {
-    "hd": "From the Iran war to the midterms, here are the 100 AP stories you read most in 2026",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFF1X0VvSlVnN3R4SWlZaDI2WkFUQjVzcWVDOTktRlRsOG93RXBLRHQzR3o3c2U1ejNrazRST1VjektKcjU0RXVfQy01dERJbjNUcjliWDlkTm5aOXNMRXMyb3V0Y21zSTVROHl0bXVTMnpIQ0tBRkZLZHZBVDBSdEN6Q1p0S1E4b1R3LXRkVlNYbzJFWXgyeDdRVnBhQ0RYUHJOalRBcmttR1Vram1J?oc=5",
-    "pub": "2026-12-30T17:38:00.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17117,8 +17108,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-31T03:00:29.923Z",
-  "lastAttempt": "2026-12-31T03:00:29.923Z",
+  "asOf": "2026-12-31T03:30:17.878Z",
+  "lastAttempt": "2026-12-31T03:30:17.878Z",
   "lastError": null
  },
  "mexicoHomes": {
