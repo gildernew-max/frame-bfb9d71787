@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T21:15:13.770Z",
+ "generatedAt": "2026-12-31T21:30:16.773Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,17 +7672,12 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2026-12-31T21:15:13.770Z",
+  "at": "2026-12-31T21:30:16.773Z",
   "ran": [
-   "weather",
    "alerts",
    "cfbScoreboard",
-   "news",
-   "world",
-   "movers",
-   "sectors",
-   "stocks:close",
-   "series",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -14051,8 +14046,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T21:15:13.770Z",
-  "lastAttempt": "2026-12-31T21:15:13.770Z",
+  "asOf": "2026-12-31T21:30:16.773Z",
+  "lastAttempt": "2026-12-31T21:30:16.773Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14609,8 +14604,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2026-12-31T21:15:13.770Z",
-  "lastAttempt": "2026-12-31T21:15:13.770Z",
+  "asOf": "2026-12-31T21:30:16.773Z",
+  "lastAttempt": "2026-12-31T21:30:16.773Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14887,16 +14882,16 @@
     "id": "401874430",
     "start": "2026-12-31T20:45Z",
     "state": "in",
-    "status": "Q1 4:37",
+    "status": "End Q1",
     "period": 1,
-    "clock": "4:37",
+    "clock": "0:00",
     "completed": false,
     "away": {
      "name": "USC Trojans",
      "short": "USC",
      "id": "30",
      "abbrev": "USC",
-     "score": "7",
+     "score": "10",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
      "record": "9-3",
      "winner": false,
@@ -14986,9 +14981,9 @@
     "id": "401874396",
     "start": "2026-12-31T19:00Z",
     "state": "in",
-    "status": "Q3 11:35",
+    "status": "Q3 7:04",
     "period": 3,
-    "clock": "11:35",
+    "clock": "7:04",
     "completed": false,
     "away": {
      "name": "SMU Mustangs",
@@ -15149,8 +15144,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2026-12-31T21:15:13.770Z",
-  "lastAttempt": "2026-12-31T21:15:13.770Z",
+  "asOf": "2026-12-31T21:30:16.773Z",
+  "lastAttempt": "2026-12-31T21:30:16.773Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15885,7 +15880,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2026-12-31T21:15:13.770Z",
+  "lastAttempt": "2026-12-31T21:30:16.773Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16096,44 +16091,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2026-12-31T21:15:13.770Z",
-  "lastAttempt": "2026-12-31T21:15:13.770Z",
+  "asOf": "2026-12-31T21:30:16.773Z",
+  "lastAttempt": "2026-12-31T21:30:16.773Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 134.8801,
-    "time": 1798751717,
+    "price": 134.93,
+    "time": 1798752632,
     "ref": 134.85,
     "refTime": 1798750800,
-    "change": 0.030100000000004457,
-    "changePct": 0.022321097515761553
+    "change": 0.0800000000000125,
+    "changePct": 0.05932517612162589
    },
    "TSLA": {
     "session": "post",
-    "price": 390.15,
-    "time": 1798751658,
+    "price": 391.07,
+    "time": 1798752612,
     "ref": 389.99,
     "refTime": 1798750801,
-    "change": 0.15999999999996817,
-    "changePct": 0.04102669299211984
+    "change": 1.079999999999984,
+    "changePct": 0.27693017769685996
    },
    "SPCX": {
     "session": "post",
-    "price": 152.18,
-    "time": 1798751717,
+    "price": 152.25,
+    "time": 1798752611,
     "ref": 152.34,
     "refTime": 1798750800,
-    "change": -0.1599999999999966,
-    "changePct": -0.10502822633582552
+    "change": -0.09000000000000341,
+    "changePct": -0.059078377313905354
    },
    "ANT": {
     "session": "post",
-    "price": 144.45,
-    "time": 1798751720,
+    "price": 144.5758,
+    "time": 1798752630,
     "ref": 144.7,
     "refTime": 1798750801,
-    "change": -0.25,
-    "changePct": -0.17277125086385625
+    "change": -0.12420000000000186,
+    "changePct": -0.08583275742916507
    }
   }
  },
@@ -16143,6 +16138,34 @@
   "tickers": {
    "NVDA": {
     "items": [
+     {
+      "hd": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html?.tsrc=rss",
+      "pub": "2026-12-31T21:07:45.000Z",
+      "sum": "T. Rowe Price Group (TROW) is back in focus after its flagship Growth Stock Fund shifted capital within its tech holdings, trimming Alphabet and adding to NVIDIA to reflect evolving AI convictions. Recent trading tells a more cautious story. T. Rowe Price Group’s shares closed at US$92.60 after a 30 day share price return that declined 12.02%, while the year to date move is down 11.50% and the 1 year total shareholder return has slipped 4.60%, pointing to fading momentum despite a slightly..."
+     },
+     {
+      "hd": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c&.tsrc=rss",
+      "pub": "2026-12-31T21:07:14.000Z",
+      "sum": "Key TakeawaysNvidia (NVDA) generated $96. 7 billion in free cash flow in fiscal 2026, while Microsoft (MSFT) generated $67 billion."
+     },
+     {
+      "hd": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+      "src": "Yahoo Finance",
+      "url": "https://beincrypto.com/nvidia-stock-worst-year-95-warning/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "pub": "2026-12-31T21:00:40.000Z",
+      "sum": "Nvidia stock lost about 28% in 2026 as sales doubled. See why one analyst warns of $95 and why Nvidia disagrees."
+     },
+     {
+      "hd": "Noteworthy Thursday Option Activity: VSAT, NVDA, GME",
+      "src": "Nasdaq",
+      "url": "https://www.nasdaq.com/articles/noteworthy-thursday-option-activity-vsat-nvda-gme",
+      "pub": "2026-12-31T20:43:13.000Z",
+      "sum": "Looking at options trading activity among components of the Russell 3000 index, there is noteworthy activity today in Viasat Inc (Symbol: VSAT), where a total volume of 32,358 contracts has been traded thus far today, a contract volume which is representative of approximately 3."
+     },
      {
       "hd": "/C O R R E C T I O N - SimForge, Inc/",
       "src": "Yahoo Finance",
@@ -16193,32 +16216,11 @@
       "sum": ""
      },
      {
-      "hd": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=cfc6709c1bff93b164a72e86831331bad499b45f438bc9e798bf24df1f0111bc",
-      "pub": "2026-12-31T17:32:07.000Z",
-      "sum": "The Fed's latest minutes quietly put a new worry on the downside list, and it points straight at the biggest customers in the AI trade. Nvidia's results still look strong, so what exactly is the market pricing in?"
-     },
-     {
       "hd": "Nvidia: The Center Of The AI Trade Going Into 2027",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/article/4981346-nvidia-the-centre-of-the-ai-trade-going-into-2027?source=feed_symbol_NVDA",
       "pub": "2026-12-31T17:26:37.000Z",
       "sum": "Nvidia Corporation is rated a Buy, as earnings are rising and shares trade at roughly 14.69x trailing earnings versus over 40â45x entering 2026."
-     },
-     {
-      "hd": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=187ff27488c5da39dde73ec093e1fe28ced8b40671f0c6fea800d1804a735e91",
-      "pub": "2026-12-31T17:05:01.000Z",
-      "sum": "Nvidia trades below 10 times forward earnings. Here’s what it will take to close the gap to Wall Street’s target."
-     },
-     {
-      "hd": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=4e4212b2dbc7e2c9ecf8e92dfd8905cd24fdd2a4a4a5c69fa7a1bf48578ad3d7",
-      "pub": "2026-12-31T16:37:42.000Z",
-      "sum": "U.S. equities could gain momentum in 2027, led by a shift toward growth stocks, according to an Evercore note. The analyst sees potential upside of 18% for the S&P 500 (SPX), taking the index to 8,800. “The outlook for US equities in 2027 is set to accelerate, with potential upside of +18% to 8,800 on the S&P,” the note said. Nvidia (NVDA) also features prominently in the outlook, despite falling 26.7% year to date. Evercore calls the chipmaker a “pivotal stock” for 2027, pointing to “strong bul"
      },
      {
       "hd": "Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027.",
@@ -16310,20 +16312,13 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2NtRlJRVEpYVGtTSU1BSVhlMFo0Yi11RDBySjMtSjlCSVFndEt0cjdMOUZYRHk1clBzbmNoRmVMbTB1NjNrM3AxWUxSRGFoQzNNbTBZVHJzY1RINnd5NC1IVnRFaFVEeXhLdVdTbEZISk52bmM4R1hnZW0tYU5qdlBPUGVhWmlEZUhvVms4NVlWQ0J5Q3d2NkdhSQ?oc=5",
       "pub": "2026-12-30T13:00:00.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-      "pub": "2026-12-30T11:13:37.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 116,
-     "Yahoo": 8,
+     "Yahoo": 10,
      "Google News": 18,
-     "Nasdaq": 7,
+     "Nasdaq": 9,
      "Seeking Alpha": 19
     }
    },
@@ -16516,6 +16511,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "SpaceX rises as it gives update on its Grok 5 AI model",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+      "pub": "2026-12-31T21:07:49.000Z",
+      "sum": ""
+     },
+     {
       "hd": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
       "src": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
@@ -16682,13 +16684,6 @@
       "url": "https://finnhub.io/api/news?id=00f2b7e3266d175828e4198969c04f89eb3fa548f0dd2716bf9feb73ef6130f0",
       "pub": "2026-12-29T05:49:15.000Z",
       "sum": "Former SpaceX executive Bryon Hargis says Earth-based nuclear-powered data centers are cheaper than Musk’s proposed orbital AI facilities."
-     },
-     {
-      "hd": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
-      "src": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=2c97380f9f29fb48e0a26d533f0a21b52c83a1ab46f5846ebea86f961c200bcb",
-      "pub": "2026-12-29T05:25:07.000Z",
-      "sum": "Elon Musk says SpaceX's flagship rocket, the Starship, could unlock breakthroughs and make humanity multiplanetary."
      }
     ],
     "fetched": {
@@ -16696,11 +16691,18 @@
      "Yahoo": 14,
      "Google News": 15,
      "Nasdaq": 0,
-     "Seeking Alpha": 12
+     "Seeking Alpha": 13
     }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html?.tsrc=rss",
+      "pub": "2026-12-31T21:12:29.000Z",
+      "sum": "Anthropic (ANT) shares fell 5% on the final trading day of 2026, wiping roughly $144 billion off the AI giant's market value amid renewed privacy concerns. Despite the year-end sell-off, Deirdre Bosa breaks down why she sees Anthropic as the biggest winner of the AI race in 2026 and the company everyone else is chasing heading into 2027."
+     },
      {
       "hd": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
       "src": "Yahoo Finance",
@@ -16763,13 +16765,6 @@
       "url": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
       "pub": "2026-12-31T16:02:46.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=f3887e8afdcb3d6b299aa146ac5b30f7c13a6968146c3bfcad012d6e28ec8ff3",
-      "pub": "2026-12-31T15:51:17.000Z",
-      "sum": "Anthropic stock fell roughly 6% in early trading Thursday as the AI developer signaled it would prioritize security, even at the expense of developing new models faster, while a rival touted its latest AI model."
      },
      {
       "hd": "Anthropic's Amodei says AI security must take priority over faster model development",
@@ -16882,29 +16877,29 @@
      "Yahoo": 9,
      "Google News": 13,
      "Nasdaq": 12,
-     "Seeking Alpha": 13
+     "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2026-12-31T21:00:14.238Z",
-  "lastAttempt": "2026-12-31T21:00:14.238Z",
+  "asOf": "2026-12-31T21:30:16.773Z",
+  "lastAttempt": "2026-12-31T21:30:16.773Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Islamic State Militants Behead 34 Catholics in Mozambique",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+    "pub": "2026-12-31T21:10:22.000Z",
+    "sum": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders."
+   },
    {
     "hd": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
     "pub": "2026-12-31T20:51:03.000Z",
     "sum": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
-   },
-   {
-    "hd": "Islamic State Militants Behead 34 Catholics in Mozambique",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-    "pub": "2026-12-31T20:50:13.000Z",
-    "sum": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders."
    },
    {
     "hd": "See why even the biggest U.S. bombs might not destroy Iran’s hardened nuclear site",
@@ -16928,11 +16923,25 @@
     "sum": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect."
    },
    {
+    "hd": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+    "pub": "2026-12-31T20:06:10.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
     "pub": "2026-12-31T20:06:00.000Z",
     "sum": "Chinese automakers were already limited by U.S. tariffs and Biden-era regulations, but the new law is more expansive and can be extended."
+   },
+   {
+    "hd": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
+    "pub": "2026-12-31T19:52:30.000Z",
+    "sum": ""
    },
    {
     "hd": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
@@ -16945,7 +16954,7 @@
     "hd": "Cuba releases opposition activist detained after US strike but places him under house arrest",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
-    "pub": "2026-12-31T19:30:00.000Z",
+    "pub": "2026-12-31T19:34:04.000Z",
     "sum": ""
    },
    {
@@ -16961,13 +16970,6 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5",
     "pub": "2026-12-31T19:17:32.000Z",
     "sum": "Most governments were quick to condemn the military action—with a few notable exceptions."
-   },
-   {
-    "hd": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
-    "src": "NBC News",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5",
-    "pub": "2026-12-31T19:11:43.000Z",
-    "sum": ""
    },
    {
     "hd": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
@@ -16989,13 +16991,6 @@
     "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
     "pub": "2026-12-31T18:46:23.000Z",
     "sum": "Security cameras at a gym captured the explosions in Havana Bay"
-   },
-   {
-    "hd": "Armed military vehicles and soldiers posted in Cuba's capital days after US attack",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlmcmY5eEoxd19qWG85V0laMDBDS0Fjd1kyNEN5T3lsUl9vWlNleEFfeHpzRnVTTFgwWTUteHhvcy1Qa243M2xWcncwVmU0ZEVCVDhKRVVwWnhRbkVpMEVIVlRqYXh4NU1GVjN6dmVaMmRVdXRmVlRidnFZQS1NaEtmdzc5VHlfcS14R19fS1FzRl9fbkhtMWUxU19Yc2hIUnhBRjI0SXFnaTNfVV9KOWV4azQ0Zmx1U0czVg?oc=5",
-    "pub": "2026-12-31T18:14:59.000Z",
-    "sum": ""
    },
    {
     "hd": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
@@ -17023,13 +17018,6 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzdTQ1Yxa054M3lJZHpuMmhCZzhheHNKcXhjZ1pMWEtKYXpYdWc3Rzk5U2Ryem5feDNhWjZjNHFUMWRITE9pN1FGUjBleHpCa0l4R0xSeWtHTjNhalJqcXkwVVo5Tk00TmktbUFuaTNYTWNYY0RxN0hBSnNRVExwSTVaZXlRLVZZbVM4QVZEVVRRYVNWQXFjU29DYlFHZ0t0d0FJMXhyRVNlR2tlWTd2aEFqZ3daOExHX2JRUU1R?oc=5",
     "pub": "2026-12-31T17:44:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
-    "pub": "2026-12-31T17:42:16.000Z",
     "sum": ""
    },
    {
@@ -17101,6 +17089,13 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDBBUUZmWUNzbFZqbjJScDliSW94T0drX0JFeExCR1pROV81UEJvZzhjdTc5Z3F1TTR3aFY2Y3V2bGhwak9ELTFuRUhWblNvb0JLZlpRb2drS1p5TE9CX0tuWGRsaWp6aWcxcnlQVkdkZzcyb1l5UGg3VmhZelkwUlJKYndYamVabzNnSm52SUpvTGN3dFFB?oc=5",
     "pub": "2026-12-31T13:17:02.000Z",
     "sum": "But only if he’s willing to give up on toppling the government."
+   },
+   {
+    "hd": "Russia moves to restore World War II-era airfields near Estonian border, minister says",
+    "src": "The Kyiv Independent",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnBHelNlNHhQd3AzTnVKNmxtNmVYdFBfdGxURWE1UWhiaWlHcHA0dDRTLWoxRXdWSXZubWhNTUoxOHpCdVZzS0I3amd4X2hYMTJDWFR2aExobDhNVDZIMC1yRk9NUGJkVDROZzdvUkxTUkdNdzJfb1UzbUpONUo0OVNsR3VuYkVNNmlJYTFlTWM2dnIyei1DT2p1NDlOQWJ6RlNnZGl6NTMzNDdqbXROR19Sejc?oc=5",
+    "pub": "2026-12-31T12:59:08.000Z",
+    "sum": ""
    }
   ],
   "feeds": [
@@ -17119,8 +17114,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2026-12-31T21:00:14.238Z",
-  "lastAttempt": "2026-12-31T21:00:14.238Z",
+  "asOf": "2026-12-31T21:30:16.773Z",
+  "lastAttempt": "2026-12-31T21:30:16.773Z",
   "lastError": null
  },
  "mexicoHomes": {
