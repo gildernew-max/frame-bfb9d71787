@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T03:15:31.580Z",
+ "generatedAt": "2027-01-01T03:30:11.986Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,12 +7672,13 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T03:15:31.580Z",
+  "at": "2027-01-01T03:30:11.986Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14045,8 +14046,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T03:15:31.580Z",
-  "lastAttempt": "2027-01-01T03:15:31.580Z",
+  "asOf": "2027-01-01T03:30:11.986Z",
+  "lastAttempt": "2027-01-01T03:30:11.986Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14066,9 +14067,9 @@
     "id": "401873156",
     "start": "2027-01-01T01:15Z",
     "state": "in",
-    "status": "Q3 7:22",
+    "status": "Q3 1:25",
     "period": 3,
-    "clock": "7:22",
+    "clock": "1:25",
     "completed": false,
     "away": {
      "name": "Baltimore Ravens",
@@ -14087,7 +14088,7 @@
      "short": "Bengals",
      "id": "4",
      "abbrev": "CIN",
-     "score": "20",
+     "score": "23",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
      "record": "10-5",
      "winner": false,
@@ -14591,8 +14592,8 @@
     }
    }
   ],
-  "asOf": "2027-01-01T03:15:31.580Z",
-  "lastAttempt": "2027-01-01T03:15:31.580Z",
+  "asOf": "2027-01-01T03:30:11.986Z",
+  "lastAttempt": "2027-01-01T03:30:11.986Z",
   "lastError": null
  },
  "alerts": {
@@ -14603,8 +14604,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T03:15:31.580Z",
-  "lastAttempt": "2027-01-01T03:15:31.580Z",
+  "asOf": "2027-01-01T03:30:11.986Z",
+  "lastAttempt": "2027-01-01T03:30:11.986Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15143,8 +15144,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2027-01-01T03:15:31.580Z",
-  "lastAttempt": "2027-01-01T03:15:31.580Z",
+  "asOf": "2027-01-01T03:30:11.986Z",
+  "lastAttempt": "2027-01-01T03:30:11.986Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15879,7 +15880,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T03:15:31.580Z",
+  "lastAttempt": "2027-01-01T03:30:11.986Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16138,6 +16139,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "pub": "2027-01-01T01:30:04.000Z",
+      "sum": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies..."
+     },
+     {
       "hd": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=6a58ff03d32a44b8ebc68b39aad06f0f003f05f522fed4a073ac86e6e1b9aa32",
@@ -16192,13 +16200,6 @@
       "url": "https://www.nasdaq.com/articles/noteworthy-thursday-option-activity-vsat-nvda-gme",
       "pub": "2026-12-31T20:43:13.000Z",
       "sum": "Looking at options trading activity among components of the Russell 3000 index, there is noteworthy activity today in Viasat Inc (Symbol: VSAT), where a total volume of 32,358 contracts has been traded thus far today, a contract volume which is representative of approximately 3."
-     },
-     {
-      "hd": "/C O R R E C T I O N - SimForge, Inc/",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=b0df5c3d37f22f72f9512613c3833b092f972935462f506b87d006682392f718",
-      "pub": "2026-12-31T20:42:00.000Z",
-      "sum": "The Technical University of Munich (TUM) Autonomous Vehicle Systems (AVS) Lab and SimForge, a member of the NVIDIA Inception program for startups, today announced plans to open-source a digital twin covering 20 square kilometers of Munich, its high-definition semantic map and 10,000 corner-case driving scenarios. The release will give researchers a shared environment for replaying real-world encounters, varying how they unfold, and comparing how autonomous driving models respond. Watch the demon"
      },
      {
       "hd": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
@@ -16436,6 +16437,13 @@
       "sum": ""
      },
      {
+      "hd": "Tesla 2026 Deliveries Could Snap a 2-Year Decline. What It Means for Tesla Stock",
+      "src": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkV5LUw0X1hhZmdmR0ttbENZZkI5QnpBa0VyQzhoQUpOQVlxMmRQQWhMN3ZYNXZIZ3BfVnprUU5rdl9ucEVZcXg0R2pKNGFldXVZWnZ1UzRPNW5TeURhRlhqbzZQd2pjRWxWR1RuSnJiMmNGaFdlZ0xlYTRKMTNPZDc5VQ?oc=5",
+      "pub": "2026-12-30T15:10:00.000Z",
+      "sum": ""
+     },
+     {
       "hd": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
       "src": "MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaExIVENaUnB0NkFzWmVjRngzbVJrLXFNOE9TR0pkb1ZEMHV5NU5QTFl5eVdMOHk5VHZkYmwwcFBPdEZGVFZLdzBzdTlqdmFWM1pLcW9oRWZjc0w2NUpXMXBVNzEweUhDV1VDakdGc3Zia1ZkMnVycW9oNjdUYlllM3FXYXJaLTdvUk5zZFpoRWs0NXBsSTNWOWZuenNKY1JwdzhPNU1UbURCTF90ZTVKb0Nn?oc=5",
@@ -16490,19 +16498,12 @@
       "url": "https://finnhub.io/api/news?id=98aec91407902fa48a88bcfd1e2bc2962d92c780245b4ab7a1561a424d57a687",
       "pub": "2026-12-29T03:39:43.000Z",
       "sum": "CNN Fear & Greed stayed Neutral at 52 as U.S. stocks mostly fell Monday; Nasdaq lost 0.4%, Tesla 2%, while energy and materials gained."
-     },
-     {
-      "hd": "Tesla In 2027: Little Reason For Excitement After A Rocky 2026",
-      "src": "Seeking Alpha",
-      "url": "https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026?source=feed_symbol_TSLA",
-      "pub": "2026-12-28T21:22:49.000Z",
-      "sum": "The bear case on Tesla: shares trade at nearly 228x forward earnings, and Model 3 and Model Y made up 98.3% of Q3 deliveries."
      }
     ],
     "fetched": {
      "Finnhub": 136,
      "Yahoo": 10,
-     "Google News": 13,
+     "Google News": 14,
      "Nasdaq": 8,
      "Seeking Alpha": 6
     }
@@ -16880,8 +16881,8 @@
     }
    }
   },
-  "asOf": "2027-01-01T02:30:13.921Z",
-  "lastAttempt": "2027-01-01T02:30:13.921Z",
+  "asOf": "2027-01-01T03:30:11.986Z",
+  "lastAttempt": "2027-01-01T03:30:11.986Z",
   "lastError": null
  },
  "worldNews": {
@@ -16891,6 +16892,13 @@
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
     "pub": "2027-01-01T02:26:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence",
+    "src": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5",
+    "pub": "2027-01-01T02:22:00.000Z",
     "sum": ""
    },
    {
@@ -16947,13 +16955,6 @@
     "src": "Fox News",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeWR5cVM3ajIxUXB0bFFBang5Y1BnZmkxRTRPYnRNMlRqSnNVNGFMM1pudnN2Uko1aFBrTE1IaXpwckJoZUNBdVljMEt6cVYtZzRDQkl6RFV1MTJtOXJHQmtieTNqc3FLLTZBMlVHVkhlYmxFeVBWT1BNY0RLN2xObDlBV1lGaEg3clg4cm9pVXFKbTFjUjVNUXJmVkUyU2pfdGY40gGoAUFVX3lxTFA2S0NXSkFGSjc0a0Nvd0gyZHc3bkpoMkFaOGdYQ2FfeS1zNDFCOG1ic1pfV2ZnTjFRYlR2ZF9va3BDQmJSTXhyYU1UYVllbVRjM2NablBER0ZzanZySUtvSFgyTGxpb1dsOGI5OVNwdy13d3BSblRSMnZHOU9mLTlFcENtT3RERGNhVlF5dk11NVNwWTdzTmo3dVY3VkZKRDZKR2psdWk1UQ?oc=5",
     "pub": "2027-01-01T00:13:50.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5",
-    "pub": "2027-01-01T00:10:00.000Z",
     "sum": ""
    },
    {
@@ -17113,8 +17114,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-01T03:00:12.118Z",
-  "lastAttempt": "2027-01-01T03:00:12.118Z",
+  "asOf": "2027-01-01T03:30:11.986Z",
+  "lastAttempt": "2027-01-01T03:30:11.986Z",
   "lastError": null
  },
  "mexicoHomes": {
