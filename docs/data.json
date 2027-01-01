@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T00:15:12.594Z",
+ "generatedAt": "2027-01-01T00:30:10.778Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,12 +7672,13 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T00:15:12.594Z",
+  "at": "2027-01-01T00:30:10.778Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -14046,8 +14047,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T00:15:12.594Z",
-  "lastAttempt": "2027-01-01T00:15:12.594Z",
+  "asOf": "2027-01-01T00:30:10.778Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14592,8 +14593,8 @@
     }
    }
   ],
-  "asOf": "2027-01-01T00:15:12.594Z",
-  "lastAttempt": "2027-01-01T00:15:12.594Z",
+  "asOf": "2027-01-01T00:30:10.778Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "lastError": null
  },
  "alerts": {
@@ -14604,8 +14605,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T00:15:12.594Z",
-  "lastAttempt": "2027-01-01T00:15:12.594Z",
+  "asOf": "2027-01-01T00:30:10.778Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14881,11 +14882,11 @@
    {
     "id": "401874430",
     "start": "2026-12-31T20:45Z",
-    "state": "in",
-    "status": "Q4 2:00",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "2:00",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "USC Trojans",
      "short": "USC",
@@ -14893,7 +14894,7 @@
      "abbrev": "USC",
      "score": "24",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-     "record": "9-3",
+     "record": "9-4",
      "winner": false,
      "color": "#9d2235",
      "rank": 12
@@ -14905,8 +14906,8 @@
      "abbrev": "MISS",
      "score": "35",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-     "record": "8-4",
-     "winner": false,
+     "record": "9-4",
+     "winner": true,
      "color": "#13294b",
      "rank": 24
     }
@@ -15144,8 +15145,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2027-01-01T00:15:12.594Z",
-  "lastAttempt": "2027-01-01T00:15:12.594Z",
+  "asOf": "2027-01-01T00:30:10.778Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15880,7 +15881,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T00:15:12.594Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16091,44 +16092,44 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T00:15:12.594Z",
-  "lastAttempt": "2027-01-01T00:15:12.594Z",
+  "asOf": "2027-01-01T00:30:10.778Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "items": {
    "NVDA": {
     "session": "post",
-    "price": 134.7786,
-    "time": 1798762473,
+    "price": 134.5989,
+    "time": 1798763422,
     "ref": 134.85,
     "refTime": 1798750800,
-    "change": -0.07139999999998281,
-    "changePct": -0.05294771968853008
+    "change": -0.2511000000000081,
+    "changePct": -0.18620689655173014
    },
    "TSLA": {
     "session": "post",
-    "price": 390.74,
-    "time": 1798762418,
+    "price": 390.0101,
+    "time": 1798763417,
     "ref": 389.99,
     "refTime": 1798750801,
-    "change": 0.75,
-    "changePct": 0.1923126234006
+    "change": 0.02010000000001355,
+    "changePct": 0.005153978307139555
    },
    "SPCX": {
     "session": "post",
-    "price": 153.03,
-    "time": 1798762505,
+    "price": 152.95,
+    "time": 1798763372,
     "ref": 152.34,
     "refTime": 1798750800,
-    "change": 0.6899999999999977,
-    "changePct": 0.4529342260732557
+    "change": 0.6099999999999852,
+    "changePct": 0.40042011290533364
    },
    "ANT": {
     "session": "post",
-    "price": 143.5018,
-    "time": 1798762468,
+    "price": 143.37,
+    "time": 1798763415,
     "ref": 144.7,
     "refTime": 1798750801,
-    "change": -1.1981999999999857,
-    "changePct": -0.8280580511402804
+    "change": -1.329999999999984,
+    "changePct": -0.9191430545957044
    }
   }
  },
@@ -16139,9 +16140,16 @@
    "NVDA": {
     "items": [
      {
+      "hd": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+      "pub": "2027-01-01T00:05:01.000Z",
+      "sum": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion."
+     },
+     {
       "hd": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=eb1f29aff3c01f2396325e2a4912af0aae2f7b1d1182fc80cfeedfa1fc2855a3",
       "pub": "2026-12-31T21:45:03.000Z",
       "sum": "Nvidia (NVDA) reached $134.92 at the closing of the latest trading day, reflecting a -1.28% change compared to its last close."
      },
@@ -16200,13 +16208,6 @@
       "url": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
       "pub": "2026-12-31T19:37:07.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She’s Only Just Now Sharing What She Traded",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=9b20b76f3f9eca2a1408fe055e8c927bdf4069118f73d27ce0b4d3ce6592c526",
-      "pub": "2026-12-31T19:30:08.000Z",
-      "sum": "Quick Read Rep. Lucy McBath (D-Ga.) disclosed 3,013 stock trades dating back to 2019, with transactions involving companies including Nvidia, Apple, Amazon and other major technology firms. The trades in accounts belonging to McBath and her husband totaled an estimated..."
      },
      {
       "hd": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
@@ -16315,10 +16316,10 @@
      }
     ],
     "fetched": {
-     "Finnhub": 123,
-     "Yahoo": 11,
+     "Finnhub": 122,
+     "Yahoo": 12,
      "Google News": 19,
-     "Nasdaq": 9,
+     "Nasdaq": 10,
      "Seeking Alpha": 19
     }
    },
@@ -16327,7 +16328,7 @@
      {
       "hd": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=a2c396ffb891210229304158d899a5f806982ed3ccb59e99c91bdf5c6bdffa6b",
       "pub": "2026-12-31T22:22:09.000Z",
       "sum": "Gary Marcus, founder of Robust.AI and Geometric Intelligence, joins Yahoo Finance's Deirdre Bosa to discuss how AI is not yet smarter than the smartest human, despite talk that AGI could arrive in 2027."
      },
@@ -16501,7 +16502,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 136,
+     "Finnhub": 137,
      "Yahoo": 11,
      "Google News": 13,
      "Nasdaq": 8,
@@ -16510,6 +16511,20 @@
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+      "pub": "2027-01-01T00:05:01.000Z",
+      "sum": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion."
+     },
+     {
+      "hd": "Shots Fired: “There Is No Satellite Competitor,” Says Verizon’s CEO. Is He Underestimating Starlink?",
+      "src": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/shots-fired-there-is-no-satellite-competitor-says-verizons-ceo-is-he-underestimating-starlink?ref=yahoofinance&tlnk=yf-261231-jxg7qvxq&.tsrc=rss",
+      "pub": "2026-12-31T23:42:07.000Z",
+      "sum": "Key TakeawaysVerizon Communications (VZ) closed at $51. 16 on December 31."
+     },
      {
       "hd": "Elon Musk has a lot riding on Anthropic, and now it shows",
       "src": "Yahoo Finance",
@@ -16567,20 +16582,6 @@
       "sum": "A surprise stock gift could be most valuable as a nudge to start investing for the long haul."
      },
      {
-      "hd": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket.",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=2b50f0b563af1064184e71284c59b373e63b4da2f774d9f80acd312b708e7810",
-      "pub": "2026-12-31T19:46:17.000Z",
-      "sum": "Investing.com -- Amazon is building an internet-from-space service to take on Elon Musk’s Starlink. Next week, it’s counting on Musk’s rocket company for a lift."
-     },
-     {
-      "hd": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=1762078ad52e6818d8d407f87d5bcfd57ebc25ba8cfb8fcd03e66abe1b8d8927",
-      "pub": "2026-12-31T19:20:02.000Z",
-      "sum": "SpaceX's launch business isn't a big moneymaker, but it's still a crucial part of the company's long-term growth."
-     },
-     {
       "hd": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment",
       "src": "Seeking Alpha",
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
@@ -16599,6 +16600,13 @@
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
       "pub": "2026-12-30T19:48:36.000Z",
+      "sum": ""
+     },
+     {
+      "hd": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "src": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzBNVGFwQW5MZE5DQ0xwUGpTdG9yN0w2T1N1UU9MX1hpSUxuVU93cXYwVEdJcy1hSW0yQXZVVlNoelhKN1lGcG5yLW5CNlYxRm9yM2xLbG4zaElUbTgzaktESHdvVl9RZ2d3cHJ6T0txNGlkWjhnLUNjMTZFSVJxbzNrMVZoaTA0Z3JvOFFzZnQxSVhSeGVoSEwtTER4a1NZNHQtZ0RELUY3S0ZtbDUtdVBKRjBsT2ZsYWtvdExhWmw4UQ?oc=5",
+      "pub": "2026-12-30T19:38:30.000Z",
       "sum": ""
      },
      {
@@ -16637,6 +16645,13 @@
       "sum": "SpaceX (NASDAQ: $SPCX) has asked the Federal Communications Commission for permission to launch 605 satellites for..."
      },
      {
+      "hd": "SpaceX: Debt Fears Should Fade As 2027 Profits Surge",
+      "src": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4980959-spacex-debt-fears-should-fade-as-2027-profits-surge?source=feed_symbol_SPCX",
+      "pub": "2026-12-30T00:11:36.000Z",
+      "sum": "SpaceX stock is generating profit in all of its operating divisions, contributing cash flow to finance its enormous CAPEX needs."
+     },
+     {
       "hd": "Moderna, Micron, IonQ, Alphabet, CrowdStrike, SpaceX, and More Stocks That Explain Today’s Market",
       "src": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWG9ESHFkZjRVT0tHMVduWDdVMkZkVlI5ZUJOVmZNQzVyeGt6SWw1MGdSQzlyUVMwd0lYWGdKaVFZeGtYMU1SZlp6NHBKZkNVeUtycTE1ZWM3TS1QOXljTzJidmM?oc=5",
@@ -16670,25 +16685,11 @@
       "url": "https://seekingalpha.com/article/4980886-spacex-is-playing-a-different-game-in-ai?source=feed_symbol_SPCX",
       "pub": "2026-12-29T16:25:14.000Z",
       "sum": "The bull case for SpaceX: its AI plan targets 20 GW of power by year-end 2027, supporting 10 GW of incremental AI compute."
-     },
-     {
-      "hd": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
-      "pub": "2026-12-29T16:16:00.000Z",
-      "sum": ""
-     },
-     {
-      "hd": "SpaceX Isn’t Getting Nvidia Discounts, Musk Says. Why They Could Soon Be Rivals.",
-      "src": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mQU1CdkdHMWNCbUpjTVVVZGFqLW5vQXlrMnBmLXNKZjhRbW4yNnZQSWZHSXJRZkNfbHFlX25wdWw2TVN2VnhqSmxteUF4V01mMnNkS3diZDNFTjUtZTdUaXRyLUJDdG44c1c2LV9tZTNrVDdNUFNqV3ZFdw?oc=5",
-      "pub": "2026-12-29T14:56:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 172,
-     "Yahoo": 15,
+     "Yahoo": 16,
      "Google News": 16,
      "Nasdaq": 0,
      "Seeking Alpha": 13
@@ -16699,21 +16700,21 @@
      {
       "hd": "Elon Musk has a lot riding on Anthropic, and now it shows",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/investing/elon-musk-spacex-used-anthropic-claude-to-train-grok?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=fdf55399598b14b13828226ae47426bbbf4bfda31b9779add066653feb66887d",
       "pub": "2026-12-31T23:17:00.000Z",
       "sum": "Musk answered allegations that SpaceX used Claude models to train Grok."
      },
      {
       "hd": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
       "src": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=3f775bf2ed34a39130109d4d81111422f1c8ac57e0a37554d35e17c0e6942a4c",
       "pub": "2026-12-31T22:53:01.000Z",
       "sum": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far."
      },
      {
       "hd": "Anthropic's privacy problem just hit Wall Street",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=439833691eb7c32c281dce63fd1f6368cef5b06f6bcbe0a5d312e488376de595",
       "pub": "2026-12-31T22:07:29.000Z",
       "sum": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing."
      },
@@ -16873,7 +16874,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 144,
+     "Finnhub": 146,
      "Yahoo": 11,
      "Google News": 13,
      "Nasdaq": 12,
@@ -16881,12 +16882,33 @@
     }
    }
   },
-  "asOf": "2027-01-01T00:00:11.653Z",
-  "lastAttempt": "2027-01-01T00:00:11.653Z",
+  "asOf": "2027-01-01T00:30:10.778Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+    "pub": "2027-01-01T00:21:33.000Z",
+    "sum": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
+   },
+   {
+    "hd": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+    "pub": "2027-01-01T00:15:14.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+    "src": "The Washington Post",
+    "url": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+    "pub": "2027-01-01T00:07:00.000Z",
+    "sum": "Fidel Castro’s heirs say they won’t betray his legacy, even under pressure from their northern neighbor."
+   },
    {
     "hd": "Trump raises US auto tariffs on Canada in trade war escalation",
     "src": "BBC News",
@@ -16900,13 +16922,6 @@
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
     "pub": "2026-12-31T23:28:09.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-    "pub": "2026-12-31T23:25:46.000Z",
-    "sum": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
    },
    {
     "hd": "Venezuela’s most popular politician angles to lead Trump’s neo-colony",
@@ -16935,13 +16950,6 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
     "pub": "2026-12-31T22:29:23.000Z",
     "sum": ""
-   },
-   {
-    "hd": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
-    "pub": "2026-12-31T22:26:03.000Z",
-    "sum": "Fidel Castro’s heirs say they won’t betray his legacy, even under pressure from their northern neighbor."
    },
    {
     "hd": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
@@ -17035,13 +17043,6 @@
     "sum": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
    },
    {
-    "hd": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-    "pub": "2026-12-31T20:06:10.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
@@ -17114,8 +17115,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-01T00:00:11.653Z",
-  "lastAttempt": "2027-01-01T00:00:11.653Z",
+  "asOf": "2027-01-01T00:30:10.778Z",
+  "lastAttempt": "2027-01-01T00:30:10.778Z",
   "lastError": null
  },
  "mexicoHomes": {
