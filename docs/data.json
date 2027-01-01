@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T08:15:11.059Z",
+ "generatedAt": "2027-01-01T08:30:23.629Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,10 +7672,11 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T08:15:11.059Z",
+  "at": "2027-01-01T08:30:23.629Z",
   "ran": [
-   "weather",
    "alerts",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14043,8 +14044,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T08:15:11.059Z",
-  "lastAttempt": "2027-01-01T08:15:11.059Z",
+  "asOf": "2027-01-01T08:30:23.629Z",
+  "lastAttempt": "2027-01-01T08:30:23.629Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14601,8 +14602,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T08:15:11.059Z",
-  "lastAttempt": "2027-01-01T08:15:11.059Z",
+  "asOf": "2027-01-01T08:30:23.629Z",
+  "lastAttempt": "2027-01-01T08:30:23.629Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15877,7 +15878,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T08:15:11.059Z",
+  "lastAttempt": "2027-01-01T08:30:23.629Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16312,8 +16313,8 @@
      }
     ],
     "fetched": {
-     "Finnhub": 123,
-     "Yahoo": 7,
+     "Finnhub": 122,
+     "Yahoo": 6,
      "Google News": 18,
      "Nasdaq": 10,
      "Seeking Alpha": 19
@@ -16508,6 +16509,13 @@
    "SPCX": {
     "items": [
      {
+      "hd": "Is SpaceX Worth $2.1 Trillion? 1 Reason Why It Is.",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=d9074cb9091eaeade4e5eb31cabbf3c26d4adb62a8a655f3f6c750fcbeea7b4b",
+      "pub": "2027-01-01T07:20:02.000Z",
+      "sum": "SpaceX's AI division is booming."
+     },
+     {
       "hd": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’",
       "src": "Yahoo Finance",
       "url": "https://finnhub.io/api/news?id=f08e15190a2d5f9e08f389f253b906a2eb4fdad99c15532a8782436456e516fa",
@@ -16562,13 +16570,6 @@
       "url": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
       "pub": "2026-12-31T21:07:49.000Z",
       "sum": ""
-     },
-     {
-      "hd": "Gary Gensler on IPO Market Outlook for 2027",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=e5b0879c49852281dd716e01ede26edcad0d6fb8a9fdd216fca94aaca210d368",
-      "pub": "2026-12-31T20:53:19.000Z",
-      "sum": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea's SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He speaks with Carol Massar & Romaine Bostick on \"Bloomberg Markets.\""
      },
      {
       "hd": "SPCX Stock Price | Space Exploration Technologies Corp. Stock Quote (U.S.: Nasdaq)",
@@ -16878,12 +16879,19 @@
     }
    }
   },
-  "asOf": "2027-01-01T07:30:14.551Z",
-  "lastAttempt": "2027-01-01T07:30:14.551Z",
+  "asOf": "2027-01-01T08:30:23.629Z",
+  "lastAttempt": "2027-01-01T08:30:23.629Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+    "pub": "2027-01-01T08:18:20.000Z",
+    "sum": "Russia and Ukraine have started a 48-hour ceasefire to mark New Year's and exchanged 700 prisoners of war"
+   },
    {
     "hd": "Trump raises US auto tariffs on Canada in trade war escalation",
     "src": "BBC News",
@@ -16962,6 +16970,13 @@
     "sum": ""
    },
    {
+    "hd": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
+    "src": "The Hill",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVExqckFRdDU5R0E1bmFzN1JXVjlhNmZ4bVBxYVBLMWVNbnZNS0ExSEV0b2pyU1lqQ1FWUU5GRkQ2bzAtbW5xWnpWWmZ2R3FNZ00tOU1UZEkzd082djQyZmdoTWNDVmk4Z29yd2RGSFRFd0pXX2dUYi1tX1VyM2xLT1k4b3paUUFmUWNOcXIxZDJUOWw20gGaAUFVX3lxTE5jVzBzSzJ2SWRydDhPckREV201LUpGcDlpa0wzQ0xYNkVUdFBFSl9VQzhkeTBBMXRfdjF4bWdEMG1WdHZyZmJ2eWR3enhnRzI1OGUySDY5cFItdW8wSDRrVDlzVV9OaW42UDlMS29qUV9HN0phanRuM2o1MlJHSlJPS3JOTXM2NnJ6Vk9HLVNkeGljVGJZUlhuMFE?oc=5",
+    "pub": "2027-01-01T01:35:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Cuban drones could reach Mar-a-Lago, Trump says",
     "src": "The Hill",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5",
@@ -16986,7 +17001,7 @@
     "hd": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-    "pub": "2027-01-01T00:21:33.000Z",
+    "pub": "2027-01-01T00:21:34.000Z",
     "sum": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
    },
    {
@@ -17011,6 +17026,13 @@
     "sum": "Environmental Protection Agency head Lee Zeldin will become acting U.S. ambassador to the United Nations, President Donald Trump announced on social media on Thursday."
    },
    {
+    "hd": "Glamorous Russian hacker, 23, wanted for supermarket freezer attack that spoiled millions worth of food",
+    "src": "New York Post",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGJRTXJoMnBxbnVsbDJ3bVBubGxsWTA0eVRkRkZKbHExWmRiZDhGNEgyOXJZWHhpcXRiN0Jpc1dsVjJmTGpBZlBqRzlIRVh5V1Y4UzdNa0ZoY3BERXkzaEVvcVJjZWhFb0hSX3hKRUtDU2RKVE4tTE1xdURpX0ZNWTZ3TXc3SVlBTXAxOFhHTngyZzNGYzU2WHBWWC1rRXJBaFF5R3BXRDU4d2RDNzVFUzRHRW5VcVVUVUhub3FiR19XbUpSOV9CZjNjbzE4SlB4cVE0?oc=5",
+    "pub": "2026-12-31T23:39:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Venezuela’s most popular politician angles to lead Trump’s neo-colony",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/31/venezuelas-most-popular-politician-angles-lead-trumps-neo-colony/",
@@ -17023,6 +17045,13 @@
     "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-names-lee-zeldin-acting-united-nations-ambassador/",
     "pub": "2026-12-31T22:38:20.000Z",
     "sum": "Mike Waltz served as United Nations ambassador, but he is scheduled to begin his new job as press secretary in the new year."
+   },
+   {
+    "hd": "Pakistan: Dozens killed as Baloch rebels target army post",
+    "src": "DW",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaklsTHZmblBmcG00Q0lEYUxzd1UxOVdENE1UOUlpWUpRdzFVTVJfUFF5NEQ1aG10NkprdExjNmtOdl9KdnJCdGVMQjFRVDd3MXFBYkJNOTBfai1EeFhVa3Y0cFdhUHRBRlZYV0hMRDVXQ080T1pod2tMeV94aUNEQjlPT1BzNExYM3ZwckM0b0I5cTjSAZMBQVVfeXFMTmNoQjl4ZWFMTjlpSk1uSFNqU2xMWnB4MTlWR3dhQ0t2bV9wVjItZXJ3d1RoSV9uLVppTVcybVNmVUl3X01ZemxHZklPZjhRbFBBaTBLRm5PUDhtVTNRYVlEMm12RC03NDNZNzM2LUllV3lCTTIwYWs3WWo0SFk0amRnc1ljcXJReXRoMUVXM1BIdVA4?oc=5",
+    "pub": "2026-12-31T21:50:58.000Z",
+    "sum": ""
    },
    {
     "hd": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
@@ -17065,34 +17094,6 @@
     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
     "pub": "2026-12-31T20:51:03.000Z",
     "sum": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
-   },
-   {
-    "hd": "See why even the biggest U.S. bombs might not destroy Iran’s hardened nuclear site",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
-    "pub": "2026-12-31T20:32:53.000Z",
-    "sum": "The Pickaxe Mountain site is under granite that could protect it from the biggest conventional weapons in the U.S. arsenal, analysts say."
-   },
-   {
-    "hd": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-31T20:15:31.000Z",
-    "sum": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
-   },
-   {
-    "hd": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-    "pub": "2026-12-31T19:18:08.000Z",
-    "sum": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
-   },
-   {
-    "hd": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
-    "pub": "2026-12-31T19:00:00.000Z",
-    "sum": "Eleven U.S. service members were killed in hostile action in connection with the ongoing Iran war, Pentagon data shows."
    }
   ],
   "feeds": [
@@ -17111,8 +17112,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-01T07:30:14.551Z",
-  "lastAttempt": "2027-01-01T07:30:14.551Z",
+  "asOf": "2027-01-01T08:30:23.629Z",
+  "lastAttempt": "2027-01-01T08:30:23.629Z",
   "lastError": null
  },
  "mexicoHomes": {
