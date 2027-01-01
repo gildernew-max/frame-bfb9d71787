@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T05:15:12.384Z",
+ "generatedAt": "2027-01-01T05:30:22.656Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,10 +7672,11 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T05:15:12.384Z",
+  "at": "2027-01-01T05:30:22.656Z",
   "ran": [
-   "weather",
    "alerts",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14043,8 +14044,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T05:15:12.384Z",
-  "lastAttempt": "2027-01-01T05:15:12.384Z",
+  "asOf": "2027-01-01T05:30:22.656Z",
+  "lastAttempt": "2027-01-01T05:30:22.656Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14601,8 +14602,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T05:15:12.384Z",
-  "lastAttempt": "2027-01-01T05:15:12.384Z",
+  "asOf": "2027-01-01T05:30:22.656Z",
+  "lastAttempt": "2027-01-01T05:30:22.656Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15877,7 +15878,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T05:15:12.384Z",
+  "lastAttempt": "2027-01-01T05:30:22.656Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16314,15 +16315,20 @@
     "fetched": {
      "Finnhub": 123,
      "Yahoo": 10,
-     "Google News": 19,
+     "Google News": 18,
+     "Nasdaq": 10,
      "Seeking Alpha": 19
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
+      "pub": "2027-01-01T05:08:59.000Z",
+      "sum": "On 31 December 2026, President Trump signed a 15-year ban on Chinese-made vehicles entering the US, affecting Tesla (NasdaqGS:TSLA). The legislation introduces a new copper tariff that raises costs on imported copper used by US automakers and parts suppliers. Tesla operates across both US and Chinese markets, so restrictions on Chinese-made cars and copper pricing touch key supply and sales channels. The 15-year US ban on Chinese-made vehicles and new copper tariff reshapes Tesla's policy..."
+     },
      {
       "hd": "China just handed Tesla a battery problem",
       "src": "Yahoo Finance",
@@ -16378,13 +16384,6 @@
       "url": "https://finnhub.io/api/news?id=0d4e18abeaa7e91351195157f5558d9a1581730be60128d697f146f20e808ad3",
       "pub": "2026-12-31T18:20:04.000Z",
       "sum": "Key TakeawaysElon Musk called Cybercab “a gamechanger” on Dec. 30."
-     },
-     {
-      "hd": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=95108bbd157895c2baced7a438ef53d0d48c7fb4893ebbb726a62e69f4ed7f24",
-      "pub": "2026-12-31T18:11:04.000Z",
-      "sum": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30% return for the index. Microsoft, Meta Platforms,"
      },
      {
       "hd": "Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe",
@@ -16501,13 +16500,11 @@
     ],
     "fetched": {
      "Finnhub": 136,
-     "Yahoo": 10,
+     "Yahoo": 11,
      "Google News": 14,
+     "Nasdaq": 8,
      "Seeking Alpha": 6
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "SPCX": {
     "items": [
@@ -16691,14 +16688,19 @@
      "Finnhub": 173,
      "Yahoo": 16,
      "Google News": 15,
+     "Nasdaq": 0,
      "Seeking Alpha": 13
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "pub": "2027-01-01T03:14:44.000Z",
+      "sum": ""
+     },
      {
       "hd": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”",
       "src": "Yahoo Finance",
@@ -16866,28 +16868,19 @@
       "url": "https://seekingalpha.com/article/4980900-anthropic-the-ipo-rally-could-end-badly?source=feed_symbol_ANT",
       "pub": "2026-12-29T17:22:47.000Z",
       "sum": "The bear case on Anthropic: Q3 margin fell to 8.2%, compute costs hit 58% of revenue, and $900.9 billion in future compute commitments pose risks."
-     },
-     {
-      "hd": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "src": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
-      "pub": "2026-12-29T16:16:00.000Z",
-      "sum": ""
      }
     ],
     "fetched": {
      "Finnhub": 145,
      "Yahoo": 10,
-     "Google News": 13,
+     "Google News": 14,
+     "Nasdaq": 12,
      "Seeking Alpha": 12
-    },
-    "errors": [
-     "Nasdaq: This operation was aborted"
-    ]
+    }
    }
   },
-  "asOf": "2027-01-01T04:30:26.061Z",
-  "lastAttempt": "2027-01-01T04:30:26.061Z",
+  "asOf": "2027-01-01T05:30:22.656Z",
+  "lastAttempt": "2027-01-01T05:30:22.656Z",
   "lastError": null
  },
  "worldNews": {
@@ -16898,6 +16891,13 @@
     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
     "pub": "2027-01-01T04:10:27.000Z",
     "sum": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+   },
+   {
+    "hd": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+    "src": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5",
+    "pub": "2027-01-01T04:05:52.000Z",
+    "sum": "The Pickaxe Mountain site is under granite that could protect it from the biggest conventional weapons in the U.S. arsenal, analysts say."
    },
    {
     "hd": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
@@ -17061,13 +17061,6 @@
     "sum": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
    },
    {
-    "hd": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
-    "src": "The Washington Post",
-    "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
-    "pub": "2026-12-31T20:32:53.000Z",
-    "sum": "The Pickaxe Mountain site is under granite that could protect it from the biggest conventional weapons in the U.S. arsenal, analysts say."
-   },
-   {
     "hd": "See why even the biggest U.S. bombs might not destroy Iran’s hardened nuclear site",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
@@ -17119,8 +17112,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-01T04:30:26.061Z",
-  "lastAttempt": "2027-01-01T04:30:26.061Z",
+  "asOf": "2027-01-01T05:30:22.656Z",
+  "lastAttempt": "2027-01-01T05:30:22.656Z",
   "lastError": null
  },
  "mexicoHomes": {
