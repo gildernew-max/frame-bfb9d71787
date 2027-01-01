@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T06:15:13.937Z",
+ "generatedAt": "2027-01-01T06:30:14.222Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,10 +7672,11 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T06:15:13.937Z",
+  "at": "2027-01-01T06:30:14.222Z",
   "ran": [
-   "weather",
    "alerts",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14043,8 +14044,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T06:15:13.937Z",
-  "lastAttempt": "2027-01-01T06:15:13.937Z",
+  "asOf": "2027-01-01T06:30:14.222Z",
+  "lastAttempt": "2027-01-01T06:30:14.222Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14601,8 +14602,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T06:15:13.937Z",
-  "lastAttempt": "2027-01-01T06:15:13.937Z",
+  "asOf": "2027-01-01T06:30:14.222Z",
+  "lastAttempt": "2027-01-01T06:30:14.222Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15877,7 +15878,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T06:15:13.937Z",
+  "lastAttempt": "2027-01-01T06:30:14.222Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16313,7 +16314,7 @@
     ],
     "fetched": {
      "Finnhub": 123,
-     "Yahoo": 10,
+     "Yahoo": 8,
      "Google News": 18,
      "Nasdaq": 10,
      "Seeking Alpha": 19
@@ -16324,14 +16325,14 @@
      {
       "hd": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=dd00aa24c79d5d955b21ad309f2b37c60fc62697295612f79b973e235d6cacb6",
       "pub": "2027-01-01T05:08:59.000Z",
       "sum": "On 31 December 2026, President Trump signed a 15-year ban on Chinese-made vehicles entering the US, affecting Tesla (NasdaqGS:TSLA). The legislation introduces a new copper tariff that raises costs on imported copper used by US automakers and parts suppliers. Tesla operates across both US and Chinese markets, so restrictions on Chinese-made cars and copper pricing touch key supply and sales channels. The 15-year US ban on Chinese-made vehicles and new copper tariff reshapes Tesla's policy..."
      },
      {
       "hd": "China just handed Tesla a battery problem",
       "src": "Yahoo Finance",
-      "url": "https://www.thestreet.com/automotive/china-just-handed-tesla-a-battery-problem?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=e8451cf218ebb709a6780d13bd7b1216b08ebbf0304c0b602c470ec9a02c25f2",
       "pub": "2027-01-01T04:07:00.000Z",
       "sum": "A tax change lands Jan. 1, and the price of a battery cell may be the smaller part of the story."
      },
@@ -16498,7 +16499,7 @@
      }
     ],
     "fetched": {
-     "Finnhub": 136,
+     "Finnhub": 137,
      "Yahoo": 11,
      "Google News": 14,
      "Nasdaq": 8,
@@ -16878,8 +16879,8 @@
     }
    }
   },
-  "asOf": "2027-01-01T05:30:22.656Z",
-  "lastAttempt": "2027-01-01T05:30:22.656Z",
+  "asOf": "2027-01-01T06:30:14.222Z",
+  "lastAttempt": "2027-01-01T06:30:14.222Z",
   "lastError": null
  },
  "worldNews": {
@@ -16906,6 +16907,13 @@
     "sum": ""
    },
    {
+    "hd": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+    "pub": "2027-01-01T03:05:02.000Z",
+    "sum": ""
+   },
+   {
     "hd": "US raises tariff on Canadian autos, intensifying trade war",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
@@ -16917,6 +16925,13 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
     "pub": "2027-01-01T02:59:49.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+    "pub": "2027-01-01T02:45:08.000Z",
     "sum": ""
    },
    {
@@ -16941,10 +16956,24 @@
     "sum": ""
    },
    {
+    "hd": "Russian Offensive Campaign Assessment, December 31, 2026",
+    "src": "Institute for the Study of War",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenpPMlJta3JONVBvYmJyTm02aGxaMm1Oei1rNmE2Zm1lWi04dGlUd2dmZkVfQjRXbzFSMllvcV90ZzRyXy1pM1JZa1A1YXhBd0FNTGFyelRkUnRRUEZmUFE2azFNbkxFTURyXzFRUFpFZkdlS2QtNmJYQkE2eW9VZEhkWFpOc3VaZkthWG1QeXB4dU5helVHQXdablE3ZkhRWUFuNFRSalJpT2lI?oc=5",
+    "pub": "2027-01-01T01:38:16.000Z",
+    "sum": ""
+   },
+   {
     "hd": "Cuban drones could reach Mar-a-Lago, Trump says",
     "src": "The Hill",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5",
     "pub": "2027-01-01T01:09:00.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
+    "pub": "2027-01-01T00:48:50.000Z",
     "sum": ""
    },
    {
@@ -16955,25 +16984,11 @@
     "sum": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
    },
    {
-    "hd": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-    "pub": "2027-01-01T00:31:08.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
     "pub": "2027-01-01T00:21:33.000Z",
     "sum": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
-   },
-   {
-    "hd": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-    "pub": "2027-01-01T00:15:14.000Z",
-    "sum": ""
    },
    {
     "hd": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
@@ -16995,13 +17010,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
     "pub": "2026-12-31T23:43:00.000Z",
     "sum": "Environmental Protection Agency head Lee Zeldin will become acting U.S. ambassador to the United Nations, President Donald Trump announced on social media on Thursday."
-   },
-   {
-    "hd": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
-    "pub": "2026-12-31T23:29:14.000Z",
-    "sum": ""
    },
    {
     "hd": "Venezuela’s most popular politician angles to lead Trump’s neo-colony",
@@ -17086,13 +17094,6 @@
     "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
     "pub": "2026-12-31T19:00:00.000Z",
     "sum": "Eleven U.S. service members were killed in hostile action in connection with the ongoing Iran war, Pentagon data shows."
-   },
-   {
-    "hd": "Home security footage captures US strike on Cuba",
-    "src": "ABC News",
-    "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
-    "pub": "2026-12-31T18:46:23.000Z",
-    "sum": "Security cameras at a gym captured the explosions in Havana Bay"
    }
   ],
   "feeds": [
@@ -17111,8 +17112,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-01T05:30:22.656Z",
-  "lastAttempt": "2027-01-01T05:30:22.656Z",
+  "asOf": "2027-01-01T06:30:14.222Z",
+  "lastAttempt": "2027-01-01T06:30:14.222Z",
   "lastError": null
  },
  "mexicoHomes": {
