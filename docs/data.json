@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T09:15:15.589Z",
+ "generatedAt": "2027-01-01T09:30:13.490Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,12 +7672,11 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T09:15:15.589Z",
+  "at": "2027-01-01T09:30:13.490Z",
   "ran": [
-   "weather",
    "alerts",
-   "movers",
-   "sectors",
+   "stockNews",
+   "worldNews",
    "extended",
    "futures",
    "usTempGrid"
@@ -14046,8 +14045,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T09:15:15.589Z",
-  "lastAttempt": "2027-01-01T09:15:15.589Z",
+  "asOf": "2027-01-01T09:30:13.490Z",
+  "lastAttempt": "2027-01-01T09:30:13.490Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14604,8 +14603,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T09:15:15.589Z",
-  "lastAttempt": "2027-01-01T09:15:15.589Z",
+  "asOf": "2027-01-01T09:30:13.490Z",
+  "lastAttempt": "2027-01-01T09:30:13.490Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15880,7 +15879,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T09:15:15.589Z",
+  "lastAttempt": "2027-01-01T09:30:13.490Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16091,8 +16090,8 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T09:15:15.589Z",
-  "lastAttempt": "2027-01-01T09:15:15.589Z",
+  "asOf": "2027-01-01T09:30:13.490Z",
+  "lastAttempt": "2027-01-01T09:30:13.490Z",
   "items": {
    "NVDA": {
     "session": "post",
@@ -16316,7 +16315,7 @@
     ],
     "fetched": {
      "Finnhub": 122,
-     "Yahoo": 6,
+     "Yahoo": 5,
      "Google News": 18,
      "Nasdaq": 10,
      "Seeking Alpha": 19
@@ -16875,24 +16874,59 @@
     "fetched": {
      "Finnhub": 145,
      "Yahoo": 10,
-     "Google News": 14,
+     "Google News": 15,
      "Nasdaq": 12,
      "Seeking Alpha": 12
     }
    }
   },
-  "asOf": "2027-01-01T08:30:23.629Z",
-  "lastAttempt": "2027-01-01T08:30:23.629Z",
+  "asOf": "2027-01-01T09:30:13.490Z",
+  "lastAttempt": "2027-01-01T09:30:13.490Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+    "pub": "2027-01-01T09:23:20.000Z",
+    "sum": "President Trump continues to contemplate big moves on the world stage after a tumultuous year."
+   },
+   {
+    "hd": "Taiwan pushes back against Trump's comments",
+    "src": "NPR",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
+    "pub": "2027-01-01T09:14:39.000Z",
+    "sum": "Taiwan pushes back against President Trump's recent suggestions that the self-governed island democracy is a part of China."
+   },
    {
     "hd": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
     "src": "ABC News",
     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
     "pub": "2027-01-01T08:18:20.000Z",
     "sum": "Russia and Ukraine have started a 48-hour ceasefire to mark New Year's and exchanged 700 prisoners of war"
+   },
+   {
+    "hd": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
+    "pub": "2027-01-01T08:06:14.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Russia kills six in violation of ceasefire, Ukraine says",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+    "pub": "2027-01-01T07:47:45.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+    "src": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
+    "pub": "2027-01-01T07:47:00.000Z",
+    "sum": ""
    },
    {
     "hd": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -16930,13 +16964,6 @@
     "sum": ""
    },
    {
-    "hd": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-    "pub": "2027-01-01T02:59:49.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
@@ -16958,13 +16985,6 @@
     "sum": ""
    },
    {
-    "hd": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-    "pub": "2027-01-01T02:16:00.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Russian Offensive Campaign Assessment, December 31, 2026",
     "src": "Institute for the Study of War",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenpPMlJta3JONVBvYmJyTm02aGxaMm1Oei1rNmE2Zm1lWi04dGlUd2dmZkVfQjRXbzFSMllvcV90ZzRyXy1pM1JZa1A1YXhBd0FNTGFyelRkUnRRUEZmUFE2azFNbkxFTURyXzFRUFpFZkdlS2QtNmJYQkE2eW9VZEhkWFpOc3VaZkthWG1QeXB4dU5helVHQXdablE3ZkhRWUFuNFRSalJpT2lI?oc=5",
@@ -16983,13 +17003,6 @@
     "src": "The Hill",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5",
     "pub": "2027-01-01T01:09:00.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
-    "pub": "2027-01-01T00:48:50.000Z",
     "sum": ""
    },
    {
@@ -17082,20 +17095,6 @@
     "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
     "pub": "2026-12-31T21:10:22.000Z",
     "sum": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders."
-   },
-   {
-    "hd": "Cuba releases opposition activist detained after US strike but places him under house arrest",
-    "src": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
-    "pub": "2026-12-31T21:03:29.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-    "pub": "2026-12-31T20:51:03.000Z",
-    "sum": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110."
    }
   ],
   "feeds": [
@@ -17114,8 +17113,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-01T08:30:23.629Z",
-  "lastAttempt": "2027-01-01T08:30:23.629Z",
+  "asOf": "2027-01-01T09:30:13.490Z",
+  "lastAttempt": "2027-01-01T09:30:13.490Z",
   "lastError": null
  },
  "mexicoHomes": {
