@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T13:00:15.224Z",
+ "generatedAt": "2027-01-01T13:15:11.544Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,15 +10,15 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 30,
+     "temp": 31,
      "i": "sun",
      "cond": "Clear",
      "windMph": 4,
-     "windDir": "ESE",
-     "observed": "2027-01-01T07:15"
+     "windDir": "SE",
+     "observed": "2027-01-01T08:15"
     },
     "today": {
-     "h": 55,
+     "h": 56,
      "l": 30,
      "sunrise": "07:42",
      "sunset": "17:39"
@@ -58,7 +58,7 @@
       "d": "Fri",
       "i": "cloud",
       "text": "Overcast",
-      "h": 55,
+      "h": 56,
       "l": 30,
       "pop": 1
      },
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2027-01-01T08:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 30,
-      "pop": 0
-     },
-     {
       "t": "2027-01-01T09:00",
       "i": "cloud",
       "text": "Overcast",
@@ -150,56 +143,63 @@
       "t": "2027-01-01T12:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 47,
+      "temp": 48,
       "pop": 0
      },
      {
       "t": "2027-01-01T13:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 51,
+      "temp": 52,
       "pop": 0
      },
      {
       "t": "2027-01-01T14:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 54,
+      "temp": 55,
       "pop": 0
      },
      {
       "t": "2027-01-01T15:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 55,
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 56,
       "pop": 0
      },
      {
       "t": "2027-01-01T16:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 55,
+      "temp": 56,
       "pop": 0
      },
      {
       "t": "2027-01-01T17:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 54,
+      "temp": 55,
       "pop": 0
      },
      {
       "t": "2027-01-01T18:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 48,
+      "temp": 49,
       "pop": 0
      },
      {
       "t": "2027-01-01T19:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 45,
+      "temp": 47,
+      "pop": 1
+     },
+     {
+      "t": "2027-01-01T20:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 47,
       "pop": 1
      }
     ]
@@ -208,12 +208,12 @@
     "name": "Saint Paul, MN",
     "tz": "America/Chicago",
     "now": {
-     "temp": 30,
+     "temp": 31,
      "i": "cloud",
      "cond": "Overcast",
-     "windMph": 4,
+     "windMph": 5,
      "windDir": "ENE",
-     "observed": "2027-01-01T06:15"
+     "observed": "2027-01-01T07:15"
     },
     "today": {
      "h": 35,
@@ -317,13 +317,6 @@
     ],
     "hourly": [
      {
-      "t": "2027-01-01T07:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 31,
-      "pop": 0
-     },
-     {
       "t": "2027-01-01T08:00",
       "i": "cloud",
       "text": "Overcast",
@@ -334,14 +327,14 @@
       "t": "2027-01-01T09:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 31,
+      "temp": 32,
       "pop": 0
      },
      {
       "t": "2027-01-01T10:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 32,
+      "temp": 33,
       "pop": 0
      },
      {
@@ -362,7 +355,7 @@
       "t": "2027-01-01T13:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 34,
+      "temp": 35,
       "pop": 0
      },
      {
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 33,
       "pop": 0
+     },
+     {
+      "t": "2027-01-01T19:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 33,
+      "pop": 0
      }
     ]
    }
   },
-  "asOf": "2027-01-01T12:15:11.361Z",
-  "lastAttempt": "2027-01-01T12:15:11.361Z",
+  "asOf": "2027-01-01T13:15:11.544Z",
+  "lastAttempt": "2027-01-01T13:15:11.544Z",
   "lastError": null
  },
  "nfl": {
@@ -7672,15 +7672,13 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T13:00:15.224Z",
+  "at": "2027-01-01T13:15:11.544Z",
   "ran": [
+   "weather",
    "alerts",
-   "news",
-   "stockNews",
-   "worldNews",
-   "world",
    "extended",
-   "futures"
+   "futures",
+   "usTempGrid"
   ]
  },
  "rates": {
@@ -14046,8 +14044,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T13:00:15.224Z",
-  "lastAttempt": "2027-01-01T13:00:15.224Z",
+  "asOf": "2027-01-01T13:15:11.544Z",
+  "lastAttempt": "2027-01-01T13:15:11.544Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14604,8 +14602,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T13:00:15.224Z",
-  "lastAttempt": "2027-01-01T13:00:15.224Z",
+  "asOf": "2027-01-01T13:15:11.544Z",
+  "lastAttempt": "2027-01-01T13:15:11.544Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15880,8 +15878,8 @@
    26.7
   ],
   "asOf": "2027-01-01T12:45:11.129Z",
-  "lastAttempt": "2027-01-01T12:45:11.129Z",
-  "lastError": null
+  "lastAttempt": "2027-01-01T13:15:11.544Z",
+  "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
   "items": [
@@ -16091,8 +16089,8 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T13:00:15.224Z",
-  "lastAttempt": "2027-01-01T13:00:15.224Z",
+  "asOf": "2027-01-01T13:15:11.544Z",
+  "lastAttempt": "2027-01-01T13:15:11.544Z",
   "items": {
    "NVDA": {
     "session": "post",
