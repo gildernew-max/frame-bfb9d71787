@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T04:15:12.637Z",
+ "generatedAt": "2027-01-01T04:30:26.061Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,12 +7672,13 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T04:15:12.637Z",
+  "at": "2027-01-01T04:30:26.061Z",
   "ran": [
-   "weather",
    "alerts",
    "nflScoreboard",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
    "futures",
    "usTempGrid"
   ]
@@ -14045,8 +14046,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T04:15:12.637Z",
-  "lastAttempt": "2027-01-01T04:15:12.637Z",
+  "asOf": "2027-01-01T04:30:26.061Z",
+  "lastAttempt": "2027-01-01T04:30:26.061Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14066,9 +14067,9 @@
     "id": "401873156",
     "start": "2027-01-01T01:15Z",
     "state": "in",
-    "status": "Q4 0:56",
-    "period": 4,
-    "clock": "0:56",
+    "status": "OT 8:35",
+    "period": 5,
+    "clock": "8:35",
     "completed": false,
     "away": {
      "name": "Baltimore Ravens",
@@ -14591,8 +14592,8 @@
     }
    }
   ],
-  "asOf": "2027-01-01T04:15:12.637Z",
-  "lastAttempt": "2027-01-01T04:15:12.637Z",
+  "asOf": "2027-01-01T04:30:26.061Z",
+  "lastAttempt": "2027-01-01T04:30:26.061Z",
   "lastError": null
  },
  "alerts": {
@@ -14603,8 +14604,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T04:15:12.637Z",
-  "lastAttempt": "2027-01-01T04:15:12.637Z",
+  "asOf": "2027-01-01T04:30:26.061Z",
+  "lastAttempt": "2027-01-01T04:30:26.061Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15143,8 +15144,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2027-01-01T04:15:12.637Z",
-  "lastAttempt": "2027-01-01T04:15:12.637Z",
+  "asOf": "2027-01-01T04:30:26.061Z",
+  "lastAttempt": "2027-01-01T04:30:26.061Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15879,7 +15880,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T04:15:12.637Z",
+  "lastAttempt": "2027-01-01T04:30:26.061Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16138,9 +16139,16 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+      "src": "Yahoo Finance",
+      "url": "https://finnhub.io/api/news?id=a2bc1e48daa7a94eaaea20666704ced17c3090e871ec8e08cca6bdbb7d770aff",
+      "pub": "2027-01-01T02:30:05.000Z",
+      "sum": "Quick Read Michael Burry compared Broadcom, Marvell Technology and Google as potential beneficiaries of growing demand for custom AI chips, highlighting the competition to supply the infrastructure behind artificial intelligence. The discussion reflects a shift toward custom silicon as major..."
+     },
+     {
       "hd": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
       "src": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=2c59bc8e1a6d8d51386f3dd6b1a618bf1798af43238b5344f8a7387ca0e1644d",
       "pub": "2027-01-01T01:30:04.000Z",
       "sum": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies..."
      },
@@ -16185,13 +16193,6 @@
       "url": "https://finnhub.io/api/news?id=d09dec551db2acfdcf56c83b1d5397a6a926eb53a4761446d884dde52a52f89e",
       "pub": "2026-12-31T21:07:14.000Z",
       "sum": "Key TakeawaysNvidia (NVDA) generated $96. 7 billion in free cash flow in fiscal 2026, while Microsoft (MSFT) generated $67 billion."
-     },
-     {
-      "hd": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=55670994f3cd72d0b41039bfd21aa1c4e672b9df44db966f3a402734405946bf",
-      "pub": "2026-12-31T21:00:40.000Z",
-      "sum": "Nvidia stock lost about 28% in 2026 as sales doubled. See why one analyst warns of $95 and why Nvidia disagrees."
      },
      {
       "hd": "Noteworthy Thursday Option Activity: VSAT, NVDA, GME",
@@ -16314,15 +16315,24 @@
      }
     ],
     "fetched": {
-     "Finnhub": 122,
+     "Finnhub": 123,
      "Yahoo": 10,
      "Google News": 19,
-     "Nasdaq": 10,
      "Seeking Alpha": 19
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "TSLA": {
     "items": [
+     {
+      "hd": "China just handed Tesla a battery problem",
+      "src": "Yahoo Finance",
+      "url": "https://www.thestreet.com/automotive/china-just-handed-tesla-a-battery-problem?.tsrc=rss",
+      "pub": "2027-01-01T04:07:00.000Z",
+      "sum": "A tax change lands Jan. 1, and the price of a battery cell may be the smaller part of the story."
+     },
      {
       "hd": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
       "src": "Yahoo Finance",
@@ -16378,13 +16388,6 @@
       "url": "https://finnhub.io/api/news?id=95108bbd157895c2baced7a438ef53d0d48c7fb4893ebbb726a62e69f4ed7f24",
       "pub": "2026-12-31T18:11:04.000Z",
       "sum": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30% return for the index. Microsoft, Meta Platforms,"
-     },
-     {
-      "hd": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=202681e3e180b4a888f4de29453573aae0162ed83f51e5d9861274ec60e2bc42",
-      "pub": "2026-12-31T17:58:13.000Z",
-      "sum": "Tesla (TSLA) released a new video showing Optimus Gen 3 humanoid robots matched up against each other in a soccer match that the company said was fully autonomous."
      },
      {
       "hd": "Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe",
@@ -16503,9 +16506,11 @@
      "Finnhub": 136,
      "Yahoo": 10,
      "Google News": 14,
-     "Nasdaq": 8,
      "Seeking Alpha": 6
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "SPCX": {
     "items": [
@@ -16689,9 +16694,11 @@
      "Finnhub": 173,
      "Yahoo": 16,
      "Google News": 15,
-     "Nasdaq": 0,
      "Seeking Alpha": 13
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    },
    "ANT": {
     "items": [
@@ -16872,20 +16879,50 @@
      }
     ],
     "fetched": {
-     "Finnhub": 146,
+     "Finnhub": 145,
      "Yahoo": 10,
      "Google News": 13,
-     "Nasdaq": 12,
      "Seeking Alpha": 12
-    }
+    },
+    "errors": [
+     "Nasdaq: This operation was aborted"
+    ]
    }
   },
-  "asOf": "2027-01-01T03:30:11.986Z",
-  "lastAttempt": "2027-01-01T03:30:11.986Z",
+  "asOf": "2027-01-01T04:30:26.061Z",
+  "lastAttempt": "2027-01-01T04:30:26.061Z",
   "lastError": null
  },
  "worldNews": {
   "items": [
+   {
+    "hd": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "pub": "2027-01-01T04:10:27.000Z",
+    "sum": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+   },
+   {
+    "hd": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
+    "src": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdweXhzbVlnelpxbE5OSkIyMmhfNVZManFkSThaRkpveEdadEdSS05qajJnOHFWeUR3VmRwd3VfT0lRM0RjZFNHMFc1ZEVDWGNNSGxId2x3ZXplazZ1c3F4U2IxODctaTBDdDRDMWl3Tk1JUkhzdGZPeFZtMnVoUnFWMW1EdEF1Qm44V2JjV0dtTGdnWldQM3dnVGZuNjZXTXE4eDFSd2hOQQ?oc=5",
+    "pub": "2027-01-01T03:24:58.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "US raises tariff on Canadian autos, intensifying trade war",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+    "pub": "2027-01-01T03:02:28.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+    "pub": "2027-01-01T02:59:49.000Z",
+    "sum": ""
+   },
    {
     "hd": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
     "src": "AP News",
@@ -16908,6 +16945,13 @@
     "sum": ""
    },
    {
+    "hd": "Cuban drones could reach Mar-a-Lago, Trump says",
+    "src": "The Hill",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5",
+    "pub": "2027-01-01T01:09:00.000Z",
+    "sum": ""
+   },
+   {
     "hd": "South Africans turn to drones to help tackle sky-high crime rate",
     "src": "BBC News",
     "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
@@ -16915,24 +16959,10 @@
     "sum": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
    },
    {
-    "hd": "US raises tariff on Canadian autos, intensifying trade war",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-    "pub": "2027-01-01T00:31:24.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
     "pub": "2027-01-01T00:31:08.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
-    "src": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdweXhzbVlnelpxbE5OSkIyMmhfNVZManFkSThaRkpveEdadEdSS05qajJnOHFWeUR3VmRwd3VfT0lRM0RjZFNHMFc1ZEVDWGNNSGxId2x3ZXplazZ1c3F4U2IxODctaTBDdDRDMWl3Tk1JUkhzdGZPeFZtMnVoUnFWMW1EdEF1Qm44V2JjV0dtTGdnWldQM3dnVGZuNjZXTXE4eDFSd2hOQQ?oc=5",
-    "pub": "2027-01-01T00:24:58.000Z",
     "sum": ""
    },
    {
@@ -16964,13 +16994,6 @@
     "sum": "Fidel Castro’s heirs say they won’t betray his legacy, even under pressure from their northern neighbor."
    },
    {
-    "hd": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "pub": "2026-12-31T23:49:15.000Z",
-    "sum": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-   },
-   {
     "hd": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
     "src": "AP News",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
@@ -16985,25 +17008,11 @@
     "sum": ""
    },
    {
-    "hd": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-    "pub": "2026-12-31T23:26:00.000Z",
-    "sum": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action."
-   },
-   {
     "hd": "Venezuela’s most popular politician angles to lead Trump’s neo-colony",
     "src": "The Washington Post",
     "url": "https://www.washingtonpost.com/world/2026/12/31/venezuelas-most-popular-politician-angles-lead-trumps-neo-colony/",
     "pub": "2026-12-31T23:20:32.000Z",
     "sum": "A resurgent María Corina Machado, packing a fervent base of support and a detailed plan, seeks relevance on a path to a new government."
-   },
-   {
-    "hd": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
-    "src": "NBC News",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5",
-    "pub": "2026-12-31T22:56:49.000Z",
-    "sum": ""
    },
    {
     "hd": "Trump names Lee Zeldin acting United Nations ambassador",
@@ -17113,8 +17122,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-01T03:30:11.986Z",
-  "lastAttempt": "2027-01-01T03:30:11.986Z",
+  "asOf": "2027-01-01T04:30:26.061Z",
+  "lastAttempt": "2027-01-01T04:30:26.061Z",
   "lastError": null
  },
  "mexicoHomes": {
