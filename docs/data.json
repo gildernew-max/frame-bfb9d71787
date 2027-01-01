@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T11:00:12.188Z",
+ "generatedAt": "2027-01-01T11:15:10.225Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -10,12 +10,12 @@
     "name": "Atlanta, GA",
     "tz": "America/New_York",
     "now": {
-     "temp": 31,
+     "temp": 30,
      "i": "sun",
      "cond": "Clear",
      "windMph": 4,
      "windDir": "ESE",
-     "observed": "2027-01-01T05:15"
+     "observed": "2027-01-01T06:15"
     },
     "today": {
      "h": 55,
@@ -60,7 +60,7 @@
       "text": "Overcast",
       "h": 55,
       "l": 30,
-      "pop": 2
+      "pop": 1
      },
      {
       "date": "2027-01-02",
@@ -119,13 +119,6 @@
     ],
     "hourly": [
      {
-      "t": "2027-01-01T06:00",
-      "i": "sun",
-      "text": "Clear",
-      "temp": 31,
-      "pop": 0
-     },
-     {
       "t": "2027-01-01T07:00",
       "i": "sun",
       "text": "Clear",
@@ -136,7 +129,7 @@
       "t": "2027-01-01T08:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 31,
+      "temp": 30,
       "pop": 0
      },
      {
@@ -183,9 +176,9 @@
      },
      {
       "t": "2027-01-01T15:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 54,
+      "i": "sun",
+      "text": "Clear",
+      "temp": 55,
       "pop": 0
      },
      {
@@ -199,8 +192,15 @@
       "t": "2027-01-01T17:00",
       "i": "sun",
       "text": "Clear",
-      "temp": 53,
+      "temp": 54,
       "pop": 0
+     },
+     {
+      "t": "2027-01-01T18:00",
+      "i": "sun",
+      "text": "Clear",
+      "temp": 48,
+      "pop": 1
      }
     ]
    },
@@ -210,10 +210,10 @@
     "now": {
      "temp": 30,
      "i": "cloud",
-     "cond": "Fog",
-     "windMph": 6,
+     "cond": "Overcast",
+     "windMph": 5,
      "windDir": "ENE",
-     "observed": "2027-01-01T04:15"
+     "observed": "2027-01-01T05:15"
     },
     "today": {
      "h": 35,
@@ -317,24 +317,17 @@
     ],
     "hourly": [
      {
-      "t": "2027-01-01T05:00",
-      "i": "cloud",
-      "text": "Overcast",
-      "temp": 30,
-      "pop": 0
-     },
-     {
       "t": "2027-01-01T06:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 30,
+      "temp": 31,
       "pop": 0
      },
      {
       "t": "2027-01-01T07:00",
       "i": "cloud",
       "text": "Overcast",
-      "temp": 30,
+      "temp": 31,
       "pop": 0
      },
      {
@@ -399,12 +392,19 @@
       "text": "Overcast",
       "temp": 34,
       "pop": 0
+     },
+     {
+      "t": "2027-01-01T17:00",
+      "i": "cloud",
+      "text": "Overcast",
+      "temp": 33,
+      "pop": 0
      }
     ]
    }
   },
-  "asOf": "2027-01-01T10:15:15.597Z",
-  "lastAttempt": "2027-01-01T10:15:15.597Z",
+  "asOf": "2027-01-01T11:15:10.225Z",
+  "lastAttempt": "2027-01-01T11:15:10.225Z",
   "lastError": null
  },
  "nfl": {
@@ -7672,15 +7672,10 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-01T11:00:12.188Z",
+  "at": "2027-01-01T11:15:10.225Z",
   "ran": [
+   "weather",
    "alerts",
-   "nfl",
-   "news",
-   "stockNews",
-   "worldNews",
-   "world",
-   "rates",
    "extended",
    "futures",
    "usTempGrid"
@@ -14049,8 +14044,8 @@
  },
  "futures": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T11:00:12.188Z",
-  "lastAttempt": "2027-01-01T11:00:12.188Z",
+  "asOf": "2027-01-01T11:15:10.225Z",
+  "lastAttempt": "2027-01-01T11:15:10.225Z",
   "items": {},
   "tradingNow": true,
   "symbolErrors": [
@@ -14607,8 +14602,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-01T11:00:12.188Z",
-  "lastAttempt": "2027-01-01T11:00:12.188Z",
+  "asOf": "2027-01-01T11:15:10.225Z",
+  "lastAttempt": "2027-01-01T11:15:10.225Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15883,7 +15878,7 @@
    29.7
   ],
   "asOf": "2026-12-29T19:30:30.185Z",
-  "lastAttempt": "2027-01-01T11:00:12.188Z",
+  "lastAttempt": "2027-01-01T11:15:10.225Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16094,8 +16089,8 @@
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-01T11:00:12.188Z",
-  "lastAttempt": "2027-01-01T11:00:12.188Z",
+  "asOf": "2027-01-01T11:15:10.225Z",
+  "lastAttempt": "2027-01-01T11:15:10.225Z",
   "items": {
    "NVDA": {
     "session": "post",
