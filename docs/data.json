@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-02T00:15:11.392Z",
+ "generatedAt": "2027-01-02T00:30:13.566Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -712,7 +712,7 @@
    "isOpen": false,
    "session": null,
    "holiday": "New Year's Day",
-   "checkedAt": "2027-01-02T00:15:11.392Z"
+   "checkedAt": "2027-01-02T00:30:13.566Z"
   },
   "quotes": {
    "NVDA": {
@@ -7672,11 +7672,14 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-02T00:15:11.392Z",
+  "at": "2027-01-02T00:30:13.566Z",
   "ran": [
-   "weather",
    "alerts",
    "cfbScoreboard",
+   "stockNews",
+   "worldNews",
+   "movers",
+   "sectors",
    "extended",
    "usTempGrid"
   ]
@@ -14602,8 +14605,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-02T00:15:11.392Z",
-  "lastAttempt": "2027-01-02T00:15:11.392Z",
+  "asOf": "2027-01-02T00:30:13.566Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -14615,19 +14618,19 @@
    {
     "id": "401874342",
     "start": "2027-01-01T21:00Z",
-    "state": "in",
-    "status": "Q4 2:00",
+    "state": "post",
+    "status": "Final",
     "period": 4,
-    "clock": "2:00",
-    "completed": false,
+    "clock": "0:00",
+    "completed": true,
     "away": {
      "name": "BYU Cougars",
      "short": "BYU",
      "id": "252",
      "abbrev": "BYU",
-     "score": "7",
+     "score": "15",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-     "record": "11-2",
+     "record": "11-3",
      "winner": false,
      "color": "#0047ba",
      "rank": 10
@@ -14639,8 +14642,8 @@
      "abbrev": "UGA",
      "score": "31",
      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-     "record": "12-1",
-     "winner": false,
+     "record": "13-1",
+     "winner": true,
      "color": "#ba0c2f",
      "rank": 1
     }
@@ -15142,8 +15145,8 @@
    }
   ],
   "poll": "AP",
-  "asOf": "2027-01-02T00:15:11.392Z",
-  "lastAttempt": "2027-01-02T00:15:11.392Z",
+  "asOf": "2027-01-02T00:30:13.566Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "lastError": null
  },
  "usTempGrid": {
@@ -15878,7 +15881,7 @@
    22.9
   ],
   "asOf": "2027-01-01T23:30:11.088Z",
-  "lastAttempt": "2027-01-02T00:15:11.392Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -15995,8 +15998,8 @@
     "t": 1798750800
    }
   ],
-  "asOf": "2027-01-01T23:15:12.887Z",
-  "lastAttempt": "2027-01-01T23:15:12.887Z",
+  "asOf": "2027-01-02T00:30:13.566Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "lastError": null
  },
  "sectors": {
@@ -16083,14 +16086,14 @@
   ],
   "sessionTime": "2026-12-31T21:40:01.000Z",
   "sessionDate": "2026-12-31",
-  "asOf": "2027-01-01T23:15:12.887Z",
-  "lastAttempt": "2027-01-01T23:15:12.887Z",
+  "asOf": "2027-01-02T00:30:13.566Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "lastError": null
  },
  "extended": {
   "provider": "Yahoo Finance",
-  "asOf": "2027-01-02T00:15:11.392Z",
-  "lastAttempt": "2027-01-02T00:15:11.392Z",
+  "asOf": "2027-01-02T00:30:13.566Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "items": {
    "NVDA": {
     "session": "post",
@@ -16139,7 +16142,7 @@
      {
       "hd": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=ac3a6d49ec3d7edb5b20058fefd7d20a0d2f00b97ade580d4b1e4071cd7dd560",
       "pub": "2027-01-01T22:50:16.000Z",
       "sum": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31."
      },
@@ -16697,7 +16700,7 @@
      {
       "hd": "Cipher Digital Is the Real Loser in Anthropic’s 6% Slide. Here’s the $5.2 Billion Reason",
       "src": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/cipher-digital-is-the-real-loser-in-anthropics-6-slide-heres-the-5-2-billion-reason?ref=yahoofinance&tlnk=yf-270101-636qmcr3&.tsrc=rss",
+      "url": "https://finnhub.io/api/news?id=c635ad81b9571ba4d69274e626a1fd240bc723b21a13eb3c416cac6c556fe3aa",
       "pub": "2027-01-01T21:51:06.000Z",
       "sum": "Key TakeawaysCipher Digital (CIFR) closed at $6. 22 on December 31, down 3."
      },
@@ -16879,8 +16882,8 @@
     }
    }
   },
-  "asOf": "2027-01-02T00:00:12.345Z",
-  "lastAttempt": "2027-01-02T00:00:12.345Z",
+  "asOf": "2027-01-02T00:30:13.566Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "lastError": null
  },
  "worldNews": {
@@ -16889,35 +16892,63 @@
     "hd": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "pub": "2027-01-02T00:00:07.000Z",
+    "pub": "2027-01-02T00:28:58.000Z",
     "sum": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action."
+   },
+   {
+    "hd": "Airstrikes on Tehran targeted Iran’s senior leadership.",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
+    "pub": "2027-01-02T00:21:06.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Schumer says he told Rubio the war needs to ‘end immediately.’",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
+    "pub": "2027-01-02T00:17:37.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "President Trump says US and Israel have launched joint campaign against Iran",
+    "src": "ABC News",
+    "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+    "pub": "2027-01-02T00:08:13.000Z",
+    "sum": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict"
    },
    {
     "hd": "Early strikes appear to have targeted Iran’s supreme leader.",
     "src": "The New York Times",
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
-    "pub": "2027-01-01T23:53:55.000Z",
+    "pub": "2027-01-02T00:04:16.000Z",
+    "sum": ""
+   },
+   {
+    "hd": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+    "src": "The New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+    "pub": "2027-01-02T00:00:49.000Z",
     "sum": ""
    },
    {
     "hd": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html",
-    "pub": "2027-01-01T23:53:25.000Z",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+    "pub": "2027-01-01T23:59:16.000Z",
     "sum": "The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative."
    },
    {
-    "hd": "Trump officials wrote to Iran in December seeking direct talks.",
+    "hd": "U.S. targets include Iran’s nuclear sites and military facilities.",
     "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
-    "pub": "2027-01-01T23:50:27.000Z",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+    "pub": "2027-01-01T23:56:29.000Z",
     "sum": ""
    },
    {
-    "hd": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
-    "pub": "2027-01-01T23:43:18.000Z",
+    "hd": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+    "pub": "2027-01-01T23:51:43.000Z",
     "sum": ""
    },
    {
@@ -16928,17 +16959,10 @@
     "sum": "BBC News has been told British bases were not used in the US strikes on Friday evening."
    },
    {
-    "hd": "Iran closes airspace after attacks.",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
-    "pub": "2027-01-01T23:41:44.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "The Israeli military announced a joint U.S. operation against Iran.",
-    "src": "The New York Times",
-    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-    "pub": "2027-01-01T23:32:23.000Z",
+    "hd": "Trump says US struck Iran in missile, aerial and drone attack",
+    "src": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+    "pub": "2027-01-01T23:31:43.000Z",
     "sum": ""
    },
    {
@@ -16981,13 +17005,6 @@
     "src": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
     "pub": "2027-01-01T22:12:26.000Z",
-    "sum": ""
-   },
-   {
-    "hd": "At least 29 members of Colombian armed group killed in bombing, president says",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
-    "pub": "2027-01-01T21:39:43.000Z",
     "sum": ""
    },
    {
@@ -17047,13 +17064,6 @@
     "sum": ""
    },
    {
-    "hd": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-    "src": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-    "pub": "2027-01-01T19:55:02.000Z",
-    "sum": ""
-   },
-   {
     "hd": "Five Hamas, Palestinian Islamic Jihad terrorists killed in New Year's Day strikes",
     "src": "The Jerusalem Post",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LejhFQW41OXQ2SVVNRlhORlZFU3ltWFBNVlpaOWtNZ0d3bXBjeHkyWks1OVBxZmM4eWJNeGxUZDh4bjQyTEVjS05SdmVpdGtJUlZZVUgtdUdLSncwVFNBeTFqRUZQaG9jdkJiSGNn?oc=5",
@@ -17087,13 +17097,6 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW42U1U3S2p3UnJHWFlEUll5REpwcE1BRXhjRDM3NlZqMzA4MWhNVE4wclVyV01KazdSQjBGNW5BTlZtbE0wcUpuQW15RjZxcGVpTzRZOXJYaU5OUk1vMU1jV2lGdDNMTzB6WVNOa1pLSEptSVU1NEp1WlAtb0hHcXV4cFRxTEJvZnF3VlNraEhpU3ZVeWtjZVl3a2lWcW5hRVppTkw2b9IBrAFBVV95cUxPZTQ5VVFybFpndUM5YzVaYzFIdW82SXh4STBuLUlrZThmVzRVWV9qcUpmaS1qbDRYRFJvV1dELThObHNraS1hS3QyaVlFOWtVSlBPSjVwSkxxdjRQTl9nUW9YS01TUTVmOWtndzVTbnZVNXBzRnl4OFd5YkxqZ25yMHY1ZTlvY2hZUFZjTVl1RFRxeDlvbmVFWEgwMTdPanREOV9XYTYzdW83QnhH?oc=5",
     "pub": "2027-01-01T13:22:57.000Z",
     "sum": ""
-   },
-   {
-    "hd": "52,000 Lost, 42,000 Mobilized: Zelenskyy Reveals Why Russia’s Army Began Shrinking in 2026",
-    "src": "UNITED24 Media",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnFtMExOQ3hLaklBOXl0Y0t6aTBPSGpZZ2hWX2tEaFN6akZZSk0xQU5lOFloSFNOVmtzM2MtQ3l1TmRibTAxcHZHSlJpZC1UTzByODlTSURJclIyQjdCejA4d0g5SHFXNVUyVzN0SDBSbUF4Y3prUGFRUFpaLWx1WkNjOGRjWlVobjU1SXJsZF9qT21JOVotS092bU1JSEdPX0hDMVAtbFJGSnlnMmN3YmY3NUV6eUg4VXBVaVl0X3lvdDd3QU1lMHR2d2c?oc=5",
-    "pub": "2027-01-01T13:19:31.000Z",
-    "sum": ""
    }
   ],
   "feeds": [
@@ -17112,8 +17115,8 @@
    "ABC News"
   ],
   "feedErrors": [],
-  "asOf": "2027-01-02T00:00:12.345Z",
-  "lastAttempt": "2027-01-02T00:00:12.345Z",
+  "asOf": "2027-01-02T00:30:13.566Z",
+  "lastAttempt": "2027-01-02T00:30:13.566Z",
   "lastError": null
  },
  "mexicoHomes": {
