@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-02T09:15:13.982Z",
+ "generatedAt": "2027-01-02T09:30:23.863Z",
  "timezone": "America/New_York",
  "weather": {
   "provider": "Open-Meteo",
@@ -7672,10 +7672,11 @@
   "closeFetchedFor": "2026-12-31"
  },
  "lastRun": {
-  "at": "2027-01-02T09:15:13.982Z",
+  "at": "2027-01-02T09:30:23.863Z",
   "ran": [
-   "weather",
    "alerts",
+   "stockNews",
+   "worldNews",
    "usTempGrid"
   ]
  },
@@ -14600,8 +14601,8 @@
    "lon": -84.388
   },
   "items": [],
-  "asOf": "2027-01-02T09:15:13.982Z",
-  "lastAttempt": "2027-01-02T09:15:13.982Z",
+  "asOf": "2027-01-02T09:30:23.863Z",
+  "lastAttempt": "2027-01-02T09:30:23.863Z",
   "lastError": null
  },
  "cfbScoreboard": {
@@ -15876,7 +15877,7 @@
    22.9
   ],
   "asOf": "2027-01-01T23:30:11.088Z",
-  "lastAttempt": "2027-01-02T09:15:13.982Z",
+  "lastAttempt": "2027-01-02T09:30:23.863Z",
   "lastError": "Open-Meteo: Open-Meteo grid 429"
  },
  "world": {
@@ -16135,6 +16136,13 @@
    "NVDA": {
     "items": [
      {
+      "hd": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger.",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2027/01/02/will-nvidia-stock-get-back-to-240-in-2027-this-wall-street-analyst-says-think-bigger/?.tsrc=rss",
+      "pub": "2027-01-02T08:50:01.000Z",
+      "sum": "A shortage of AI chips is good news for Nvidia -- up to a point."
+     },
+     {
       "hd": "US restricts China's access to AI chips following Nvidia scandal",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
@@ -16196,13 +16204,6 @@
       "url": "https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a",
       "pub": "2027-01-01T18:36:24.000Z",
       "sum": "Key TakeawaysBryn Talkington says Broadcom, Micron and Nvidia should do very well in 2027 because that’s where the market’s earnings growth is. Analysts expect Micron’s EPS to more than double in fiscal 2027, and Nvidia’s and Broadcom’s to rise about 70%."
-     },
-     {
-      "hd": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7cefb83e1d3a28176f6580f5d69314a764b9cd6bb8cd9cc8e203e6ed0c33beef",
-      "pub": "2027-01-01T17:07:15.000Z",
-      "sum": "Key TakeawaysBroadcom has reportedly agreed to lend Oracle up to $15. 7 billion for OpenAI’s custom chips, and Gil Luria says only Nvidia and Broadcom can keep up in financing customers."
      },
      {
       "hd": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
@@ -16313,10 +16314,12 @@
     "fetched": {
      "Finnhub": 107,
      "Yahoo": 7,
-     "Google News": 17,
      "Nasdaq": 12,
      "Seeking Alpha": 19
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "TSLA": {
     "items": [
@@ -16499,13 +16502,22 @@
     "fetched": {
      "Finnhub": 134,
      "Yahoo": 11,
-     "Google News": 17,
      "Nasdaq": 8,
      "Seeking Alpha": 5
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    },
    "SPCX": {
     "items": [
+     {
+      "hd": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/?.tsrc=rss",
+      "pub": "2027-01-02T09:05:02.000Z",
+      "sum": "Anthropic and SpaceX each have big years ahead for them."
+     },
      {
       "hd": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
       "src": "Yahoo Finance",
@@ -16554,13 +16566,6 @@
       "url": "https://finnhub.io/api/news?id=edecaf7cbd9409e0531b1c8a495ae90cf24fe7b90e2bb7f684a0bddd7ab527f6",
       "pub": "2027-01-01T17:28:49.000Z",
       "sum": "Verizon's CEO says SpaceX can't take his customers from orbit and puts a giant price tag on any ground network Elon Musk would need. The two sides disagree on both the bill and the clock, and that gap decides how long Verizon stays safe."
-     },
-     {
-      "hd": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=7d316bffa9d5619c507c600f37a35ba3d549397247709922fd6a93c9395c4dd0",
-      "pub": "2027-01-01T15:20:35.000Z",
-      "sum": "Key TakeawaysGavin Baker says Grok 5 is underappreciated, and he expects SpaceX to keep more of its computing power for itself as a result. That’s good news for Nvidia either way: SpaceX builds on its chips, and so do CoreWeave and Nebius, where other labs can rent compute."
      },
      {
       "hd": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
@@ -16685,13 +16690,22 @@
     "fetched": {
      "Finnhub": 175,
      "Yahoo": 14,
-     "Google News": 16,
      "Nasdaq": 0,
      "Seeking Alpha": 13
-    }
+    },
+    "errors": [
+     "Google News: HTTP 429 from news.google.com"
+    ]
    },
    "ANT": {
     "items": [
+     {
+      "hd": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+      "src": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/?.tsrc=rss",
+      "pub": "2027-01-02T09:05:02.000Z",
+      "sum": "Anthropic and SpaceX each have big years ahead for them."
+     },
      {
       "hd": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
       "src": "Yahoo Finance",
@@ -16768,13 +16782,6 @@
       "url": "https://finnhub.io/api/news?id=8eb652755060a264f63e4205d5cc08ac86d4e84e93f166bca5c855ead757bf86",
       "pub": "2027-01-01T14:10:09.000Z",
       "sum": "Key TakeawaysAnthropic (ANT) closed at $144. 70 on December 31, down 5."
-     },
-     {
-      "hd": "Nvidia Or Anthropic? Being Right Can Still Cost You",
-      "src": "Yahoo Finance",
-      "url": "https://finnhub.io/api/news?id=432f03523c5fdc66ce3377495e340c222b9a83baa603def35d8676a75df725a4",
-      "pub": "2027-01-01T13:31:45.000Z",
-      "sum": "You believe in AI and want shares of Nvidia or Claude's maker, Anthropic. In 2000, people believed in the internet and bought Cisco at its peak. They were right. More than 12 years later, their shares were still down 80."
      },
      {
       "hd": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
@@ -16870,15 +16877,17 @@
     ],
     "fetched": {
      "Finnhub": 152,
-     "Yahoo": 15,
-     "Google News": 20,
+     "Yahoo": 16,
      "Nasdaq": 9,
      "Seeking Alpha": 12
-    }
+    },
+    "errors": [
+     "Google News: HTTP 503 from news.google.com"
+    ]
    }
   },
-  "asOf": "2027-01-02T08:30:36.423Z",
-  "lastAttempt": "2027-01-02T08:30:36.423Z",
+  "asOf": "2027-01-02T09:30:23.863Z",
+  "lastAttempt": "2027-01-02T09:30:23.863Z",
   "lastError": null
  },
  "worldNews": {
@@ -16887,7 +16896,7 @@
     "hd": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
     "src": "CBS News",
     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "pub": "2027-01-02T08:07:16.000Z",
+    "pub": "2027-01-02T09:16:23.000Z",
     "sum": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action."
    },
    {
@@ -17046,8 +17055,8 @@
    },
    {
     "hd": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-    "src": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NGNNbHZ3clJSV1UxVktTWDBiTzl3QlB6VFlKbmhlZXNJLWpXNkxHb0s1RFNVX0N4OGhkV2ZYMGxaME9MR0Z2WWV4c1EzMG5xV18tZHg4OC1ZSEE?oc=5",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
     "pub": "2027-01-02T02:33:52.000Z",
     "sum": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
    },
@@ -17073,6 +17082,13 @@
     "sum": ""
    },
    {
+    "hd": "How Pepsi lost its fizz in the soda wars",
+    "src": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+    "pub": "2027-01-02T01:07:52.000Z",
+    "sum": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures."
+   },
+   {
     "hd": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
     "src": "NBC News",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
@@ -17085,20 +17101,9 @@
     "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
     "pub": "2027-01-02T00:08:13.000Z",
     "sum": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict"
-   },
-   {
-    "hd": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-    "src": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-    "pub": "2027-01-01T23:42:46.000Z",
-    "sum": "BBC News has been told British bases were not used in the US strikes on Friday evening."
    }
   ],
   "feeds": [
-   "Google News",
-   "AP",
-   "Reuters",
-   "WSJ",
    "The New York Times",
    "The Washington Post",
    "NPR",
@@ -17109,9 +17114,14 @@
    "NBC News",
    "ABC News"
   ],
-  "feedErrors": [],
-  "asOf": "2027-01-02T08:30:36.423Z",
-  "lastAttempt": "2027-01-02T08:30:36.423Z",
+  "feedErrors": [
+   "Google News: HTTP 429 from news.google.com",
+   "AP (Google News): HTTP 503 from news.google.com",
+   "Reuters (Google News): HTTP 503 from news.google.com",
+   "WSJ (Google News): HTTP 503 from news.google.com"
+  ],
+  "asOf": "2027-01-02T09:30:23.863Z",
+  "lastAttempt": "2027-01-02T09:30:23.863Z",
   "lastError": null
  },
  "mexicoHomes": {
